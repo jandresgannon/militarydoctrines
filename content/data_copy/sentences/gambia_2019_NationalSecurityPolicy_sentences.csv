@@ -1,0 +1,1618 @@
+doc_name,sentence_number,sentence,translated
+gambia_2019_NationalSecurityPolicy,1,ii,0
+gambia_2019_NationalSecurityPolicy,2,FOREWORD,0
+gambia_2019_NationalSecurityPolicy,3,"The Gambia’s maiden National Security Policy (NSP) is the product of a long, collaborative effort",0
+gambia_2019_NationalSecurityPolicy,4,initiated from My Office as the President of the Republic of the Gambia.,0
+gambia_2019_NationalSecurityPolicy,5,It was prepared at the,0
+gambia_2019_NationalSecurityPolicy,6,Office of National Security under the supervision of the SSR Steering Committee chaired by my,0
+gambia_2019_NationalSecurityPolicy,7,Vice President.,0
+gambia_2019_NationalSecurityPolicy,8,It is the result of the combined and meticulous efforts of Gambians and,0
+gambia_2019_NationalSecurityPolicy,9,international partners.,0
+gambia_2019_NationalSecurityPolicy,10,"I wish to recognize the contributions of the United Nations (UN), the",0
+gambia_2019_NationalSecurityPolicy,11,"African Union (AU), Economic Community of West African States (ECOWAS), European Union",0
+gambia_2019_NationalSecurityPolicy,12,"(EU), and the United States of America (USA).",0
+gambia_2019_NationalSecurityPolicy,13,My special thanks goes to the Drafting Committee,0
+gambia_2019_NationalSecurityPolicy,14,assembled from key Security Institutions and the Editorial Team who painstakingly worked to,0
+gambia_2019_NationalSecurityPolicy,15,produce this comprehensive document.,0
+gambia_2019_NationalSecurityPolicy,16,This is the first National Security Policy ever produced in,0
+gambia_2019_NationalSecurityPolicy,17,The Gambia.,0
+gambia_2019_NationalSecurityPolicy,18,"It is an overarching policy document that aims at streamlining mandates, roles and",0
+gambia_2019_NationalSecurityPolicy,19,responsibilities of Security Institutions.,0
+gambia_2019_NationalSecurityPolicy,20,It is my desire that the NSP will engender a clear division,0
+gambia_2019_NationalSecurityPolicy,21,of labour that would serve the nation and its citizens in our march towards building a better,0
+gambia_2019_NationalSecurityPolicy,22,Gambia.,0
+gambia_2019_NationalSecurityPolicy,23,H. E Mr. Adama Barrow Date: 09/05/19,0
+gambia_2019_NationalSecurityPolicy,24,President of The Republic of The Gambia Commander-in-Chief of The Armed Forces,0
+gambia_2019_NationalSecurityPolicy,25,iii,0
+gambia_2019_NationalSecurityPolicy,26,ACKNOWLEDGEMENTS,0
+gambia_2019_NationalSecurityPolicy,27,The Office of National Security under the auspices of the National Security Advisor (NSA) wishes,0
+gambia_2019_NationalSecurityPolicy,28,to thank His Excellency The President of the Republic of The Gambia and Commander-in-Chief,0
+gambia_2019_NationalSecurityPolicy,29,"of The Armed Forces, The Honourable Attorney General and Minister of Justice and chairperson",0
+gambia_2019_NationalSecurityPolicy,30,"of the Security Sector Reform Steering Committee, members of the Steering Committee,",0
+gambia_2019_NationalSecurityPolicy,31,international partners in paricular the United Nations Development Programme (UNDP) as the,0
+gambia_2019_NationalSecurityPolicy,32,"lead sponsor, Security Chiefs, Drafting Committee, Editorial Team, and Civil Society",0
+gambia_2019_NationalSecurityPolicy,33,Organizations for their unflinching support and commitment in producing the Gambia’s first,0
+gambia_2019_NationalSecurityPolicy,34,National Security Policy (NSP).,0
+gambia_2019_NationalSecurityPolicy,35,"It is my expectation that this document, along with other national",0
+gambia_2019_NationalSecurityPolicy,36,"documents, such as the National Development Plan (NDP), and the Constitution, will deliver to",0
+gambia_2019_NationalSecurityPolicy,37,"the Gambian public a responsive, transparent and secure national environment that is conducive",0
+gambia_2019_NationalSecurityPolicy,38,to promoting national economic development under legitimate civilian control.,0
+gambia_2019_NationalSecurityPolicy,39,"Therefore, this",0
+gambia_2019_NationalSecurityPolicy,40,"NSP, it is hoped, will represent a significant departure from and a farewell to decades-long lack of",0
+gambia_2019_NationalSecurityPolicy,41,policy and institutional coordination of the country’s security apparatus.,0
+gambia_2019_NationalSecurityPolicy,42,iv,0
+gambia_2019_NationalSecurityPolicy,43,CONTENTS,0
+gambia_2019_NationalSecurityPolicy,44,Foreword iii.,0
+gambia_2019_NationalSecurityPolicy,45,Acknowledgements iv.,0
+gambia_2019_NationalSecurityPolicy,46,Executive Summary vii.,0
+gambia_2019_NationalSecurityPolicy,47,Abbreviations and Acronyms ix.,0
+gambia_2019_NationalSecurityPolicy,48,Chapter One: The Foundations 1,0
+gambia_2019_NationalSecurityPolicy,49,Background 1,0
+gambia_2019_NationalSecurityPolicy,50,National (Core) Values 2,0
+gambia_2019_NationalSecurityPolicy,51,National Security Interest 3,0
+gambia_2019_NationalSecurityPolicy,52,National Power 3,0
+gambia_2019_NationalSecurityPolicy,53,Diplomacy 3,0
+gambia_2019_NationalSecurityPolicy,54,Economy 4,0
+gambia_2019_NationalSecurityPolicy,55,National Cohesion 4,0
+gambia_2019_NationalSecurityPolicy,56,Information and Communication 5,0
+gambia_2019_NationalSecurityPolicy,57,Defence and Security 6,0
+gambia_2019_NationalSecurityPolicy,58,Opportunities 7,0
+gambia_2019_NationalSecurityPolicy,59,Political Will 7,0
+gambia_2019_NationalSecurityPolicy,60,Youth Mobilization 7,0
+gambia_2019_NationalSecurityPolicy,61,Strategic Environment 7,0
+gambia_2019_NationalSecurityPolicy,62,Global and Regional Outlook 7,0
+gambia_2019_NationalSecurityPolicy,63,National Geo- Political Situation 8,0
+gambia_2019_NationalSecurityPolicy,64,Socio-Economic Landscape 9,0
+gambia_2019_NationalSecurityPolicy,65,Broad Strategic Goals and Objectives 13,0
+gambia_2019_NationalSecurityPolicy,66,Guiding Principles 14,0
+gambia_2019_NationalSecurityPolicy,67,Chapter Two: The Aspiration 17,0
+gambia_2019_NationalSecurityPolicy,68,National Security Interests 17,0
+gambia_2019_NationalSecurityPolicy,69,"Threats, Vulnerabilities, Challenges and Risks 17",0
+gambia_2019_NationalSecurityPolicy,70,Disputed Borders and Lands 17,0
+gambia_2019_NationalSecurityPolicy,71,Political Threat 18,0
+gambia_2019_NationalSecurityPolicy,72,Trans National Organized and Cross Border Crime 19,0
+gambia_2019_NationalSecurityPolicy,73,Human Rights and Justice 19,0
+gambia_2019_NationalSecurityPolicy,74,v,0
+gambia_2019_NationalSecurityPolicy,75,Gender Discrimination and Violence 20,0
+gambia_2019_NationalSecurityPolicy,76,Health 20,0
+gambia_2019_NationalSecurityPolicy,77,Environment 21,0
+gambia_2019_NationalSecurityPolicy,78,National Aspiration 22,0
+gambia_2019_NationalSecurityPolicy,79,Legislative Framework 22,0
+gambia_2019_NationalSecurityPolicy,80,Governance Structure of Security Apparatus 23,0
+gambia_2019_NationalSecurityPolicy,81,National Security Counsel 23,0
+gambia_2019_NationalSecurityPolicy,82,Office of National Security 23,0
+gambia_2019_NationalSecurityPolicy,83,Statuaries Ministries of National Security Counsel 25,0
+gambia_2019_NationalSecurityPolicy,84,Mandate of the Security Forces and Services 26,0
+gambia_2019_NationalSecurityPolicy,85,The Gambia Armed Forces 26,0
+gambia_2019_NationalSecurityPolicy,86,The Gambia Police Force 27,0
+gambia_2019_NationalSecurityPolicy,87,State Intelligence Service 28,0
+gambia_2019_NationalSecurityPolicy,88,The Gambia Immigration Department 30,0
+gambia_2019_NationalSecurityPolicy,89,Drug Law Enforcement Agency 31,0
+gambia_2019_NationalSecurityPolicy,90,The Gambia Fire and Rescue Service 31,0
+gambia_2019_NationalSecurityPolicy,91,The Gambia Prison Service 32,0
+gambia_2019_NationalSecurityPolicy,92,The Gambia Revenue Authority (Custom and Excise) 32,0
+gambia_2019_NationalSecurityPolicy,93,Security Sector Response 34,0
+gambia_2019_NationalSecurityPolicy,94,Joint Human Resource Development 36,0
+gambia_2019_NationalSecurityPolicy,95,Joint Human Resource Center 36,0
+gambia_2019_NationalSecurityPolicy,96,Critical Appointments 36,0
+gambia_2019_NationalSecurityPolicy,97,Medical Care 36,0
+gambia_2019_NationalSecurityPolicy,98,"Governance, Oversight and Review Mechanism 37",0
+gambia_2019_NationalSecurityPolicy,99,Oversight Architecture 37,0
+gambia_2019_NationalSecurityPolicy,100,Legislature 37,0
+gambia_2019_NationalSecurityPolicy,101,Judicial 38,0
+gambia_2019_NationalSecurityPolicy,102,Executive 38,0
+gambia_2019_NationalSecurityPolicy,103,Independent Civil Bodies 38,0
+gambia_2019_NationalSecurityPolicy,104,Chapter Three:,0
+gambia_2019_NationalSecurityPolicy,105,Policy Support 39,0
+gambia_2019_NationalSecurityPolicy,106,Partnership and Collaboration 39,0
+gambia_2019_NationalSecurityPolicy,107,vi,0
+gambia_2019_NationalSecurityPolicy,108,The Role of Civil Society Organizations. 40,0
+gambia_2019_NationalSecurityPolicy,109,The Gambia - Senegal Relationship 40,0
+gambia_2019_NationalSecurityPolicy,110,International Support and Coordination 40,0
+gambia_2019_NationalSecurityPolicy,111,Resource Mobilization 41,0
+gambia_2019_NationalSecurityPolicy,112,Communication 41,0
+gambia_2019_NationalSecurityPolicy,113,Way Forward 42,0
+gambia_2019_NationalSecurityPolicy,114,vii,0
+gambia_2019_NationalSecurityPolicy,115,EXECUTIVE SUMMARY,0
+gambia_2019_NationalSecurityPolicy,116,"Rising popular expectations for a streamlined, cohesive, participatory, civilian-controlled and",0
+gambia_2019_NationalSecurityPolicy,117,"transparent National Security Policy (NSP), for the Gambia, predicated on human-security is a",0
+gambia_2019_NationalSecurityPolicy,118,timely and necessary endeavor.,0
+gambia_2019_NationalSecurityPolicy,119,"A first of its kind since independence in 1965, the Gambia’s new",0
+gambia_2019_NationalSecurityPolicy,120,"NSP spells out key roles, responsibilities, and mandates of vital security institutions, organs,",0
+gambia_2019_NationalSecurityPolicy,121,"agencies, and personnel in order to reconfigure the security sector to meet evolving national state",0
+gambia_2019_NationalSecurityPolicy,122,"and human-security needs, challenges, risks and opportunities well into the next decade of the",0
+gambia_2019_NationalSecurityPolicy,123,Twenty-first Century.,0
+gambia_2019_NationalSecurityPolicy,124,Fundamental to achieving this is a foreign-policy pivot that prioritizes,0
+gambia_2019_NationalSecurityPolicy,125,Gambia-Senegal relations to strengthen existing bilateral agreements to secure porous national,0
+gambia_2019_NationalSecurityPolicy,126,"borders, defend maritime boundaries, as well as explore existing and future resource discoveries",0
+gambia_2019_NationalSecurityPolicy,127,for mutual gain.,0
+gambia_2019_NationalSecurityPolicy,128,"Addressing gender, youth, and social inequality, nationally, while leveraging the",0
+gambia_2019_NationalSecurityPolicy,129,"Gambia’s “soft-power” regionally and globally to mitigate environmental, cyber security,",0
+gambia_2019_NationalSecurityPolicy,130,"“radicalization” money-laundering and other challenges multilaterally, bodes well for the “New",0
+gambia_2019_NationalSecurityPolicy,131,"Gambia,” and its security institutions.",0
+gambia_2019_NationalSecurityPolicy,132,"Yet crucial to the success of the Gambia’s new NSP, is",0
+gambia_2019_NationalSecurityPolicy,133,popular ownership and changed perceptions that long gone are the days when the security sector,0
+gambia_2019_NationalSecurityPolicy,134,was an instrument in the hands of political actors who utilized it to deny Gambians of their,0
+gambia_2019_NationalSecurityPolicy,135,"fundamental rights, and for self-aggrandizement of the highest order.",0
+gambia_2019_NationalSecurityPolicy,136,The Gambia's NSP positions the country and its security services to meet changing human security,0
+gambia_2019_NationalSecurityPolicy,137,needs of Gambians.,0
+gambia_2019_NationalSecurityPolicy,138,"And, by spelling out the division of labor among the three branches of",0
+gambia_2019_NationalSecurityPolicy,139,"government and their oversight functions, the Gambia's new NSP will avail itself to periodic",0
+gambia_2019_NationalSecurityPolicy,140,"review and evaluation to reflect changing national, regional and global dynamics.",0
+gambia_2019_NationalSecurityPolicy,141,Resulting,0
+gambia_2019_NationalSecurityPolicy,142,institutionalized checks and balances to strengthen various security service responsiveness,0
+gambia_2019_NationalSecurityPolicy,143,will,0
+gambia_2019_NationalSecurityPolicy,144,make for a cohesive policy-strategy which at its core is driven by Security Sector Reform (SSR),0
+gambia_2019_NationalSecurityPolicy,145,"principles in pursuit of human and national security.""",0
+gambia_2019_NationalSecurityPolicy,146,viii,0
+gambia_2019_NationalSecurityPolicy,147,ABBREVATIONS AND ACRONYMS,0
+gambia_2019_NationalSecurityPolicy,148,AIDS - Acquired Immune Deficiency Syndrome,0
+gambia_2019_NationalSecurityPolicy,149,CED - Custom and Excise Department,0
+gambia_2019_NationalSecurityPolicy,150,CSO - Civil Society Organizations,0
+gambia_2019_NationalSecurityPolicy,151,DLEAG - Drug Law Enforcement Agency,0
+gambia_2019_NationalSecurityPolicy,152,"ECOSOCC - Economic, Social and Cultural Council",0
+gambia_2019_NationalSecurityPolicy,153,EEZ - Exclusive Economic Zone,0
+gambia_2019_NationalSecurityPolicy,154,GAF - Gambia Armed Forces,0
+gambia_2019_NationalSecurityPolicy,155,GBoS - Gambia Bureau of Statistics,0
+gambia_2019_NationalSecurityPolicy,156,GDP – Gross Domestic Product,0
+gambia_2019_NationalSecurityPolicy,157,GFRS - Gambia Fire and Rescue Services,0
+gambia_2019_NationalSecurityPolicy,158,GG – Gambia Government,0
+gambia_2019_NationalSecurityPolicy,159,GID - Gambia Immigration Department,0
+gambia_2019_NationalSecurityPolicy,160,GPF - Gambia Police Force,0
+gambia_2019_NationalSecurityPolicy,161,GPS - Gambia Prison Services,0
+gambia_2019_NationalSecurityPolicy,162,GRA - Gambia Revenue Authority,0
+gambia_2019_NationalSecurityPolicy,163,HE – His Excellency,0
+gambia_2019_NationalSecurityPolicy,164,HIV - Human Immunodeficiency Virus,0
+gambia_2019_NationalSecurityPolicy,165,IFIs - International Financial Institutions,0
+gambia_2019_NationalSecurityPolicy,166,"IUU - Illegal, Unreported and Unregulated",0
+gambia_2019_NationalSecurityPolicy,167,"MoD - Ministry of Defence,",0
+gambia_2019_NationalSecurityPolicy,168,MoFA – Ministry of Foreign Affairs,0
+gambia_2019_NationalSecurityPolicy,169,MoFEA – Ministry of Finance and Economic Affairs,0
+gambia_2019_NationalSecurityPolicy,170,MoI – Ministry of Interior,0
+gambia_2019_NationalSecurityPolicy,171,MoICI – Ministry of Information and Communication Infrastructure,0
+gambia_2019_NationalSecurityPolicy,172,ix,0
+gambia_2019_NationalSecurityPolicy,173,MoJ – Ministry of Justice,0
+gambia_2019_NationalSecurityPolicy,174,NA - National Assembly,0
+gambia_2019_NationalSecurityPolicy,175,NDP - National Development Plan,0
+gambia_2019_NationalSecurityPolicy,176,NDSC - National Deficit Syndrome Culture,0
+gambia_2019_NationalSecurityPolicy,177,NSA - National Security Adviser,0
+gambia_2019_NationalSecurityPolicy,178,NSC - National Security Council,0
+gambia_2019_NationalSecurityPolicy,179,NSP – National Security Policy,0
+gambia_2019_NationalSecurityPolicy,180,PBF- Peace Building Fund,0
+gambia_2019_NationalSecurityPolicy,181,SGVB - Sexual and Gender-Based Violence,0
+gambia_2019_NationalSecurityPolicy,182,SIS - State Intelligence Service,0
+gambia_2019_NationalSecurityPolicy,183,SSR - Security Sector Reform,0
+gambia_2019_NationalSecurityPolicy,184,"TVCR - Threats, Vulnerabilities, Challenges and Risks",0
+gambia_2019_NationalSecurityPolicy,185,UN - United Nations,0
+gambia_2019_NationalSecurityPolicy,186,UNDP – United Nations Development Program,0
+gambia_2019_NationalSecurityPolicy,187,UNGA – United Nations General Assembly,0
+gambia_2019_NationalSecurityPolicy,188,x,0
+gambia_2019_NationalSecurityPolicy,189,CHAPTER ONE: THE FOUNDATIONS,0
+gambia_2019_NationalSecurityPolicy,190,BACKGROUND,0
+gambia_2019_NationalSecurityPolicy,191,1.,0
+gambia_2019_NationalSecurityPolicy,192,The protection of the State as well as the promotion of human security and the core values,0
+gambia_2019_NationalSecurityPolicy,193,from which they emerge remain the single most important responsibility of any responsible,0
+gambia_2019_NationalSecurityPolicy,194,government.,0
+gambia_2019_NationalSecurityPolicy,195,"They are in turn inextricably linked to economic stability, adequate resources, good",0
+gambia_2019_NationalSecurityPolicy,196,governance and social cohesion.,0
+gambia_2019_NationalSecurityPolicy,197,Twenty-two years of dictatorial rule in the Gambia effectively,0
+gambia_2019_NationalSecurityPolicy,198,"eroded government capacity to protect the citizens, derailed economic development efforts, and",0
+gambia_2019_NationalSecurityPolicy,199,"undermined core national values, in part, because the security sector was used as a tool for political",0
+gambia_2019_NationalSecurityPolicy,200,repression.,0
+gambia_2019_NationalSecurityPolicy,201,2.,0
+gambia_2019_NationalSecurityPolicy,202,In the aftermath of The Gambia’s December 2016 presidential election and assumption of,0
+gambia_2019_NationalSecurityPolicy,203,the presidency by H.E. Adama Barrow there was a clear need for a new people-centered national,0
+gambia_2019_NationalSecurityPolicy,204,security policy to address Gambia’s glaring security deficit.,0
+gambia_2019_NationalSecurityPolicy,205,With support from the United Nations,0
+gambia_2019_NationalSecurityPolicy,206,(UN) Peace Building Fund (PBF) Security Sector Reform (SSR) a thorough assessment was,0
+gambia_2019_NationalSecurityPolicy,207,undertaken in consultation with the general public and relevant development partners.,0
+gambia_2019_NationalSecurityPolicy,208,The,0
+gambia_2019_NationalSecurityPolicy,209,"resulting Security Sector Assessment Report, December 2017, highlighted the need for a security",0
+gambia_2019_NationalSecurityPolicy,210,"policy and a civilian-controlled security sector founded on democratic institutions, norms and",0
+gambia_2019_NationalSecurityPolicy,211,processes to promote human rights and rule of law.,0
+gambia_2019_NationalSecurityPolicy,212,In light of changing domestic and global,0
+gambia_2019_NationalSecurityPolicy,213,"security landscape where emphasis has now shifted from National to Human Security, Gambia",0
+gambia_2019_NationalSecurityPolicy,214,needs a well-crafted and clearly articulated National Security Policy that is predicated on popular,0
+gambia_2019_NationalSecurityPolicy,215,"participation, and international best practices.",0
+gambia_2019_NationalSecurityPolicy,216,The President simultaneously serving as,0
+gambia_2019_NationalSecurityPolicy,217,Commander-in-Chief and Minister of Defense is common practice in The Gambia.,0
+gambia_2019_NationalSecurityPolicy,218,In the last two,0
+gambia_2019_NationalSecurityPolicy,219,"decades,The Gambia witnessed saw blatant abuse of Gambians and use of the state security",0
+gambia_2019_NationalSecurityPolicy,220,apparatus primarily for political repression and self-interest.,0
+gambia_2019_NationalSecurityPolicy,221,This culminated in a culture of silence,0
+gambia_2019_NationalSecurityPolicy,222,"and of impunity, which in turn severely eroded public trust and confidence in the security services.",0
+gambia_2019_NationalSecurityPolicy,223,The New Face of Gambia’s Security Policy seeks to reverse negative public perceptions of the,0
+gambia_2019_NationalSecurityPolicy,224,security services to engender confidence and regain public trust in this vital sector.,0
+gambia_2019_NationalSecurityPolicy,225,3.,0
+gambia_2019_NationalSecurityPolicy,226,"However, the Gambia’s national security objectives cannot be achieved in the absence of",0
+gambia_2019_NationalSecurityPolicy,227,a transparent and accountable government.,0
+gambia_2019_NationalSecurityPolicy,228,It is important that the state takes appropriate measures,0
+gambia_2019_NationalSecurityPolicy,229,1 of 45,0
+gambia_2019_NationalSecurityPolicy,230,to safeguard people’s socio-economic security.,0
+gambia_2019_NationalSecurityPolicy,231,These include but are not limited to the following:,0
+gambia_2019_NationalSecurityPolicy,232,"access to quality education, vocational training, job creation, improved energy sector, access to",0
+gambia_2019_NationalSecurityPolicy,233,"justice, food security, viable financial sector, industrialization, infrastructural development,",0
+gambia_2019_NationalSecurityPolicy,234,improved public safety and emergency response preparedness.,0
+gambia_2019_NationalSecurityPolicy,235,NATIONAL (CORE) VALUES,0
+gambia_2019_NationalSecurityPolicy,236,4.,0
+gambia_2019_NationalSecurityPolicy,237,Gambians place high premium on the following core values among others:,0
+gambia_2019_NationalSecurityPolicy,238,4.1.,0
+gambia_2019_NationalSecurityPolicy,239,"Faith in their Creator,",0
+gambia_2019_NationalSecurityPolicy,240,4.2.,0
+gambia_2019_NationalSecurityPolicy,241,"Love of the family,",0
+gambia_2019_NationalSecurityPolicy,242,4.3.,0
+gambia_2019_NationalSecurityPolicy,243,Integrity;,0
+gambia_2019_NationalSecurityPolicy,244,4.4.,0
+gambia_2019_NationalSecurityPolicy,245,"Internal Peace, communal peace, self-respect, human rights and the dignity of",0
+gambia_2019_NationalSecurityPolicy,246,"persons,",0
+gambia_2019_NationalSecurityPolicy,247,4.5.,0
+gambia_2019_NationalSecurityPolicy,248,"National unity, and",0
+gambia_2019_NationalSecurityPolicy,249,4.6.,0
+gambia_2019_NationalSecurityPolicy,250,Religious and ethnic tolerance.,0
+gambia_2019_NationalSecurityPolicy,251,5.,0
+gambia_2019_NationalSecurityPolicy,252,"It is these shared values and principles that form the bedrock of Gambian culture, yet",0
+gambia_2019_NationalSecurityPolicy,253,Gambian culture is not monolithic.,0
+gambia_2019_NationalSecurityPolicy,254,"It is the sum-total of various sub-cultures and, in a rapidly",0
+gambia_2019_NationalSecurityPolicy,255,"changing global security landscape propelled by shifting economic, technological and cultural",0
+gambia_2019_NationalSecurityPolicy,256,changes.,0
+gambia_2019_NationalSecurityPolicy,257,The Gambia’s core national valuesare changing at an unprecedented pace.,0
+gambia_2019_NationalSecurityPolicy,258,These could,0
+gambia_2019_NationalSecurityPolicy,259,pose potential threats to national unity.,0
+gambia_2019_NationalSecurityPolicy,260,6.,0
+gambia_2019_NationalSecurityPolicy,261,"As a result of these therefore, Gambians have a collective responsibility and role to play",0
+gambia_2019_NationalSecurityPolicy,262,when it comes to securing the nation.,0
+gambia_2019_NationalSecurityPolicy,263,"Building a security system that is ready to detect, deter and",0
+gambia_2019_NationalSecurityPolicy,264,2 of 45,0
+gambia_2019_NationalSecurityPolicy,265,defeat any eventualities in an inclusive manner is of paramount importance.,0
+gambia_2019_NationalSecurityPolicy,266,This is fundamental,0
+gambia_2019_NationalSecurityPolicy,267,to protecting the country's national security interests.,0
+gambia_2019_NationalSecurityPolicy,268,NATIONAL SECURITY INTERESTS,0
+gambia_2019_NationalSecurityPolicy,269,7. The Gambia’s overarching national interests lie in the prosperity and wellbeing of her,0
+gambia_2019_NationalSecurityPolicy,270,peoples and the socio-economic transformation of the country.,0
+gambia_2019_NationalSecurityPolicy,271,Such an interest is contingent on,0
+gambia_2019_NationalSecurityPolicy,272,national sovereignty and territorial integrity.,0
+gambia_2019_NationalSecurityPolicy,273,"Furthermore, as a sovereign nation, the Gambia is",0
+gambia_2019_NationalSecurityPolicy,274,"committed to global peace, interdependence, security, stability and peaceful resolution of conflict.",0
+gambia_2019_NationalSecurityPolicy,275,"Similarly, the Gambia’s peaceful existence and strengthening of the “Special Relationship” with",0
+gambia_2019_NationalSecurityPolicy,276,"its neighbors, is not only a foreign policy priority but a national interest as well.",0
+gambia_2019_NationalSecurityPolicy,277,Shared cultural,0
+gambia_2019_NationalSecurityPolicy,278,"values, geo-political contiguity and socio-economic and common cultural interests make relations",0
+gambia_2019_NationalSecurityPolicy,279,"with its neighbor, vitally important.",0
+gambia_2019_NationalSecurityPolicy,280,NATIONAL POWER,0
+gambia_2019_NationalSecurityPolicy,281,8.,0
+gambia_2019_NationalSecurityPolicy,282,"The Gambia’s national power include: Diplomacy, the Economy, National Cohesion,",0
+gambia_2019_NationalSecurityPolicy,283,"Information Communication Technologies, and Military/security Preparedness.",0
+gambia_2019_NationalSecurityPolicy,284,These are,0
+gambia_2019_NationalSecurityPolicy,285,fundamental to defending the country’s national interests.,0
+gambia_2019_NationalSecurityPolicy,286,These attributes of national power will,0
+gambia_2019_NationalSecurityPolicy,287,serve as vehicles to achieving national goals and interests both internally and externally.,0
+gambia_2019_NationalSecurityPolicy,288,"Therefore,",0
+gambia_2019_NationalSecurityPolicy,289,the Gambia’s ability to advance its national interests is largely dependent on the effective use of,0
+gambia_2019_NationalSecurityPolicy,290,the above-mentioned instruments to achieve National Strategic Objectives.,0
+gambia_2019_NationalSecurityPolicy,291,The elements of,0
+gambia_2019_NationalSecurityPolicy,292,National Power are enumerated below:,0
+gambia_2019_NationalSecurityPolicy,293,8.1.,0
+gambia_2019_NationalSecurityPolicy,294,Diplomacy.,0
+gambia_2019_NationalSecurityPolicy,295,It is the principal instrument that The Gambia uses to engage with,0
+gambia_2019_NationalSecurityPolicy,296,"other states or foreign bodies to advance its values, interests and objectives, and",0
+gambia_2019_NationalSecurityPolicy,297,to solicit foreign support for socio-economic advancement.,0
+gambia_2019_NationalSecurityPolicy,298,Considering its,0
+gambia_2019_NationalSecurityPolicy,299,"national interest for peace and security within the state and outside its borders,",0
+gambia_2019_NationalSecurityPolicy,300,the Gambian government will primarily use diplomacy:,0
+gambia_2019_NationalSecurityPolicy,301,8.1.1.,0
+gambia_2019_NationalSecurityPolicy,302,To settle any dispute through negotiation and other peaceful means.,0
+gambia_2019_NationalSecurityPolicy,303,3 of 45,0
+gambia_2019_NationalSecurityPolicy,304,8.1.2.,0
+gambia_2019_NationalSecurityPolicy,305,To promote mutual respect and cooperation between states in order to,0
+gambia_2019_NationalSecurityPolicy,306,reduce tension and potential for conflict within and outside the region.,0
+gambia_2019_NationalSecurityPolicy,307,8.1.3.,0
+gambia_2019_NationalSecurityPolicy,308,"To integrate defense, security and intelligence in foreign policy",0
+gambia_2019_NationalSecurityPolicy,309,activities and engagements.,0
+gambia_2019_NationalSecurityPolicy,310,8.2.,0
+gambia_2019_NationalSecurityPolicy,311,Economy.,0
+gambia_2019_NationalSecurityPolicy,312,The Gambia operates not as an island but as part of the global,0
+gambia_2019_NationalSecurityPolicy,313,political-economy.,0
+gambia_2019_NationalSecurityPolicy,314,It is primarily a market-driven economy.,0
+gambia_2019_NationalSecurityPolicy,315,Due to its small,0
+gambia_2019_NationalSecurityPolicy,316,"size, which is externally-dependent, and as a producer of primary commodities,",0
+gambia_2019_NationalSecurityPolicy,317,the Gambia's economy is vulnerable to external shocks.,0
+gambia_2019_NationalSecurityPolicy,318,Its economic behavior,0
+gambia_2019_NationalSecurityPolicy,319,is shaped largely by the behavior of the International Financial Institutions,0
+gambia_2019_NationalSecurityPolicy,320,"(IFIs), and the goodwill of International Partners and multinational corporations.",0
+gambia_2019_NationalSecurityPolicy,321,"To address this deeply embedded dependency, it is important that agriculture,",0
+gambia_2019_NationalSecurityPolicy,322,"marine resources, and tourism be well managed with great amount of prudence.",0
+gambia_2019_NationalSecurityPolicy,323,This is vital if the country would enhance employment opportunities especially,0
+gambia_2019_NationalSecurityPolicy,324,"for young people, as well as propel economic growth and development.",0
+gambia_2019_NationalSecurityPolicy,325,Prudent,0
+gambia_2019_NationalSecurityPolicy,326,and effective use of Gambia’s natural and human resources could position the,0
+gambia_2019_NationalSecurityPolicy,327,country well to become an attraction for foreign direct investment.,0
+gambia_2019_NationalSecurityPolicy,328,The ultimate,0
+gambia_2019_NationalSecurityPolicy,329,"objective would be to enhance competitiveness, explore the untapped resources",0
+gambia_2019_NationalSecurityPolicy,330,"that the country is endowed with, and reduce the country’s vulnerability to",0
+gambia_2019_NationalSecurityPolicy,331,external shocks and the vagaries of dependency.,0
+gambia_2019_NationalSecurityPolicy,332,8.3.,0
+gambia_2019_NationalSecurityPolicy,333,National Cohesion.,0
+gambia_2019_NationalSecurityPolicy,334,Gambia believe in fostering co-existence to enforce family,0
+gambia_2019_NationalSecurityPolicy,335,ties and values and the infusion of social cohesion.,0
+gambia_2019_NationalSecurityPolicy,336,There exists strong,0
+gambia_2019_NationalSecurityPolicy,337,willingness of Gambians to cooperate with one another to promote national,0
+gambia_2019_NationalSecurityPolicy,338,security objectives and to unite to promote economic advancement.,0
+gambia_2019_NationalSecurityPolicy,339,Religious,0
+gambia_2019_NationalSecurityPolicy,340,"tolerance and ethnic harmony have, likewise, contributed positively to",0
+gambia_2019_NationalSecurityPolicy,341,"promoting national cohesion, and the maintenance of peace and security in the",0
+gambia_2019_NationalSecurityPolicy,342,country.,0
+gambia_2019_NationalSecurityPolicy,343,"In the interest of national cohesion and harmony, it is crucially",0
+gambia_2019_NationalSecurityPolicy,344,"important that government assures religious minorities, that they remain",0
+gambia_2019_NationalSecurityPolicy,345,4 of 45,0
+gambia_2019_NationalSecurityPolicy,346,important and contributing members of society.,0
+gambia_2019_NationalSecurityPolicy,347,Promoting Inter-faith dialogue,0
+gambia_2019_NationalSecurityPolicy,348,among Christians and Muslims could allay mutual fears and break walls based,0
+gambia_2019_NationalSecurityPolicy,349,on ignorance.,0
+gambia_2019_NationalSecurityPolicy,350,"Furthermore, it is in the Gambia’s vital national interest to curb",0
+gambia_2019_NationalSecurityPolicy,351,"rising ethnic, and religious chauvinism (“tribalism”) to avert inter-ethnic, as well",0
+gambia_2019_NationalSecurityPolicy,352,as inter-religious conflict.,0
+gambia_2019_NationalSecurityPolicy,353,These are looming threats that must not be,0
+gambia_2019_NationalSecurityPolicy,354,overlooked.,0
+gambia_2019_NationalSecurityPolicy,355,8.4.,0
+gambia_2019_NationalSecurityPolicy,356,Information and Communication,0
+gambia_2019_NationalSecurityPolicy,357,8.4.1.,0
+gambia_2019_NationalSecurityPolicy,358,Technological globalization in the Twenty-first Century is,0
+gambia_2019_NationalSecurityPolicy,359,advancing at an accelerated pace.,0
+gambia_2019_NationalSecurityPolicy,360,It is pushing countries to not only,0
+gambia_2019_NationalSecurityPolicy,361,"keep abreast with these changes but harness them to protect, and",0
+gambia_2019_NationalSecurityPolicy,362,promote vital national security interests both internally and globally.,0
+gambia_2019_NationalSecurityPolicy,363,The Internet offers the Gambia numerous opportunities for better,0
+gambia_2019_NationalSecurityPolicy,364,"communication, and effective coordination of security and vital",0
+gambia_2019_NationalSecurityPolicy,365,intelligence gathering instruments.,0
+gambia_2019_NationalSecurityPolicy,366,Use of these technologies for,0
+gambia_2019_NationalSecurityPolicy,367,monitoring and information gathering have the additional benefit of,0
+gambia_2019_NationalSecurityPolicy,368,keeping policy-makers informed about threats and latest,0
+gambia_2019_NationalSecurityPolicy,369,international best practices in the security sector.,0
+gambia_2019_NationalSecurityPolicy,370,These technologies,0
+gambia_2019_NationalSecurityPolicy,371,could also play a catalytic role in promoting national economic,0
+gambia_2019_NationalSecurityPolicy,372,development.,0
+gambia_2019_NationalSecurityPolicy,373,8.4.2.,0
+gambia_2019_NationalSecurityPolicy,374,"Paradoxically, these same technologies could become instruments of",0
+gambia_2019_NationalSecurityPolicy,375,crime and terrorism.,0
+gambia_2019_NationalSecurityPolicy,376,Modern technology can present clear dangers,0
+gambia_2019_NationalSecurityPolicy,377,to the Gambia’s national security and cohesion.,0
+gambia_2019_NationalSecurityPolicy,378,Misinformation and,0
+gambia_2019_NationalSecurityPolicy,379,"disinformation via social media, remain a potential national threat.",0
+gambia_2019_NationalSecurityPolicy,380,"Care must be exercised, therefore, in dealing with these potential",0
+gambia_2019_NationalSecurityPolicy,381,"threats to safeguard national, sectoral and institutional interests.",0
+gambia_2019_NationalSecurityPolicy,382,"It is,",0
+gambia_2019_NationalSecurityPolicy,383,"therefore, critical for The Gambia to keep abreast with these global",0
+gambia_2019_NationalSecurityPolicy,384,technological innovations.,0
+gambia_2019_NationalSecurityPolicy,385,"However, this technological innovations",0
+gambia_2019_NationalSecurityPolicy,386,5 of 45,0
+gambia_2019_NationalSecurityPolicy,387,are very useful platforms to enhance communication among,0
+gambia_2019_NationalSecurityPolicy,388,Gambians.,0
+gambia_2019_NationalSecurityPolicy,389,8.5.,0
+gambia_2019_NationalSecurityPolicy,390,Defence and Security,0
+gambia_2019_NationalSecurityPolicy,391,8.5.1.,0
+gambia_2019_NationalSecurityPolicy,392,This instrument is by far the most crucial among attributes of,0
+gambia_2019_NationalSecurityPolicy,393,national power.,0
+gambia_2019_NationalSecurityPolicy,394,It refers to the defense and security posture capable,0
+gambia_2019_NationalSecurityPolicy,395,to successfully resist and repel hostile or destructive action from,0
+gambia_2019_NationalSecurityPolicy,396,"within or without, overt or covert.",0
+gambia_2019_NationalSecurityPolicy,397,This instrument of the Gambia’s,0
+gambia_2019_NationalSecurityPolicy,398,national power is obviously not limited to the Armed Forces.,0
+gambia_2019_NationalSecurityPolicy,399,A well structured and managed defence and security sector with clear,0
+gambia_2019_NationalSecurityPolicy,400,delineations of competencies and definition of mandates will,0
+gambia_2019_NationalSecurityPolicy,401,contribute to the achievement of peace and security as part of the,0
+gambia_2019_NationalSecurityPolicy,402,national interest.,0
+gambia_2019_NationalSecurityPolicy,403,8.5.2.,0
+gambia_2019_NationalSecurityPolicy,404,"In addition to their primary constitutional mandates, the Gambia will",0
+gambia_2019_NationalSecurityPolicy,405,use its Armed and Security Services to strengthen the country’s,0
+gambia_2019_NationalSecurityPolicy,406,"participation in the UN, AU, and ECOWAS and Peace Support",0
+gambia_2019_NationalSecurityPolicy,407,Operations in other parts of the World.,0
+gambia_2019_NationalSecurityPolicy,408,Through defense and security,0
+gambia_2019_NationalSecurityPolicy,409,"agreements,international conventions and obligations, the Gambia",0
+gambia_2019_NationalSecurityPolicy,410,"should carve a niche of its own to boost professionalism, training and",0
+gambia_2019_NationalSecurityPolicy,411,expertise of its security services.,0
+gambia_2019_NationalSecurityPolicy,412,If effectively and adequately,0
+gambia_2019_NationalSecurityPolicy,413,leveraged this could give the Gambia a vital platform to advance its,0
+gambia_2019_NationalSecurityPolicy,414,"interest, globally.",0
+gambia_2019_NationalSecurityPolicy,415,6 of 45,0
+gambia_2019_NationalSecurityPolicy,416,OPPORTUNITIES,0
+gambia_2019_NationalSecurityPolicy,417,9. Political Will.,0
+gambia_2019_NationalSecurityPolicy,418,"The Gambia more than any other time in its existence, has never enjoyed",0
+gambia_2019_NationalSecurityPolicy,419,greater goodwill from the international community.,0
+gambia_2019_NationalSecurityPolicy,420,The new government’s commitment to a,0
+gambia_2019_NationalSecurityPolicy,421,"culture of tolerance, democracy, good governance, rule of law and human rights, augur well for",0
+gambia_2019_NationalSecurityPolicy,422,the country’s future.,0
+gambia_2019_NationalSecurityPolicy,423,If this goodwill is squandered for lack of effective policy directives and,0
+gambia_2019_NationalSecurityPolicy,424,"vision, it could evaporate and plunge the country into further economic difficulties.",0
+gambia_2019_NationalSecurityPolicy,425,10.,0
+gambia_2019_NationalSecurityPolicy,426,Youth Mobilization.,0
+gambia_2019_NationalSecurityPolicy,427,More than half of the Gambia’s population are youth under the age,0
+gambia_2019_NationalSecurityPolicy,428,of 25.This represents a huge potential human resource that could be used advantageously to foster,0
+gambia_2019_NationalSecurityPolicy,429,growth and development of the country.,0
+gambia_2019_NationalSecurityPolicy,430,"Indeed, to realize this potential resource, youth must have",0
+gambia_2019_NationalSecurityPolicy,431,"better access to education, health care, and financial resources.",0
+gambia_2019_NationalSecurityPolicy,432,A well-articulated Youth Policy,0
+gambia_2019_NationalSecurityPolicy,433,that address the perennial neglect of this demography could make the difference in the life of The,0
+gambia_2019_NationalSecurityPolicy,434,Gambians.,0
+gambia_2019_NationalSecurityPolicy,435,"For too long, youth have not featured prominently in national policy, or when they did,",0
+gambia_2019_NationalSecurityPolicy,436,it was an afterthought.,0
+gambia_2019_NationalSecurityPolicy,437,"Their integration and inclusion of issues pertaining to youth, is well",0
+gambia_2019_NationalSecurityPolicy,438,overdue.,0
+gambia_2019_NationalSecurityPolicy,439,STRATEGIC ENVIRONMENT,0
+gambia_2019_NationalSecurityPolicy,440,11.,0
+gambia_2019_NationalSecurityPolicy,441,Global and Regional Outlook,0
+gambia_2019_NationalSecurityPolicy,442,11.1.,0
+gambia_2019_NationalSecurityPolicy,443,"Polarization along economic, ethnic, religious, regional, and other fault lines has",0
+gambia_2019_NationalSecurityPolicy,444,"often resulted in national disintegration with adverse effects on human, national",0
+gambia_2019_NationalSecurityPolicy,445,and global security.,0
+gambia_2019_NationalSecurityPolicy,446,These have led to rising numbers of internally displaced,0
+gambia_2019_NationalSecurityPolicy,447,"populations, irregular migration, human-trafficking, terrorism, money laundering, organized crime, and other global human security challenges.",0
+gambia_2019_NationalSecurityPolicy,448,"Indeed, these represent the new frontiers of national and global security threats",0
+gambia_2019_NationalSecurityPolicy,449,and challenges in the first two decades of the Twenty-first Century.,0
+gambia_2019_NationalSecurityPolicy,450,7 of 45,0
+gambia_2019_NationalSecurityPolicy,451,11.2.,0
+gambia_2019_NationalSecurityPolicy,452,"Additionally, rise in insurgency, extremism and radicalized groups have",0
+gambia_2019_NationalSecurityPolicy,453,occasioned a more violent global society.,0
+gambia_2019_NationalSecurityPolicy,454,This has irreversibly altered the theatre,0
+gambia_2019_NationalSecurityPolicy,455,and techniques of conventional war more significantly into non-conventional,0
+gambia_2019_NationalSecurityPolicy,456,forms.,0
+gambia_2019_NationalSecurityPolicy,457,"Thus, perceptions about the utility of force as a technique of conflict",0
+gambia_2019_NationalSecurityPolicy,458,resolution has given way to the proposition that constructing sustainablepolitical,0
+gambia_2019_NationalSecurityPolicy,459,"and democratic institutions are, in the end, a more enduring basis for peace and",0
+gambia_2019_NationalSecurityPolicy,460,development.,0
+gambia_2019_NationalSecurityPolicy,461,12.,0
+gambia_2019_NationalSecurityPolicy,462,National Geo-political Situation,0
+gambia_2019_NationalSecurityPolicy,463,12.1.,0
+gambia_2019_NationalSecurityPolicy,464,"Located on the West Coast of Africa, The Gambia has a total land area of about",0
+gambia_2019_NationalSecurityPolicy,465,"11,300 square kilometres.",0
+gambia_2019_NationalSecurityPolicy,466,"It is surrounded by its much larger neighbour Senegal,",0
+gambia_2019_NationalSecurityPolicy,467,with a land border of 748km except on its80km Atlantic coastline.,0
+gambia_2019_NationalSecurityPolicy,468,The Gambia’s,0
+gambia_2019_NationalSecurityPolicy,469,maritime spacecovers 12 nautical miles of territorial waters with an exclusive,0
+gambia_2019_NationalSecurityPolicy,470,economic zone (EEZ) of 200 nautical miles (equivalent to 142000 km[2]).The,0
+gambia_2019_NationalSecurityPolicy,471,continental shelf of the Gambia is about 3900 km[2] (equivalent to 14% of the total,0
+gambia_2019_NationalSecurityPolicy,472,combined shelf area of The Gambia and Senegal).,0
+gambia_2019_NationalSecurityPolicy,473,12.2.,0
+gambia_2019_NationalSecurityPolicy,474,"Consequently, in order, to protect the Gambia’s sovereignty, and interest,",0
+gambia_2019_NationalSecurityPolicy,475,adherence to old and new security agreements with Senegal is necessary.,0
+gambia_2019_NationalSecurityPolicy,476,Though,0
+gambia_2019_NationalSecurityPolicy,477,"with few existential external threats, it is of paramount importance for the",0
+gambia_2019_NationalSecurityPolicy,478,Gambia to strengthen its national security through joint-security arrangements,0
+gambia_2019_NationalSecurityPolicy,479,with Senegal and through International partners support especially in areas,0
+gambia_2019_NationalSecurityPolicy,480,"ofland, air and sea border control and management.",0
+gambia_2019_NationalSecurityPolicy,481,This renewed joint-security,0
+gambia_2019_NationalSecurityPolicy,482,"arrangement could promote the Gambia’s re-export trade, reduce Illegal,",0
+gambia_2019_NationalSecurityPolicy,483,unreported and unregulated (IUU) fishing in our waters and other related cross border crimes.,0
+gambia_2019_NationalSecurityPolicy,484,12.3.,0
+gambia_2019_NationalSecurityPolicy,485,Closer security ties with Senegal are importantto protectThe country’s maritime,0
+gambia_2019_NationalSecurityPolicy,486,spaces and borders.,0
+gambia_2019_NationalSecurityPolicy,487,"Therefore, there is an urgent need, as well as an opportunity",0
+gambia_2019_NationalSecurityPolicy,488,to establish a common maritime policy between the Gambia and Senegal to,0
+gambia_2019_NationalSecurityPolicy,489,8 of 45,0
+gambia_2019_NationalSecurityPolicy,490,collectively pursue and protect mutually beneficial interests.,0
+gambia_2019_NationalSecurityPolicy,491,This can help to,0
+gambia_2019_NationalSecurityPolicy,492,mitigate current and likely future disputes over maritime resources and new,0
+gambia_2019_NationalSecurityPolicy,493,natural resource discoveries.,0
+gambia_2019_NationalSecurityPolicy,494,12.4.,0
+gambia_2019_NationalSecurityPolicy,495,"The Gambia,is a multi-lingual, multi-ethnic, and multi-religious country with",0
+gambia_2019_NationalSecurityPolicy,496,well over twelve ethnic groups with English as its official language.,0
+gambia_2019_NationalSecurityPolicy,497,According,0
+gambia_2019_NationalSecurityPolicy,498,"to the 2013 Gambia Bureau of Statistics Report, the country has a population of",0
+gambia_2019_NationalSecurityPolicy,499,"approximately 1,882,450.",0
+gambia_2019_NationalSecurityPolicy,500,12.5.,0
+gambia_2019_NationalSecurityPolicy,501,According to GBOS (2013)Muslims constitute about 90% of the population with,0
+gambia_2019_NationalSecurityPolicy,502,approximately 9% Christians and 1% other faiths.,0
+gambia_2019_NationalSecurityPolicy,503,It is in the national security,0
+gambia_2019_NationalSecurityPolicy,504,"interest of the Gambia tostrengthen existing socio-cultural fluidity across ethnic,",0
+gambia_2019_NationalSecurityPolicy,505,religious and political lines as well as to avert social dislocation.,0
+gambia_2019_NationalSecurityPolicy,506,12.6.,0
+gambia_2019_NationalSecurityPolicy,507,Fluid inter-ethnic relations underpinned by healthy “joking” relationships,0
+gambia_2019_NationalSecurityPolicy,508,"remain one of Gambia’s, as well as Senegal’s major strengths.",0
+gambia_2019_NationalSecurityPolicy,509,This serves as,0
+gambia_2019_NationalSecurityPolicy,510,asocial mechanismthat help to mitigate potential ethnic and communal conflict.,0
+gambia_2019_NationalSecurityPolicy,511,"It is therefore important, for both governments to simultaneously pursue policies",0
+gambia_2019_NationalSecurityPolicy,512,"and practices that promote, inter-state, inter-ethnic harmony and patriotism and",0
+gambia_2019_NationalSecurityPolicy,513,avoid macro-nationalist sentiments.,0
+gambia_2019_NationalSecurityPolicy,514,13.,0
+gambia_2019_NationalSecurityPolicy,515,The Socio-Economic Landscape,0
+gambia_2019_NationalSecurityPolicy,516,13.1.,0
+gambia_2019_NationalSecurityPolicy,517,According to the2015/16 Integrated Household Survey conducted by the Gambia,0
+gambia_2019_NationalSecurityPolicy,518,"Bureau of Statistics, the proportion of the Gambian population living below the",0
+gambia_2019_NationalSecurityPolicy,519,poverty line is onthe increase.,0
+gambia_2019_NationalSecurityPolicy,520,The Poverty Index increased slightly from 48.1,0
+gambia_2019_NationalSecurityPolicy,521,percent in 2010 to 48.6 percent in 2015.,0
+gambia_2019_NationalSecurityPolicy,522,While this increase is considered,0
+gambia_2019_NationalSecurityPolicy,523,"statistically insignificant, poverty rate increased substantially by 18.2 percent",0
+gambia_2019_NationalSecurityPolicy,524,from 0.79 million in 2010 to 0.94 million in 2015.,0
+gambia_2019_NationalSecurityPolicy,525,9 of 45,0
+gambia_2019_NationalSecurityPolicy,526,13.2.,0
+gambia_2019_NationalSecurityPolicy,527,In spite of favorable conditions for food production to meet the needs of the,0
+gambia_2019_NationalSecurityPolicy,528,"people in The Gambia, the country is still proneto food insecurity.",0
+gambia_2019_NationalSecurityPolicy,529,Estimates,0
+gambia_2019_NationalSecurityPolicy,530,based on the 2015/16 Integrated Household Survey suggest that close to 55,0
+gambia_2019_NationalSecurityPolicy,531,percent of the population cannot meet the daily required minimum calories of,0
+gambia_2019_NationalSecurityPolicy,532,2400 per day per person.,0
+gambia_2019_NationalSecurityPolicy,533,13.3.,0
+gambia_2019_NationalSecurityPolicy,534,Fifty Five percent of Gambians live in the urban area while 45% live in the rural,0
+gambia_2019_NationalSecurityPolicy,535,area.,0
+gambia_2019_NationalSecurityPolicy,536,This high urban concentration explains the congestion and overcrowding,0
+gambia_2019_NationalSecurityPolicy,537,"in the urban area with its attendance, problems.",0
+gambia_2019_NationalSecurityPolicy,538,Overcrowding leads to,0
+gambia_2019_NationalSecurityPolicy,539,emergence of illegal structures and settlements which have implications on,0
+gambia_2019_NationalSecurityPolicy,540,safety and security in the urban areas.,0
+gambia_2019_NationalSecurityPolicy,541,13.4.,0
+gambia_2019_NationalSecurityPolicy,542,The overall contribution of agriculture to GDP growth has been on the decline,0
+gambia_2019_NationalSecurityPolicy,543,since 2010.,0
+gambia_2019_NationalSecurityPolicy,544,This is traceable to factors such as climate shocks leading to food,0
+gambia_2019_NationalSecurityPolicy,545,shortages.,0
+gambia_2019_NationalSecurityPolicy,546,This trend has made peasant farmers economically vulnerable.,0
+gambia_2019_NationalSecurityPolicy,547,High,0
+gambia_2019_NationalSecurityPolicy,548,"fertility in the country, which is the cause of the population growth rate of 3.2%",0
+gambia_2019_NationalSecurityPolicy,549,"per annum, might have been the cause of the rapid increase in poverty rate.",0
+gambia_2019_NationalSecurityPolicy,550,There,0
+gambia_2019_NationalSecurityPolicy,551,is the need for crafting of policies that will boost economic growth and ensure,0
+gambia_2019_NationalSecurityPolicy,552,food security for all citizens.,0
+gambia_2019_NationalSecurityPolicy,553,13.5.,0
+gambia_2019_NationalSecurityPolicy,554,UNDP findings support the fact that the country registers high levels of,0
+gambia_2019_NationalSecurityPolicy,555,"unemployment and under-employment, with 40% of women and 20% of men",0
+gambia_2019_NationalSecurityPolicy,556,falling into this bracket.,0
+gambia_2019_NationalSecurityPolicy,557,This has raised the level of vulnerability to crime and,0
+gambia_2019_NationalSecurityPolicy,558,radicalization as well as the incidence of gender-based violence and gender,0
+gambia_2019_NationalSecurityPolicy,559,inequality.,0
+gambia_2019_NationalSecurityPolicy,560,Irregular migration and substance abuse have also tended to increase.,0
+gambia_2019_NationalSecurityPolicy,561,Unequal access to resources such as land for agriculture and construction which,0
+gambia_2019_NationalSecurityPolicy,562,"favors men, perpetuates pre-existing disparities between men and women.",0
+gambia_2019_NationalSecurityPolicy,563,Only,0
+gambia_2019_NationalSecurityPolicy,564,a small percentage of Gambian women hold strategic positions in both the,0
+gambia_2019_NationalSecurityPolicy,565,"private and public sectors, and in particular the security sector.",0
+gambia_2019_NationalSecurityPolicy,566,10 of 45,0
+gambia_2019_NationalSecurityPolicy,567,13.6.,0
+gambia_2019_NationalSecurityPolicy,568,"In spite of the negative indices of unemployment, irregular migration and",0
+gambia_2019_NationalSecurityPolicy,569,"unequal access to resources, tourism, construction and telecommunication",0
+gambia_2019_NationalSecurityPolicy,570,sectors contribute significantly to the national economy.,0
+gambia_2019_NationalSecurityPolicy,571,Revenuefrom these,0
+gambia_2019_NationalSecurityPolicy,572,"sectors in 2016, accounted for about 22% of GDP.",0
+gambia_2019_NationalSecurityPolicy,573,There are reports of oil and,0
+gambia_2019_NationalSecurityPolicy,574,"other natural resource deposits in The Gambia, but the country is yet to benefit",0
+gambia_2019_NationalSecurityPolicy,575,"from them economically as initial exploration of SAMO 1 (offshore oil well),",0
+gambia_2019_NationalSecurityPolicy,576,"the first well to be drilled, did not meet commercial expectations.",0
+gambia_2019_NationalSecurityPolicy,577,There is the,0
+gambia_2019_NationalSecurityPolicy,578,need to continue exploration of all-natural resource deposit in The Gambia.,0
+gambia_2019_NationalSecurityPolicy,579,The Security Environment,0
+gambia_2019_NationalSecurityPolicy,580,13.7.,0
+gambia_2019_NationalSecurityPolicy,581,The security instruments used and applied during the colonial era had continued,0
+gambia_2019_NationalSecurityPolicy,582,in post-independence Gambia and was used to model or shape the security,0
+gambia_2019_NationalSecurityPolicy,583,institutions.,0
+gambia_2019_NationalSecurityPolicy,584,This explains why security was designed to focus on the protection,0
+gambia_2019_NationalSecurityPolicy,585,of the political and economic interests of the elite as opposed to meeting the,0
+gambia_2019_NationalSecurityPolicy,586,needs of the citizenry.,0
+gambia_2019_NationalSecurityPolicy,587,"This situation continued into the First Republic,",0
+gambia_2019_NationalSecurityPolicy,588,worsening during the second republic.,0
+gambia_2019_NationalSecurityPolicy,589,13.8.,0
+gambia_2019_NationalSecurityPolicy,590,"After the change of government in 1994, The Gambian security forces were less",0
+gambia_2019_NationalSecurityPolicy,591,adequately prepared for the real and emerging security challenges within the,0
+gambia_2019_NationalSecurityPolicy,592,country.,0
+gambia_2019_NationalSecurityPolicy,593,"When not being used for regime security, they were merely oriented to",0
+gambia_2019_NationalSecurityPolicy,594,execute routine procedures in the barracks.,0
+gambia_2019_NationalSecurityPolicy,595,"This, coupled with professional",0
+gambia_2019_NationalSecurityPolicy,596,"stagnation and bad governance rooted in corruption, rivalry among service/",0
+gambia_2019_NationalSecurityPolicy,597,"agency institutions and political patronage, negatively impacted their integrity,",0
+gambia_2019_NationalSecurityPolicy,598,"capacity, and professionalism.",0
+gambia_2019_NationalSecurityPolicy,599,13.9.,0
+gambia_2019_NationalSecurityPolicy,600,"In the Second Republic, the President abuse his power as Commander-in-Chief",0
+gambia_2019_NationalSecurityPolicy,601,and Minister of Defence and made himself sole policy and decision-maker for,0
+gambia_2019_NationalSecurityPolicy,602,the Armed and Security services.,0
+gambia_2019_NationalSecurityPolicy,603,Appointments to key positions and elevation,0
+gambia_2019_NationalSecurityPolicy,604,to higher ranks were mostly based on nepotism and personal loyalties.,0
+gambia_2019_NationalSecurityPolicy,605,There was,0
+gambia_2019_NationalSecurityPolicy,606,11 of 45,0
+gambia_2019_NationalSecurityPolicy,607,also a dark chapter in the Gambia’s security sector that needs further unveiling,0
+gambia_2019_NationalSecurityPolicy,608,to engender national healing and glean important lessons from this troubled,0
+gambia_2019_NationalSecurityPolicy,609,legacy.,0
+gambia_2019_NationalSecurityPolicy,610,13.10.,0
+gambia_2019_NationalSecurityPolicy,611,"Such legacies, even long after colonial rule ended, remained entrenched.",0
+gambia_2019_NationalSecurityPolicy,612,"In fact,",0
+gambia_2019_NationalSecurityPolicy,613,the former President of the second republic perpetuated the culture as a tool to,0
+gambia_2019_NationalSecurityPolicy,614,entrench himself in power.,0
+gambia_2019_NationalSecurityPolicy,615,"As a result, the new political leadership, following",0
+gambia_2019_NationalSecurityPolicy,616,the national polls in December 2016 inherited a security apparatus that was not,0
+gambia_2019_NationalSecurityPolicy,617,oriented to meet the needs of the people.,0
+gambia_2019_NationalSecurityPolicy,618,13.11.,0
+gambia_2019_NationalSecurityPolicy,619,"In addition, there were instances of widespread human rights abuse and a culture",0
+gambia_2019_NationalSecurityPolicy,620,of impunity perpetrated by elements of the security sector.,0
+gambia_2019_NationalSecurityPolicy,621,This has led to the,0
+gambia_2019_NationalSecurityPolicy,622,erosion of public trust and confidence.,0
+gambia_2019_NationalSecurityPolicy,623,This security lapse resulted in many,0
+gambia_2019_NationalSecurityPolicy,624,human rights abuses orchestrated with impunity by the authorities who were,0
+gambia_2019_NationalSecurityPolicy,625,supposed to defend and protect the people and act in accordance with the law.,0
+gambia_2019_NationalSecurityPolicy,626,Important lessons have been gleaned from the dark days of dictatorial rule that,0
+gambia_2019_NationalSecurityPolicy,627,include the following:,0
+gambia_2019_NationalSecurityPolicy,628,13.11.1.,0
+gambia_2019_NationalSecurityPolicy,629,It is vital that comprehensive training modules for security,0
+gambia_2019_NationalSecurityPolicy,630,"personnel, including gender mainstreaming, international",0
+gambia_2019_NationalSecurityPolicy,631,"conventions on Human and People’s Rights, as well as an outreach",0
+gambia_2019_NationalSecurityPolicy,632,program to enlighten security personnel will be most important in,0
+gambia_2019_NationalSecurityPolicy,633,changing attitudes towards human rights concerns;,0
+gambia_2019_NationalSecurityPolicy,634,13.11.2.,0
+gambia_2019_NationalSecurityPolicy,635,"Another lesson learnt is, vibrant national security in the Gambia, is",0
+gambia_2019_NationalSecurityPolicy,636,"contingent upon political order, good governance, effective foreign",0
+gambia_2019_NationalSecurityPolicy,637,policy and true democracy.,0
+gambia_2019_NationalSecurityPolicy,638,These national security objectives cannot,0
+gambia_2019_NationalSecurityPolicy,639,be achieved in the absence of a transparent and accountable,0
+gambia_2019_NationalSecurityPolicy,640,government;,0
+gambia_2019_NationalSecurityPolicy,641,12 of 45,0
+gambia_2019_NationalSecurityPolicy,642,13.11.3.,0
+gambia_2019_NationalSecurityPolicy,643,"To be proficient and effective, the security sector must possess",0
+gambia_2019_NationalSecurityPolicy,644,"standard structures, quality personnel, modern equipment and",0
+gambia_2019_NationalSecurityPolicy,645,sufficient resources necessary to respond to the legitimate security,0
+gambia_2019_NationalSecurityPolicy,646,needs of the state andcitizens;,0
+gambia_2019_NationalSecurityPolicy,647,13.11.4.,0
+gambia_2019_NationalSecurityPolicy,648,"Furthermore, this transformation process requires unambiguous and",0
+gambia_2019_NationalSecurityPolicy,649,"transparent strategy to facilitate smooth interaction, coordination and",0
+gambia_2019_NationalSecurityPolicy,650,cooperation between security sector actors consistent with,0
+gambia_2019_NationalSecurityPolicy,651,"constitutional roles and responsibilities, and,",0
+gambia_2019_NationalSecurityPolicy,652,13.11.5.,0
+gambia_2019_NationalSecurityPolicy,653,"Consequently, unlike the traditional regime-centered approach to",0
+gambia_2019_NationalSecurityPolicy,654,"security in the Gambia, the modern concept should focus more on",0
+gambia_2019_NationalSecurityPolicy,655,human-security as the basis for an enlightened national security,0
+gambia_2019_NationalSecurityPolicy,656,policy.,0
+gambia_2019_NationalSecurityPolicy,657,This is important for the reasons enumerated below.,0
+gambia_2019_NationalSecurityPolicy,658,BROAD STRATEGIC GOALS AND OBJECTIVES,0
+gambia_2019_NationalSecurityPolicy,659,14.,0
+gambia_2019_NationalSecurityPolicy,660,"Inspired by our national security vision and interests, the objectives of this national security",0
+gambia_2019_NationalSecurityPolicy,661,policy are to:,0
+gambia_2019_NationalSecurityPolicy,662,14.1.,0
+gambia_2019_NationalSecurityPolicy,663,Protect The Gambia’s sovereignty and territorial integrity;,0
+gambia_2019_NationalSecurityPolicy,664,14.2.,0
+gambia_2019_NationalSecurityPolicy,665,Present The Gambia’s positive image and prestige regionally and globally.,0
+gambia_2019_NationalSecurityPolicy,666,14.3.,0
+gambia_2019_NationalSecurityPolicy,667,Promote socio-economic development and prosperity;,0
+gambia_2019_NationalSecurityPolicy,668,14.4.,0
+gambia_2019_NationalSecurityPolicy,669,Ensure empowerment and equal participation of women in the decision-making,0
+gambia_2019_NationalSecurityPolicy,670,"processes, including at the strategic level.",0
+gambia_2019_NationalSecurityPolicy,671,13 of 45,0
+gambia_2019_NationalSecurityPolicy,672,14.5.,0
+gambia_2019_NationalSecurityPolicy,673,Conduct security sector reform to ensure efficient and effective governance and,0
+gambia_2019_NationalSecurityPolicy,674,oversight of the security system as well as to ensure the definition of mandates,0
+gambia_2019_NationalSecurityPolicy,675,"and delineation of competencies of security forces, services and institutions.",0
+gambia_2019_NationalSecurityPolicy,676,14.6.,0
+gambia_2019_NationalSecurityPolicy,677,"Enhance the cooperation, collaboration and coordination between the Security",0
+gambia_2019_NationalSecurityPolicy,678,Forces and agencies for seamless interoperability bythe establishment of a,0
+gambia_2019_NationalSecurityPolicy,679,National Joint Operation Center for internal and external operation.,0
+gambia_2019_NationalSecurityPolicy,680,14.7.,0
+gambia_2019_NationalSecurityPolicy,681,"Enhance the cooperation, collaboration and coordination between the",0
+gambia_2019_NationalSecurityPolicy,682,Intelligence agencies for seamless interoperability bythe establishment of a,0
+gambia_2019_NationalSecurityPolicy,683,National Joint Intelligence Operation Center for coordination of all intelligence,0
+gambia_2019_NationalSecurityPolicy,684,activities.,0
+gambia_2019_NationalSecurityPolicy,685,14.8.,0
+gambia_2019_NationalSecurityPolicy,686,Enhance the peace time role of the Armed forces and Security Services through,0
+gambia_2019_NationalSecurityPolicy,687,the development of their productive potential.,0
+gambia_2019_NationalSecurityPolicy,688,14.9.,0
+gambia_2019_NationalSecurityPolicy,689,Participate and contribute to global and regional peace and security.,0
+gambia_2019_NationalSecurityPolicy,690,14.10.,0
+gambia_2019_NationalSecurityPolicy,691,To have a structured and professional Armed and Security Services that is,0
+gambia_2019_NationalSecurityPolicy,692,proportionate to the security needs of the Gambia.,0
+gambia_2019_NationalSecurityPolicy,693,GUIDING PRINCIPLES,0
+gambia_2019_NationalSecurityPolicy,694,15.,0
+gambia_2019_NationalSecurityPolicy,695,The Gambia’s National Security Policy and conduct of its international relations shall be,0
+gambia_2019_NationalSecurityPolicy,696,guided by the following principles:,0
+gambia_2019_NationalSecurityPolicy,697,15.1.,0
+gambia_2019_NationalSecurityPolicy,698,Protection of national sovereignty and independence,0
+gambia_2019_NationalSecurityPolicy,699,15.2.,0
+gambia_2019_NationalSecurityPolicy,700,"Promotion of national ownership, responsibility and commitment.",0
+gambia_2019_NationalSecurityPolicy,701,14 of 45,0
+gambia_2019_NationalSecurityPolicy,702,15.3.,0
+gambia_2019_NationalSecurityPolicy,703,Fostering national unity and integration by developing a security sector which is,0
+gambia_2019_NationalSecurityPolicy,704,fully representative of Gambians and promotes the welfare and prosperity of all,0
+gambia_2019_NationalSecurityPolicy,705,persons in The Gambia.,0
+gambia_2019_NationalSecurityPolicy,706,15.4.,0
+gambia_2019_NationalSecurityPolicy,707,Promotion of human security that is responsive to the security and justice needs,0
+gambia_2019_NationalSecurityPolicy,708,of The Gambian people.,0
+gambia_2019_NationalSecurityPolicy,709,15.5.,0
+gambia_2019_NationalSecurityPolicy,710,"Promotion of democratic principles of good governance, accountability and the",0
+gambia_2019_NationalSecurityPolicy,711,rule of law.,0
+gambia_2019_NationalSecurityPolicy,712,15.6.,0
+gambia_2019_NationalSecurityPolicy,713,Respect for Human rights and mainstreaming gender issues in all aspects of,0
+gambia_2019_NationalSecurityPolicy,714,"governance including the recruitment, retention, full participation in decision making and training curriculum of all security institutions.",0
+gambia_2019_NationalSecurityPolicy,715,15.7.,0
+gambia_2019_NationalSecurityPolicy,716,Ensuring civilian oversight and democratic control of the security sector in line,0
+gambia_2019_NationalSecurityPolicy,717,with international standards of human rights and the rule of law including,0
+gambia_2019_NationalSecurityPolicy,718,parliamentary approval of security legislation.,0
+gambia_2019_NationalSecurityPolicy,719,15.8.,0
+gambia_2019_NationalSecurityPolicy,720,"Approving states of emergency, security sector budget, and inviting the Heads",0
+gambia_2019_NationalSecurityPolicy,721,of Security Agencies for testimonies,0
+gambia_2019_NationalSecurityPolicy,722,when necessary.,0
+gambia_2019_NationalSecurityPolicy,723,15.9.,0
+gambia_2019_NationalSecurityPolicy,724,"Ensuring the delineation of competencies between different security services,",0
+gambia_2019_NationalSecurityPolicy,725,"such as between the defence and internal security forces and services, excluding",0
+gambia_2019_NationalSecurityPolicy,726,militarization of the police and the interference of the Armed Forces in,0
+gambia_2019_NationalSecurityPolicy,727,"internal/public security and safety, except supportive roles when the need arises.",0
+gambia_2019_NationalSecurityPolicy,728,15.10.,0
+gambia_2019_NationalSecurityPolicy,729,Exclusion of perpetrators of serious human rights violations in the security sector,0
+gambia_2019_NationalSecurityPolicy,730,through vetting and selection procedures.,0
+gambia_2019_NationalSecurityPolicy,731,15.11.,0
+gambia_2019_NationalSecurityPolicy,732,"Ensuring the separation of the executive, legislative and judiciary powers;",0
+gambia_2019_NationalSecurityPolicy,733,15 of 45,0
+gambia_2019_NationalSecurityPolicy,734,15.12.,0
+gambia_2019_NationalSecurityPolicy,735,Ensuring access to justice and right to security for people in The Gambia.,0
+gambia_2019_NationalSecurityPolicy,736,15.13.,0
+gambia_2019_NationalSecurityPolicy,737,"Be guided by Public Finance Management (PFM) principles, including the",0
+gambia_2019_NationalSecurityPolicy,738,affordability of the security sector and its balanced budget in relation to other,0
+gambia_2019_NationalSecurityPolicy,739,public sectors.,0
+gambia_2019_NationalSecurityPolicy,740,15.14.,0
+gambia_2019_NationalSecurityPolicy,741,"Fostering respect for the constitution, international law, treaty obligations and",0
+gambia_2019_NationalSecurityPolicy,742,the settlement of international disputes by peaceful means.,0
+gambia_2019_NationalSecurityPolicy,743,15.15.,0
+gambia_2019_NationalSecurityPolicy,744,Integration of informal and customary security providers and traditional justice,0
+gambia_2019_NationalSecurityPolicy,745,actors into SSR processes where appropriate.,0
+gambia_2019_NationalSecurityPolicy,746,15.16.,0
+gambia_2019_NationalSecurityPolicy,747,Integration of the goals and principles of international and regional organizations,0
+gambia_2019_NationalSecurityPolicy,748,which The Gambia is a signatory.,0
+gambia_2019_NationalSecurityPolicy,749,15.17.,0
+gambia_2019_NationalSecurityPolicy,750,Adoption of international principles of transparency and inclusiveness.,0
+gambia_2019_NationalSecurityPolicy,751,16 of 45,0
+gambia_2019_NationalSecurityPolicy,752,CHAPTER TWO: THE ASPIRATION,0
+gambia_2019_NationalSecurityPolicy,753,NATIONAL SECURITY INTERESTS,0
+gambia_2019_NationalSecurityPolicy,754,16.,0
+gambia_2019_NationalSecurityPolicy,755,The Gambia’s overarching national interests lie in the prosperity and wellbeing of her,0
+gambia_2019_NationalSecurityPolicy,756,peoples and the socio-economic transformation of the country.,0
+gambia_2019_NationalSecurityPolicy,757,Such an interest is contingent on,0
+gambia_2019_NationalSecurityPolicy,758,our national sovereignty and territorial integrity.,0
+gambia_2019_NationalSecurityPolicy,759,17.,0
+gambia_2019_NationalSecurityPolicy,760,"Furthermore, the Gambia as a bastion of peace and tolerance desires, as a sovereign nation,",0
+gambia_2019_NationalSecurityPolicy,761,"to effectively participate in the promotion of global peace, security, stability and integration.",0
+gambia_2019_NationalSecurityPolicy,762,Equally desirous is to foster deep-rooted commitment to an unbreakable special bond and peaceful,0
+gambia_2019_NationalSecurityPolicy,763,coexistence with the country's neighbors.,0
+gambia_2019_NationalSecurityPolicy,764,"THREATS, VULNERABILITIES, CHALLENGES AND RISKS ASSESSMENT(TVCR)",0
+gambia_2019_NationalSecurityPolicy,765,18.,0
+gambia_2019_NationalSecurityPolicy,766,The Gambia’s population is confronted with a range of TVCR that have direct impact on,0
+gambia_2019_NationalSecurityPolicy,767,security.,0
+gambia_2019_NationalSecurityPolicy,768,"These include: poverty, unemployment, social and economic inequality, low and",0
+gambia_2019_NationalSecurityPolicy,769,"uncompetitive wages, inadequate education, limited access to health care, limited access to justice,",0
+gambia_2019_NationalSecurityPolicy,770,and food insecurity.,0
+gambia_2019_NationalSecurityPolicy,771,"Also, the country's bulging and under-utilized or unemployed youth",0
+gambia_2019_NationalSecurityPolicy,772,population and the inability of the private sector to grow or launch business ventures represents,0
+gambia_2019_NationalSecurityPolicy,773,a,0
+gambia_2019_NationalSecurityPolicy,774,vulnerability and a risk.,0
+gambia_2019_NationalSecurityPolicy,775,The worst-case scenario is the combined effects of all these threats,0
+gambia_2019_NationalSecurityPolicy,776,"occurring at the same time, which has the potential of causing civil unrest,youths engaging in",0
+gambia_2019_NationalSecurityPolicy,777,"irregular migration, and in all sorts of crime, including theft, drug abuse, sexual violence,",0
+gambia_2019_NationalSecurityPolicy,778,possession of small arms and light weapons and murder.,0
+gambia_2019_NationalSecurityPolicy,779,19.,0
+gambia_2019_NationalSecurityPolicy,780,Disputed Land Borders,0
+gambia_2019_NationalSecurityPolicy,781,19.1.,0
+gambia_2019_NationalSecurityPolicy,782,The distortion of the demarcation of the Senegal-Gambia borders inherited at,0
+gambia_2019_NationalSecurityPolicy,783,independence pose a threat to the territorial integrity of the country.,0
+gambia_2019_NationalSecurityPolicy,784,According,0
+gambia_2019_NationalSecurityPolicy,785,"to the Security Sector Assessment Report, The Gambia and Senegal have had",0
+gambia_2019_NationalSecurityPolicy,786,tensions over border issues.,0
+gambia_2019_NationalSecurityPolicy,787,Residents of the affected areas repeatedly disagree,0
+gambia_2019_NationalSecurityPolicy,788,on land ownership and possession rights.,0
+gambia_2019_NationalSecurityPolicy,789,"Over the years, bilateral diplomatic",0
+gambia_2019_NationalSecurityPolicy,790,17 of 45,0
+gambia_2019_NationalSecurityPolicy,791,"efforts have been made to resolve this issue, which led to the establishment of",0
+gambia_2019_NationalSecurityPolicy,792,the “Senegalo-Gambia Boundary Commission” under the auspices of the,0
+gambia_2019_NationalSecurityPolicy,793,‘Senegalo-Gambian Secretariat.’,0
+gambia_2019_NationalSecurityPolicy,794,This Commission has already conducted,0
+gambia_2019_NationalSecurityPolicy,795,preliminary assessment aimed at finding a permanent solution.,0
+gambia_2019_NationalSecurityPolicy,796,"However, the",0
+gambia_2019_NationalSecurityPolicy,797,recommendations are yet to be implemented.,0
+gambia_2019_NationalSecurityPolicy,798,If the situation is not duly,0
+gambia_2019_NationalSecurityPolicy,799,"addressed, it could result to renewed tensions that could severely undermine the",0
+gambia_2019_NationalSecurityPolicy,800,harmony between the two countries.,0
+gambia_2019_NationalSecurityPolicy,801,19.2.,0
+gambia_2019_NationalSecurityPolicy,802,"The vast and sparsely monitored border between the Gambia and Senegal,",0
+gambia_2019_NationalSecurityPolicy,803,coupled with the lack of capacity of the security operatives to effectively curb,0
+gambia_2019_NationalSecurityPolicy,804,"mounting crime rates, (such as armed banditry, sanctuary for dissident groups,",0
+gambia_2019_NationalSecurityPolicy,805,robbery and wide spread cultivation and supply of cannabis) represent,0
+gambia_2019_NationalSecurityPolicy,806,challenges or risks.,0
+gambia_2019_NationalSecurityPolicy,807,The Casamance insurgency along the border could spill over,0
+gambia_2019_NationalSecurityPolicy,808,into the border communities which may provoke a pursuit of these insurgents,0
+gambia_2019_NationalSecurityPolicy,809,into the Gambia by the Senegalese security forces.,0
+gambia_2019_NationalSecurityPolicy,810,Porous and poorly monitored,0
+gambia_2019_NationalSecurityPolicy,811,borders are a recipe for transnational crime.,0
+gambia_2019_NationalSecurityPolicy,812,20.,0
+gambia_2019_NationalSecurityPolicy,813,Political Threat,0
+gambia_2019_NationalSecurityPolicy,814,20.1.,0
+gambia_2019_NationalSecurityPolicy,815,"Partisan political threats that include political violence, politicizing traditional",0
+gambia_2019_NationalSecurityPolicy,816,"leadership institutions, (chiefdoms and Alkaloship) and risks of political",0
+gambia_2019_NationalSecurityPolicy,817,violence remain real and must be addressed head on.,0
+gambia_2019_NationalSecurityPolicy,818,"Accordingly, the Security",0
+gambia_2019_NationalSecurityPolicy,819,"Sector is at risk of political polarization, especially, when past patron-client",0
+gambia_2019_NationalSecurityPolicy,820,relationships seep into the new political dispensation.,0
+gambia_2019_NationalSecurityPolicy,821,"In addition, complications",0
+gambia_2019_NationalSecurityPolicy,822,and regime risks and vulnerability will likely intensify if security personnel,0
+gambia_2019_NationalSecurityPolicy,823,sympathetic to the former president possess large caches of weapons and,0
+gambia_2019_NationalSecurityPolicy,824,ammunition.,0
+gambia_2019_NationalSecurityPolicy,825,"These combined with ethnic-based loss of ill-gotten favors,",0
+gambia_2019_NationalSecurityPolicy,826,preferences and privileges are a lethal recipe for national fragmentation.,0
+gambia_2019_NationalSecurityPolicy,827,18 of 45,0
+gambia_2019_NationalSecurityPolicy,828,21.,0
+gambia_2019_NationalSecurityPolicy,829,OrganizedTrans- National and Cross- Border Crimes,0
+gambia_2019_NationalSecurityPolicy,830,21.1.,0
+gambia_2019_NationalSecurityPolicy,831,"Organized transnational crimes such as “terrorism, “human” and “drug trafficking, “smuggling,” and “money-laundering” within the African continent",0
+gambia_2019_NationalSecurityPolicy,832,are emerging challenges for the Gambia's security.,0
+gambia_2019_NationalSecurityPolicy,833,Recent terror attacks in the,0
+gambia_2019_NationalSecurityPolicy,834,sub-region make terrorism and insurgency a real threat to the country’s security.,0
+gambia_2019_NationalSecurityPolicy,835,"Although, the country has not experienced a terror attack yet, the rising terror",0
+gambia_2019_NationalSecurityPolicy,836,tendencies in the region poses a huge security challenge particularly to the,0
+gambia_2019_NationalSecurityPolicy,837,tourism sector.,0
+gambia_2019_NationalSecurityPolicy,838,This could adversely impact tourists and investors.,0
+gambia_2019_NationalSecurityPolicy,839,21.2.,0
+gambia_2019_NationalSecurityPolicy,840,"Therefore, there is the need to effectively operationalize the Joint Security Pact",0
+gambia_2019_NationalSecurityPolicy,841,"between the Gambia and Senegal to stem cross-border criminal activities, as well",0
+gambia_2019_NationalSecurityPolicy,842,as address the right of hot pursuit.,0
+gambia_2019_NationalSecurityPolicy,843,A Joint IntegratedBilateral-national Border,0
+gambia_2019_NationalSecurityPolicy,844,Management Structure between the security institutions to deal with illegal cross,0
+gambia_2019_NationalSecurityPolicy,845,border activities is vital.,0
+gambia_2019_NationalSecurityPolicy,846,22.,0
+gambia_2019_NationalSecurityPolicy,847,Human Rights and Justice,0
+gambia_2019_NationalSecurityPolicy,848,22.1.,0
+gambia_2019_NationalSecurityPolicy,849,Further delays to set up a mechanism for dealing with members of the past,0
+gambia_2019_NationalSecurityPolicy,850,regime accused of committing atrocities has resulted in deep-seated grievances,0
+gambia_2019_NationalSecurityPolicy,851,amongst sections of the civilian population.,0
+gambia_2019_NationalSecurityPolicy,852,"Importantly, alleged perpetrators",0
+gambia_2019_NationalSecurityPolicy,853,still actively involved in the security sector must be brought to account for,0
+gambia_2019_NationalSecurityPolicy,854,alleged crimes in a strengthened Transitional Justice Process to ensure,0
+gambia_2019_NationalSecurityPolicy,855,accountability and justice.,0
+gambia_2019_NationalSecurityPolicy,856,22.2.,0
+gambia_2019_NationalSecurityPolicy,857,"Similarly, the manner in which security sector personnel handle disaffected",0
+gambia_2019_NationalSecurityPolicy,858,groups that violently express grievances through acts of public disorder can have,0
+gambia_2019_NationalSecurityPolicy,859,serious implications on national cohesion.,0
+gambia_2019_NationalSecurityPolicy,860,The increased level of political and,0
+gambia_2019_NationalSecurityPolicy,861,social awareness now enjoyed in the democratic opening of the New Gambia,0
+gambia_2019_NationalSecurityPolicy,862,represent both an opportunity and a challenge.,0
+gambia_2019_NationalSecurityPolicy,863,19 of 45,0
+gambia_2019_NationalSecurityPolicy,864,23.,0
+gambia_2019_NationalSecurityPolicy,865,Gender Discrimination and Violence,0
+gambia_2019_NationalSecurityPolicy,866,23.1.,0
+gambia_2019_NationalSecurityPolicy,867,The Gambia like many other countries is a male-dominated society with social,0
+gambia_2019_NationalSecurityPolicy,868,constructs that inhibits the development of women and girls.,0
+gambia_2019_NationalSecurityPolicy,869,However during,0
+gambia_2019_NationalSecurityPolicy,870,"the years, issues of women have been .",0
+gambia_2019_NationalSecurityPolicy,871,23.2.,0
+gambia_2019_NationalSecurityPolicy,872,Notwithstanding the Government’s recognition of the constitutional,0
+gambia_2019_NationalSecurityPolicy,873,requirements of gender mainstreaming and making use of all available talents,0
+gambia_2019_NationalSecurityPolicy,874,"pursuant to section 28 (1) and (2) of the Constitution, a lot more needs to be done",0
+gambia_2019_NationalSecurityPolicy,875,"to bring women up to par in politics, especially in the National Assembly, high powered civil-servant jobs, the security sector and professions.",0
+gambia_2019_NationalSecurityPolicy,876,Resolution 1325,0
+gambia_2019_NationalSecurityPolicy,877,of the UN General Assembly also calls for women participation in the,0
+gambia_2019_NationalSecurityPolicy,878,maintenance of global peace and security.,0
+gambia_2019_NationalSecurityPolicy,879,"It is vitally important, therefore, to",0
+gambia_2019_NationalSecurityPolicy,880,recruit women and marginalized men into the security services and also,0
+gambia_2019_NationalSecurityPolicy,881,introduce training modules that focus on different conceptualizations of,0
+gambia_2019_NationalSecurityPolicy,882,“security”informed by women’s perspectives.,0
+gambia_2019_NationalSecurityPolicy,883,23.3.,0
+gambia_2019_NationalSecurityPolicy,884,The notion that women’s rights are human rights must filter up to the service,0
+gambia_2019_NationalSecurityPolicy,885,"brass, who in turn, must insist upon it in their specific institutions.",0
+gambia_2019_NationalSecurityPolicy,886,Women in the,0
+gambia_2019_NationalSecurityPolicy,887,"security services must also be availed the space to express, without fear of",0
+gambia_2019_NationalSecurityPolicy,888,"retribution, their thoughts and concerns on a range of issues that include, but not",0
+gambia_2019_NationalSecurityPolicy,889,"limited to: pay, promotion, respect,and institutionalized bias (sexism).",0
+gambia_2019_NationalSecurityPolicy,890,All,0
+gambia_2019_NationalSecurityPolicy,891,"security institutions must re-examine “old-boy” networks, reassess women’s",0
+gambia_2019_NationalSecurityPolicy,892,"“gendered roles” within their institutions, and train personnel accordingly to",0
+gambia_2019_NationalSecurityPolicy,893,shed entrenched attitudes and practices.,0
+gambia_2019_NationalSecurityPolicy,894,24.,0
+gambia_2019_NationalSecurityPolicy,895,Health,0
+gambia_2019_NationalSecurityPolicy,896,24.1.,0
+gambia_2019_NationalSecurityPolicy,897,"The occurrence and re-occurrence of infections and diseases such as malaria,",0
+gambia_2019_NationalSecurityPolicy,898,"cholera, child/ Infant and maternal mortality, Ebola and the scourge of",0
+gambia_2019_NationalSecurityPolicy,899,HIV/AIDS infections is a grave security concern for the state considering the,0
+gambia_2019_NationalSecurityPolicy,900,20 of 45,0
+gambia_2019_NationalSecurityPolicy,901,porosity of the Gambia's borders coupled with the weak capacity to respond to,0
+gambia_2019_NationalSecurityPolicy,902,disease outbreaks.,0
+gambia_2019_NationalSecurityPolicy,903,These epidemics have had serious negative impact on the,0
+gambia_2019_NationalSecurityPolicy,904,country’s tourism industry.,0
+gambia_2019_NationalSecurityPolicy,905,The 2015 Ebola outbreakin some neighbouring,0
+gambia_2019_NationalSecurityPolicy,906,countries (Manu River Union) shows evidence of the impact caused.,0
+gambia_2019_NationalSecurityPolicy,907,24.2.,0
+gambia_2019_NationalSecurityPolicy,908,"The upsurge of life-threatening diseases such as cancer, diabetics and",0
+gambia_2019_NationalSecurityPolicy,909,hypertension also pose serious security challenges relative to the lives and,0
+gambia_2019_NationalSecurityPolicy,910,productivity of the work force.,0
+gambia_2019_NationalSecurityPolicy,911,Effective control requires strengthening the,0
+gambia_2019_NationalSecurityPolicy,912,national surveillance and response systems.,0
+gambia_2019_NationalSecurityPolicy,913,There is need for the Security sector,0
+gambia_2019_NationalSecurityPolicy,914,in collaboration with both local and international health care agencies and,0
+gambia_2019_NationalSecurityPolicy,915,research institutions to develop appropriate capacity for intervention.,0
+gambia_2019_NationalSecurityPolicy,916,25.,0
+gambia_2019_NationalSecurityPolicy,917,Environment,0
+gambia_2019_NationalSecurityPolicy,918,25.1.,0
+gambia_2019_NationalSecurityPolicy,919,It is of paramount importance for the Gambia to strengthen its national security,0
+gambia_2019_NationalSecurityPolicy,920,"environment, through joint-security arrangements with Senegal and the support",0
+gambia_2019_NationalSecurityPolicy,921,"of International partners especially in the areas of land, air and sea border",0
+gambia_2019_NationalSecurityPolicy,922,management and control.,0
+gambia_2019_NationalSecurityPolicy,923,25.2.,0
+gambia_2019_NationalSecurityPolicy,924,The indiscriminate cutting of trees for both economic and domestic use coupled,0
+gambia_2019_NationalSecurityPolicy,925,"with unregulated and uncontrolled fishing and mining, and bush fires has",0
+gambia_2019_NationalSecurityPolicy,926,resulted in the destruction of the environment.,0
+gambia_2019_NationalSecurityPolicy,927,This has endangered the flora and,0
+gambia_2019_NationalSecurityPolicy,928,fauna of the country as well as human habitation.,0
+gambia_2019_NationalSecurityPolicy,929,It is now generally agreed that,0
+gambia_2019_NationalSecurityPolicy,930,human activity is largely responsible for climate change.,0
+gambia_2019_NationalSecurityPolicy,931,In the Gambia’s case,0
+gambia_2019_NationalSecurityPolicy,932,this has resulted in erratic rainfall patterns that negatively impact on sustainable,0
+gambia_2019_NationalSecurityPolicy,933,"agricultural activities leading to scarcity of resources, which pose a threat to",0
+gambia_2019_NationalSecurityPolicy,934,national security.,0
+gambia_2019_NationalSecurityPolicy,935,25.3.,0
+gambia_2019_NationalSecurityPolicy,936,Human activities should be controlled to minimize the destruction of the,0
+gambia_2019_NationalSecurityPolicy,937,environment.,0
+gambia_2019_NationalSecurityPolicy,938,The effects of global warming and environmental degradation are,0
+gambia_2019_NationalSecurityPolicy,939,the direct consequences of human activities.,0
+gambia_2019_NationalSecurityPolicy,940,21 of 45,0
+gambia_2019_NationalSecurityPolicy,941,25.4.,0
+gambia_2019_NationalSecurityPolicy,942,"To effectively deal with these threats, there is need for the government to adopt",0
+gambia_2019_NationalSecurityPolicy,943,effective information dissemination strategies to enlighten the public about the,0
+gambia_2019_NationalSecurityPolicy,944,environmental rules and regulations.,0
+gambia_2019_NationalSecurityPolicy,945,"Through these, government could help",0
+gambia_2019_NationalSecurityPolicy,946,minimize the threats of deforestation and other detrimental environmental effects,0
+gambia_2019_NationalSecurityPolicy,947,or consequences.,0
+gambia_2019_NationalSecurityPolicy,948,MARITIME SECURITY,0
+gambia_2019_NationalSecurityPolicy,949,25.5.,0
+gambia_2019_NationalSecurityPolicy,950,It is important to protect maritime spaces and borders.,0
+gambia_2019_NationalSecurityPolicy,951,"Therefore, there is an",0
+gambia_2019_NationalSecurityPolicy,952,urgent need to formulate and implement a maritime policy and strategy for the,0
+gambia_2019_NationalSecurityPolicy,953,"Gambia to promote, pursue, and protect her re-export trade, reduce Illegal,",0
+gambia_2019_NationalSecurityPolicy,954,unreported and unregulated (IUU) fishing and other related cross-border,0
+gambia_2019_NationalSecurityPolicy,955,maritime crimes.,0
+gambia_2019_NationalSecurityPolicy,956,This can help to mitigate current and likely future disputes,0
+gambia_2019_NationalSecurityPolicy,957,over maritime resources and new natural resource discoveries,0
+gambia_2019_NationalSecurityPolicy,958,NATIONAL ASPIRATIONS,0
+gambia_2019_NationalSecurityPolicy,959,26.,0
+gambia_2019_NationalSecurityPolicy,960,To be a nation that will have a professional and apolitical security system able to protect,0
+gambia_2019_NationalSecurityPolicy,961,"the country and its people in line with fundamental human rights and rule of law, and a security",0
+gambia_2019_NationalSecurityPolicy,962,system that will become empowered and motivated to defend national sovereignty against all,0
+gambia_2019_NationalSecurityPolicy,963,"forms of threats, committed to contributing to the building of peace, national unity, tolerance and",0
+gambia_2019_NationalSecurityPolicy,964,"social cohesion, and promoting respect for diversity and equal opportunities irrespective of gender,",0
+gambia_2019_NationalSecurityPolicy,965,"age, ability, ethnicity and religion in the interest of socio-economic development and prosperity.",0
+gambia_2019_NationalSecurityPolicy,966,LEGISLATIVE FRAMEWORKS,0
+gambia_2019_NationalSecurityPolicy,967,27.,0
+gambia_2019_NationalSecurityPolicy,968,"The Gambia’s NSP should strive to establish linkages between the National Assembly, the",0
+gambia_2019_NationalSecurityPolicy,969,"Constitution, National Development Plan (NDP), International Covenants and other legally",0
+gambia_2019_NationalSecurityPolicy,970,binding national instruments.,0
+gambia_2019_NationalSecurityPolicy,971,"Sequencing the Gambia’s NSP policy/strategy and legislation, to",0
+gambia_2019_NationalSecurityPolicy,972,"ensure that it is aligned with national priorities, and are realistic in terms of the national capacity",0
+gambia_2019_NationalSecurityPolicy,973,"required to support and implement it, is of great importance.",0
+gambia_2019_NationalSecurityPolicy,974,22 of 45,0
+gambia_2019_NationalSecurityPolicy,975,28.,0
+gambia_2019_NationalSecurityPolicy,976,"The Gambia has eight security institutions, all of which have their primary and secondary",0
+gambia_2019_NationalSecurityPolicy,977,"mandates to maintain peace, security and the territorial integrity of the country.",0
+gambia_2019_NationalSecurityPolicy,978,Without prejudices,0
+gambia_2019_NationalSecurityPolicy,979,"to the under mentioned mandates which they currently have, there is need to review the existing",0
+gambia_2019_NationalSecurityPolicy,980,legal frameworks and align them to the current national security realities of the Gambia.,0
+gambia_2019_NationalSecurityPolicy,981,29.,0
+gambia_2019_NationalSecurityPolicy,982,There is also need to provide a legal framework for the National Security Council.,0
+gambia_2019_NationalSecurityPolicy,983,GOVERNANCE STRUCTURE OF THE SECURITY APPARATUS,0
+gambia_2019_NationalSecurityPolicy,984,30.,0
+gambia_2019_NationalSecurityPolicy,985,National Security Council (NSC).,0
+gambia_2019_NationalSecurityPolicy,986,30.1.,0
+gambia_2019_NationalSecurityPolicy,987,"The NSC, chaired by the president, is the highest authority for providing strategic",0
+gambia_2019_NationalSecurityPolicy,988,guidance and direction in national security issues.,0
+gambia_2019_NationalSecurityPolicy,989,"To make it more effective, the",0
+gambia_2019_NationalSecurityPolicy,990,composition of the NSC should include the membership of the policy makers of,0
+gambia_2019_NationalSecurityPolicy,991,"key institutions of the instruments of National power, such as the Ministries of",0
+gambia_2019_NationalSecurityPolicy,992,"Defence, Interior, Foreign Affairs, Justice, Finance and, Information and",0
+gambia_2019_NationalSecurityPolicy,993,Communication Infrastructure.,0
+gambia_2019_NationalSecurityPolicy,994,30.2.,0
+gambia_2019_NationalSecurityPolicy,995,With the establishment of the Office of National Security which will provide,0
+gambia_2019_NationalSecurityPolicy,996,"secretarialservice for the NSC and coordinate Security Sector activities, this will",0
+gambia_2019_NationalSecurityPolicy,997,enhance the oversight function of the NSC.,0
+gambia_2019_NationalSecurityPolicy,998,31.,0
+gambia_2019_NationalSecurityPolicy,999,Office of National Security (ONS),0
+gambia_2019_NationalSecurityPolicy,1000,31.1.,0
+gambia_2019_NationalSecurityPolicy,1001,The Office of National Security will essentially be performing the following tasks:,0
+gambia_2019_NationalSecurityPolicy,1002,31.1.1. Act as the executive secretariat of the National Security Council and,0
+gambia_2019_NationalSecurityPolicy,1003,carrying out regular secretariat duties for the NSC,0
+gambia_2019_NationalSecurityPolicy,1004,31.1.2.,0
+gambia_2019_NationalSecurityPolicy,1005,Developing regular briefings and papers for NSC meetings,0
+gambia_2019_NationalSecurityPolicy,1006,23 of 45,0
+gambia_2019_NationalSecurityPolicy,1007,31.1.3.,0
+gambia_2019_NationalSecurityPolicy,1008,Keeping the chairman of the NSC (The President) informed of,0
+gambia_2019_NationalSecurityPolicy,1009,emerging issues and assessments that require the council’s attention.,0
+gambia_2019_NationalSecurityPolicy,1010,31.1.4.,0
+gambia_2019_NationalSecurityPolicy,1011,Analyzing the security environment – both internal and external – to be,0
+gambia_2019_NationalSecurityPolicy,1012,reported regularly to the NSC so that it can take informed decisions.,0
+gambia_2019_NationalSecurityPolicy,1013,31.1.5.,0
+gambia_2019_NationalSecurityPolicy,1014,Coordinating security sector activities to ensure that the directives and,0
+gambia_2019_NationalSecurityPolicy,1015,decisions emanating from the NSC are implemented; and that timely,0
+gambia_2019_NationalSecurityPolicy,1016,feedback from the sector is presented to apprise the NSC of,0
+gambia_2019_NationalSecurityPolicy,1017,developments.,0
+gambia_2019_NationalSecurityPolicy,1018,31.1.6.,0
+gambia_2019_NationalSecurityPolicy,1019,Generating periodic reports for the NSC on the basis of decisions of,0
+gambia_2019_NationalSecurityPolicy,1020,previous meeting of the Council,0
+gambia_2019_NationalSecurityPolicy,1021,31.1.7.,0
+gambia_2019_NationalSecurityPolicy,1022,"Coordinating intelligence agencies to deliver joint assessments and,",0
+gambia_2019_NationalSecurityPolicy,1023,ensuring the veracity of assessed intelligence.,0
+gambia_2019_NationalSecurityPolicy,1024,31.1.8.,0
+gambia_2019_NationalSecurityPolicy,1025,"Coordinating and supporting Joint Inter Departmental, Inter Agency",0
+gambia_2019_NationalSecurityPolicy,1026,and Multi National operations.,0
+gambia_2019_NationalSecurityPolicy,1027,31.1.9.,0
+gambia_2019_NationalSecurityPolicy,1028,Developing and monitoring the implementation and evaluation,0
+gambia_2019_NationalSecurityPolicy,1029,(Management) of the National Security Policy;,0
+gambia_2019_NationalSecurityPolicy,1030,31.1.10.,0
+gambia_2019_NationalSecurityPolicy,1031,The management of all national security related policies and strategies.,0
+gambia_2019_NationalSecurityPolicy,1032,31.1.11.,0
+gambia_2019_NationalSecurityPolicy,1033,The development of Integrated National Security Outcome Base Plans,0
+gambia_2019_NationalSecurityPolicy,1034,for the Short and Medium term.,0
+gambia_2019_NationalSecurityPolicy,1035,31.1.12.,0
+gambia_2019_NationalSecurityPolicy,1036,Report on quarterly and annual basis on the achievements and,0
+gambia_2019_NationalSecurityPolicy,1037,expenditure of the security sector.,0
+gambia_2019_NationalSecurityPolicy,1038,24 of 45,0
+gambia_2019_NationalSecurityPolicy,1039,31.1.13.,0
+gambia_2019_NationalSecurityPolicy,1040,Responsible for the management of the SSR Process in the security,0
+gambia_2019_NationalSecurityPolicy,1041,"sector that include the Management (Policy development, review,",0
+gambia_2019_NationalSecurityPolicy,1042,monitor and evaluation) of the SSR policy.,0
+gambia_2019_NationalSecurityPolicy,1043,31.1.14.,0
+gambia_2019_NationalSecurityPolicy,1044,Responsible for the management of the national security planning,0
+gambia_2019_NationalSecurityPolicy,1045,process.,0
+gambia_2019_NationalSecurityPolicy,1046,31.1.15.,0
+gambia_2019_NationalSecurityPolicy,1047,Provide strategic direction guidelines for the security sector for the,0
+gambia_2019_NationalSecurityPolicy,1048,Short and Medium Term.,0
+gambia_2019_NationalSecurityPolicy,1049,31.1.16.,0
+gambia_2019_NationalSecurityPolicy,1050,Responding to any other needs identified by the President and NSC.,0
+gambia_2019_NationalSecurityPolicy,1051,32.,0
+gambia_2019_NationalSecurityPolicy,1052,Statutory Organs of theNSC,0
+gambia_2019_NationalSecurityPolicy,1053,32.1.,0
+gambia_2019_NationalSecurityPolicy,1054,The next layer in the governance of the security sector shall be at the Office of,0
+gambia_2019_NationalSecurityPolicy,1055,the President and ministerial level.,0
+gambia_2019_NationalSecurityPolicy,1056,"The Office of the President, ministries of",0
+gambia_2019_NationalSecurityPolicy,1057,Defence and Interior have the primary responsibility to manage and administer,0
+gambia_2019_NationalSecurityPolicy,1058,the defence and security institutions and hence should be established with the,0
+gambia_2019_NationalSecurityPolicy,1059,"requisite administrative, technical and operational competence.",0
+gambia_2019_NationalSecurityPolicy,1060,Each sector,0
+gambia_2019_NationalSecurityPolicy,1061,"should be able to develop and review policies/strategies for military defence,",0
+gambia_2019_NationalSecurityPolicy,1062,intelligence and internal security.,0
+gambia_2019_NationalSecurityPolicy,1063,32.2.,0
+gambia_2019_NationalSecurityPolicy,1064,In view of the NSP as the overarching concept encompassing the national,0
+gambia_2019_NationalSecurityPolicy,1065,"defence and internal security and related strategies, the Ministry of Defence",0
+gambia_2019_NationalSecurityPolicy,1066,(MoD)will define the national defence strategy related to the sovereignty and,0
+gambia_2019_NationalSecurityPolicy,1067,territorial integrity.,0
+gambia_2019_NationalSecurityPolicy,1068,The Ministry of Interior will establish the internal security,0
+gambia_2019_NationalSecurityPolicy,1069,"concept and strategy towards ensuring effective Law Enforcement, and the",0
+gambia_2019_NationalSecurityPolicy,1070,protection of livesand property.,0
+gambia_2019_NationalSecurityPolicy,1071,32.3.,0
+gambia_2019_NationalSecurityPolicy,1072,The Ministry of Defence will manage the Defence Council and define relevant,0
+gambia_2019_NationalSecurityPolicy,1073,"strategies, whilst the Ministry of Interior manages internal security issues and",0
+gambia_2019_NationalSecurityPolicy,1074,strategies within the established councils of the respective security institutions.,0
+gambia_2019_NationalSecurityPolicy,1075,25 of 45,0
+gambia_2019_NationalSecurityPolicy,1076,"Consequently, this policy directs the establishment of Security Service",0
+gambia_2019_NationalSecurityPolicy,1077,Councils/Boards which will provide governance and oversight of the respective,0
+gambia_2019_NationalSecurityPolicy,1078,"security institutions on matters relating to appointment, promotions and",0
+gambia_2019_NationalSecurityPolicy,1079,dismissal.,0
+gambia_2019_NationalSecurityPolicy,1080,32.4.,0
+gambia_2019_NationalSecurityPolicy,1081,"The other statutory ministries of the NSC, namely Ministries of Finance, Foreign",0
+gambia_2019_NationalSecurityPolicy,1082,"Affairs, Justice and Information and Communication Infrastructure are to",0
+gambia_2019_NationalSecurityPolicy,1083,perform significant role in pursuit of national security.,0
+gambia_2019_NationalSecurityPolicy,1084,These six (6) Ministries,0
+gambia_2019_NationalSecurityPolicy,1085,including Ministry of Defense and Ministry of Interior,0
+gambia_2019_NationalSecurityPolicy,1086,will constitute the first,0
+gambia_2019_NationalSecurityPolicy,1087,level of civil authority over national security matters.,0
+gambia_2019_NationalSecurityPolicy,1088,All other ministries in,0
+gambia_2019_NationalSecurityPolicy,1089,government are to ensure that their policies and activities are consistent with the,0
+gambia_2019_NationalSecurityPolicy,1090,pursuit of national interests.,0
+gambia_2019_NationalSecurityPolicy,1091,MANDATES OF THE SECURITY FORCES AND SERVICES,0
+gambia_2019_NationalSecurityPolicy,1092,33.,0
+gambia_2019_NationalSecurityPolicy,1093,"The Gambia has eight security institutions, all of which have their primary and secondary",0
+gambia_2019_NationalSecurityPolicy,1094,"mandates to maintain peace, security and the territorial integrity of the country.",0
+gambia_2019_NationalSecurityPolicy,1095,Without prejudice,0
+gambia_2019_NationalSecurityPolicy,1096,"to the under-mentioned mandates which they currently have, there is need to review the existing",0
+gambia_2019_NationalSecurityPolicy,1097,legal frameworks and align them to the current national security needs.,0
+gambia_2019_NationalSecurityPolicy,1098,Hence the need for a,0
+gambia_2019_NationalSecurityPolicy,1099,cultural change in the security sector requires shifting attention from the traditional regime-centric,0
+gambia_2019_NationalSecurityPolicy,1100,"approach to the concept of modern security, which focuses on human security as the basis for",0
+gambia_2019_NationalSecurityPolicy,1101,national security.,0
+gambia_2019_NationalSecurityPolicy,1102,The quality of training for the security sector will ultimately determine the,0
+gambia_2019_NationalSecurityPolicy,1103,"output, behavior and level of professionalism.",0
+gambia_2019_NationalSecurityPolicy,1104,33.1.,0
+gambia_2019_NationalSecurityPolicy,1105,The Gambia Armed Forces (GAF),0
+gambia_2019_NationalSecurityPolicy,1106,33.1.1.,0
+gambia_2019_NationalSecurityPolicy,1107,"According to the 1997 Constitution, Section 186, the Armed Forces",0
+gambia_2019_NationalSecurityPolicy,1108,"of the Gambia consist of the Army, the Navy and the Air Force and",0
+gambia_2019_NationalSecurityPolicy,1109,such other services for which provision is made by an Act of the,0
+gambia_2019_NationalSecurityPolicy,1110,National Assembly.,0
+gambia_2019_NationalSecurityPolicy,1111,26 of 45,0
+gambia_2019_NationalSecurityPolicy,1112,33.1.2.,0
+gambia_2019_NationalSecurityPolicy,1113,"According to section 187 of the 1997 constitution, the principal",0
+gambia_2019_NationalSecurityPolicy,1114,functions of GAF are:,0
+gambia_2019_NationalSecurityPolicy,1115,33.1.2.1.,0
+gambia_2019_NationalSecurityPolicy,1116,To preserve and defend the sovereignty and territorial,0
+gambia_2019_NationalSecurityPolicy,1117,integrity of The Gambia;,0
+gambia_2019_NationalSecurityPolicy,1118,33.1.2.2.,0
+gambia_2019_NationalSecurityPolicy,1119,"To aid the civil authority at their request, in",0
+gambia_2019_NationalSecurityPolicy,1120,emergencies and in case of natural disasters; and;,0
+gambia_2019_NationalSecurityPolicy,1121,33.1.2.3.,0
+gambia_2019_NationalSecurityPolicy,1122,"To engage at the request of civil authorities, in",0
+gambia_2019_NationalSecurityPolicy,1123,"productive activities such as agriculture, engineering,",0
+gambia_2019_NationalSecurityPolicy,1124,"health, and education for the development of the",0
+gambia_2019_NationalSecurityPolicy,1125,Gambia.,0
+gambia_2019_NationalSecurityPolicy,1126,33.1.2.4.,0
+gambia_2019_NationalSecurityPolicy,1127,The National Youth Service shall be organized with,0
+gambia_2019_NationalSecurityPolicy,1128,co-operation and assistance of the Armed Forces,0
+gambia_2019_NationalSecurityPolicy,1129,33.1.2.5.,0
+gambia_2019_NationalSecurityPolicy,1130,The Armed Forces shall establish training program,0
+gambia_2019_NationalSecurityPolicy,1131,for their members at all levels to equip them with,0
+gambia_2019_NationalSecurityPolicy,1132,"skills and trades, and a program of secondment to",0
+gambia_2019_NationalSecurityPolicy,1133,"civilian occupations, so as to enable members of the",0
+gambia_2019_NationalSecurityPolicy,1134,"Forces to return, after their service, to a full and",0
+gambia_2019_NationalSecurityPolicy,1135,productive civilian life.,0
+gambia_2019_NationalSecurityPolicy,1136,33.2.,0
+gambia_2019_NationalSecurityPolicy,1137,The Gambia Police Force (GPF),0
+gambia_2019_NationalSecurityPolicy,1138,33.2.1.,0
+gambia_2019_NationalSecurityPolicy,1139,The GPF was established under section 178 of The 1997,0
+gambia_2019_NationalSecurityPolicy,1140,Constitution which defines the powers of the police as follows:,0
+gambia_2019_NationalSecurityPolicy,1141,33.2.1.1.,0
+gambia_2019_NationalSecurityPolicy,1142,The preservation of law and order;,0
+gambia_2019_NationalSecurityPolicy,1143,27 of 45,0
+gambia_2019_NationalSecurityPolicy,1144,33.2.1.2.,0
+gambia_2019_NationalSecurityPolicy,1145,Protection of life and property;,0
+gambia_2019_NationalSecurityPolicy,1146,33.2.1.3.,0
+gambia_2019_NationalSecurityPolicy,1147,The prevention and detection of crime;,0
+gambia_2019_NationalSecurityPolicy,1148,33.2.1.4.,0
+gambia_2019_NationalSecurityPolicy,1149,The apprehension of offenders and;,0
+gambia_2019_NationalSecurityPolicy,1150,33.2.1.5.,0
+gambia_2019_NationalSecurityPolicy,1151,The due enforcement of all laws and regulations with,0
+gambia_2019_NationalSecurityPolicy,1152,which they are charged with.,0
+gambia_2019_NationalSecurityPolicy,1153,33.2.1.6.,0
+gambia_2019_NationalSecurityPolicy,1154,"Oversee the implementation of private security act,",0
+gambia_2019_NationalSecurityPolicy,1155,supervision of all private security companies and,0
+gambia_2019_NationalSecurityPolicy,1156,training of personnel of private security company.,0
+gambia_2019_NationalSecurityPolicy,1157,33.3.,0
+gambia_2019_NationalSecurityPolicy,1158,State Intelligence Service (SIS),0
+gambia_2019_NationalSecurityPolicy,1159,33.3.1.,0
+gambia_2019_NationalSecurityPolicy,1160,The National Intelligence Agency (To beState Intelligence Service),0
+gambia_2019_NationalSecurityPolicy,1161,was established by Decree 45 of 1995 and incorporated in the 1997,0
+gambia_2019_NationalSecurityPolicy,1162,Constitution.,0
+gambia_2019_NationalSecurityPolicy,1163,33.3.2.,0
+gambia_2019_NationalSecurityPolicy,1164,State Intelligence Service shall 33.3.2.1.,0
+gambia_2019_NationalSecurityPolicy,1165,Have the lead role in intelligence on national security,0
+gambia_2019_NationalSecurityPolicy,1166,matters both internal and external;,0
+gambia_2019_NationalSecurityPolicy,1167,33.3.2.2.,0
+gambia_2019_NationalSecurityPolicy,1168,"Gather, analyze and collate intelligence to protect The",0
+gambia_2019_NationalSecurityPolicy,1169,Gambia from all external and internal threats;,0
+gambia_2019_NationalSecurityPolicy,1170,33.3.2.3.,0
+gambia_2019_NationalSecurityPolicy,1171,Closely work and collaborate with the ministries of,0
+gambia_2019_NationalSecurityPolicy,1172,"Defense, Interior, Foreign Affairs, Justice, and",0
+gambia_2019_NationalSecurityPolicy,1173,28 of 45,0
+gambia_2019_NationalSecurityPolicy,1174,"Finance, Labor Organizations and any other",0
+gambia_2019_NationalSecurityPolicy,1175,organization as may be deemed necessary;,0
+gambia_2019_NationalSecurityPolicy,1176,33.3.2.4.,0
+gambia_2019_NationalSecurityPolicy,1177,Closely work with other services to provide,0
+gambia_2019_NationalSecurityPolicy,1178,"protection to the President and his properties, First",0
+gambia_2019_NationalSecurityPolicy,1179,"Family, and all other VIPs as may be necessary;",0
+gambia_2019_NationalSecurityPolicy,1180,33.3.2.5.,0
+gambia_2019_NationalSecurityPolicy,1181,Provide the Government and other relevant,0
+gambia_2019_NationalSecurityPolicy,1182,consumers with accurate and verifiable intelligence,0
+gambia_2019_NationalSecurityPolicy,1183,relating to external and internal threats;,0
+gambia_2019_NationalSecurityPolicy,1184,33.3.2.6.,0
+gambia_2019_NationalSecurityPolicy,1185,Provide advice for our domestic and foreign policy,0
+gambia_2019_NationalSecurityPolicy,1186,matters as they relate to national security;,0
+gambia_2019_NationalSecurityPolicy,1187,33.3.2.7.,0
+gambia_2019_NationalSecurityPolicy,1188,Share Intelligence and cooperate with international,0
+gambia_2019_NationalSecurityPolicy,1189,partners where necessary in the interest of national,0
+gambia_2019_NationalSecurityPolicy,1190,security;,0
+gambia_2019_NationalSecurityPolicy,1191,33.3.2.8.,0
+gambia_2019_NationalSecurityPolicy,1192,"Screen, vet, and clear all private security firms before",0
+gambia_2019_NationalSecurityPolicy,1193,registration;,0
+gambia_2019_NationalSecurityPolicy,1194,33.3.2.9.,0
+gambia_2019_NationalSecurityPolicy,1195,Screen and vet personnel of all national security,0
+gambia_2019_NationalSecurityPolicy,1196,institutions before enrollment and as may be deemed,0
+gambia_2019_NationalSecurityPolicy,1197,"necessary, as well as prospective holders of sensitive",0
+gambia_2019_NationalSecurityPolicy,1198,public service positions;,0
+gambia_2019_NationalSecurityPolicy,1199,33.3.2.10.,0
+gambia_2019_NationalSecurityPolicy,1200,Perform such other functions as may be assigned to it,0
+gambia_2019_NationalSecurityPolicy,1201,by the President or by any other Act of the National,0
+gambia_2019_NationalSecurityPolicy,1202,Assembly.,0
+gambia_2019_NationalSecurityPolicy,1203,29 of 45,0
+gambia_2019_NationalSecurityPolicy,1204,33.4.,0
+gambia_2019_NationalSecurityPolicy,1205,The Gambia Immigration Department (GID),0
+gambia_2019_NationalSecurityPolicy,1206,33.4.1.,0
+gambia_2019_NationalSecurityPolicy,1207,"GID, which was established under the Immigration Act 1965, is",0
+gambia_2019_NationalSecurityPolicy,1208,mandated to execute the following functions:,0
+gambia_2019_NationalSecurityPolicy,1209,33.4.1.1.,0
+gambia_2019_NationalSecurityPolicy,1210,"Facilitate, control, monitor and regulate entry,",0
+gambia_2019_NationalSecurityPolicy,1211,residence and exit of persons at entry points and,0
+gambia_2019_NationalSecurityPolicy,1212,localities within the country.,0
+gambia_2019_NationalSecurityPolicy,1213,33.4.1.2.,0
+gambia_2019_NationalSecurityPolicy,1214,Control and regulate residency through issuance of,0
+gambia_2019_NationalSecurityPolicy,1215,residence and work permits as prescribed in the,0
+gambia_2019_NationalSecurityPolicy,1216,Immigration Act and other international legal,0
+gambia_2019_NationalSecurityPolicy,1217,instruments relating to migration;,0
+gambia_2019_NationalSecurityPolicy,1218,33.4.1.3.,0
+gambia_2019_NationalSecurityPolicy,1219,Enforce the Citizenship and Nationality Act 1965,0
+gambia_2019_NationalSecurityPolicy,1220,and its amendments;,0
+gambia_2019_NationalSecurityPolicy,1221,33.4.1.4.,0
+gambia_2019_NationalSecurityPolicy,1222,Enforce the Registration of Aliens Act 1977 and its,0
+gambia_2019_NationalSecurityPolicy,1223,Amendments;,0
+gambia_2019_NationalSecurityPolicy,1224,33.4.1.5.,0
+gambia_2019_NationalSecurityPolicy,1225,"Issuance of Passport, Identity Card and other Travel",0
+gambia_2019_NationalSecurityPolicy,1226,Documents;,0
+gambia_2019_NationalSecurityPolicy,1227,33.4.1.6.,0
+gambia_2019_NationalSecurityPolicy,1228,Enforce the Refugee Act 2008;,0
+gambia_2019_NationalSecurityPolicy,1229,"33.4.1.7. Implement bilateral, multilateral and international",0
+gambia_2019_NationalSecurityPolicy,1230,conventions such as the ECOWAS framework on,0
+gambia_2019_NationalSecurityPolicy,1231,free movement of persons and goods;,0
+gambia_2019_NationalSecurityPolicy,1232,30 of 45,0
+gambia_2019_NationalSecurityPolicy,1233,33.4.1.8.,0
+gambia_2019_NationalSecurityPolicy,1234,Deployment of officers to visa sections of various,0
+gambia_2019_NationalSecurityPolicy,1235,Embassies and Consular offices of the Gambia to,0
+gambia_2019_NationalSecurityPolicy,1236,enhance accurate visa issuance.,0
+gambia_2019_NationalSecurityPolicy,1237,33.5.,0
+gambia_2019_NationalSecurityPolicy,1238,Drug Law Enforcement Agency (DLEAG),0
+gambia_2019_NationalSecurityPolicy,1239,33.5.1.,0
+gambia_2019_NationalSecurityPolicy,1240,"Drug Law Enforcement Agency, The Gambia (DLEAG) is the lead",0
+gambia_2019_NationalSecurityPolicy,1241,"agency mandated to regulate and control Drug Abuse, Illegal Drug",0
+gambia_2019_NationalSecurityPolicy,1242,Trafficking and related activities by enforcing the Drug Control Act,0
+gambia_2019_NationalSecurityPolicy,1243,2003 and all international protocols and conventions relative to drugs,0
+gambia_2019_NationalSecurityPolicy,1244,signed and ratified by The Gambia.,0
+gambia_2019_NationalSecurityPolicy,1245,The functions of the Agency are,0
+gambia_2019_NationalSecurityPolicy,1246,to:,0
+gambia_2019_NationalSecurityPolicy,1247,33.5.1.1.,0
+gambia_2019_NationalSecurityPolicy,1248,"Enforce all laws, rules, regulations and policies",0
+gambia_2019_NationalSecurityPolicy,1249,regulating or controlling the abuse and trafficking of,0
+gambia_2019_NationalSecurityPolicy,1250,illicit drugs.,0
+gambia_2019_NationalSecurityPolicy,1251,33.5.1.2.,0
+gambia_2019_NationalSecurityPolicy,1252,Advice government through the ministry on drug,0
+gambia_2019_NationalSecurityPolicy,1253,related matters.,0
+gambia_2019_NationalSecurityPolicy,1254,33.5.1.3.,0
+gambia_2019_NationalSecurityPolicy,1255,Control the abuse and misuse of controlled drugs.,0
+gambia_2019_NationalSecurityPolicy,1256,33.5.1.4.,0
+gambia_2019_NationalSecurityPolicy,1257,Sensitize the general public particularly the youth on,0
+gambia_2019_NationalSecurityPolicy,1258,the dangers of drug abuse.,0
+gambia_2019_NationalSecurityPolicy,1259,33.6.,0
+gambia_2019_NationalSecurityPolicy,1260,The Gambia Fire and Rescue Services (GFRS),0
+gambia_2019_NationalSecurityPolicy,1261,33.6.1.,0
+gambia_2019_NationalSecurityPolicy,1262,The Gambia Fire Service Act No. 19 of 1948.,0
+gambia_2019_NationalSecurityPolicy,1263,The mandate of the,0
+gambia_2019_NationalSecurityPolicy,1264,Fire and Rescue Service is to:,0
+gambia_2019_NationalSecurityPolicy,1265,31 of 45,0
+gambia_2019_NationalSecurityPolicy,1266,33.6.1.1.,0
+gambia_2019_NationalSecurityPolicy,1267,Perform the function of saving life in fire and other,0
+gambia_2019_NationalSecurityPolicy,1268,"disasters,",0
+gambia_2019_NationalSecurityPolicy,1269,33.6.1.2.,0
+gambia_2019_NationalSecurityPolicy,1270,Protecting life and property from destruction and,0
+gambia_2019_NationalSecurityPolicy,1271,"catastrophe (Manmade or natural),",0
+gambia_2019_NationalSecurityPolicy,1272,33.6.1.3.,0
+gambia_2019_NationalSecurityPolicy,1273,"Render humanitarian services, and;",0
+gambia_2019_NationalSecurityPolicy,1274,33.6.1.4.,0
+gambia_2019_NationalSecurityPolicy,1275,Assist in the protection of the environment.,0
+gambia_2019_NationalSecurityPolicy,1276,33.7.,0
+gambia_2019_NationalSecurityPolicy,1277,The Gambia Prison Services (GPS),0
+gambia_2019_NationalSecurityPolicy,1278,33.7.1.,0
+gambia_2019_NationalSecurityPolicy,1279,The GPS is established under Section 182 of the constitution with,0
+gambia_2019_NationalSecurityPolicy,1280,the mandate to:,0
+gambia_2019_NationalSecurityPolicy,1281,33.7.1.1.,0
+gambia_2019_NationalSecurityPolicy,1282,Maintain the safety of inmates under custody which,0
+gambia_2019_NationalSecurityPolicy,1283,"includes their welfare, shelter and food and",0
+gambia_2019_NationalSecurityPolicy,1284,33.7.1.2.,0
+gambia_2019_NationalSecurityPolicy,1285,To reform and rehabilitate.,0
+gambia_2019_NationalSecurityPolicy,1286,33.7.1.3.,0
+gambia_2019_NationalSecurityPolicy,1287,To reintegrate inmate back to the society.,0
+gambia_2019_NationalSecurityPolicy,1288,33.8.,0
+gambia_2019_NationalSecurityPolicy,1289,The Gambia Revenue Authority (Custom and Excise),0
+gambia_2019_NationalSecurityPolicy,1290,33.8.1.,0
+gambia_2019_NationalSecurityPolicy,1291,The Gambia Revenue Authority is a merger of the former Customs,0
+gambia_2019_NationalSecurityPolicy,1292,&,0
+gambia_2019_NationalSecurityPolicy,1293,Excise and Domestic Taxes Departments for the purpose of,0
+gambia_2019_NationalSecurityPolicy,1294,maximizing revenue collection and also brings about economic,0
+gambia_2019_NationalSecurityPolicy,1295,32 of 45,0
+gambia_2019_NationalSecurityPolicy,1296,sovereignty and self-reliance as a country.,0
+gambia_2019_NationalSecurityPolicy,1297,It was established in 2004,0
+gambia_2019_NationalSecurityPolicy,1298,by an Act of the National Assembly.,0
+gambia_2019_NationalSecurityPolicy,1299,33.8.2.,0
+gambia_2019_NationalSecurityPolicy,1300,The main mandate of the department are as follows:,0
+gambia_2019_NationalSecurityPolicy,1301,33.8.2.1.,0
+gambia_2019_NationalSecurityPolicy,1302,Collect revenue on all taxable imports;,0
+gambia_2019_NationalSecurityPolicy,1303,33.8.2.2.,0
+gambia_2019_NationalSecurityPolicy,1304,Collection of trade statistics for GBOS and other,0
+gambia_2019_NationalSecurityPolicy,1305,stakeholders;,0
+gambia_2019_NationalSecurityPolicy,1306,33.8.2.3.,0
+gambia_2019_NationalSecurityPolicy,1307,Preventing illegal exports and imports.,0
+gambia_2019_NationalSecurityPolicy,1308,33.8.2.4.,0
+gambia_2019_NationalSecurityPolicy,1309,"Processing of cargo, including documentary checks",0
+gambia_2019_NationalSecurityPolicy,1310,and physical examination of goods imported into the,0
+gambia_2019_NationalSecurityPolicy,1311,country.,0
+gambia_2019_NationalSecurityPolicy,1312,33.8.2.5.,0
+gambia_2019_NationalSecurityPolicy,1313,Surveillance of coastal and land borders to prevent,0
+gambia_2019_NationalSecurityPolicy,1314,smuggling activities.,0
+gambia_2019_NationalSecurityPolicy,1315,33.8.2.6.,0
+gambia_2019_NationalSecurityPolicy,1316,"Protection of external borders from illegal aliens,",0
+gambia_2019_NationalSecurityPolicy,1317,drugs and other criminal activities.,0
+gambia_2019_NationalSecurityPolicy,1318,33.8.2.7.,0
+gambia_2019_NationalSecurityPolicy,1319,To implement and manage free trade agreements with,0
+gambia_2019_NationalSecurityPolicy,1320,other Customs Administration with a view to,0
+gambia_2019_NationalSecurityPolicy,1321,facilitate international trade and the free movement of,0
+gambia_2019_NationalSecurityPolicy,1322,persons across our national border.,0
+gambia_2019_NationalSecurityPolicy,1323,33.8.2.8.,0
+gambia_2019_NationalSecurityPolicy,1324,Protecting intellectual property rights.,0
+gambia_2019_NationalSecurityPolicy,1325,33.8.2.9.,0
+gambia_2019_NationalSecurityPolicy,1326,To collaborate with other security agencies to conduct,0
+gambia_2019_NationalSecurityPolicy,1327,joint security operations.,0
+gambia_2019_NationalSecurityPolicy,1328,33 of 45,0
+gambia_2019_NationalSecurityPolicy,1329,SECURITY SECTOR RESPONSE,0
+gambia_2019_NationalSecurityPolicy,1330,34.,0
+gambia_2019_NationalSecurityPolicy,1331,"In pursuance of its aspirations to enhance professional competence, effectiveness and",0
+gambia_2019_NationalSecurityPolicy,1332,"collaboration, this policy directs the establishment and implementation offlagship programs as",0
+gambia_2019_NationalSecurityPolicy,1333,follows:,0
+gambia_2019_NationalSecurityPolicy,1334,34.1.,0
+gambia_2019_NationalSecurityPolicy,1335,Support the establishment and operationalization of the Office of National,0
+gambia_2019_NationalSecurityPolicy,1336,Security.,0
+gambia_2019_NationalSecurityPolicy,1337,34.2.,0
+gambia_2019_NationalSecurityPolicy,1338,"Reorganization, right-sizing and restructuring of defense and security forces into",0
+gambia_2019_NationalSecurityPolicy,1339,"professional, representative and balanced forces;",0
+gambia_2019_NationalSecurityPolicy,1340,34.3.,0
+gambia_2019_NationalSecurityPolicy,1341,Judicial and correctional reforms to ensure access to justice for all people in the,0
+gambia_2019_NationalSecurityPolicy,1342,Gambia;,0
+gambia_2019_NationalSecurityPolicy,1343,34.4.,0
+gambia_2019_NationalSecurityPolicy,1344,Rehabilitation and (re) construction of infrastructure;,0
+gambia_2019_NationalSecurityPolicy,1345,34.5.,0
+gambia_2019_NationalSecurityPolicy,1346,Building of material and human capacities;,0
+gambia_2019_NationalSecurityPolicy,1347,34.6.,0
+gambia_2019_NationalSecurityPolicy,1348,Strengthening civilian oversight and the democratic control of the defence forces,0
+gambia_2019_NationalSecurityPolicy,1349,"and security services, including the reform of governance and security",0
+gambia_2019_NationalSecurityPolicy,1350,institutions;,0
+gambia_2019_NationalSecurityPolicy,1351,34.7.,0
+gambia_2019_NationalSecurityPolicy,1352,Fight against the proliferation of weapons,0
+gambia_2019_NationalSecurityPolicy,1353,34.8.,0
+gambia_2019_NationalSecurityPolicy,1354,"Fight against impunity, ensure transitional justice",0
+gambia_2019_NationalSecurityPolicy,1355,34.9.,0
+gambia_2019_NationalSecurityPolicy,1356,Rehabilitation and reconstruction of administrative structures,0
+gambia_2019_NationalSecurityPolicy,1357,34.10.,0
+gambia_2019_NationalSecurityPolicy,1358,Strengthening of the administration in regions and districts,0
+gambia_2019_NationalSecurityPolicy,1359,34 of 45,0
+gambia_2019_NationalSecurityPolicy,1360,34.11.,0
+gambia_2019_NationalSecurityPolicy,1361,Promotion of national unity and cohesion,0
+gambia_2019_NationalSecurityPolicy,1362,34.12.,0
+gambia_2019_NationalSecurityPolicy,1363,Promote and institutionalize democratic governance,0
+gambia_2019_NationalSecurityPolicy,1364,34.13.,0
+gambia_2019_NationalSecurityPolicy,1365,Coordinate institutional reforms,0
+gambia_2019_NationalSecurityPolicy,1366,34.14.,0
+gambia_2019_NationalSecurityPolicy,1367,Support capacity building of the administrative and local authorities,0
+gambia_2019_NationalSecurityPolicy,1368,34.15.,0
+gambia_2019_NationalSecurityPolicy,1369,"Strengthen diplomacy (bilateral, multilateral and international relations and",0
+gambia_2019_NationalSecurityPolicy,1370,cooperation),0
+gambia_2019_NationalSecurityPolicy,1371,34.16.,0
+gambia_2019_NationalSecurityPolicy,1372,"Fight against corruption, favoritism and nepotism",0
+gambia_2019_NationalSecurityPolicy,1373,34.17.,0
+gambia_2019_NationalSecurityPolicy,1374,"Respect, protect and fulfil human rights principles and standards",0
+gambia_2019_NationalSecurityPolicy,1375,34.18.,0
+gambia_2019_NationalSecurityPolicy,1376,Improve public financial management,0
+gambia_2019_NationalSecurityPolicy,1377,34.19.,0
+gambia_2019_NationalSecurityPolicy,1378,Advocate for a transparent and accountable management of natural resources,0
+gambia_2019_NationalSecurityPolicy,1379,34.20.,0
+gambia_2019_NationalSecurityPolicy,1380,Support capacity building of civil society and the media,0
+gambia_2019_NationalSecurityPolicy,1381,34.21.,0
+gambia_2019_NationalSecurityPolicy,1382,Encourage the promotion of gender equity,0
+gambia_2019_NationalSecurityPolicy,1383,34.22.,0
+gambia_2019_NationalSecurityPolicy,1384,Create an enabling environment for economic recovery and sustainable growth,0
+gambia_2019_NationalSecurityPolicy,1385,34.23.,0
+gambia_2019_NationalSecurityPolicy,1386,"Advocate for the expansion and strengthening of public services (water,",0
+gambia_2019_NationalSecurityPolicy,1387,"electricity, etc.) and basic social services (health and education) throughout the",0
+gambia_2019_NationalSecurityPolicy,1388,country,0
+gambia_2019_NationalSecurityPolicy,1389,34.24.,0
+gambia_2019_NationalSecurityPolicy,1390,"Advocate development of basic infrastructure (roads, telephone networks and",0
+gambia_2019_NationalSecurityPolicy,1391,"internet services, Seaport)",0
+gambia_2019_NationalSecurityPolicy,1392,35 of 45,0
+gambia_2019_NationalSecurityPolicy,1393,34.25.,0
+gambia_2019_NationalSecurityPolicy,1394,Promote environmental management and climate change mitigation,0
+gambia_2019_NationalSecurityPolicy,1395,34.26.,0
+gambia_2019_NationalSecurityPolicy,1396,Mobilize resources,0
+gambia_2019_NationalSecurityPolicy,1397,34.27.,0
+gambia_2019_NationalSecurityPolicy,1398,Create employment opportunities,0
+gambia_2019_NationalSecurityPolicy,1399,JOINT HUMAN RESOURCE DEVELOPMENT,0
+gambia_2019_NationalSecurityPolicy,1400,35.,0
+gambia_2019_NationalSecurityPolicy,1401,Joint Human Resource Development Center.,0
+gambia_2019_NationalSecurityPolicy,1402,The establishment of a Human Resource,0
+gambia_2019_NationalSecurityPolicy,1403,Development Center is required to provide a joint holistic capacity.,0
+gambia_2019_NationalSecurityPolicy,1404,This joint facility shall be under the purview of the National Security Council.,0
+gambia_2019_NationalSecurityPolicy,1405,The focus of this joint facility shall be:,0
+gambia_2019_NationalSecurityPolicy,1406,35.1.,0
+gambia_2019_NationalSecurityPolicy,1407,To attract and retain quality personnel.,0
+gambia_2019_NationalSecurityPolicy,1408,35.2.,0
+gambia_2019_NationalSecurityPolicy,1409,To enhance the professionalism of security personnel.,0
+gambia_2019_NationalSecurityPolicy,1410,35.3.,0
+gambia_2019_NationalSecurityPolicy,1411,To enhance inter-operability of the security sector.,0
+gambia_2019_NationalSecurityPolicy,1412,35.4.,0
+gambia_2019_NationalSecurityPolicy,1413,To enhance the judicious use of resources.,0
+gambia_2019_NationalSecurityPolicy,1414,36.,0
+gambia_2019_NationalSecurityPolicy,1415,Appointments.,0
+gambia_2019_NationalSecurityPolicy,1416,The appointment of the following members is essential for the Gambia,0
+gambia_2019_NationalSecurityPolicy,1417,Security Sector governance and management forward:,0
+gambia_2019_NationalSecurityPolicy,1418,36.1.,0
+gambia_2019_NationalSecurityPolicy,1419,The minister of defense.,0
+gambia_2019_NationalSecurityPolicy,1420,36.2.,0
+gambia_2019_NationalSecurityPolicy,1421,"National Security Adviser (NSA), and a Deputy NSA.",0
+gambia_2019_NationalSecurityPolicy,1422,37.,0
+gambia_2019_NationalSecurityPolicy,1423,Joint Medical Facility.,0
+gambia_2019_NationalSecurityPolicy,1424,This provides for the establishment of a joint medical facility to,0
+gambia_2019_NationalSecurityPolicy,1425,cater for personnel of all the security institutions.,0
+gambia_2019_NationalSecurityPolicy,1426,36 of 45,0
+gambia_2019_NationalSecurityPolicy,1427,OVERSIGHT AND REVIEW MECHANISM,0
+gambia_2019_NationalSecurityPolicy,1428,38.,0
+gambia_2019_NationalSecurityPolicy,1429,"An effective oversight body will help to deter corruption, promote independent and",0
+gambia_2019_NationalSecurityPolicy,1430,unbiased monitoring and investigation and ensure that public officials correctly exercise the power,0
+gambia_2019_NationalSecurityPolicy,1431,conferred upon them.,0
+gambia_2019_NationalSecurityPolicy,1432,"In other words, a proficient oversight will also help to reduce incidents of",0
+gambia_2019_NationalSecurityPolicy,1433,human rights violations by members of the security sector and foster better relationship between,0
+gambia_2019_NationalSecurityPolicy,1434,them and the civilian population.,0
+gambia_2019_NationalSecurityPolicy,1435,38.1.,0
+gambia_2019_NationalSecurityPolicy,1436,Oversight Architecture.,0
+gambia_2019_NationalSecurityPolicy,1437,38.1.1.,0
+gambia_2019_NationalSecurityPolicy,1438,The priority of the oversight framework is to ensure that the security,0
+gambia_2019_NationalSecurityPolicy,1439,"sector bodies do conform to laws, policies, rules and regulations that",0
+gambia_2019_NationalSecurityPolicy,1440,govern them.,0
+gambia_2019_NationalSecurityPolicy,1441,38.1.2.,0
+gambia_2019_NationalSecurityPolicy,1442,A critical requirement for the implementation of this policy is a,0
+gambia_2019_NationalSecurityPolicy,1443,functional democratic control and enhanced oversight mechanisms,0
+gambia_2019_NationalSecurityPolicy,1444,that are effective and efficient through a legitimate governance,0
+gambia_2019_NationalSecurityPolicy,1445,framework or architecture.,0
+gambia_2019_NationalSecurityPolicy,1446,This will facilitate the creation of a,0
+gambia_2019_NationalSecurityPolicy,1447,highly professional and law-abiding security sector that is responsive,0
+gambia_2019_NationalSecurityPolicy,1448,to the security needs of the people and subordinate to civilian,0
+gambia_2019_NationalSecurityPolicy,1449,"authority, by adhering to the principles of human rights and",0
+gambia_2019_NationalSecurityPolicy,1450,committed to the rule of law.,0
+gambia_2019_NationalSecurityPolicy,1451,38.2.,0
+gambia_2019_NationalSecurityPolicy,1452,The Legislature.,0
+gambia_2019_NationalSecurityPolicy,1453,The role of the National Assembly with respect to the security,0
+gambia_2019_NationalSecurityPolicy,1454,sector resides in its function as the source of legitimacy of all security,0
+gambia_2019_NationalSecurityPolicy,1455,institutions.,0
+gambia_2019_NationalSecurityPolicy,1456,"According to the 1997 Constitution, “no person shall raise any",0
+gambia_2019_NationalSecurityPolicy,1457,police service except by and under the authority of an Act of Parliament.”,0
+gambia_2019_NationalSecurityPolicy,1458,A,0
+gambia_2019_NationalSecurityPolicy,1459,subsequent article makes a similar statement concerning raising an armed force,0
+gambia_2019_NationalSecurityPolicy,1460,the key mandate of the standing committee on Security is to provide,0
+gambia_2019_NationalSecurityPolicy,1461,parliamentary oversight to ensure accountability and transparency in the Security,0
+gambia_2019_NationalSecurityPolicy,1462,sector.,0
+gambia_2019_NationalSecurityPolicy,1463,37 of 45,0
+gambia_2019_NationalSecurityPolicy,1464,38.3.,0
+gambia_2019_NationalSecurityPolicy,1465,The Judiciary.,0
+gambia_2019_NationalSecurityPolicy,1466,The Judiciary controls and oversees the security sector by,0
+gambia_2019_NationalSecurityPolicy,1467,ensuring that the use of intrusive powers without constitutional and legislative,0
+gambia_2019_NationalSecurityPolicy,1468,justification are curtailed.,0
+gambia_2019_NationalSecurityPolicy,1469,The judiciary will also support the prohibition of the,0
+gambia_2019_NationalSecurityPolicy,1470,limitation of the rights and freedoms of the citizens through the use of unlawful,0
+gambia_2019_NationalSecurityPolicy,1471,intrusive operational methods.,0
+gambia_2019_NationalSecurityPolicy,1472,38.4.,0
+gambia_2019_NationalSecurityPolicy,1473,The Executive.,0
+gambia_2019_NationalSecurityPolicy,1474,The Gambia’s political and institutional systems are based on a,0
+gambia_2019_NationalSecurityPolicy,1475,"separation of powers between the Executive, Legislature and the Judiciary.",0
+gambia_2019_NationalSecurityPolicy,1476,The,0
+gambia_2019_NationalSecurityPolicy,1477,1997 Constitution adequately stipulates the authority of executive oversight of,0
+gambia_2019_NationalSecurityPolicy,1478,the security sector.,0
+gambia_2019_NationalSecurityPolicy,1479,"As the Commander-in-Chief of the Armed Forces, the",0
+gambia_2019_NationalSecurityPolicy,1480,President has the constitutional mandate to oversee the security services.,0
+gambia_2019_NationalSecurityPolicy,1481,In,0
+gambia_2019_NationalSecurityPolicy,1482,"keeping with good governance principles, the executive should ensure that all",0
+gambia_2019_NationalSecurityPolicy,1483,institutions establish internal checks and balances or internal monitoring,0
+gambia_2019_NationalSecurityPolicy,1484,mechanisms.,0
+gambia_2019_NationalSecurityPolicy,1485,38.5.,0
+gambia_2019_NationalSecurityPolicy,1486,Independent Civil bodies.,0
+gambia_2019_NationalSecurityPolicy,1487,In keeping with the spirit of the Constitutive Act of,0
+gambia_2019_NationalSecurityPolicy,1488,"the African Union, which, among other things, underscores the need for peace,",0
+gambia_2019_NationalSecurityPolicy,1489,"security, stability and human rights based on people’s participation, inclusion",0
+gambia_2019_NationalSecurityPolicy,1490,"and ownership of democratic processes, empowers the office of the ombudsman",0
+gambia_2019_NationalSecurityPolicy,1491,as a designated civil institution to investigate complaints from the public and,0
+gambia_2019_NationalSecurityPolicy,1492,"service members, and to monitor compliance of the security sector with",0
+gambia_2019_NationalSecurityPolicy,1493,"applicable national and international law, including international humanitarian",0
+gambia_2019_NationalSecurityPolicy,1494,and human rights law.,0
+gambia_2019_NationalSecurityPolicy,1495,39.,0
+gambia_2019_NationalSecurityPolicy,1496,"A review mechanism should be established to examine the NSP on regular basis, at least",0
+gambia_2019_NationalSecurityPolicy,1497,"every 5 years, and upon major changes in the national, regional and international security arena.",0
+gambia_2019_NationalSecurityPolicy,1498,A committee of major national stakeholders shall conduct these periodic reviews of the NSP.,0
+gambia_2019_NationalSecurityPolicy,1499,The,0
+gambia_2019_NationalSecurityPolicy,1500,"purpose of the review is to align existing policy with prevailing political, economic and social",0
+gambia_2019_NationalSecurityPolicy,1501,realities of the country.,0
+gambia_2019_NationalSecurityPolicy,1502,38 of 45,0
+gambia_2019_NationalSecurityPolicy,1503,CHAPTER 3: POLICY SUPPORT ARRANGEMENTS,0
+gambia_2019_NationalSecurityPolicy,1504,PARTNERSHIP AND COLLABORATION,0
+gambia_2019_NationalSecurityPolicy,1505,40.,0
+gambia_2019_NationalSecurityPolicy,1506,"The NSP is the overarching framework of National Security directing, amongst others,",0
+gambia_2019_NationalSecurityPolicy,1507,what strategic pathways each individual security organ must follow to enable the collective,0
+gambia_2019_NationalSecurityPolicy,1508,achievement of the national security aspirations of the people of The Gambia.,0
+gambia_2019_NationalSecurityPolicy,1509,While the realization,0
+gambia_2019_NationalSecurityPolicy,1510,"of these objectives primarily lie with the people of the Gambia, it is nonetheless critical that",0
+gambia_2019_NationalSecurityPolicy,1511,"strategic, tactical and technical partnerships through bilateral/multilateral security",0
+gambia_2019_NationalSecurityPolicy,1512,protocols/agreements are sought for this journey.,0
+gambia_2019_NationalSecurityPolicy,1513,41.,0
+gambia_2019_NationalSecurityPolicy,1514,"On the other hand, and particularly important will be the need to galvanize partnership and",0
+gambia_2019_NationalSecurityPolicy,1515,collaboration with the donor community/partners for both the NSP and the subsequent security,0
+gambia_2019_NationalSecurityPolicy,1516,sector wide reforms necessary to implement the Policy.,0
+gambia_2019_NationalSecurityPolicy,1517,"The already demonstrated fervor, from",0
+gambia_2019_NationalSecurityPolicy,1518,donor partners and specialized agencies through the deployment of critical resources is well noted,0
+gambia_2019_NationalSecurityPolicy,1519,and quite encouraging.,0
+gambia_2019_NationalSecurityPolicy,1520,Such commitment needs to be harness to deliver the resultant values aspired,0
+gambia_2019_NationalSecurityPolicy,1521,"in the policy document, as well as, embedded in the follow-on SSR.",0
+gambia_2019_NationalSecurityPolicy,1522,42.,0
+gambia_2019_NationalSecurityPolicy,1523,Similarly Inter Services Technical and Social/Welfare partnership and,0
+gambia_2019_NationalSecurityPolicy,1524,"collaboration,should be an integral part of the institutional relationships.",0
+gambia_2019_NationalSecurityPolicy,1525,Technical cooperation as,0
+gambia_2019_NationalSecurityPolicy,1526,it relates to joint operations and coordination of separate but overlapping functions are a,0
+gambia_2019_NationalSecurityPolicy,1527,prerequisite for sector wide effectiveness and efficiency.,0
+gambia_2019_NationalSecurityPolicy,1528,Mutually reinforcing and therefore very,0
+gambia_2019_NationalSecurityPolicy,1529,important is the need for the development of inter-services socialization and welfare partnerships,0
+gambia_2019_NationalSecurityPolicy,1530,and collaborations for the primary purpose of enhancing Esprit de Corps amongst the services.,0
+gambia_2019_NationalSecurityPolicy,1531,43.,0
+gambia_2019_NationalSecurityPolicy,1532,"The Services should build bridges with the NGOs, CBOs/CSOs and the public at large as",0
+gambia_2019_NationalSecurityPolicy,1533,a conduit to enhance aiding civil defence capacity and resilience.,0
+gambia_2019_NationalSecurityPolicy,1534,"Invariably,such a close",0
+gambia_2019_NationalSecurityPolicy,1535,relationship will facilitate the development of the necessary environment for the Services and the,0
+gambia_2019_NationalSecurityPolicy,1536,people to complement each other for greater national security.,0
+gambia_2019_NationalSecurityPolicy,1537,39 of 45,0
+gambia_2019_NationalSecurityPolicy,1538,44.,0
+gambia_2019_NationalSecurityPolicy,1539,The Role of Civil Society Organizations.,0
+gambia_2019_NationalSecurityPolicy,1540,44.1.,0
+gambia_2019_NationalSecurityPolicy,1541,In the spirit of the objectives and principles of the constitutive Act of the African,0
+gambia_2019_NationalSecurityPolicy,1542,"Union and the Statues of the Economic, Social and Cultural Council",0
+gambia_2019_NationalSecurityPolicy,1543,"(ECOSOCC), the Government of The Gambia remains committed to ensure the",0
+gambia_2019_NationalSecurityPolicy,1544,"participation of CSOs in the needs assessment, formulation, adoption,",0
+gambia_2019_NationalSecurityPolicy,1545,"implementation, monitoring and evaluation of the security sector policy.",0
+gambia_2019_NationalSecurityPolicy,1546,The,0
+gambia_2019_NationalSecurityPolicy,1547,civil society organizations (CSOs)can address communal violence and promote,0
+gambia_2019_NationalSecurityPolicy,1548,"human security through development, human rights monitoring and mitigate",0
+gambia_2019_NationalSecurityPolicy,1549,environmental degradation.,0
+gambia_2019_NationalSecurityPolicy,1550,44.2.,0
+gambia_2019_NationalSecurityPolicy,1551,"In this regard, government encourages CSOs to play a positive role in enhancing",0
+gambia_2019_NationalSecurityPolicy,1552,security sector responsiveness to the security and justice needs of the state and,0
+gambia_2019_NationalSecurityPolicy,1553,people within the ambit of the law.,0
+gambia_2019_NationalSecurityPolicy,1554,"Furthermore, they are urge to continue to",0
+gambia_2019_NationalSecurityPolicy,1555,"alleviate social tensions and conflict, through the facilitation and promotion of",0
+gambia_2019_NationalSecurityPolicy,1556,"dialogue, tolerance and the culture of peace.",0
+gambia_2019_NationalSecurityPolicy,1557,45.,0
+gambia_2019_NationalSecurityPolicy,1558,The Gambia - Senegal Relationship.,0
+gambia_2019_NationalSecurityPolicy,1559,"As mentioned earlier the Gambia, being contiguous",0
+gambia_2019_NationalSecurityPolicy,1560,"to Senegal on all sides except to the west (Atlantic Coast), provides ample opportunity for security",0
+gambia_2019_NationalSecurityPolicy,1561,cooperation and socio-economic development of both countries.,0
+gambia_2019_NationalSecurityPolicy,1562,46.,0
+gambia_2019_NationalSecurityPolicy,1563,International Cooperation and Collaboration.,0
+gambia_2019_NationalSecurityPolicy,1564,The support of the international,0
+gambia_2019_NationalSecurityPolicy,1565,"community to the security sector reform and the transitional justice process, offer viable",0
+gambia_2019_NationalSecurityPolicy,1566,"opportunities for the country to establish strong national cohesion, unity, peace and security upon",0
+gambia_2019_NationalSecurityPolicy,1567,which national development could be anchored.,0
+gambia_2019_NationalSecurityPolicy,1568,This is an invaluable opportunity that should be,0
+gambia_2019_NationalSecurityPolicy,1569,effectively exploited.,0
+gambia_2019_NationalSecurityPolicy,1570,40 of 45,0
+gambia_2019_NationalSecurityPolicy,1571,RESOURCE MOBILIZATIONAND COORDINATION,0
+gambia_2019_NationalSecurityPolicy,1572,47.,0
+gambia_2019_NationalSecurityPolicy,1573,"Over the years, National Treasury has been the major source of funds for security activities,",0
+gambia_2019_NationalSecurityPolicy,1574,therefore all resources allocated must be used prudently.,0
+gambia_2019_NationalSecurityPolicy,1575,The wellbeing of the country depends on,0
+gambia_2019_NationalSecurityPolicy,1576,"how the country is protected, hence the Gambian people expect effective delivery of defence and",0
+gambia_2019_NationalSecurityPolicy,1577,protection.,0
+gambia_2019_NationalSecurityPolicy,1578,Thepercentage of the annual budget allocated to the security sector should therefore be,0
+gambia_2019_NationalSecurityPolicy,1579,prudently utilized through sustainable spending by security institutions.,0
+gambia_2019_NationalSecurityPolicy,1580,"In the same vein, it should",0
+gambia_2019_NationalSecurityPolicy,1581,be realistically based on the security needs and requirements of the country.,0
+gambia_2019_NationalSecurityPolicy,1582,48.,0
+gambia_2019_NationalSecurityPolicy,1583,It must be understood that security capabilities and preparedness are tied to the availability,0
+gambia_2019_NationalSecurityPolicy,1584,of resources.,0
+gambia_2019_NationalSecurityPolicy,1585,This should call for a regular review of the financial and material resources,0
+gambia_2019_NationalSecurityPolicy,1586,management that will enhance effective and efficient service delivery by the security sector.,0
+gambia_2019_NationalSecurityPolicy,1587,"Therefore, mobilization strategies should explore an expanded range of resources from both",0
+gambia_2019_NationalSecurityPolicy,1588,localand international sources by focusing on the deepening of relations with existing and,0
+gambia_2019_NationalSecurityPolicy,1589,prospective donor partners.,0
+gambia_2019_NationalSecurityPolicy,1590,COMMUNICATION,0
+gambia_2019_NationalSecurityPolicy,1591,49.,0
+gambia_2019_NationalSecurityPolicy,1592,"A comprehensive Communication strategy is vital to incorporate the media outfits, Internet",0
+gambia_2019_NationalSecurityPolicy,1593,"services and satellite/cable television channels, think-tanks, civil society organizations and other",0
+gambia_2019_NationalSecurityPolicy,1594,"platforms as a mechanism for information sharing, advocacy, innovation and feedback on key",0
+gambia_2019_NationalSecurityPolicy,1595,security issues with national and international dimensions.,0
+gambia_2019_NationalSecurityPolicy,1596,50.,0
+gambia_2019_NationalSecurityPolicy,1597,This will address the need to inform the people of the concerns and security challenges,0
+gambia_2019_NationalSecurityPolicy,1598,"affecting their well-being, livelihood and their future.",0
+gambia_2019_NationalSecurityPolicy,1599,This will foster cooperation to ensure safety,0
+gambia_2019_NationalSecurityPolicy,1600,and help restore public trust in the security sector.,0
+gambia_2019_NationalSecurityPolicy,1601,51.,0
+gambia_2019_NationalSecurityPolicy,1602,"Therefore, this policy directs that the government devotes the required resources to",0
+gambia_2019_NationalSecurityPolicy,1603,efficiently manage the information and effectively communicate its message to the public at all,0
+gambia_2019_NationalSecurityPolicy,1604,times.,0
+gambia_2019_NationalSecurityPolicy,1605,This policy directs that all security institutions comply fully with the above requirements.,0
+gambia_2019_NationalSecurityPolicy,1606,41 of 45,0
+gambia_2019_NationalSecurityPolicy,1607,WAYFORWARD,0
+gambia_2019_NationalSecurityPolicy,1608,52.,0
+gambia_2019_NationalSecurityPolicy,1609,The development of this NSP will be followed by the development of National Security,0
+gambia_2019_NationalSecurityPolicy,1610,"Strategy and other polices/strategies, such as Defence Policy, Safety and Security Policy, Judicial",0
+gambia_2019_NationalSecurityPolicy,1611,"Policy, Maritime Security Policyetc.",0
+gambia_2019_NationalSecurityPolicy,1612,53.,0
+gambia_2019_NationalSecurityPolicy,1613,There should be the establishment of a National Security Policy Monitoring Committee to,0
+gambia_2019_NationalSecurityPolicy,1614,be chaired by the Secretary General and Head of Civil Service.,0
+gambia_2019_NationalSecurityPolicy,1615,The committee shall be responsible,0
+gambia_2019_NationalSecurityPolicy,1616,for the management of the NSP and Subordinate Security Policies.,0
+gambia_2019_NationalSecurityPolicy,1617,42 of 45,0

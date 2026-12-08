@@ -2,26 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://militarydoctrines.com/content/Papers.html</loc>
-    <lastmod>2026-11-10T00:47:30.287Z</lastmod>
+    <lastmod>2026-11-17T14:35:13.007Z</lastmod>
   </url>
   <url>
-    <loc>https://militarydoctrines.com/content/changelog.html</loc>
-    <lastmod>2026-11-10T14:19:20.179Z</lastmod>
-  </url>
-  <url>
-    <loc>https://militarydoctrines.com/content/codebook.html</loc>
-    <lastmod>2026-11-10T00:47:30.287Z</lastmod>
-  </url>
-  <url>
-    <loc>https://militarydoctrines.com/index.html</loc>
-    <lastmod>2026-11-10T00:47:30.292Z</lastmod>
+    <loc>https://militarydoctrines.com/content/data_copy/measure/CODEBOOK.html</loc>
+    <lastmod>2026-12-08T11:22:11.541Z</lastmod>
   </url>
   <url>
     <loc>https://militarydoctrines.com/content/about.html</loc>
     <lastmod>2025-12-07T19:19:56.910Z</lastmod>
   </url>
   <url>
+    <loc>https://militarydoctrines.com/index.html</loc>
+    <lastmod>2026-11-10T00:47:30.292Z</lastmod>
+  </url>
+  <url>
+    <loc>https://militarydoctrines.com/content/codebook.html</loc>
+    <lastmod>2026-11-16T04:29:33.681Z</lastmod>
+  </url>
+  <url>
+    <loc>https://militarydoctrines.com/content/changelog.html</loc>
+    <lastmod>2026-12-08T11:26:55.906Z</lastmod>
+  </url>
+  <url>
     <loc>https://militarydoctrines.com/content/data.html</loc>
-    <lastmod>2026-11-10T14:19:20.179Z</lastmod>
+    <lastmod>2026-11-16T04:29:19.219Z</lastmod>
   </url>
 </urlset>

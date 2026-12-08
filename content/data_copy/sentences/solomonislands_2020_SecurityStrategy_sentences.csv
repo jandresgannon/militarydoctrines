@@ -1,0 +1,952 @@
+doc_name,sentence_number,sentence,translated
+solomonislands_2020_SecurityStrategy,1,"SOLOMON ISLAND GOVERNMENT NATIONAL SECURITY STRATEGY SOLOMON ISLANDS GOVERNMENT NATIONAL SECURITY STRATEGY MINISTRY OF POLICE, NATIONAL SECURITY AND CORRECTIONAL SERVICE",0
+solomonislands_2020_SecurityStrategy,2,Contents,0
+solomonislands_2020_SecurityStrategy,3,Table of Content……………………………………………………………………………….i Foreword by the Prime Minister ................................................................................................ ii Overview by the Minister…………………………………………………………………….iii Executive Summary…………………………………………………………………………...v,0
+solomonislands_2020_SecurityStrategy,4,PART 1: Solomon Island In Context,0
+solomonislands_2020_SecurityStrategy,5,Geography…..…………………………………………………………………………………1 Government……..……………………………………………………………………………..2 Judiciary……………..…………………………………………………………………….......3 Parliament………………..………………………………………………………………........4,0
+solomonislands_2020_SecurityStrategy,6,"PART 2: Purpose, Vision, Mission and Definition",0
+solomonislands_2020_SecurityStrategy,7,"Purpose.………………………...………………………………………………………….......5 Vision, Mission Principles...…………………………………………...………………….......6 Defining our National Security Strategy………………...….............................................……7",0
+solomonislands_2020_SecurityStrategy,8,PART 3: Fundamentals,0
+solomonislands_2020_SecurityStrategy,9,National Security Fundamentals…...……………………………………………………….....8 National Security Pillar……………...………………………………………………..............9 National Security Goals……………...……………………………………………………... 22,0
+solomonislands_2020_SecurityStrategy,10,PART 4: National Security Governance Structure,0
+solomonislands_2020_SecurityStrategy,11,National Security Governance Structure……………………………………………………..23 National Security Council…………………...…........……………………………………….23 National Security Advisory Committee……...………………………...…………………….24 Secretariat………………………………………...…………………………………….…….24 National Security Working Group...…………………...…………………………………….24 Provincial Security Taskforce………………………...………………………………...........25,0
+solomonislands_2020_SecurityStrategy,12,PART 5: Solomon Island Security Environment,0
+solomonislands_2020_SecurityStrategy,13,Security threats facing Solomon Island….................................………………………..........29,0
+solomonislands_2020_SecurityStrategy,14,PART 6: Conclusion,0
+solomonislands_2020_SecurityStrategy,15,Conclusion……………………………………………………………………………………30,0
+solomonislands_2020_SecurityStrategy,16,PART 7: Annexures,0
+solomonislands_2020_SecurityStrategy,17,Annex 1: Abbreviations and Acronyms….…………………………………………….........32 Annex 2: Institutions and Agencies role are important to National Security ……………….35 Annex 3: Solomon Island International Commitment.……………………………………....37 Annex 4: Regional Facilities………………….......................................................................39,0
+solomonislands_2020_SecurityStrategy,18,Foreword by the Prime Minister,0
+solomonislands_2020_SecurityStrategy,19,"In this day and age, we are challenged by many threats that have impacted our way of life.",0
+solomonislands_2020_SecurityStrategy,20,"No longer can Solomon Islands, as a sovereign nation, ride on complacency and surrender to chance, hoping that somehow these threats will fizzle away.",0
+solomonislands_2020_SecurityStrategy,21,"Instead, we must be strategic and discern strategies to tackle these threats, so that our nation is protected, and the safety of our citizens is guaranteed.",0
+solomonislands_2020_SecurityStrategy,22,This is why we must have a National Security Strategy (NSS).,0
+solomonislands_2020_SecurityStrategy,23,"My Government, the Democratic Coalition for Government Advancement (DCGA), is committed to fully implement the NSS.",0
+solomonislands_2020_SecurityStrategy,24,In fact the NSS was conceived under my earlier Prime Ministership during,0
+solomonislands_2020_SecurityStrategy,25,the DCCG Government that I led from 2014.,0
+solomonislands_2020_SecurityStrategy,26,"In this regard, we, as a responsible Government, will be resourcing the full implementation of the NSS to ensure that its goals are fully realized for the benefit of our nation.",0
+solomonislands_2020_SecurityStrategy,27,The NSS provides an assurance for concerted national effort to contain environmental hazards and internal or external challenges from infringing on our ambition to forge a peaceful and prosperous Solomon Islands for all.,0
+solomonislands_2020_SecurityStrategy,28,"The NSS is a national call for all citizens, state agencies, private sector institutions, communities, traditional leaders, churches, men, women, youths, and our nation as a whole, to rise and take action to subdue, terrorism, human and illicit goods trafficking, people smuggling, corruption, illegal border crossing, political instability, bio-hazards, climate change, geo-political intrusions, infectious disease manifestations like Covid-19 pandemic, piracy, IUU resource exploitation and border invasions all of which have potential to affront our sovereignty and peaceful national order.",0
+solomonislands_2020_SecurityStrategy,29,"As Prime Minister, I am particularly proud that we now have a National Security Strategy for the first time in our history.",0
+solomonislands_2020_SecurityStrategy,30,Our country has been continuously challenged by wide range of threats.,0
+solomonislands_2020_SecurityStrategy,31,The NSS is fundamentally important in charting our future course.,0
+solomonislands_2020_SecurityStrategy,32,Let us build on the NSS and implement the strategic actions therein to ensure capabilities to protect our security are credible and can be respected.,0
+solomonislands_2020_SecurityStrategy,33,"Our country is in the part of the Pacific, which some call the “arc of instability”.",0
+solomonislands_2020_SecurityStrategy,34,It is an imperative our nation must seriously commit to provide adequate resource to implement the NSS.,0
+solomonislands_2020_SecurityStrategy,35,Investing in the NSS upfront will help prevent surprises.,0
+solomonislands_2020_SecurityStrategy,36,It will help to position our country strategically and equip it to deal with any situation or threat may arise.,0
+solomonislands_2020_SecurityStrategy,37,"This foundation upon which I, as Prime Minister of our beloved country, avidly call for the full implementation of the NSS across all Government agencies, under the leadership of my office and the Ministry of Police, National Security and Correctional Service (MPNSCS).",0
+solomonislands_2020_SecurityStrategy,38,"I am grateful to the MPNSCS team, especially the Minister and Permanent Secretary, for leading the development of the NSS.",0
+solomonislands_2020_SecurityStrategy,39,I also thank the consultants and the national security advisor of my office for assisting the team to formulate and validate the NSS.,0
+solomonislands_2020_SecurityStrategy,40,"On behalf of the Government and people of Solomon Islands, I wish to personally thank everyone that have contributed one way or another in the realization of this strategy for your hard work in ensuring we are able to embrace this document today.",0
+solomonislands_2020_SecurityStrategy,41,May this document help maintain peace and security of our Happy Isles as it is translated into action and keep our country safe from shore to shore.,0
+solomonislands_2020_SecurityStrategy,42,Hon.,0
+solomonislands_2020_SecurityStrategy,43,Manasseh Damukana Sogavare Prime Minister of Solomon Islands Hon.,0
+solomonislands_2020_SecurityStrategy,44,Manasseh Damukana Sogavare,0
+solomonislands_2020_SecurityStrategy,45,"Overview By the Minister for Police, National Security and Correctional Services",0
+solomonislands_2020_SecurityStrategy,46,I am very pleased that finally the work for developing the National Security Strategy (NSS) has been completed.,0
+solomonislands_2020_SecurityStrategy,47,This work started in 2016 and the first draft was actually drafted and completed in late 2018.,0
+solomonislands_2020_SecurityStrategy,48,"A long process of consultation had ensued, covering all the Provinces which then generated a huge repository of valuable information that had informed the drafting of the NSS.",0
+solomonislands_2020_SecurityStrategy,49,"The NSS has five pillars on sovereignty, government, economy, society and people, and environment.",0
+solomonislands_2020_SecurityStrategy,50,"It has 13 goals, grouped for ease of reference under each pillar.",0
+solomonislands_2020_SecurityStrategy,51,"The goals, called National Security Goals, are broadly-based and multifaceted.",0
+solomonislands_2020_SecurityStrategy,52,"It is hoped that the NSS will be supported by its own legislation, so that it can have perpetuity and legal grounding.",0
+solomonislands_2020_SecurityStrategy,53,"This would allow the NSS to remain a standing national document that cannot be easily changed by the influences of politics that, as we know too well, can often render important documents of this kind tentative compilations.",0
+solomonislands_2020_SecurityStrategy,54,"Therefore, an NSS Act will be formulated and tabled in Parliament to protect the NSS so that our nation can look forward to policy stability and coherence.",0
+solomonislands_2020_SecurityStrategy,55,"However, to ensure the NSS remains current and relevant, it will be a living document and will be subject to regular revision when required.",0
+solomonislands_2020_SecurityStrategy,56,"Finally, an implementation plan ensures that there is a framework that will guide the implementation of the NSS so that those who are involved in its implementation can work to one document that assure coordinated and concerted effort.",0
+solomonislands_2020_SecurityStrategy,57,"In this regard, while it is hoped a whole of SIG responsibility will be afforded to its implementation, the Ministry of Police, National Security and Correctional Services, will be the lead ministry responsible for coordination and implementation of the NSS.",0
+solomonislands_2020_SecurityStrategy,58,"On this note, while, we, as a ministry are proud that the formulation work has been completed, the harder job of implementation is still ahead and whatever help others, especially our partners, can extend to support the implementation process will be greatly appreciated.",0
+solomonislands_2020_SecurityStrategy,59,"I wish to end by thanking the Permanent Secretary, and the ministry team, for working really hard to ensure the NSS is eventually completed.",0
+solomonislands_2020_SecurityStrategy,60,The leadership of the Permanent Secretary has been exceptional and I count on the permanent secretary and the ministry team to progress the implementation.,0
+solomonislands_2020_SecurityStrategy,61,I call on the entire staff of the Ministry to support the Permanent Secretary and the National Security Team to ensure successful implementation of the NSS.,0
+solomonislands_2020_SecurityStrategy,62,"Hon, Anthony Kamutulaka Veke, MP Ministry of Police, National Security and Correctional Services",0
+solomonislands_2020_SecurityStrategy,63,Executive Summary,0
+solomonislands_2020_SecurityStrategy,64,"In this age of evolving global and regional security landscape, it is increasingly becoming intricate and complex.",0
+solomonislands_2020_SecurityStrategy,65,"The expanded mode of security issues, including the traditional and non-tradition security threats, have challenged Solomon Islands’ sovereignty, peace and stability.",0
+solomonislands_2020_SecurityStrategy,66,"It is, therefore, important that Solomon Islands pursues a robust action to strengthen the internal mechanisms and work together with the regional and global communities to address threats collectively.",0
+solomonislands_2020_SecurityStrategy,67,It is on this perspective that Solomon Islands has developed a National Security Strategy that provides a pathway to address the security challenges of the country.,0
+solomonislands_2020_SecurityStrategy,68,The NSS has seven parts.,0
+solomonislands_2020_SecurityStrategy,69,"Part 1 looks at Solomon Islands context, the Geography, Government, Judiciary and Parliament.",0
+solomonislands_2020_SecurityStrategy,70,"Part 2 outlines the Purpose, vision, mission, principles, and definitions.",0
+solomonislands_2020_SecurityStrategy,71,Part 3 outlines the pillars and goals.,0
+solomonislands_2020_SecurityStrategy,72,"Part 4 discusses the National Security Governance Architecture, Part 5 outlines the security threats that are facing Solomon Islands, and Part 6 has the conclusion.",0
+solomonislands_2020_SecurityStrategy,73,"Finally, Part 7 contains the annexures which provides a space to attach relevant information that are valuable for knowledge sharing but has the potential to disrupt the flow of discussion if included in the substantive parts of the NSS.",0
+solomonislands_2020_SecurityStrategy,74,There are four attachments in the annexures.,0
+solomonislands_2020_SecurityStrategy,75,The first one lists the abbreviations and acronyms used in the Strategy.,0
+solomonislands_2020_SecurityStrategy,76,The second documents the ministries and agencies which play a critical role in our National Security.,0
+solomonislands_2020_SecurityStrategy,77,"The third contains the international and regional conventions and Treaties to which Solomon Islands is a party, and the fourth lists the regional and international mechanisms and facilities that can be a resource to Solomon Islands in pursuit of enhancing the implementation of the NSS.",0
+solomonislands_2020_SecurityStrategy,78,"It has taken, over few years, much consultation and engaged validation to develop the NSS.",0
+solomonislands_2020_SecurityStrategy,79,"On this basis it is inclusive, relevant and has broad buy-in across Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,80,"Although drafted, so that it adheres to our foreign policy strategic posture as, “friend to all and enemy to none”, ultimately the NSS seeks to protect our national interest as a sovereign nation.",0
+solomonislands_2020_SecurityStrategy,81,The NSS will be a living document and will be subject to reviews and updating.,0
+solomonislands_2020_SecurityStrategy,82,The implementation of the NSS will be a whole of government approach and will be coordinated by MPNSCS.,0
+solomonislands_2020_SecurityStrategy,83,"In this regard, capacity building, financial resourcing and technical assistance will be pivotal in ensuring there is sufficient capacity to be drawn on to support implementation of the NSS.",0
+solomonislands_2020_SecurityStrategy,84,"To this end, going forward, capacity of the MPNSCS, especially the National Security Division of the ministry, must be augmented to allow for the coordination and operational functions to be delivered as quickly as possible to preface the implementation of the NSS.",0
+solomonislands_2020_SecurityStrategy,85,PART 1 SOLOMON ISLANDS IN CONTEXT,0
+solomonislands_2020_SecurityStrategy,86,"GEOGRAPY, GOVERNMENT, JUDICIARY, PARLIAMENT",0
+solomonislands_2020_SecurityStrategy,87,1.1 GEOGRAPHY Solomon Islands is made up of nine provinces and one municipality.,0
+solomonislands_2020_SecurityStrategy,88,"The Provinces are Guadalcanal, Malaita, Western, Choiseul, Central, Isabel, Makira/Ulawa, Temotu and Rennell and Bellona.",0
+solomonislands_2020_SecurityStrategy,89,"The Municipality is Honiara, the capital city.",0
+solomonislands_2020_SecurityStrategy,90,The nine provinces have their own provincial capitals.,0
+solomonislands_2020_SecurityStrategy,91,"Solomon Islands is in close proximity with Papua New Guinea in the northwest, bordering the Autonomous Region of Bougainville.",0
+solomonislands_2020_SecurityStrategy,92,"The Santa Cruz Islands of Solomon Islands are bordered to the southeast by the Torres and Banks Islands, which are a part of Vanuatu.",0
+solomonislands_2020_SecurityStrategy,93,"Ontong Java Atoll, in Malaita Province, and the Solomon Islands’ northern-most island, also shares a border with Papua New Guinea.",0
+solomonislands_2020_SecurityStrategy,94,Rennell and Bellona Province is in the south of the country bordering New Caledonia.,0
+solomonislands_2020_SecurityStrategy,95,Solomon Island Exclusive Zone (EEZ) borders with that of Australia in the Coral Seas to the South.,0
+solomonislands_2020_SecurityStrategy,96,Figure 1: Solomon Island Map,0
+solomonislands_2020_SecurityStrategy,97,1.2 GOVERNMENT,0
+solomonislands_2020_SecurityStrategy,98,Solomon Islands was a British protectorate before gaining its independence in 1978.,0
+solomonislands_2020_SecurityStrategy,99,It inherited a parliamentary democracy from Britain.,0
+solomonislands_2020_SecurityStrategy,100,"The parliamentary democracy recognizes a constitutional monarchy with the British monarch, serving as the formal head of state and being represented by the Governor-General, who is elected by the National Parliament.",0
+solomonislands_2020_SecurityStrategy,101,Our National Parliament is made up of 50 members that are elected for a four-year term by universal suffrage.,0
+solomonislands_2020_SecurityStrategy,102,Legislative power lies with the 50 members of Parliament.,0
+solomonislands_2020_SecurityStrategy,103,Executive power is exercised by the Prime Minister and Cabinet.,0
+solomonislands_2020_SecurityStrategy,104,"The Prime Minister, who is head of the Cabinet, is elected by a simple majority of members of Parliament, through a meeting, presided by the Governor General.",0
+solomonislands_2020_SecurityStrategy,105,Cabinet Ministers are appointed by the Governor General from among the members of Parliament based on the recommendation of the Prime Minister.,0
+solomonislands_2020_SecurityStrategy,106,"Once appointed, Ministers become part of the executive Government and, barring the success of votes of no confidence in the Prime Minister, the Government serves for four years.",0
+solomonislands_2020_SecurityStrategy,107,Solomon Islands Government has 23 ministries.,0
+solomonislands_2020_SecurityStrategy,108,"Each ministry is headed by a Minister, who is a member of Cabinet and has a Permanent Secretary, who is the administrative head of a ministry.",0
+solomonislands_2020_SecurityStrategy,109,"MPNSCS is responsible for the nation’s national security, and it is the lead ministry for developing, managing and coordinating all efforts at solidifying the nation’s security.",0
+solomonislands_2020_SecurityStrategy,110,1.3 JUDICIARY,0
+solomonislands_2020_SecurityStrategy,111,"Judicial power lies within the Judiciary, comprising of a Court of Appeal, High Court, Magistrates Courts, Local Courts and Customary Land Appeal Court.",0
+solomonislands_2020_SecurityStrategy,112,"The judiciary branch of the government is responsible to interpret and apply the laws of Solomon Islands, to ensure equal justice under law, and provide the mechanism for dispute resolution.",0
+solomonislands_2020_SecurityStrategy,113,"The court system include local court, customary land appeal court, magistrate court, high court and the court of appeal.",0
+solomonislands_2020_SecurityStrategy,114,The Ministry of justice and legal affairs provide administration support to the judicial body.,0
+solomonislands_2020_SecurityStrategy,115,Figure 2: Solomon Islands Judicial System.,0
+solomonislands_2020_SecurityStrategy,116,The Chief Justice of Solomon Islands is the head of the Judiciary and is appointed by the Governor General on the advice of the Prime Minister who normally acts on a recommendation by the Judicial and Legal Service Commission.,0
+solomonislands_2020_SecurityStrategy,117,1.4 PARLIAMENT,0
+solomonislands_2020_SecurityStrategy,118,The parliament of Solomon Islands is a unicameral chamber.,0
+solomonislands_2020_SecurityStrategy,119,"The parliament plays a pivotal role in making laws for the peace, order and governance of Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,120,The speaker of parliament is elected by members of Parliament for a four year term and presides over a chamber of fifty members of parliament.,0
+solomonislands_2020_SecurityStrategy,121,Parliamentary Standing Committees,0
+solomonislands_2020_SecurityStrategy,122,The National Parliament of Solomon Islands has a committee system that enables members to examine issues in more detail than is in the house.,0
+solomonislands_2020_SecurityStrategy,123,It also enables the public to have direct input into parliamentary process.,0
+solomonislands_2020_SecurityStrategy,124,These committees have a vital role in making sure that National Security issues are critically discussed outside of the house.,0
+solomonislands_2020_SecurityStrategy,125,The role of the Foreign Relations Committee is critical to security given that it presides on matters of our foreign relations.,0
+solomonislands_2020_SecurityStrategy,126,"Also the Police, National Security and Correction Service Committee which are established to enquire into, make observations and recommendations on matters referring to it by parliament or government relating to National Security.",0
+solomonislands_2020_SecurityStrategy,127,"PART 2 PURPOSE, VISION, MISSION AND PRINCIPLES AND DEFINING OUR NATIONAL SECURTY.",0
+solomonislands_2020_SecurityStrategy,128,PURPOSE,0
+solomonislands_2020_SecurityStrategy,129,"The NSS is intended to bring to the fore the importance of national security, in order to alert every citizen, and especially policy makers, to act proactively and support this national priority.",0
+solomonislands_2020_SecurityStrategy,130,"National security is vital for nation building, because it protects our sovereignty from both traditional threats and Human Security threats that are presented and challenge our nation.",0
+solomonislands_2020_SecurityStrategy,131,"As a nation, all citizens must be aware of what needs to be done to safeguard our national interest and sovereignty.",0
+solomonislands_2020_SecurityStrategy,132,"Led by relevant Government Institutions, the NSS coordinates every action for maximum impact.",0
+solomonislands_2020_SecurityStrategy,133,"It also provides an enduring sense of purpose for all Solomon Islanders to set aside their differences, through embracing a common purpose working towards building a peaceful and prosperous future for all.",0
+solomonislands_2020_SecurityStrategy,134,The NSS avoids “muddling through” and sets a clear pathway for actions to combat threats facing Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,135,It provides a sense of direction towards achieving the goals of the NSS for security and peace.,0
+solomonislands_2020_SecurityStrategy,136,"The NSS is a blueprint for Solomon Islands to protect its sovereignty and all its citizens from Internal and external threats, natural hazard and climate change, which can never be sufficiently prepared to deal with as a nation.",0
+solomonislands_2020_SecurityStrategy,137,"In this regard, the NSS is a tool to help our nation respond to these threats to protect our people, our land, our Government and institutions, our oceans and our air space.",0
+solomonislands_2020_SecurityStrategy,138,"Against this background, the NSS is fundamentally a national roadmap which is based on five pillars – Sovereignty, Government, Economy, People and Society, and Environment.",0
+solomonislands_2020_SecurityStrategy,139,"In essence, the purposes of the NSS are:",0
+solomonislands_2020_SecurityStrategy,140,(i) Solicit and elevate support for national security in the country;,0
+solomonislands_2020_SecurityStrategy,141,(ii) Increase consciousness on national security;,0
+solomonislands_2020_SecurityStrategy,142,(iii) Provides a sense of direction for all to act in a coordinated manner in dealing with National Security matters;,0
+solomonislands_2020_SecurityStrategy,143,(iv) A blue print to guide any work on national security;,0
+solomonislands_2020_SecurityStrategy,144,(v) A roadmap for keeping our nation and people safe; and,0
+solomonislands_2020_SecurityStrategy,145,"(vi) A tool for helping our nation to prepare to respond to threats that affront our sovereignty, national interests and impacts of any global pandemic.",0
+solomonislands_2020_SecurityStrategy,146,"2.3 OUR VISION, MISSION & PRINCIPLES",0
+solomonislands_2020_SecurityStrategy,147,2.2 Definition of the National Security Strategy National Security National Security,0
+solomonislands_2020_SecurityStrategy,148,PART 3 Fundamentals of the National Security Strategy,0
+solomonislands_2020_SecurityStrategy,149,"Since its inception as an independent and sovereign country, Solomon Islands has not had a national security strategy to address the nation’s security challenges in a consistent and coordinated manner.",0
+solomonislands_2020_SecurityStrategy,150,"The absence of such a strategy makes it difficult for the country to implement effectively, the whole-of-government policies to address the multitude of security concerns, both internal and external, which threaten Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,151,"Ultimately, this places Solomon Islands in a vulnerable position with greater risk to its peace and national security.",0
+solomonislands_2020_SecurityStrategy,152,The inability to comprehensively mitigate these threats prevents Solomon Islands from effectively safeguarding its national interests and protecting the nation’s future prosperity.,0
+solomonislands_2020_SecurityStrategy,153,"Beyond working to address existing security challenges in the pursuit of peace and promoting security, Solomon Islands, as a country, must be prepared and equipped to resolve conflicts and mitigate threats before they escalate and harm vital national interests.",0
+solomonislands_2020_SecurityStrategy,154,"Recognising that the development of the NSS would assist the country in addressing the complexities of the global, regional, and national security environment, the Solomon Islands Government issued a mandate for the creation of the first NSS.",0
+solomonislands_2020_SecurityStrategy,155,The government tasked the National Security Division (NSD) of the MPNSCS task with this historic and vital undertaking on behalf of the government and people of Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,156,"This document complements the strategic direction provided by the government, and outlined in the National Development Strategy (NDS), which are based, in part, upon the UN Sustainable Development Goals.",0
+solomonislands_2020_SecurityStrategy,157,"Additionally, extensive consultations were conducted with government ministries and agencies; provinces; development partners; key stakeholders such as nongovernment organizations, traditional leaders, churches and faith-based organizations, schools and universities, and community groups; and – most importantly – the people of Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,158,"The breadth of consultations throughout the provinces and communities has helped to make this document uniquely Solomon Islands’ owned, and responsive to the wide range of national security issues facing the country.",0
+solomonislands_2020_SecurityStrategy,159,"The discussion, debate, formulation, and ultimate fruition of the NSS has been in keeping with the Solomon Islands Government’s theme of becoming a peaceful, united, and progressive country through the united efforts of its leadership.",0
+solomonislands_2020_SecurityStrategy,160,"Under the guidance of ethical, accountable, respected, and credible leadership, the government and people of Solomon Islands can collectively work together to achieve these aspirations with the understanding that security, development, and prosperity are inexorably connected.",0
+solomonislands_2020_SecurityStrategy,161,The NSS is an indispensable tool to assist in that effort.,0
+solomonislands_2020_SecurityStrategy,162,"The NSS defines the guidance for coordinating security for the people of Solomon Islands by providing a framework for government institutions, security partners, and key stakeholders to facilitate the country’s security goals.",0
+solomonislands_2020_SecurityStrategy,163,3.1 NATIONAL SECURITY PILLARS,0
+solomonislands_2020_SecurityStrategy,164,The NSS was created based on the understanding that national security efforts must focus on five critical pillars of national interest.,0
+solomonislands_2020_SecurityStrategy,165,1.,0
+solomonislands_2020_SecurityStrategy,166,Sovereignty,0
+solomonislands_2020_SecurityStrategy,167,"Protecting our territory, people, institutions and the Constitution; 2. Government",0
+solomonislands_2020_SecurityStrategy,168,Ensuring the stability and integrity of the government and political system; 3. Economy,0
+solomonislands_2020_SecurityStrategy,169,Safeguarding the country’s economic prosperity and resources; 4.,0
+solomonislands_2020_SecurityStrategy,170,People and Society,0
+solomonislands_2020_SecurityStrategy,171,"Protecting the country’s citizens, communities, culture, and civilization;",0
+solomonislands_2020_SecurityStrategy,172,5. Environment,0
+solomonislands_2020_SecurityStrategy,173,Preserving and protecting the environment.,0
+solomonislands_2020_SecurityStrategy,174,"The Pillars are the precursors of the NSS; therefore, their purpose is to provide the basis on which the goals and corresponding strategic actions are founded.",0
+solomonislands_2020_SecurityStrategy,175,3.2 NATIONAL SECURITY GOALS (NSG),0
+solomonislands_2020_SecurityStrategy,176,"Fundamentally, the goals are the ambitions that Solomon Islands will endeavour to attain in order to keep its nation safe NSG 1: Provide for national the importance of conflict prevention and",0
+solomonislands_2020_SecurityStrategy,177,resolution by peaceful means.,0
+solomonislands_2020_SecurityStrategy,178,security and defence,0
+solomonislands_2020_SecurityStrategy,179,"Solomon Islands currently has no established military, paramilitary, or defence force for national defence and security.",0
+solomonislands_2020_SecurityStrategy,180,"Therefore, government institutions, preventive diplomacy, law enforcement agencies, key security partnerships, and participation in regional and global organisations are cornerstones of the approach for protecting the independence, sovereignty, and territorial integrity of the State.",0
+solomonislands_2020_SecurityStrategy,181,"At the international level, Solomon Islands is a Member State of the United Nations, and the UN General Assembly provides a forum for all Member States to address issues on peace and security.",0
+solomonislands_2020_SecurityStrategy,182,"The UN Security Council has primary responsibility, under the UN Charter, for the maintenance of international peace and security.",0
+solomonislands_2020_SecurityStrategy,183,"The Security Council can be called upon by Member States, including Solomon Islands, to take enforcement measures in the event of a threat to peace or an act of aggression toward the state.",0
+solomonislands_2020_SecurityStrategy,184,"Regionally, Solomon Islands national security is supported by PIF and key Forum Leaders’ Declarations - like the Biketawa Declaration - which guides the region’s collaborative approach to security.",0
+solomonislands_2020_SecurityStrategy,185,"The Biketawa Declaration provides a framework for coordinating the Pacific Island Forum response to crises based on a recognition of the vulnerability of member countries on o threats to their security, broadly defined, and the importance of cooperation among members in dealing with such threats when they arise.",0
+solomonislands_2020_SecurityStrategy,186,The Declaration also stresses,0
+solomonislands_2020_SecurityStrategy,187,"In 2018 the Pacific Island Forum leaders sign the With the changing security dynamics, geopolitical environment, Climate Change Pacific Island Forum Leaders has sign the Boe Declaration as a framework that guides the region collaborative approach to the new security environment The Boe Declaration in succession to other regional security framework it provided for regional security, and also strengthen of national security framework and enabling environment.",0
+solomonislands_2020_SecurityStrategy,188,National defence capabilities for protecting our nation and all its territories is the government ultimate goal.,0
+solomonislands_2020_SecurityStrategy,189,"RSIPF, established under the Constitution and the Police Act, plays a prominent role in maintaining national security.",0
+solomonislands_2020_SecurityStrategy,190,RSIPF is in the frontline charged with keeping law and order and almost all necessary matters relating to national security.,0
+solomonislands_2020_SecurityStrategy,191,"The RSIPF has a maritime division, which is also responsible for surveillance of our vast EEZ and borders.",0
+solomonislands_2020_SecurityStrategy,192,"It also, responds to emergency and relief work required by the National Disaster Management Office during disaster situations.",0
+solomonislands_2020_SecurityStrategy,193,"In all accounts, the RSIPF does a lot beyond its traditional policing role.",0
+solomonislands_2020_SecurityStrategy,194,"It is, therefore, important to strengthen all the law enforcement agencies that have a role in protecting our national security.",0
+solomonislands_2020_SecurityStrategy,195,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,196,- Support RSIPF capacity and,0
+solomonislands_2020_SecurityStrategy,197,strategic capabilities plan including community policing program.,0
+solomonislands_2020_SecurityStrategy,198,- Improve coordination among LEAs,0
+solomonislands_2020_SecurityStrategy,199,to assist with national security to reduce dependence on police.,0
+solomonislands_2020_SecurityStrategy,200,- Develop and establish a Coast,0
+solomonislands_2020_SecurityStrategy,201,Guard to support our Solomon Island Maritime and Police Maritime.,0
+solomonislands_2020_SecurityStrategy,202,- Support the implementation of the,0
+solomonislands_2020_SecurityStrategy,203,Boe declaration.,0
+solomonislands_2020_SecurityStrategy,204,NSG 2: Secure the country’s borders and territory,0
+solomonislands_2020_SecurityStrategy,205,"Solomon Islands is increasingly exposed to opportunities and risk associated with increased international and regional trade, the ease of mobility for people and capital in the region, greater accessibility through technology and modernisation.",0
+solomonislands_2020_SecurityStrategy,206,"Solomon Islands,with its porous borders, is vulnerable to illegal activities such as human trafficking, poaching of natural resources, movements of small arms, drug smuggling/contrabands and armed incursion.",0
+solomonislands_2020_SecurityStrategy,207,"On this premises, it is important that Border Agencies must work to address insecurities and illegal activities.",0
+solomonislands_2020_SecurityStrategy,208,"Protecting our borders is essential to national security, development and economic prosperity.",0
+solomonislands_2020_SecurityStrategy,209,"In terms of International partnership, Solomon Islands government is committed to work with its bilateral and regional partners to enhance cooperation to address border security issues.",0
+solomonislands_2020_SecurityStrategy,210,The national border strategy is a step in the right direction in addressing multiple security issues affecting our citizens at the borders.,0
+solomonislands_2020_SecurityStrategy,211,"Furthermore, the coronavirus has taught us",0
+solomonislands_2020_SecurityStrategy,212,P a g e 11,0
+solomonislands_2020_SecurityStrategy,213,a lot of lessons on gaps that exist in our maritime borders which need strengthening in order to address our border security.,0
+solomonislands_2020_SecurityStrategy,214,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,215,- Support the implementation of the,0
+solomonislands_2020_SecurityStrategy,216,National Border Strategy.,0
+solomonislands_2020_SecurityStrategy,217,- Establish police station/post at,0
+solomonislands_2020_SecurityStrategy,218,strategic location at the borders.,0
+solomonislands_2020_SecurityStrategy,219,- Improve and strengthen the,0
+solomonislands_2020_SecurityStrategy,220,capabilities of our law enforcement agencies.,0
+solomonislands_2020_SecurityStrategy,221,- Enhance cooperation with regional,0
+solomonislands_2020_SecurityStrategy,222,and international communities in addressing mutual border security issues.,0
+solomonislands_2020_SecurityStrategy,223,- Improve the communication at all,0
+solomonislands_2020_SecurityStrategy,224,our borders and maritime boundaries.,0
+solomonislands_2020_SecurityStrategy,225,NSG 3: Develop information security and cybersecurity capabilities,0
+solomonislands_2020_SecurityStrategy,226,"In this era, cyber space and information communication technology (ICT) is becoming an important component of Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,227,Protecting both our physical and soft communication infrastructure is crucial.,0
+solomonislands_2020_SecurityStrategy,228,Information security is a critical part of maintaining the government integrity and credibility.,0
+solomonislands_2020_SecurityStrategy,229,"Hence, protecting information from unauthorised access, use, disruption, or destruction, regardless of whether the information is stored electronically or physically is a government responsibility.",0
+solomonislands_2020_SecurityStrategy,230,"Furthermore, information security is essential to good governance and public confidence, and the government confidentiality.",0
+solomonislands_2020_SecurityStrategy,231,"Recently, the technological advancement of the region has taken an unprecedented",0
+solomonislands_2020_SecurityStrategy,232,path.,0
+solomonislands_2020_SecurityStrategy,233,Solomon Islands has recently receive the fibre optic cable which will increase its internet capability.,0
+solomonislands_2020_SecurityStrategy,234,"Therefore, it is important to be vigilant to the security risk associate with such shift in technology.",0
+solomonislands_2020_SecurityStrategy,235,"In this regard, the government must develop information security framework that describe best standards and mechanism to maintain and manage Solomon Islands cyber safety.",0
+solomonislands_2020_SecurityStrategy,236,"Also, continue to build public- private partnership and capacity to strengthen measures against cyber threats.",0
+solomonislands_2020_SecurityStrategy,237,Strategic Actions.,0
+solomonislands_2020_SecurityStrategy,238,- Formulate a cyber-security,0
+solomonislands_2020_SecurityStrategy,239,"strategy, cyber security legislation, and cyber policies.",0
+solomonislands_2020_SecurityStrategy,240,- Capacity building based on,0
+solomonislands_2020_SecurityStrategy,241,international recognised cyber security standards.,0
+solomonislands_2020_SecurityStrategy,242,- Strengthen cooperation with,0
+solomonislands_2020_SecurityStrategy,243,"international partners on cyber security, and build cyber capacity",0
+solomonislands_2020_SecurityStrategy,244,- Improve security posture and,0
+solomonislands_2020_SecurityStrategy,245,ensure leadership role in cyber security to ensure cyber security risks are managed.,0
+solomonislands_2020_SecurityStrategy,246,NSG 4: Strengthen government institutions and frameworks capabilities,0
+solomonislands_2020_SecurityStrategy,247,"In order to defend against the range of complex threats facing the country, the government institutions and agencies that front our national security efforts must be strengthened.",0
+solomonislands_2020_SecurityStrategy,248,"The complex threat facing the globe, region and Solomon Islands as a country require a comprehensive approaches through the “whole of government approach”.",0
+solomonislands_2020_SecurityStrategy,249,"The need for a unified approach to national security challenges necessitates the ongoing improvement of legislation, structure,",0
+solomonislands_2020_SecurityStrategy,250,P a g e 12,0
+solomonislands_2020_SecurityStrategy,251,"management, and readiness of national, provincial and community capabilities.",0
+solomonislands_2020_SecurityStrategy,252,Addition to these is the capacity to coordinate and respond effectively across government sectors.,0
+solomonislands_2020_SecurityStrategy,253,Ministry of Public Service,0
+solomonislands_2020_SecurityStrategy,254,"Recognising that public servants provide a vital role within government through providing the skills, institutional knowledge, and continuity to maintain government functions, the Ministry of Public Service (MPS) is working to improve planning, strengthen management systems, and develop a professional and committed public service workforce to improve public service delivery.",0
+solomonislands_2020_SecurityStrategy,255,These improvements are advantageous for enabling the Solomon Islands Government to function more efficiently and effectively with the added benefit of preparing public servants to assist with their organisation’s role in national security response efforts.,0
+solomonislands_2020_SecurityStrategy,256,Provincial Government,0
+solomonislands_2020_SecurityStrategy,257,Provincial Governments contribute to national security efforts through ensuring the safety and stability of the provinces and identifying threats and challenges within the province.,0
+solomonislands_2020_SecurityStrategy,258,The administrative and communication links between the national government and provincial government is important and must be improved.,0
+solomonislands_2020_SecurityStrategy,259,The Ministry of Provincial Government and Institutional Strengthening provides a critical link between the national government and the provincial governments.,0
+solomonislands_2020_SecurityStrategy,260,"As the national government works to implement the national security framework, it will continue to engage with provincial government as a key stakeholder in that process.",0
+solomonislands_2020_SecurityStrategy,261,"Thus, support by providing adequate resource, needed for the",0
+solomonislands_2020_SecurityStrategy,262,provincial government to function effectively is required.,0
+solomonislands_2020_SecurityStrategy,263,Community chiefs and leaders,0
+solomonislands_2020_SecurityStrategy,264,"Community chief, elders, women and leaders are an important part of maintaining security, law and order at the community level.",0
+solomonislands_2020_SecurityStrategy,265,The ‘third tier level’ leaders remains a primary source of authority and stability throughout the country.,0
+solomonislands_2020_SecurityStrategy,266,They also serve as source of intelligence information necessary for identification and early responses to security challenges.,0
+solomonislands_2020_SecurityStrategy,267,"Within their communities, these leaders help to maintain cultural practices and traditions, societal harmony, and peace and stability.",0
+solomonislands_2020_SecurityStrategy,268,Traditional leaders are also typically called upon by the people of Solomon Islands to resolve disputes within their own communities rather than police and legal systems only.,0
+solomonislands_2020_SecurityStrategy,269,"The government is working to formally acknowledge this authority in law, removing the ambiguous situation where the relationship between custom and statute law is unclear.",0
+solomonislands_2020_SecurityStrategy,270,This will also help to raise the threshold at which the police become involved in many minor manners.,0
+solomonislands_2020_SecurityStrategy,271,Churches and religious groups,0
+solomonislands_2020_SecurityStrategy,272,"Churches and religious organisations, also, provide an important element of social stability and help to guide communities.",0
+solomonislands_2020_SecurityStrategy,273,Post-conflict reconciliation programs served to highlight the important role that the church plays in restoring and maintaining peace.,0
+solomonislands_2020_SecurityStrategy,274,"Churches and religious organisations are recognised for their pivotal role in the spiritual development of the country, thus shaping and guiding the moral behaviour of the people.",0
+solomonislands_2020_SecurityStrategy,275,"The support and counselling provided by the churches, together with their wider community activities, complement the",0
+solomonislands_2020_SecurityStrategy,276,P a g e 13,0
+solomonislands_2020_SecurityStrategy,277,"government’s development and social welfare policies, particularly in relation to youth and others who feel aggrieved or disadvantaged.",0
+solomonislands_2020_SecurityStrategy,278,"Conversely, other religious organisations and cultural movements may disrupt peaceful co-existence within communities, thereby threatening the security of the community, province, and country.",0
+solomonislands_2020_SecurityStrategy,279,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,280,- Provide and support a coordinating,0
+solomonislands_2020_SecurityStrategy,281,mechanism for a whole of government approach to address National security issues.,0
+solomonislands_2020_SecurityStrategy,282,"- Provide empowerment, capacity",0
+solomonislands_2020_SecurityStrategy,283,"building and development initiative to traditional, youth, women and church leaders on peace building and security.",0
+solomonislands_2020_SecurityStrategy,284,- Support and strengthen traditional,0
+solomonislands_2020_SecurityStrategy,285,governance framework in dealing with security matters.,0
+solomonislands_2020_SecurityStrategy,286,- Collaborate with Provincial,0
+solomonislands_2020_SecurityStrategy,287,government and other institution in dealing with their security concerns.,0
+solomonislands_2020_SecurityStrategy,288,- Review and improve public service,0
+solomonislands_2020_SecurityStrategy,289,pay structure and conditions.,0
+solomonislands_2020_SecurityStrategy,290,NSG 5: Combat corruption in the country,0
+solomonislands_2020_SecurityStrategy,291,"Corruption continues to exist in many parts of the world and it affects government’s obligation to service delivery, destabilize economic development and impinge on social justice and harmony.",0
+solomonislands_2020_SecurityStrategy,292,Solomon Islands acknowledges the reality of the thriving corruption that has negatively impacted lots of aspects in our society.,0
+solomonislands_2020_SecurityStrategy,293,"The nexus between corruptions, lack of progressive development and economic growth is a",0
+solomonislands_2020_SecurityStrategy,294,threat to our national stability.,0
+solomonislands_2020_SecurityStrategy,295,"Therefore, combating corruption is crucial and will pave the way for national development and the economy to thrive.",0
+solomonislands_2020_SecurityStrategy,296,"Importantly, understanding our economic fragility, Solomon Islands must take firm steps in combating corruption.",0
+solomonislands_2020_SecurityStrategy,297,Implementing the Anti-corruption legislation is a way forward in addressing corruption.,0
+solomonislands_2020_SecurityStrategy,298,"Furthermore, Solomon Islands has acceded to UNCAC and committed itself to comply with the provision of the convention.",0
+solomonislands_2020_SecurityStrategy,299,Solomon Islands government will continue to work towards building transparent and strong governance mechanisms.,0
+solomonislands_2020_SecurityStrategy,300,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,301,- Implementation of the Anti Corruption Act.,0
+solomonislands_2020_SecurityStrategy,302,- Support the role of Leadership,0
+solomonislands_2020_SecurityStrategy,303,"Code Commission, Ombudsman, and Anti-Corruptions Commission to promote good governance, transparency and accountability;",0
+solomonislands_2020_SecurityStrategy,304,- Set-up anti-corruption bodies in the,0
+solomonislands_2020_SecurityStrategy,305,provinces.,0
+solomonislands_2020_SecurityStrategy,306,- Continue working towards,0
+solomonislands_2020_SecurityStrategy,307,compliance with UNCAC.,0
+solomonislands_2020_SecurityStrategy,308,NSG 6: Strengthen the Justice system,0
+solomonislands_2020_SecurityStrategy,309,The justice system is the corner stone of our security apparatus.,0
+solomonislands_2020_SecurityStrategy,310,It must have the resources and capacity to be able to deliver and assure that justice is accessible to every Solomon Islander.,0
+solomonislands_2020_SecurityStrategy,311,This goal seeks to provide support to the justice sector so that it is able to deliver justice to all its citizens.,0
+solomonislands_2020_SecurityStrategy,312,Solomon Islands will continue to foster more effective and timely justice responses across the country in order to maintain peace and stability.,0
+solomonislands_2020_SecurityStrategy,313,P a g e 14,0
+solomonislands_2020_SecurityStrategy,314,Also it is important to acknowledge our overlapping systems of dispute management.,0
+solomonislands_2020_SecurityStrategy,315,"For instance, the non-state customary that associates with traditional authority of chiefs, which most used mechanism to deal with disputes and grievance at the community level.",0
+solomonislands_2020_SecurityStrategy,316,"The system ensures access to justice at all levels to prevent discontent and conflict that might arise within communities, and which might lead to security concern.",0
+solomonislands_2020_SecurityStrategy,317,It is imperative to recognize that all systems and aspects of community depend largely on well-established and grounded principle of justice and rule of law.,0
+solomonislands_2020_SecurityStrategy,318,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,319,- Provide and improve quality access,0
+solomonislands_2020_SecurityStrategy,320,to justice including provision of more judges to the benches and magistrate to the provinces;,0
+solomonislands_2020_SecurityStrategy,321,- Build magistrate buildings and,0
+solomonislands_2020_SecurityStrategy,322,court rooms in Honiara and the provinces.,0
+solomonislands_2020_SecurityStrategy,323,- Provide adequate budgetary,0
+solomonislands_2020_SecurityStrategy,324,support to the justice sector.,0
+solomonislands_2020_SecurityStrategy,325,- Support the proposed National,0
+solomonislands_2020_SecurityStrategy,326,Security Bill.,0
+solomonislands_2020_SecurityStrategy,327,- Strengthen the court circuits to all,0
+solomonislands_2020_SecurityStrategy,328,the province.,0
+solomonislands_2020_SecurityStrategy,329,- Develop and strengthen the,0
+solomonislands_2020_SecurityStrategy,330,informal justice system.,0
+solomonislands_2020_SecurityStrategy,331,NSG 7: Promote prosperity through growing a strong and stable economy,0
+solomonislands_2020_SecurityStrategy,332,"The aspiration for all Solomon Islanders is to build a better life for their families, communities and future generations.",0
+solomonislands_2020_SecurityStrategy,333,A strong economy will help to facilitate this aspiration.,0
+solomonislands_2020_SecurityStrategy,334,"However, there is a lot of constraints to our economic growth and private sector investment remains.",0
+solomonislands_2020_SecurityStrategy,335,The,0
+solomonislands_2020_SecurityStrategy,336,National Development Strategy provides for long term development and reform of the productive sector to increase export earning in productive sector.,0
+solomonislands_2020_SecurityStrategy,337,Fulfilling the NDS is necessary as it could support the stability and security of our country’s economy.,0
+solomonislands_2020_SecurityStrategy,338,It is equally important that we maintain and sustain a stable economy as it underpins national security.,0
+solomonislands_2020_SecurityStrategy,339,"While Solomon Island is susceptible to global economic shock due to the narrow economic base, economic reform is important to expand the country’s economic base.",0
+solomonislands_2020_SecurityStrategy,340,"In addition, Solomon Islands must continue to maintain close relations with development and international partners in addressing global issues that have an impact on our local economy such as Covid-19.",0
+solomonislands_2020_SecurityStrategy,341,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,342,- Improve the environment for,0
+solomonislands_2020_SecurityStrategy,343,private sector development and increase investment opportunities;,0
+solomonislands_2020_SecurityStrategy,344,- Strengthen land reform systems to,0
+solomonislands_2020_SecurityStrategy,345,"encourage economic development in urban, rural and customary lands.",0
+solomonislands_2020_SecurityStrategy,346,- Increase employment and labour,0
+solomonislands_2020_SecurityStrategy,347,mobility opportunities.,0
+solomonislands_2020_SecurityStrategy,348,- Ensure access to quality education,0
+solomonislands_2020_SecurityStrategy,349,so the nation’s manpower is sustainably met.,0
+solomonislands_2020_SecurityStrategy,350,- Expand the productive sectors in SI,0
+solomonislands_2020_SecurityStrategy,351,- Provide effective mechanisms to,0
+solomonislands_2020_SecurityStrategy,352,support entrepreneurship;,0
+solomonislands_2020_SecurityStrategy,353,- Support the economic growth,0
+solomonislands_2020_SecurityStrategy,354,Centre across SI.,0
+solomonislands_2020_SecurityStrategy,355,- Support the development of SMEs,0
+solomonislands_2020_SecurityStrategy,356,in all aspects to enable growth.,0
+solomonislands_2020_SecurityStrategy,357,P a g e 15 NSG 8: Develop the country’s infrastructure,0
+solomonislands_2020_SecurityStrategy,358,Solomon Islands must invest more in infrastructure development.,0
+solomonislands_2020_SecurityStrategy,359,Limited physical infrastructure hinders economic growth and national security capabilities.,0
+solomonislands_2020_SecurityStrategy,360,Working together to enhance standard of infrastructure facilities will boost development and prosperity for Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,361,"Good infrastructure provides a nation with the ability to increase production, improve the quality of life and stimulate economic growth by inclusive participation of the population in economic activities.",0
+solomonislands_2020_SecurityStrategy,362,"National critical infrastructure such as transportation, energy and power, communication, Ports, Airports and Health systems are key drivers of development and security, hence, it is important that the government invests in these sectors.",0
+solomonislands_2020_SecurityStrategy,363,"A National Infrastructure Investment Plan highlights Solomon Islands’ key priority investments, focusing on infrastructure projects that contribute to economic growth.",0
+solomonislands_2020_SecurityStrategy,364,"Current infrastructure development in three key areas will help to improve security and resilience in Solomon Islands: (i) transportation, (ii), energy and power, and (iii), communication.",0
+solomonislands_2020_SecurityStrategy,365,"Access to reliable transportation that connects populated areas to markets and productive resources among our islands, country-wide helps create employment and improve livelihoods.",0
+solomonislands_2020_SecurityStrategy,366,The expansion of power infrastructure and investments in the upgrade and maintenance of existing assets will help improve electricity access in Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,367,"Access to energy services can have an enormous impact on productivity, education, health, water, sanitation, and",0
+solomonislands_2020_SecurityStrategy,368,communication services which cross all sectors.,0
+solomonislands_2020_SecurityStrategy,369,"Projects like the Tina River Hydropower Project will provide reliable power supplies, and will simultaneously promote the use of renewable energy.",0
+solomonislands_2020_SecurityStrategy,370,The addition of electricity to remote areas is important in helping to increase rural development.,0
+solomonislands_2020_SecurityStrategy,371,"Solomon Islands communication infrastructure is also a critical component of the country’s economy, underlying the operations of business, public safety organisations, and government.",0
+solomonislands_2020_SecurityStrategy,372,"The private sector, as owners and operators of the majority of communications infrastructure, is the primary entity responsible for protecting communication infrastructure and assets.",0
+solomonislands_2020_SecurityStrategy,373,The government works closely with the private sector to ensure that communication is reliable and that national leadership is able to communicate in times of crisis in order to effect response and recovery operations.,0
+solomonislands_2020_SecurityStrategy,374,The installation of the undersea fibre optic cable linking Solomon Islands to Australia will include the private sector as a stakeholder in securing sector infrastructure and assets.,0
+solomonislands_2020_SecurityStrategy,375,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,376,- Support the national Infrastructure,0
+solomonislands_2020_SecurityStrategy,377,plan 2013 – 2023.,0
+solomonislands_2020_SecurityStrategy,378,- Support and implement the,0
+solomonislands_2020_SecurityStrategy,379,National energy strategic plan.,0
+solomonislands_2020_SecurityStrategy,380,- Support and implement.,0
+solomonislands_2020_SecurityStrategy,381,Communication Strategic Plan.,0
+solomonislands_2020_SecurityStrategy,382,"- Build, refurbish and expand all",0
+solomonislands_2020_SecurityStrategy,383,"provincial substations, institution, and infrastructure.",0
+solomonislands_2020_SecurityStrategy,384,- Establish and support the local,0
+solomonislands_2020_SecurityStrategy,385,Road Authority,0
+solomonislands_2020_SecurityStrategy,386,"P a g e 16 NSG 9: Safeguard the country’s natural resources, environment and, anticipate, prepare for and confront climate change",0
+solomonislands_2020_SecurityStrategy,387,"Over the last decade, economic growth in Solomon Islands was largely driven by the resources sector.",0
+solomonislands_2020_SecurityStrategy,388,"The country’s resources contribute significantly to the generation of national wealth, with more than half of Solomon Islands’ GDP being provided by the forestry sector.",0
+solomonislands_2020_SecurityStrategy,389,"Effectively managing the forestry sector remains a challenge, and unsustainable logging has had serious impacts on forest land availability, resulting in significant loss in forestry resources including biodiversity.",0
+solomonislands_2020_SecurityStrategy,390,Protecting Solomon Islands environment and natural resources is a government priority.,0
+solomonislands_2020_SecurityStrategy,391,"Solomon Islands, therefore, will continue to improve its laws and step up its compliance, enforcements, education and holistic management approaches.",0
+solomonislands_2020_SecurityStrategy,392,"The proper regulation, management, and conservation of Solomon Islands’ natural resources is essential for on-going economic prosperity and for maintaining community sustainability.",0
+solomonislands_2020_SecurityStrategy,393,Sustainability assures that we are conserving for the future development of our future generations.,0
+solomonislands_2020_SecurityStrategy,394,Solomon Islands must take safeguard measures to promote sustainable use of its natural resources and also strengthen its adaptation strategies against climate change.,0
+solomonislands_2020_SecurityStrategy,395,Climate Change,0
+solomonislands_2020_SecurityStrategy,396,"Like most countries within the Pacific Islands region, Solomon Islands is extremely vulnerable to climate change and the associated sea-level rise.",0
+solomonislands_2020_SecurityStrategy,397,Climate change impacts Solomon Islands in many ways.,0
+solomonislands_2020_SecurityStrategy,398,Sea-level rise is an immediate concern as rising sea-levels cause widespread erosion and inundation of low-lying atolls in the Pacific Islands region.,0
+solomonislands_2020_SecurityStrategy,399,Solomon Islands has seen annual sea levels rise by as much as 10mm over the last two decades.,0
+solomonislands_2020_SecurityStrategy,400,"Erosion and inundation result in large swaths of land being washed into the sea or submerged, which has the potential to destroy villages and to force people to relocate.",0
+solomonislands_2020_SecurityStrategy,401,"In 2018 Pacific Islands Forum, Leaders affirm that climate change presents the single greatest threat to the livelihood, security and wellbeing of Pacific people.",0
+solomonislands_2020_SecurityStrategy,402,"Under this commitment, Solomon Islands will work with regional and international partners in advocating climate responsibility and working towards building resilient communities.",0
+solomonislands_2020_SecurityStrategy,403,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,404,- Conduct robust EIAs for all,0
+solomonislands_2020_SecurityStrategy,405,development projects and commercial undertakings.,0
+solomonislands_2020_SecurityStrategy,406,- Increase compliance with,0
+solomonislands_2020_SecurityStrategy,407,environmental safeguards therefore reduce pollution.,0
+solomonislands_2020_SecurityStrategy,408,- Strengthen resilience and adaptive,0
+solomonislands_2020_SecurityStrategy,409,capacity to climate-related hazards and natural disasters.,0
+solomonislands_2020_SecurityStrategy,410,- Integrate climate change measures,0
+solomonislands_2020_SecurityStrategy,411,"in to Solomon Islands Government policies, strategies, and planning ;",0
+solomonislands_2020_SecurityStrategy,412,"- Improve education, awareness, and",0
+solomonislands_2020_SecurityStrategy,413,"capacity on climate change mitigation, adaption, impact reduction, and early warning system.",0
+solomonislands_2020_SecurityStrategy,414,- Promote mechanisms for raising,0
+solomonislands_2020_SecurityStrategy,415,"capacity for effective climate change-related planning and management, including focusing on women, youth, and local and marginalised communities.",0
+solomonislands_2020_SecurityStrategy,416,P a g e 17,0
+solomonislands_2020_SecurityStrategy,417,"- Review Mines and Mineral Act,",0
+solomonislands_2020_SecurityStrategy,418,and Environmental Act.,0
+solomonislands_2020_SecurityStrategy,419,- Set high penalties for breaches of,0
+solomonislands_2020_SecurityStrategy,420,environmental safeguards.,0
+solomonislands_2020_SecurityStrategy,421,"NSG 10: Respond to threats, crises, and disasters",0
+solomonislands_2020_SecurityStrategy,422,"As a nation, Solomon Islands must have some capacity to provide a first response to threats, crises and disasters.",0
+solomonislands_2020_SecurityStrategy,423,"To date, that first response capacity is very limited and a lot more work needs to be done to build this capacity.",0
+solomonislands_2020_SecurityStrategy,424,"Solomon Islands is susceptible to a wide range of hazards, such as cyclones, storm surges, floods, drought, earthquakes, tsunamis, landslides, volcanic eruptions, fires, agriculture pests and diseases, aviation and maritime disasters, marine pollution, and other man-made threats, including unexploded ordnance, and the civil impacts of conflict.",0
+solomonislands_2020_SecurityStrategy,425,"These existing hazards are magnified as climate change causes changes in rainfall patterns, increased severity of storms, and rises in sea levels.",0
+solomonislands_2020_SecurityStrategy,426,"These vulnerabilities are also intensified by poverty, population growth, and continued urbanisation.",0
+solomonislands_2020_SecurityStrategy,427,"Natural disasters, in particular, can severely impact the national economy and test the country’s ability to provide support and assistance to all of its people.",0
+solomonislands_2020_SecurityStrategy,428,"Therefore, effectively manage all types of emergencies, in building capability to prepare for disasters in order to reduce or eliminate long-term effects to people and their property from hazards and to respond to and recover from major incidents.",0
+solomonislands_2020_SecurityStrategy,429,"The National Disaster Management Plan 2018, developed under the strategic oversight and direction of the National Disaster Council, provides for the",0
+solomonislands_2020_SecurityStrategy,430,institutional arrangements that allow the government to effectively manage disasters within the country.,0
+solomonislands_2020_SecurityStrategy,431,"The plan includes elements of preparedness and early warning, response, and recovery arrangements at all levels of government and with the private and non-profit sectors.",0
+solomonislands_2020_SecurityStrategy,432,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,433,- Support and strengthen the,0
+solomonislands_2020_SecurityStrategy,434,implementation of the national emergency response plan.,0
+solomonislands_2020_SecurityStrategy,435,- Supporting self-help at all levels of,0
+solomonislands_2020_SecurityStrategy,436,government and avoiding dependence.,0
+solomonislands_2020_SecurityStrategy,437,- Leading disaster response and,0
+solomonislands_2020_SecurityStrategy,438,coordinating internal and external support through government arrangements.,0
+solomonislands_2020_SecurityStrategy,439,- Utilizing assessment as the key to,0
+solomonislands_2020_SecurityStrategy,440,effective response.,0
+solomonislands_2020_SecurityStrategy,441,- Delivering response through the,0
+solomonislands_2020_SecurityStrategy,442,sectors and through provincial and local arrangements.,0
+solomonislands_2020_SecurityStrategy,443,- Coordinating response and,0
+solomonislands_2020_SecurityStrategy,444,"providing support through national arrangements involving sectors, partners, and NGO’s and regional support.",0
+solomonislands_2020_SecurityStrategy,445,- Informing roles through explicit,0
+solomonislands_2020_SecurityStrategy,446,standard operating procedures and processes.,0
+solomonislands_2020_SecurityStrategy,447,- Community awareness and,0
+solomonislands_2020_SecurityStrategy,448,preparedness for disaster response.,0
+solomonislands_2020_SecurityStrategy,449,NSG 11: Promote a healthy and prosperous population,0
+solomonislands_2020_SecurityStrategy,450,Health Security,0
+solomonislands_2020_SecurityStrategy,451,Health Security depends on reducing vulnerability to health threats through collective public health action.,0
+solomonislands_2020_SecurityStrategy,452,"Access to core public health functions, both in Honiara and within the provinces, provides",0
+solomonislands_2020_SecurityStrategy,453,P a g e 18,0
+solomonislands_2020_SecurityStrategy,454,the foundation for health security.,0
+solomonislands_2020_SecurityStrategy,455,"However, health care service delivery in Solomon Islands is challenged by the country’s geography, funding, resources, and capabilities.",0
+solomonislands_2020_SecurityStrategy,456,"Health threats such as NCDs, malnutrition, obesity, and endemic diseases such as malaria, diabetes, and dengue are preventable, yet lead to premature death.",0
+solomonislands_2020_SecurityStrategy,457,"Women’s access to health and family planning services is particularly lacking in rural areas, and infant and child mortality rates remain high.",0
+solomonislands_2020_SecurityStrategy,458,Improper water and sanitation services are a further threat to health.,0
+solomonislands_2020_SecurityStrategy,459,"In addition to Solomon Islands’ health security, newly emerging and re-emerging infectious diseases travel fast in our globalised world in which Solomon Islands is not insulated.",0
+solomonislands_2020_SecurityStrategy,460,"A breach of health security, like a disease outbreak, has the potential to impact national security.",0
+solomonislands_2020_SecurityStrategy,461,"Also, health emergencies may lead to widespread displacement, nationally and possibly across borders, which has the potential to lead to increased tension and potential security issues.",0
+solomonislands_2020_SecurityStrategy,462,"Solomon Islands National Health Security Plan 2016-2020, developed by the Ministry of Health and Medical Services (MHMS), focuses on improving Solomon Islands’ health sector through improving National Health Service coverage and quality, and by building strong partnerships to ensure the country provides for the health of its people.",0
+solomonislands_2020_SecurityStrategy,463,"The overall goal of MHMS efforts is to achieve universal health coverage in Solomon Islands, so that all people can access and use preventive, curative, rehabilitative, and palliative health services.",0
+solomonislands_2020_SecurityStrategy,464,"Within MHMS, PHESU contributes national health efforts through three major programs:",0
+solomonislands_2020_SecurityStrategy,465,- Surveillance and early warning,0
+solomonislands_2020_SecurityStrategy,466,systems for pandemic and outbreaks of disease.,0
+solomonislands_2020_SecurityStrategy,467,- Preventing and responding to,0
+solomonislands_2020_SecurityStrategy,468,infectious diseases and emerging diseases; and,0
+solomonislands_2020_SecurityStrategy,469,- Disaster risk management for,0
+solomonislands_2020_SecurityStrategy,470,health.,0
+solomonislands_2020_SecurityStrategy,471,A critical function of a health system is the ability to manage and respond to public health risk.,0
+solomonislands_2020_SecurityStrategy,472,"This includes traditional public health risks management measures such as disease surveillance, screening, contact tracing, quarantine and emergency responses, as well as regulatory measures to manage emerging public health risk such as antimicrobial resistance, breastmilk substitute, and rising noncommunicable disease",0
+solomonislands_2020_SecurityStrategy,473,"The Environmental Health Division is also part of the efforts mentioned above in the implementation of the IRH, with a focus that extends beyond service delivery to work toward a holistic approach, recognizing the impact on water, food, air quality, waste treatment, and other environmental considerations on health.",0
+solomonislands_2020_SecurityStrategy,474,The coronavirus pandemic has risen the need and importance to strengthen our public health system.,0
+solomonislands_2020_SecurityStrategy,475,Food Security,0
+solomonislands_2020_SecurityStrategy,476,"Food security in Solomon Islands will continue to be challenged by climate change, a growing population, rising food prices, environmental stressors, and new pests and plant diseases.",0
+solomonislands_2020_SecurityStrategy,477,These threats require a greater effort in mitigation and approach to make sure Solomon Islanders have access to healthy food through,0
+solomonislands_2020_SecurityStrategy,478,P a g e 19,0
+solomonislands_2020_SecurityStrategy,479,affordable price and a continuous food supply.,0
+solomonislands_2020_SecurityStrategy,480,"Increased diversification in agriculture, livestock, and aquaculture are additional efforts that will contribute to Solomon Islands food security and resilience to food-related threats and challenges.",0
+solomonislands_2020_SecurityStrategy,481,"These efforts will help to reduce the country’s heavy reliance on imported food, and help to counter the adverse health effects contributed to increased cases of NCDs in Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,482,Education,0
+solomonislands_2020_SecurityStrategy,483,"Access to quality education in Solomon Islands is essential to building the capacity for growth and to meeting the manpower needs that support increased growth and improved livelihoods, which enhance people’s well-being.",0
+solomonislands_2020_SecurityStrategy,484,"It is the goal of Solomon Islands to ensure inclusive and equitable quality education, and to promote lifelong learning opportunities for all citizens.",0
+solomonislands_2020_SecurityStrategy,485,"Education-related challenges have contributed to conflict through a lack of access, limited resources, and a Western curriculum that challenges traditional ways.",0
+solomonislands_2020_SecurityStrategy,486,"Solomon Islands has made progress in increasing education access at primary and secondary levels, and the government is making strides to increase access.",0
+solomonislands_2020_SecurityStrategy,487,Based on the guidance of the NDS.,0
+solomonislands_2020_SecurityStrategy,488,"Solomon Islands Government will continue working to provide universal access to quality education for all children, improved access to technical, vocational training, and higher education.",0
+solomonislands_2020_SecurityStrategy,489,"The government’s continued commitment to education is essential for engaging the nation’s rapidly growing youth population in order to reduce conflict, promote peace and",0
+solomonislands_2020_SecurityStrategy,490,"security, and develop the country’s human capital for economic success.",0
+solomonislands_2020_SecurityStrategy,491,Strategic Action,0
+solomonislands_2020_SecurityStrategy,492,- Support the implementation of the,0
+solomonislands_2020_SecurityStrategy,493,National Health Strategic plan.,0
+solomonislands_2020_SecurityStrategy,494,- Strengthening public Heath in,0
+solomonislands_2020_SecurityStrategy,495,addressing Environmental and public health threats.,0
+solomonislands_2020_SecurityStrategy,496,- Refurbish and develop all health,0
+solomonislands_2020_SecurityStrategy,497,facilities in the country.,0
+solomonislands_2020_SecurityStrategy,498,- Formulate a health national,0
+solomonislands_2020_SecurityStrategy,499,emergency response plan.,0
+solomonislands_2020_SecurityStrategy,500,- Coordinate multi-sectorial Heath,0
+solomonislands_2020_SecurityStrategy,501,Reponses to health security issues.,0
+solomonislands_2020_SecurityStrategy,502,- Formulate and implement a,0
+solomonislands_2020_SecurityStrategy,503,national NCD strategy.,0
+solomonislands_2020_SecurityStrategy,504,- Review Environmental Health Act,0
+solomonislands_2020_SecurityStrategy,505,and Regulation.,0
+solomonislands_2020_SecurityStrategy,506,- Enhance and promote sustainable,0
+solomonislands_2020_SecurityStrategy,507,agriculture to support food security.,0
+solomonislands_2020_SecurityStrategy,508,NSG 12: Protect the rights of all citizens,0
+solomonislands_2020_SecurityStrategy,509,"Every citizen regardless of race, creed and ethnicity, must be a free person whose rights are protected by the Constitution and UN Charter.",0
+solomonislands_2020_SecurityStrategy,510,"Solomon Island is a diverse nation: predominantly Melanesian of around 95% and a small population of Polynesian, Micronesian, Chinese, and European.",0
+solomonislands_2020_SecurityStrategy,511,"In terms of religion, Solomon Island is 92% Christian with 8% of other faiths.",0
+solomonislands_2020_SecurityStrategy,512,"The diverse range of backgrounds, cultures, perspectives, skills, and experiences of the Solomon Islands’ population can be harnessed to ensure the country is prosperous.",0
+solomonislands_2020_SecurityStrategy,513,"To succeed, Solomon Islands must draw on the potential of all of its people, and the government must be a champion for",0
+solomonislands_2020_SecurityStrategy,514,P a g e 20,0
+solomonislands_2020_SecurityStrategy,515,"communities and individuals that are vulnerable to violence, abuse, and neglect – such as women and girls, ethnic and religious minorities, the elderly, and people with disabilities.",0
+solomonislands_2020_SecurityStrategy,516,"The NDS recognises that sustainable, inclusive, social and economic development must be supported by improved gender equality, and support for the disadvantaged and the vulnerable.",0
+solomonislands_2020_SecurityStrategy,517,"Furthermore, the benefits of development must be more equitably distributed to ensure that all men and women, in particular the vulnerable, have equal rights to economic resources as well as access to basic services.",0
+solomonislands_2020_SecurityStrategy,518,Gender,0
+solomonislands_2020_SecurityStrategy,519,Gender inequality deprives women and girls of their basic rights and opportunities.,0
+solomonislands_2020_SecurityStrategy,520,"Gender inequality is prevalent in Solomon Islands, and there are high levels of gender-based violence, which ranges from sexual violence, coercion, and emotional and/or physical violence.",0
+solomonislands_2020_SecurityStrategy,521,"Achieving gender equality and the empowerment of women and girls will require a vigorous effort from the Solomon Islands Government, including legal frameworks, to counter gender-based discrimination.",0
+solomonislands_2020_SecurityStrategy,522,The role and place of women in society is an essential element of any country and promoting gender equality and empowering women remains an important objective for Solomon Islands in order to increase the political and economic participation of women.,0
+solomonislands_2020_SecurityStrategy,523,Current efforts are based on four key areas:,0
+solomonislands_2020_SecurityStrategy,524,"Participation – Ensuring women equal participation and influence with men, and promoting gender equality in peace and",0
+solomonislands_2020_SecurityStrategy,525,"security decision making processes at the local, national and international level.",0
+solomonislands_2020_SecurityStrategy,526,"Protection – Working towards the full implementation of all laws that protect the rights of all women and girls, along with special measures to protect women and girls from gender-based and sexual violence.",0
+solomonislands_2020_SecurityStrategy,527,"Prevention – Improving the strategies for preventing all forms of violence against women and girls, involving women and integrating gender considering into security activities and conflict prevention, and challenging discriminatory gender norms, attitudes, and behaviour.",0
+solomonislands_2020_SecurityStrategy,528,Recovery and Reconciliation Strengthening women’s capabilities and agency in recovery processes and responding to the particular needs of women and girls when rebuilding and healing after conflict.,0
+solomonislands_2020_SecurityStrategy,529,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,530,- Protect PLWD rights and,0
+solomonislands_2020_SecurityStrategy,531,provide facilities for them in the country.,0
+solomonislands_2020_SecurityStrategy,532,- Ensure national policies are,0
+solomonislands_2020_SecurityStrategy,533,inclusive.,0
+solomonislands_2020_SecurityStrategy,534,- Support the Fight on violence,0
+solomonislands_2020_SecurityStrategy,535,against women.,0
+solomonislands_2020_SecurityStrategy,536,NSG 13: Protect Maritime security,0
+solomonislands_2020_SecurityStrategy,537,Solomon Island as a maritime nation depends largely on its maritime resources.,0
+solomonislands_2020_SecurityStrategy,538,"It is, therefore, critical that our maritime boundaries are protected.",0
+solomonislands_2020_SecurityStrategy,539,"Protecting our marine jurisdiction, whose threats are multi-faceted, is a government responsibility.",0
+solomonislands_2020_SecurityStrategy,540,"However, the vastness of Solomon Islands maritime jurisdiction is a significant challenge.",0
+solomonislands_2020_SecurityStrategy,541,National capacity,0
+solomonislands_2020_SecurityStrategy,542,P a g e 21,0
+solomonislands_2020_SecurityStrategy,543,"to protect Solomon Islands maritime boundaries and territorial integrity, and to mitigate threats must be developed.",0
+solomonislands_2020_SecurityStrategy,544,Maritime security is important to Solomon Islands as it links to our economic development and livelihood.,0
+solomonislands_2020_SecurityStrategy,545,"Also, much of the trading, either internationally or locally, happen via the marine water.",0
+solomonislands_2020_SecurityStrategy,546,"Thus, supporting international order, in making sure open sea lanes and keeping it from dispute, is crucial.",0
+solomonislands_2020_SecurityStrategy,547,Solomon Island EEZ is 1.6m sq km and the challenge with monitoring such huge maritime boundary.,0
+solomonislands_2020_SecurityStrategy,548,"Given the limited resource available to monitor the country’s maritime domain, effective control over the country’s maritime boundaries and resources is achieved through a concerted regional effort.",0
+solomonislands_2020_SecurityStrategy,549,"FFA monitoring, control and Surveillance is a key programme supporting our national effort in protecting our resource from illegal harvesting.",0
+solomonislands_2020_SecurityStrategy,550,"Solomon Islands will continue to work collaboratively with International and regional partners, and organisations such as, PIF, FFA and Pacific Maritime Security Program are to support our maritime domain.",0
+solomonislands_2020_SecurityStrategy,551,Royal Solomon Islands Police Maritime,0
+solomonislands_2020_SecurityStrategy,552,Royal Solomon Islands police maritime plays a critical role in in our maritime security.,0
+solomonislands_2020_SecurityStrategy,553,"The RSIPF maritime is responsible for doing territorial surveillance, border patrolling and reconnaissance, monitoring our EEZ and protecting against illegal entry into our water.",0
+solomonislands_2020_SecurityStrategy,554,"The Police Maritime is, also, the first responder to calls, during disasters and emergencies.",0
+solomonislands_2020_SecurityStrategy,555,"The donation, by Australia, of the new guardian patrol boat, and one other, yet to be delivered, was a boost to our maritime security.",0
+solomonislands_2020_SecurityStrategy,556,A most,0
+solomonislands_2020_SecurityStrategy,557,"recently donated speed craft has, also, given additional support to the police’s role on policing and protecting our borders.",0
+solomonislands_2020_SecurityStrategy,558,This assets will also help to assist our fight against IUU which is a major threat to the security and long-term sustainability of Solomon Island Tuna fisheries,0
+solomonislands_2020_SecurityStrategy,559,Solomon Island Marine Safety Administration,0
+solomonislands_2020_SecurityStrategy,560,Solomon Islands Marine Safety Administration plays a significant role in our maritime security.,0
+solomonislands_2020_SecurityStrategy,561,"Solomon Islands, as a maritime country plays a critical role in our economy, both nationally and globally.",0
+solomonislands_2020_SecurityStrategy,562,SIMSA adopts the International Code for Security of Ships and Ports facilities.,0
+solomonislands_2020_SecurityStrategy,563,SIMSA’s role in local regulating local ships is crucial in making sure that ships comply with the marine law to avoid accidents at sea.,0
+solomonislands_2020_SecurityStrategy,564,"Also, they play a critical role in working with international shipping company and tracking ships coming in our out of our waters.",0
+solomonislands_2020_SecurityStrategy,565,"Importantly, they work closely with other relevant agencies to make sure both international and local ships adhere to the ISPS code.",0
+solomonislands_2020_SecurityStrategy,566,"Also, the ports facilities are to be maintained and safe for ships.",0
+solomonislands_2020_SecurityStrategy,567,"Finally, SIMSA is, also, responsible for marine surveillance, and protecting marine infrastructure.",0
+solomonislands_2020_SecurityStrategy,568,Strategic Action,0
+solomonislands_2020_SecurityStrategy,569,- Develop a maritime strategic plan.,0
+solomonislands_2020_SecurityStrategy,570,- Support Institutional strengthen,0
+solomonislands_2020_SecurityStrategy,571,and information sharing.,0
+solomonislands_2020_SecurityStrategy,572,- Improve coordination and,0
+solomonislands_2020_SecurityStrategy,573,collaboration among maritime related agencies.,0
+solomonislands_2020_SecurityStrategy,574,P a g e 22,0
+solomonislands_2020_SecurityStrategy,575,- Strengthen and enhance marine,0
+solomonislands_2020_SecurityStrategy,576,security capabilities.,0
+solomonislands_2020_SecurityStrategy,577,"- Enhance cooperation with FFA,",0
+solomonislands_2020_SecurityStrategy,578,regional and international organization on maritime.,0
+solomonislands_2020_SecurityStrategy,579,- Initiate a Coast Guard to support,0
+solomonislands_2020_SecurityStrategy,580,Police Maritime and SIMSA.,0
+solomonislands_2020_SecurityStrategy,581,- Strengthen the RSIPF Maritime,0
+solomonislands_2020_SecurityStrategy,582,capacity.,0
+solomonislands_2020_SecurityStrategy,583,PART 4 NATIONAL SECURITY GOVERNANCE STRUCTURE,0
+solomonislands_2020_SecurityStrategy,584,"The Solomon Islands Government, under the direction of the cabinet, will continue to protect national security through ensuring government agencies, and national security stakeholders are united in purpose and mission under the strategic guidance provided by the NSS.",0
+solomonislands_2020_SecurityStrategy,585,"Importantly, NSS is a framework developed to coordinate and integrate national security efforts within ministerial policy, and facilitate information sharing to drive coordination and decision making within the government.",0
+solomonislands_2020_SecurityStrategy,586,The National Security governance structure will become an essential system to be triggered during national security events.,0
+solomonislands_2020_SecurityStrategy,587,"A new legislation must be made to support the role of the National Security System (NSS) and to protect its independence, as part of the government’s effort to putting this system in place.",0
+solomonislands_2020_SecurityStrategy,588,Figure 1.,0
+solomonislands_2020_SecurityStrategy,589,Illustrate national security governance structure.,0
+solomonislands_2020_SecurityStrategy,590,National Security Council,0
+solomonislands_2020_SecurityStrategy,591,The National Security Council (NSC) will be the highest ministerial decision-making body on national security matters.,0
+solomonislands_2020_SecurityStrategy,592,"The NSC, placed within the Office of the Prime Minister and Cabinet, will serve as the government’s principal forum for addressing national security and foreign policy matters with senior national security officials and cabinet officials.",0
+solomonislands_2020_SecurityStrategy,593,The primary function of the NSC will be to advise and assist the Prime Minister and Cabinet on national security and foreign policy.,0
+solomonislands_2020_SecurityStrategy,594,"The NSC will serve as the government’s principal body for supervising national security policy development, implementation, and accountability.",0
+solomonislands_2020_SecurityStrategy,595,P a g e 23,0
+solomonislands_2020_SecurityStrategy,596,The NSC will be chaired by the Prime Minister.,0
+solomonislands_2020_SecurityStrategy,597,"Its regular members will be the Deputy Prime Minister; the Minister of Foreign Affairs and External Trade; the Minister of Finance and Treasury; the Minister of Police, National Security, and Correctional Services; and the Minister for Provincial Government and Institutional Strengthening.",0
+solomonislands_2020_SecurityStrategy,598,"The PM’s National Security Advisor, RSIPF Commissioner, presents intelligence from the RSIPF Intelligence Unit, and the Attorney-General also attends as contributing advisor.",0
+solomonislands_2020_SecurityStrategy,599,Other ministers and senior government officials may be invited to attend NSC meetings when appropriate.,0
+solomonislands_2020_SecurityStrategy,600,National Security Advisory Committee,0
+solomonislands_2020_SecurityStrategy,601,The National Security Advisory Committee (NSAC) will be the peak officials-level committee considering national security matters.,0
+solomonislands_2020_SecurityStrategy,602,The NSAC will directly support the NSC as an inter-ministerial committee that considers all major policy matters to be put before the NSC.,0
+solomonislands_2020_SecurityStrategy,603,The NSAC will provide the support needed to facilitate the coordination of national security matters across the government.,0
+solomonislands_2020_SecurityStrategy,604,"NSAC will be comprised of the Permanent Secretaries for each respective Ministry, and will also be represented by a Minister on the NSC as well as representatives from the Solomon Islands Government intelligence community and other national security related agencies.",0
+solomonislands_2020_SecurityStrategy,605,"NSAC members will include the Secretary to Cabinet as Chair; Permanent Secretary (PS) Ministry of Foreign Affairs and Trade; PS Ministry of Finance and Treasury; PS MPNSCS; PS Ministry of Communication and Aviation; PS Ministry of Health and Medical Services; PS Ministry of Provincial Government and Institutional Strengthening; PS Ministry of Rural Development; PS Ministry of Commerce, Industry, Labour and Immigration; PS Ministry of Agriculture and Livestock; the National Security Advisor; PS Ministry of Justice and Legal Affairs; and RSIPF Commissioner.",0
+solomonislands_2020_SecurityStrategy,606,The Chair can invite any relevant stakeholder to attend NSAC’s meeting.,0
+solomonislands_2020_SecurityStrategy,607,Secretariat,0
+solomonislands_2020_SecurityStrategy,608,"The Office of the Prime Minister , Cabinet, and Ministry of Police, National Security, and Correctional Services will provide Secretariat support functions for the NSC and NSAC.",0
+solomonislands_2020_SecurityStrategy,609,National Security Working Group,0
+solomonislands_2020_SecurityStrategy,610,The National Security Working Group (NSWG) will be the directors-level committee for considering national security matters.,0
+solomonislands_2020_SecurityStrategy,611,The NSWG will directly support the NSAC as an interministerial group which considers all major matters to be put before the NSAC and supports the coordination of national security efforts across the government.,0
+solomonislands_2020_SecurityStrategy,612,"NSWG will be comprised of Directors for each respective Ministry, and represented by a Minister on the NSC and NSAC as well as representatives from the Solomon Islands Government intelligence community and other national security related agencies.",0
+solomonislands_2020_SecurityStrategy,613,"NSWG members will include the NSD Director, serving as chair; the National Security Advisor; RSIPF Deputy Commissioner for National Security and Operational Support; RSIPF Intelligence Unit Director; Immigration Division Director; SICED Comptroller; ICTSU",0
+solomonislands_2020_SecurityStrategy,614,P a g e 24,0
+solomonislands_2020_SecurityStrategy,615,"Director; Directors MECDM, Biosecurity Director; PHESU Director; TCU Director; Deputy Secretary to Cabinet, Deputy Secretary to Prime Minister, Communication Director; Finance Director of Budget; and Foreign Affairs Assistant Secretary, Director INTERPOL.",0
+solomonislands_2020_SecurityStrategy,616,Other directors and officials will be called upon to attend the NWWG meeting when required.,0
+solomonislands_2020_SecurityStrategy,617,Provincial Security Taskforce,0
+solomonislands_2020_SecurityStrategy,618,Solomon Island is made up of province that a security taskforce is require to establish at each province.,0
+solomonislands_2020_SecurityStrategy,619,"The office of the taskforce shall be established under each provincial government and works directly with the National Security Division within the Ministry of Police, National Security and Correctional Service.",0
+solomonislands_2020_SecurityStrategy,620,They will be responsible to do assessments in their respective provinces and send their report to National Security Division.,0
+solomonislands_2020_SecurityStrategy,621,National Security Division,0
+solomonislands_2020_SecurityStrategy,622,"The NSD within the Ministry of Police, National Security and Correctional Services is comprised of a Director and relevant officials needed to support national security efforts and coordination.",0
+solomonislands_2020_SecurityStrategy,623,"The NSD will serve as Secretariat for the NSWG through coordinating, providing administrative support, gathering and consolidating information, and offering evidence-based recommendations to the NSAC, as determined in NSWG meetings, for its deliberation on items that require action or warrant presentation to the NSC.",0
+solomonislands_2020_SecurityStrategy,624,The National Security division will also responsible to do impartial assessments and independent intelligence gathering to the decision makers.,0
+solomonislands_2020_SecurityStrategy,625,NSD have fundamental role in our national security system and must build its ability to gather information and make sense of changing security landscape.,0
+solomonislands_2020_SecurityStrategy,626,Strategic Actions,0
+solomonislands_2020_SecurityStrategy,627,"- Support National Security Bill to provide statutory mandate for NSC, NSAC,NSWG",0
+solomonislands_2020_SecurityStrategy,628,and PST,0
+solomonislands_2020_SecurityStrategy,629,"- Strengthen the governance, institutional arrangement, and interoperability between",0
+solomonislands_2020_SecurityStrategy,630,agencies.,0
+solomonislands_2020_SecurityStrategy,631,- Update the ministry’s existing policies and plans to reflect national security planning,0
+solomonislands_2020_SecurityStrategy,632,and efforts.,0
+solomonislands_2020_SecurityStrategy,633,- Enhance the National Security Assessment Capability to support governance structure,0
+solomonislands_2020_SecurityStrategy,634,with information and intelligence.,0
+solomonislands_2020_SecurityStrategy,635,- Facilitate Security Forum for all government agencies.,0
+solomonislands_2020_SecurityStrategy,636,- Provide strategic assessment to the NSAC and NSC,0
+solomonislands_2020_SecurityStrategy,637,P a g e 25,0
+solomonislands_2020_SecurityStrategy,638,PART 5 THE SECURITY THREAT FACING SOLOMON ISLANDS,0
+solomonislands_2020_SecurityStrategy,639,"The table, below, discusses the suite of security threats to which Solomon Islands is exposed ranging both from external and internal risks.",0
+solomonislands_2020_SecurityStrategy,640,However this list is not ultimate as the security landscape of Solomon Islands changes over time.,0
+solomonislands_2020_SecurityStrategy,641,Table 1: Security Threats Facing Solomon Islands,0
+solomonislands_2020_SecurityStrategy,642,Type of Risk Discussion,0
+solomonislands_2020_SecurityStrategy,643,Climate Change Climate Change is the number one global security risk facing Solomon,0
+solomonislands_2020_SecurityStrategy,644,Islands.,0
+solomonislands_2020_SecurityStrategy,645,"Climate change includes sea level rise, increasing intensity of cyclones, droughts and floods and temperature rise.",0
+solomonislands_2020_SecurityStrategy,646,"This risk is already eventuating and lives of citizens are being affected especially on lowlying atolls, small islands, and artificial islands.",0
+solomonislands_2020_SecurityStrategy,647,SIG must invest funds on adaptation and mitigating strategies.,0
+solomonislands_2020_SecurityStrategy,648,Heath Security Many Solomon Islanders have lost their lives because of diseases such,0
+solomonislands_2020_SecurityStrategy,649,as NCDs and cancer with many more are at risk.,0
+solomonislands_2020_SecurityStrategy,650,"Greater awareness on quality life styles, as well as funding improvements to the health system, will save lives.",0
+solomonislands_2020_SecurityStrategy,651,Also Pandemics like coronavirus (Covid-19) spreading across regions and the globe has shown us how vulnerable we are.,0
+solomonislands_2020_SecurityStrategy,652,Solomon Islands’ lack of robust health care system will be disastrous if a breach of our border efforts.,0
+solomonislands_2020_SecurityStrategy,653,Also Covid-19 has really tested our health system and the government capabilities in addressing health security issues.,0
+solomonislands_2020_SecurityStrategy,654,"Solomon Islands, as a sovereign and independent nation, will make",0
+solomonislands_2020_SecurityStrategy,655,"Foreign sure no foreign government, or their other proxies, influence its Interference democracy, values and principles.",0
+solomonislands_2020_SecurityStrategy,656,P a g e 26,0
+solomonislands_2020_SecurityStrategy,657,Climate Change Climate Change is the number one global security risk facing Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,658,"Climate change includes sea level rise, increasing intensity of cyclones, droughts and floods and temperature rise.",0
+solomonislands_2020_SecurityStrategy,659,"This risk is already eventuating and lives of citizens are being affected especially on low- lying atolls, small islands, and artificial islands.",0
+solomonislands_2020_SecurityStrategy,660,SIG must invest funds on adaptation and mitigating strategies.,0
+solomonislands_2020_SecurityStrategy,661,Heath Security Many Solomon Islanders have lost their lives because of diseases such as NCDs and cancer with many more are at risk.,0
+solomonislands_2020_SecurityStrategy,662,"Greater awareness on quality life styles, as well as funding improvements to the health system, will save lives.",0
+solomonislands_2020_SecurityStrategy,663,Also Pandemics like coronavirus (Covid-19) spreading across regions and the globe has shown us how vulnerable we are.,0
+solomonislands_2020_SecurityStrategy,664,Solomon Islands’ lack of robust health care system will be disastrous if a breach of our border efforts.,0
+solomonislands_2020_SecurityStrategy,665,Also Covid-19 has really tested our health system and the government capabilities in addressing health security issues.,0
+solomonislands_2020_SecurityStrategy,666,"Foreign Interference Solomon Islands, as a sovereign and independent nation, will make sure no foreign government, or their other proxies, influence its democracy, values and principles.",0
+solomonislands_2020_SecurityStrategy,667,Given our porous borders SI is exposed to transnational crimes.,0
+solomonislands_2020_SecurityStrategy,668,"These include,especially, drug trafficking, money laundering, people smuggling, small arms smuggling, counterfeit goods, trading of wildlife, and kidnapping,which pose serious risks for Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,669,SI must develop responses and capacity to deal with such emerging threats.,0
+solomonislands_2020_SecurityStrategy,670,Border Security Strengthening control over our borders and immigration is central to our National Security and economic prosperity.,0
+solomonislands_2020_SecurityStrategy,671,The new National border strategy is a step in the right direction in our governments’ effort to protect its borders.,0
+solomonislands_2020_SecurityStrategy,672,"Ethnic Conflicts Although an ethnic tension has happened in the Solomon’s in the late nineties through to the early parts of the 20th century, and despite our cultural diversity, it is remotely likely that we will see another in Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,673,The provision is Government must continue to invest in economic development to create prosperity and ensure everyone is contented.,0
+solomonislands_2020_SecurityStrategy,674,Transnational crimes Given our porous borders SI is exposed to transnational crimes.,0
+solomonislands_2020_SecurityStrategy,675,"These include,especially, drug trafficking, money laundering, people smuggling, small arms smuggling, counterfeit goods, trading of wildlife, and kidnapping,which pose serious risks for Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,676,SI must develop responses and capacity to deal with such emerging threats.,0
+solomonislands_2020_SecurityStrategy,677,"Cyber threats Advances in ICT have revolutionised all aspects of Solomon Islands society by allowing for greater accessibility, mobility, convenience, efficiency, and productivity.",0
+solomonislands_2020_SecurityStrategy,678,"Solomon Islands is now dependent upon ICT – for national security, economic prosperity, and social well-being.",0
+solomonislands_2020_SecurityStrategy,679,"However, there is a huge risk associated with it, against which Solomon Islands must utilise its safeguards to protect its citizens against cyber threats.",0
+solomonislands_2020_SecurityStrategy,680,Terrorism A terrorist attack on our soil is considered remote at the moment.,0
+solomonislands_2020_SecurityStrategy,681,"However, the global risk of indiscriminate terrorist attacks remains a prospective concern for Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,682,"Land disputes Over the years, major developments have come to a standstill due to land disputes.",0
+solomonislands_2020_SecurityStrategy,683,"This has been widespread across Solomon Islands and has severely hindered investments and developments, and, therefore, causing a considerable security challenge for Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,684,P a g e 27,0
+solomonislands_2020_SecurityStrategy,685,Political & Social instability The nature of our politics and frustrations over lack of development imply riots will remain a risk to national security.,0
+solomonislands_2020_SecurityStrategy,686,The government will continue to address this issues through a whole of government development approach.,0
+solomonislands_2020_SecurityStrategy,687,"Pest Infestation Risk of invasive species, pest and infectious diseases in crops and livestock is a threat to Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,688,"The introduction of new pests and diseases has the potential to jeopardise the economy and people’s wellbeing, and must be mitigated.",0
+solomonislands_2020_SecurityStrategy,689,The need for capacitating the Bio- security and further strengthening its roles on entry points is crucial for our national security.,0
+solomonislands_2020_SecurityStrategy,690,Corruption,0
+solomonislands_2020_SecurityStrategy,691,The wide-ranging consultation leading up to NSS identified corruption as one of the major threats to National Security.,0
+solomonislands_2020_SecurityStrategy,692,"The government is, therefore, committed to fight corruption and promote transparency.",0
+solomonislands_2020_SecurityStrategy,693,Unemployment The rapid increase in the population of Solomon Islands is a positive resource for the country.,0
+solomonislands_2020_SecurityStrategy,694,"However, limited employment opportunities for the increasing population is a growing concern.",0
+solomonislands_2020_SecurityStrategy,695,"The population of Solomon Islands will continue to grow over the next 33 years, and from an estimated 650,750 people to an estimated 1.351 million in 2050.",0
+solomonislands_2020_SecurityStrategy,696,This projection of population growth against the economic growth causes a disquieting trend for the government and stakeholders to deal with in terms of our national security.,0
+solomonislands_2020_SecurityStrategy,697,Environmental Security,0
+solomonislands_2020_SecurityStrategy,698,The occasion of major environmental pollution event by either a manmade or natural event will have a huge impact on our environment.,0
+solomonislands_2020_SecurityStrategy,699,"For instance, the oil spillage in Rennel and Bellona Province which causes massive damage on the sea resource and the environment.",0
+solomonislands_2020_SecurityStrategy,700,"Furthermore, an emergency response plan must be in place to protect Solomon Islands against this possibility and environmental safeguards within relevant laws must be enforced.",0
+solomonislands_2020_SecurityStrategy,701,"Resource security - Our resources, both inland and marine resources are our valuable commodity that must be protected.",0
+solomonislands_2020_SecurityStrategy,702,"In the face of increasing population and the global demand for raw materials and sea resource, Solomon Islands must be cautioned about the use and harvesting of its resources.",0
+solomonislands_2020_SecurityStrategy,703,"Security of our resources is fundamental to maintaining, sustaining and improving our quality of life.",0
+solomonislands_2020_SecurityStrategy,704,Economic Security Solomon Islands is relatively insulated from any major global economic crisis because of its huge rural sector.,0
+solomonislands_2020_SecurityStrategy,705,"However, the statues of our",0
+solomonislands_2020_SecurityStrategy,706,P a g e 28,0
+solomonislands_2020_SecurityStrategy,707,Col1 economy is disquieting that as a country we must be vigilant.,0
+solomonislands_2020_SecurityStrategy,708,"Given the geo-political power play in the region, Solomon Island must seek its economic opportunity with caution to avoid loan risk associated with contractual obligation.",0
+solomonislands_2020_SecurityStrategy,709,Influx of Foreigner Over the years the movement of people across borders has grown exponentially within the Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,710,"Given the risk associated with such mix migration, our border control must be vigilant.",0
+solomonislands_2020_SecurityStrategy,711,"Solomon Islands also needs to strengthen our immigration, customs and biosecurity policies in order to defend our country from illegal entries of any kind.",0
+solomonislands_2020_SecurityStrategy,712,This effort will contribute to protecting our sovereignty.,0
+solomonislands_2020_SecurityStrategy,713,Limited and Lack of Development Development is a measure of prosperity.,0
+solomonislands_2020_SecurityStrategy,714,"When it is limited or lacking, citizens are frustrated and resort to unlawful activities that cause security concerns.",0
+solomonislands_2020_SecurityStrategy,715,P a g e 29,0
+solomonislands_2020_SecurityStrategy,716,PART 6 Conclusion,0
+solomonislands_2020_SecurityStrategy,717,The NSS will be a living document and will be continuously updated to ensure it remains relevant.,0
+solomonislands_2020_SecurityStrategy,718,"Although the intention is to foreshadow long-term strategies, perhaps designing a five-year rolling strategy is a much better approach as has been envisaged.",0
+solomonislands_2020_SecurityStrategy,719,"However, it will be flexible, and an update will be made whenever it is required.",0
+solomonislands_2020_SecurityStrategy,720,This would allow for new ideas to be incorporated along the way as we seek to keep improving the NSS.,0
+solomonislands_2020_SecurityStrategy,721,"Overall, this strategy will serve its purpose as a roadmap for creating awareness, and coordinating national responses to any national security threat that may be looming and imminent.",0
+solomonislands_2020_SecurityStrategy,722,It can only be effective through cooperation and leadership.,0
+solomonislands_2020_SecurityStrategy,723,"Therefore, the Government is committed to provide leadership, and to support the commitment of security agencies, public safety institutions, private sectors and the communities to work together to address threats that are facing our nation.",0
+solomonislands_2020_SecurityStrategy,724,"The challenges ahead in this new security environment will be huge but we can achieve the goals in this NSS through our strong commitment, cooperation and resourcing.",0
+solomonislands_2020_SecurityStrategy,725,"Finally, it is important that the government works to create a new legislation that will provide the legal basis for legitimizing the action in enforcing the NSS.",0
+solomonislands_2020_SecurityStrategy,726,P a g e 30,0
+solomonislands_2020_SecurityStrategy,727,PART 7 Annexes,0
+solomonislands_2020_SecurityStrategy,728,Abbreviation and Acronyms,0
+solomonislands_2020_SecurityStrategy,729,ACA Anti-Corruption Act,0
+solomonislands_2020_SecurityStrategy,730,ADF Australian Defence Force,0
+solomonislands_2020_SecurityStrategy,731,ASYCUDA Automated System for Customs Data,0
+solomonislands_2020_SecurityStrategy,732,BCU Border Control Unit,0
+solomonislands_2020_SecurityStrategy,733,BSI Biosecurity Solomon Islands,0
+solomonislands_2020_SecurityStrategy,734,NBCC National Border Coordination Committee,0
+solomonislands_2020_SecurityStrategy,735,CSS Cyber Security Strategy,0
+solomonislands_2020_SecurityStrategy,736,DCP Defence Cooperation Program,0
+solomonislands_2020_SecurityStrategy,737,EEZ Exclusive Economic Zone,0
+solomonislands_2020_SecurityStrategy,738,FAO Food and Agricultural Organization (United States),0
+solomonislands_2020_SecurityStrategy,739,FAO Food and Agriculture Organization (United Nations),0
+solomonislands_2020_SecurityStrategy,740,FFA Forum Fisheries Agency,0
+solomonislands_2020_SecurityStrategy,741,GDP Gross Domestic Product,0
+solomonislands_2020_SecurityStrategy,742,ICAC Independent Commission against Corruption,0
+solomonislands_2020_SecurityStrategy,743,ICTSU Information and Communications Technology Support Unit,0
+solomonislands_2020_SecurityStrategy,744,"IUU Illegal, Unregulated and Unreported",0
+solomonislands_2020_SecurityStrategy,745,IPPO International Plant Protection Convention,0
+solomonislands_2020_SecurityStrategy,746,IRH International Health Regulations 2005,0
+solomonislands_2020_SecurityStrategy,747,MCA Ministry of Communication and Aviation,0
+solomonislands_2020_SecurityStrategy,748,MDPAC Ministry of Development Planning and Aid Coordination,0
+solomonislands_2020_SecurityStrategy,749,MHMS Ministry of Health and Medical Services,0
+solomonislands_2020_SecurityStrategy,750,"MNURP Ministry Traditional Governance, Peace and Ecclesiastical Affairs",0
+solomonislands_2020_SecurityStrategy,751,"MPNSCS Ministry of Police, National Security and Correctional Services",0
+solomonislands_2020_SecurityStrategy,752,MPS Ministry of Public Service,0
+solomonislands_2020_SecurityStrategy,753,MRD Ministry of Rural Development,0
+solomonislands_2020_SecurityStrategy,754,"MWYCFA Ministry of Women, Youths, Children, and Family Affairs",0
+solomonislands_2020_SecurityStrategy,755,NACS National Anti-Corruption Strategy,0
+solomonislands_2020_SecurityStrategy,756,NCDs Non-Communicable Diseases,0
+solomonislands_2020_SecurityStrategy,757,NDC National Disaster Council,0
+solomonislands_2020_SecurityStrategy,758,NDMO National Disaster Management Office,0
+solomonislands_2020_SecurityStrategy,759,P a g e 31,0
+solomonislands_2020_SecurityStrategy,760,NDS National Development Strategy,0
+solomonislands_2020_SecurityStrategy,761,NSC National Security Council,0
+solomonislands_2020_SecurityStrategy,762,NSAC National Security Advisory Committee,0
+solomonislands_2020_SecurityStrategy,763,NSD National Security Division,0
+solomonislands_2020_SecurityStrategy,764,NSS National Security Strategy,0
+solomonislands_2020_SecurityStrategy,765,NSWG National Security Working Group,0
+solomonislands_2020_SecurityStrategy,766,OCO Oceania Customs Organisation,0
+solomonislands_2020_SecurityStrategy,767,PHESU Public Health Emergency and Surveillance Unit,0
+solomonislands_2020_SecurityStrategy,768,PICP Pacific Islands Chiefs of Police,0
+solomonislands_2020_SecurityStrategy,769,PIF Pacific Islands Forum,0
+solomonislands_2020_SecurityStrategy,770,PIFS Pacific Island Forum Secretariat,0
+solomonislands_2020_SecurityStrategy,771,PMSP Pacific Maritime Security Program,0
+solomonislands_2020_SecurityStrategy,772,PNG Papua New Guinea,0
+solomonislands_2020_SecurityStrategy,773,PPBP Pacific Patrol Boat Program,0
+solomonislands_2020_SecurityStrategy,774,PPPO Pacific Plant Protection Organisation,0
+solomonislands_2020_SecurityStrategy,775,PS Permanent Secretary,0
+solomonislands_2020_SecurityStrategy,776,PTCA Pacific Transnational Crime Assessments,0
+solomonislands_2020_SecurityStrategy,777,PTCCC Pacific Transnational Crime Coordination Centre,0
+solomonislands_2020_SecurityStrategy,778,PTCN Pacific Transnational Crime Network,0
+solomonislands_2020_SecurityStrategy,779,RAMSI Regional Assistance Mission to Solomon Islands,0
+solomonislands_2020_SecurityStrategy,780,RSIPF Royal Solomon Islands Police Force,0
+solomonislands_2020_SecurityStrategy,781,SDG Sustainable Development Goals (United Nations),0
+solomonislands_2020_SecurityStrategy,782,SICED Solomon Islands Customs and Excise Division,0
+solomonislands_2020_SecurityStrategy,783,SIG Solomon Islands Government,0
+solomonislands_2020_SecurityStrategy,784,SPC Secretariat of the Pacific Community,0
+solomonislands_2020_SecurityStrategy,785,SPS Sanitary and Phyto-sanitary Measures (WTO Agreement),0
+solomonislands_2020_SecurityStrategy,786,TCU Transnational Crime Unit,0
+solomonislands_2020_SecurityStrategy,787,UN United Nation,0
+solomonislands_2020_SecurityStrategy,788,UNCAC United Nations Convention against Corruption,0
+solomonislands_2020_SecurityStrategy,789,UNDP United Nations Development Programme,0
+solomonislands_2020_SecurityStrategy,790,UNODC United Nations Office on Drugs and Crime,0
+solomonislands_2020_SecurityStrategy,791,UNTOC United Nations Convention against Transnational Organized Crime,0
+solomonislands_2020_SecurityStrategy,792,UN-PRAC United Nations Pacific Regional Anti-Corruption,0
+solomonislands_2020_SecurityStrategy,793,WTO World Trade Organization,0
+solomonislands_2020_SecurityStrategy,794,PLWD People living with Disability,0
+solomonislands_2020_SecurityStrategy,795,P a g e 32,0
+solomonislands_2020_SecurityStrategy,796,"Annex 2 Law enforcement Agencies, financial Institution and SOEs role that are critical to National Security.",0
+solomonislands_2020_SecurityStrategy,797,The following government and non-government institutions play a pivotal role in protecting the safety of the people of Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,798,Drawing upon the capabilities of these institutions strengthens our National Security effort.,0
+solomonislands_2020_SecurityStrategy,799,"Thus, collaboration among each agency brings a stronger synthesis than any constituent part could be.",0
+solomonislands_2020_SecurityStrategy,800,Note that the list below are few of many government ministries and other institutions that perform a vital role in our national security.,0
+solomonislands_2020_SecurityStrategy,801,Ministry of Foreign Affairs and Trade,0
+solomonislands_2020_SecurityStrategy,802,This ministry is primarily responsible for diplomatic liaison in relation to UN Conventions.,0
+solomonislands_2020_SecurityStrategy,803,"Foreign Affairs’ diplomatic role works with close neighbouring countries to prevent, mitigate and respond to challenges through development and enforcement of mutually beneficial treaties and agreements.",0
+solomonislands_2020_SecurityStrategy,804,"It is also, the principle body responsible for advancing Solomon Islands interests in the region and internationally.",0
+solomonislands_2020_SecurityStrategy,805,MFAET also is mandated for protecting and promoting Solomon Islands interests abroad.,0
+solomonislands_2020_SecurityStrategy,806,"Solomon Islands has 11 missions abroad and their responsibility is to be the frontline for our country on diplomatic, consular, and matters of national interest.",0
+solomonislands_2020_SecurityStrategy,807,Hush,0
+solomonislands_2020_SecurityStrategy,808,Immigration The immigration division is responsible for the enforcement of the Solomon Islands immigration laws.,0
+solomonislands_2020_SecurityStrategy,809,"The Immigration works to ensure that people who travel through Solomon Islands’ borders do so legally through the administration of the Immigration Act of 2012, and other relevant government regulations and policies.",0
+solomonislands_2020_SecurityStrategy,810,"The division is, also, responsible for issuing of passports, monitoring of granted permits and visas, and deportation of foreign nationals who breach Solomon Islands’ immigration laws.",0
+solomonislands_2020_SecurityStrategy,811,Customs and Excise Division,0
+solomonislands_2020_SecurityStrategy,812,Inland Revenue,0
+solomonislands_2020_SecurityStrategy,813,P a g e 33,0
+solomonislands_2020_SecurityStrategy,814,"This division, within the Ministry of Finance and treasury, is responsible for collecting revenue, and managing the security and integrity of Solomon Islands borders and the movement of people and goods.",0
+solomonislands_2020_SecurityStrategy,815,"Customs is, also, responsible to investigate illegal transportation/BNI at the borders.",0
+solomonislands_2020_SecurityStrategy,816,"Customs officers are to be present at seaports, Airports, and outports to ensure our border regulations are not breached.",0
+solomonislands_2020_SecurityStrategy,817,"This is the division within the MoF which is responsible for collecting income, sales, and withholding goods taxes, as well as undertaking vehicle licensing for the government.",0
+solomonislands_2020_SecurityStrategy,818,The core function of Inland Revenue is to maximize revenue collection through the effective and efficient administration of the tax law.,0
+solomonislands_2020_SecurityStrategy,819,The audit section deters and investigates tax evasion.,0
+solomonislands_2020_SecurityStrategy,820,"Biosecurity Biosecurity is guided by the Biosecurity Act of 2013, and focuses on the preventative measures designed to reduce the risk of transmission of invasive species, pests, and infectious diseases in crops and livestock.",0
+solomonislands_2020_SecurityStrategy,821,"Increased interconnectivity through globalisation, trade, and tourism increases the potential for biological threats to Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,822,"The introduction of new pests and diseases has the potential to jeopardise the well-being of the nation’s people, agriculture, environment, and economy.",0
+solomonislands_2020_SecurityStrategy,823,The Foreign Investment Division (FID),0
+solomonislands_2020_SecurityStrategy,824,Company Haus,0
+solomonislands_2020_SecurityStrategy,825,Solomon Island Financial Intelligent Unit (SIFIU),0
+solomonislands_2020_SecurityStrategy,826,Solomon Power,0
+solomonislands_2020_SecurityStrategy,827,FID of the Ministry of Finance and Treasury considers the application of the investment by foreign individuals and corporations and grants foreign investors’ permission to invest in Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,828,"This division is responsible for registration of companies both domestic and overseas, operating in Solomon Islands.",0
+solomonislands_2020_SecurityStrategy,829,SIFIU is the lead agency and central focal point in preventing and detecting Money Laundering and Terrorism Financing activity.,0
+solomonislands_2020_SecurityStrategy,830,"SIFIU is playing a vital role in formulating and implementing strategies to compact money laundering, terrorist financing and other serious crimes to ensure that safety and integrity of Solomon Island financial system.",0
+solomonislands_2020_SecurityStrategy,831,Solomon Power with its role in providing energy to the nation plays a vital role in enabling better livelihood and business wellbeing.,0
+solomonislands_2020_SecurityStrategy,832,Support for major project such as Tina hydro is critical to Solomon Islands in enabling people to access clean and affordable electricity.,0
+solomonislands_2020_SecurityStrategy,833,"Also, support for the role of Solomon power in the provinces results in electricity access to the people in the rural areas.",0
+solomonislands_2020_SecurityStrategy,834,Energy is a critical infrastructure and must be protected and be made affordable to the people.,0
+solomonislands_2020_SecurityStrategy,835,Solomon Water Solomon Water Authority is a state-owned enterprise wholly owned by the Government of Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,836,Solomon Water operates under the SIWA Act 1992.,0
+solomonislands_2020_SecurityStrategy,837,"Under the SIWA 30 year’s strategic plan, it has four goals; (i) water supply, (ii) waste management, (iii) wash program targeting schools and communities, and (iv) ensure SIWA is financially sustainable.",0
+solomonislands_2020_SecurityStrategy,838,Solomon water vision is to provide safer and quality water for all Solomon Islanders.,0
+solomonislands_2020_SecurityStrategy,839,Solomon Islands needs to make sure it has a standard guideline on water quality.,0
+solomonislands_2020_SecurityStrategy,840,"Also, water catchment source is becoming a critical issue that needs to be addressed due to the climate change impact.",0
+solomonislands_2020_SecurityStrategy,841,"SIWA, therefore, needs to redesign its system to be resilient.",0
+solomonislands_2020_SecurityStrategy,842,Solomon Port Authority,0
+solomonislands_2020_SecurityStrategy,843,P a g e 34,0
+solomonislands_2020_SecurityStrategy,844,"Solomon Ports is a state own enterprise establish and operate under the Ports Act facilitating international trade through tow declare ports, Honiara Port and Noro Port.",0
+solomonislands_2020_SecurityStrategy,845,Solomon Ports Authority is operating under international ships and ports facilities security (ISPS) Code.,0
+solomonislands_2020_SecurityStrategy,846,ISPS is a set of measures to enhance the security of ships and ports facilities around the world.,0
+solomonislands_2020_SecurityStrategy,847,"Solomon Ports, under the SOE Acts, reports on security matters to Solomon Islands Marine Safety Administration (SIMSA)",0
+solomonislands_2020_SecurityStrategy,848,Civil Aviation Authority of Solomon Island.,0
+solomonislands_2020_SecurityStrategy,849,(CAASI),0
+solomonislands_2020_SecurityStrategy,850,P a g e 35,0
+solomonislands_2020_SecurityStrategy,851,"CAASI is a statutory body established under the Civil Aviation Act 2008, in which its technical functions are stipulated.",0
+solomonislands_2020_SecurityStrategy,852,The principal responsibility of CAASI is to perform the state responsibility of regulating civil aviation operations as required under the International Civil Aviation Convention at the national level.,0
+solomonislands_2020_SecurityStrategy,853,"CAASI is responsible for carrying out supervisory standard checks across technical areas such as airport operations and management, air traffic control, aviation security services, engineering and technical services.",0
+solomonislands_2020_SecurityStrategy,854,"Overall, CAASI have the power to regulate airport operations, including all personnel and officers such engineers, pilots, airline services, other aviation services, service providers and airport companies operating within the aviation industry.",0
+solomonislands_2020_SecurityStrategy,855,"Annex 3 International and Regional Declarations, Conventions and Treaties to which Solomon Islands is a Party.",0
+solomonislands_2020_SecurityStrategy,856,Honiara Declaration,0
+solomonislands_2020_SecurityStrategy,857,Biketawa Declaration,0
+solomonislands_2020_SecurityStrategy,858,Boe Declaration,0
+solomonislands_2020_SecurityStrategy,859,Nasonini Declaration on Regional Security,0
+solomonislands_2020_SecurityStrategy,860,South Pacific Nuclear-Free Zone Treaty (Rarotonga Treaty),0
+solomonislands_2020_SecurityStrategy,861,Comprehensive Test Ban Treaty,0
+solomonislands_2020_SecurityStrategy,862,Non-proliferation Treaty,0
+solomonislands_2020_SecurityStrategy,863,P a g e 36,0
+solomonislands_2020_SecurityStrategy,864,"The Honiara Declaration on Law Enforcement Cooperation, adopted by PIF in 1992, marked the formal beginnings of regional efforts to combat transnational crime in the region, through implementation and use of national legislative measures in key areas, such as extradition, assets forfeiture, mutual criminal assistance, economic crime, and drug issues.",0
+solomonislands_2020_SecurityStrategy,865,"It provides a framework for combating transnational crime through law enforcement cooperation; mutual assistance in criminal matters; money laundering control, asset forfeiture, and banking regulation; suppression of drug offenses; suppression of environmental offenses; suppression of terrorism; and maritime surveillance.",0
+solomonislands_2020_SecurityStrategy,866,"Under these auspices, a range of regional agencies exist to prevent, detect, monitor, and combat transnational criminal threats and activities in the Pacific region.",0
+solomonislands_2020_SecurityStrategy,867,The Biketawa declaration is a framework for coordinating regional responses to regional crises agreed to by Forum Leaders in 2000 in Kiribati.,0
+solomonislands_2020_SecurityStrategy,868,"To date, the declaration had been activated three times – to authorize the mission Helpem Fren (or RAMSI) for Solomon Islands, PRAN for Nauru, and suspension of Fiji from the Forum.",0
+solomonislands_2020_SecurityStrategy,869,All Forum members are parties to the Biketawa declaration.,0
+solomonislands_2020_SecurityStrategy,870,"The Boe declaration on Regional Security complements the Biketawa declaration, and acknowledges that climate change is the number one threat to the livelihood, security and wellbeing of the peoples of the Pacific.",0
+solomonislands_2020_SecurityStrategy,871,Solomon Islands is a party to the Boe declaration.,0
+solomonislands_2020_SecurityStrategy,872,"This is a supporting declaration for the Biketawa and Auckland Declarations, agreed to by the Forum at Nasonini in Fiji in 2002, to strengthen regional cooperation in dealing with regional security.",0
+solomonislands_2020_SecurityStrategy,873,"As a member of the Forum, Solomon Islands is obliged to adhere to the requirements of the Nasonini Declaration.",0
+solomonislands_2020_SecurityStrategy,874,"This Treaty, also known as the Treaty of Rarotonga, bans testing, storage, transhipment and carriage of nuclear material in the South Pacific area.",0
+solomonislands_2020_SecurityStrategy,875,"As a party state member, Solomon Islands has obligations under the Treaty.",0
+solomonislands_2020_SecurityStrategy,876,This multilateral treaty bans any nuclear explosions for both military and civilian purposes.,0
+solomonislands_2020_SecurityStrategy,877,Solomon Islands has signed the CTBT in 1996 but has not ratified it.,0
+solomonislands_2020_SecurityStrategy,878,"However, as member of the UN, Solomon Islands is bound by the requirements and obligations stipulated under the CTBT.",0
+solomonislands_2020_SecurityStrategy,879,This is the international treaty that prevents the spread of nuclear weapons and weapons technology.,0
+solomonislands_2020_SecurityStrategy,880,Solomon Islands succeeded as,0
+solomonislands_2020_SecurityStrategy,881,UNSC Resolution 1373,0
+solomonislands_2020_SecurityStrategy,882,Rome Statute,0
+solomonislands_2020_SecurityStrategy,883,Geneva Protocols,0
+solomonislands_2020_SecurityStrategy,884,The Hague Conventions on declaration of war,0
+solomonislands_2020_SecurityStrategy,885,Paris Agreement on Climate Change,0
+solomonislands_2020_SecurityStrategy,886,P a g e 37,0
+solomonislands_2020_SecurityStrategy,887,"a party to the NPT from Great Britain, therefore, it is expected to comply with its provisions.",0
+solomonislands_2020_SecurityStrategy,888,"The UNSC Resolution obliges member states to suppress terrorism in their territories by refraining from financing, organizing, instigating, assisting or participating in terrorist acts.",0
+solomonislands_2020_SecurityStrategy,889,"Solomon Islands, as member of the UN, has an obligation to adhere to the requirements of this resolution.",0
+solomonislands_2020_SecurityStrategy,890,"This statute forms the International Criminal Court (ICC) which tries individuals or groups for genocide, war crimes and crimes against humanity and aggression.",0
+solomonislands_2020_SecurityStrategy,891,Solomon Islands is a signatory party but yet to ratify.,0
+solomonislands_2020_SecurityStrategy,892,This international treaty bans the use of chemical and biological weapons in international conflicts.,0
+solomonislands_2020_SecurityStrategy,893,Solomon Islands is a state party to protocols I – III and is required to adhere to the provision of these protocols.,0
+solomonislands_2020_SecurityStrategy,894,This is an old treaty under the League of Nations (precursor to UN) on declarations of wars.,0
+solomonislands_2020_SecurityStrategy,895,"As a member state of the UN, Solomon Islands is expected to respect the obligations under the Hague conventions.",0
+solomonislands_2020_SecurityStrategy,896,"This agreement within the UNFCC deals with greenhouse gas emissions, mitigation, adaptation and finance.",0
+solomonislands_2020_SecurityStrategy,897,"Solomon Islands, as a state party, is required to comply with the requirements of the agreement for dealing with climate change especially with submissions of annual reports on its nationally declared commitments.",0
+solomonislands_2020_SecurityStrategy,898,Annex 4 Regional Facilities that could help Solomon Islands with Implementation of the NSS.,0
+solomonislands_2020_SecurityStrategy,899,"Pacific Trans-national The PTCCC, based in Apia, Samoa, coordinates the regional Crime Coordination effort on combatting transnational crimes.",0
+solomonislands_2020_SecurityStrategy,900,The centre can Centre (PTCCC) provide expertise to assist Solomon Islands develop capacity,0
+solomonislands_2020_SecurityStrategy,901,and skills for responding to transnational criminal activities,0
+solomonislands_2020_SecurityStrategy,902,Pacific Fusion Centre,0
+solomonislands_2020_SecurityStrategy,903,This is an Australian Government funded intelligent sharing centre on regional security developments.,0
+solomonislands_2020_SecurityStrategy,904,"It is currently based in a temporary facility in Canberra, but will be relocated to a permanent base anywhere around the Pacific.",0
+solomonislands_2020_SecurityStrategy,905,This is a resource that can assist Solomon Islands especially with generating and sharing intelligence on the origins and features of particular security threats that could impact Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,906,Pacific Security College,0
+solomonislands_2020_SecurityStrategy,907,"This is a very new Centre, set up by the Australian (PSC) Government in 2019, to provide technical support to Pacific",0
+solomonislands_2020_SecurityStrategy,908,Island countries on security matters.,0
+solomonislands_2020_SecurityStrategy,909,They can also provide specifically tailored training for personnel’s from the Pacific on security and strategic fields.,0
+solomonislands_2020_SecurityStrategy,910,"Although the PSC has the makings of a useful facility to help boost capacities in the Pacific, however its experience to help the region is uncertain.",0
+solomonislands_2020_SecurityStrategy,911,"Interpol Solomon Islands is a member of Interpol, and can now access necessary intelligence from Interpol regarding specific transnational crimes that may impact Solomon Islands national security.",0
+solomonislands_2020_SecurityStrategy,912,An Interpol liaison office has been established in Honiara within the RSIPF.,0
+solomonislands_2020_SecurityStrategy,913,Secretariat of the PIDC This is the regional organization that coordinates regional cooperation for immigration offices in the Pacific.,0
+solomonislands_2020_SecurityStrategy,914,"Solomon Islands is a member, therefore it can access the services of the PIDC if required especially to tracing the origins of people smuggling and illicit drug movement.",0
+solomonislands_2020_SecurityStrategy,915,It is a valuable facility to help Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,916,Oceania Customs The OCO is the regional organization for customs.,0
+solomonislands_2020_SecurityStrategy,917,Solomon Organization (OSO) Islands is a member and can access its services especially in,0
+solomonislands_2020_SecurityStrategy,918,tracking hazardous goods movement.,0
+solomonislands_2020_SecurityStrategy,919,FFA’s Surveillance Centre The FFA’s surveillance Centre is one of the most advanced and well equipped monitoring and surveillance Centres in the Pacific.,0
+solomonislands_2020_SecurityStrategy,920,"As a member country and host of the FFA, Solomon Islands can request assistance from the Centre to help out with surveillance of its vast EEZ.",0
+solomonislands_2020_SecurityStrategy,921,The Centre also has an automated vessel identification system which is really important in determining and penalizing illegal vessels.,0
+solomonislands_2020_SecurityStrategy,922,P a g e 38,0
+solomonislands_2020_SecurityStrategy,923,Pacific Trans-national Crime Coordination Centre (PTCCC),0
+solomonislands_2020_SecurityStrategy,924,"The PTCCC, based in Apia, Samoa, coordinates the regional effort on combatting transnational crimes.",0
+solomonislands_2020_SecurityStrategy,925,The centre can provide expertise to assist Solomon Islands develop capacity and skills for responding to transnational criminal activities.,0
+solomonislands_2020_SecurityStrategy,926,Pacific Fusion Centre,0
+solomonislands_2020_SecurityStrategy,927,This is an Australian Government funded intelligent sharing centre on regional security developments.,0
+solomonislands_2020_SecurityStrategy,928,"It is currently based in a temporary facility in Canberra, but will be relocated to a permanent base anywhere around the Pacific.",0
+solomonislands_2020_SecurityStrategy,929,This is a resource that can assist Solomon Islands especially with generating and sharing intelligence on the origins and features of particular security threats that could impact Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,930,Pacific Security College (PSC),0
+solomonislands_2020_SecurityStrategy,931,"This is a very new Centre, set up by the Australian Government in 2019, to provide technical support to Pacific Island countries on security matters.",0
+solomonislands_2020_SecurityStrategy,932,They can also provide specifically tailored training for personnel’s from the Pacific on security and strategic fields.,0
+solomonislands_2020_SecurityStrategy,933,"Although the PSC has the makings of a useful facility to help boost capacities in the Pacific, however its experience to help the region is uncertain.",0
+solomonislands_2020_SecurityStrategy,934,"Interpol Solomon Islands is a member of Interpol, and can now access necessary intelligence from Interpol regarding specific transnational crimes that may impact Solomon Islands national security.",0
+solomonislands_2020_SecurityStrategy,935,An Interpol liaison office has been established in Honiara within the RSIPF.,0
+solomonislands_2020_SecurityStrategy,936,Secretariat of the PIDC This is the regional organization that coordinates regional cooperation for immigration offices in the Pacific.,0
+solomonislands_2020_SecurityStrategy,937,"Solomon Islands is a member, therefore it can access the services of the PIDC if required especially to tracing the origins of people smuggling and illicit drug movement.",0
+solomonislands_2020_SecurityStrategy,938,It is a valuable facility to help Solomon Islands.,0
+solomonislands_2020_SecurityStrategy,939,Oceania Customs Organization (OSO),0
+solomonislands_2020_SecurityStrategy,940,The OCO is the regional organization for customs.,0
+solomonislands_2020_SecurityStrategy,941,Solomon Islands is a member and can access its services especially in tracking hazardous goods movement.,0
+solomonislands_2020_SecurityStrategy,942,FFA’s Surveillance Centre,0
+solomonislands_2020_SecurityStrategy,943,The FFA’s surveillance Centre is one of the most advanced and well equipped monitoring and surveillance Centres in the Pacific.,0
+solomonislands_2020_SecurityStrategy,944,"As a member country and host of the FFA, Solomon Islands can request assistance from the Centre to help out with surveillance of its vast EEZ.",0
+solomonislands_2020_SecurityStrategy,945,The Centre also has an automated vessel identification system which is really important in determining and penalizing illegal vessels.,0
+solomonislands_2020_SecurityStrategy,946,Pacific Island Forum (PFC),0
+solomonislands_2020_SecurityStrategy,947,The PFC is an important organisation that will help drive the security interest of the Pacific Islands and Solomon Islands is also member.,0
+solomonislands_2020_SecurityStrategy,948,"Melanesian Spearhead Group( MSG) MSG is an important forum in which Solomon Islands is a member state, and has worked closely with. .",0
+solomonislands_2020_SecurityStrategy,949,"Solomon Islands, in its implementation of NSS, will continue to make sure that its security interests are also shared among MSG members.",0
+solomonislands_2020_SecurityStrategy,950,SPREP SPREP is also an important regional organization to Solomon Islands as it is charged with the role of protecting and managing the environment and natural resources of the Pacific.,0
+solomonislands_2020_SecurityStrategy,951,P a g e 39,0

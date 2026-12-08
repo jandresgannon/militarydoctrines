@@ -1,0 +1,874 @@
+doc_name,sentence_number,sentence,translated
+newzealand_2003_DefenceLongTermDevelopmentPlan,1,DEFENCE LONG-TERM DEVELOPMENT PLAN UPDATE June 2003,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,2,SUMMARY OF CONTENTS,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,3,Section Subject Page Numbers,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,4,1.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,5,Introduction 3,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,6,2.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,7,The Long-Term Development Plan and Defence Policy 4-6,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,8,3.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,9,Funding 7-8,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,10,4. Managing the LTDP 9-10,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,11,5.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,12,Projects Approved in Principle by Government 11-27 Light Operational Vehicle 11 Multi-Role Vessel 12-13 Patrol Vessels 14-15 P-3 Mission Systems Upgrade 16-17 C-130 Life Extension 18-19 P-3 Communications and Navigation Systems Upgrade 20-21 C-130 Communications and Navigation Systems Upgrade 22-23 Boeing 727 Replacement 24-25 Direct Fire Support Weapon – Area 26 Medium Range Anti-Armour Weapon 27,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,13,6. Projects Necessary to Avoid the Failure of Policy 28-32 NZDF Helicopter Capability 28-29 Special Operations Capability 30 Joint Command & Control System 31-32,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,14,7. Projects Necessary to Provide a Well-Equipped Land Force 33-40 Land Intelligence Surveillance Reconnaissance (ISR) 33 Army Tactical Trunk Communications 34 Combat Service Support Vehicles 35-36 Army Engineering Equipment 37-38 Army In-Service Weapon Replacement 39 Very Low Level Air Defence 40,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,15,8. Projects Necessary to Avoid Significant Risks to Policy 41-50 ANZAC Self-Defence Upgrade 41-42 NZDF Torpedo Replacement 43-44 C-130/P-3 Self-Protection 45-46 Anti-ship Missiles 47 Joint Communications Modernisation 48-49 Ohakea Hardstanding Reconstruction 50,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,16,9.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,17,Projects that have Benefit but are Less Critical to Achieving Policy Objectives 51-52,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,18,1 INTRODUCTION,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,19,"1.1 First released on 11 June 2002, the Long-Term Development Plan (LTDP) is a planning tool to enable decisions on defence acquisitions to be taken in the context of the Government’s defence policy, the priority of projects and affordability.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,20,"The LTDP links the Government’s defence policy objectives, which were set out in the Defence Policy Framework released in June 2000, with the capability requirements announced in the Defence Statement of 8 May 2001.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,21,"This LTDP contains a comprehensive list of projects, with preliminary costing, timings, and priorities.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,22,"The LTDP has a rolling forward focus of 10 years and was constructed as an active document, to be updated regularly.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,23,This is the first updated version of the LTDP.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,24,1.2 The LTDP:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,25,a. describes major acquisition projects required over the next 10 years to provide military capabilities that meet the Government’s defence policy objectives;,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,26,"b. reflects relative priorities of the projects, measured against the Government’s defence policy and security needs and interests;",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,27,c. works within agreed financial limitations; and,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,28,d. sets out planning and decision-making processes incorporating management of both operational and financial risks to ensure that investment in defence provides best value for money.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,29,Funding Parameters,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,30,1.3 The LTDP will be managed within approved financial parameters.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,31,These are:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,32,"a. up to $1 billion, in nominal terms, in capital injections over the next 10 years;",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,33,b. any inflationary pressure to be managed within these constraints until 2005/06; and,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,34,c. leasing options may be considered where there is a neutral trade-off between capital and operating expenditure.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,35,Project Summary Sheets,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,36,1.4 A project summary sheet for each project on the LTDP can be found in sections 5 to 9.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,37,"Each summary sheet describes the project, how it contributes to the Government’s defence policy, links to other capabilities, timing issues, costs and possible options where these are known.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,38,"Options and trade-offs for defence acquisitions will be properly investigated, costed and presented to Ministers as projects are brought forward for approval.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,39,2 THE LONG-TERM DEVELOPMENT PLAN AND DEFENCE POLICY,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,40,2.1 The LTDP sets out the defence acquisition projects that will enable the NZDF to implement the Government’s defence policy.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,41,"2.2 In its 8 May 2001 Defence Statement, the Government stated that it:",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,42,"is building a modern, professional and well-equipped Defence Force with the necessary military capabilities across all three services to meet New Zealand's objectives… the New Zealand Defence Force is being reconfigured so that it is sustainable and affordable over the long-term.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,43,"It will be able both to meet New Zealand's own defence and security needs, and to make a useful contribution when it is deployed.[1]",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,44,2.3 The Government’s defence policy objectives are:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,45,"- to defend New Zealand and to protect its people, land, territorial waters, EEZ, natural resources and critical infrastructure;",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,46,- to meet our alliance commitments to Australia by maintaining a close defence partnership in pursuit of common security interests;,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,47,- to assist in the maintenance of security in the South Pacific and to provide assistance to our Pacific neighbours;,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,48,"- to play an appropriate role in the maintenance of security in the Asia-Pacific region, including meeting our obligations as a member of the FPDA; and",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,49,- to contribute to global security and peacekeeping through participation in the full range of UN and other appropriate multilateral peace support and humanitarian relief operations.[2],0
+newzealand_2003_DefenceLongTermDevelopmentPlan,50,Prioritising the LTDP,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,51,2.4 The LTDP prioritisation will be reviewed regularly to ensure continuity with defence policy and strategic circumstances.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,52,"In this updated version, a number of projects in the category of ‘Necessary to Avoid the Failure of Policy’ have been approved by the Government.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,53,They have consequently shifted into the category of ‘Projects Approved in Principle by Government’.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,54,"Two projects from the category ‘Projects Necessary to Provide a Well-Equipped Land Force’, Direct Fire Support Weapon – Area and Medium Range Anti-Armour Weapon, have also been approved in principle by the Government.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,55,"Two projects from the category ‘Projects Necessary to Avoid Significant Risks to Policy’, Whenuapai runway and hardstanding reconstruction, have been removed from the LTDP following the Government’s decision to consolidate all Air Force operations at Ohakea.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,56,The Ohakea runway project has been removed from the LTDP as this project has been approved and construction is underway.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,57,No other projects have been reprioritised.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,58,"1 Government Defence Statement, 8 May 2001, A Modern, Sustainable Defence Force Matched to New Zealand’s Needs, p.2.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,59,"2 Defence Policy Framework, June 2000, para.19.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,60,2.5 The first step in the prioritisation process was a gap analysis.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,61,"It identified those areas where, over the next 10 years, a capability gap will impact on the NZDF’s ability to meet the roles and tasks set out in the Defence Policy Framework under each policy objective.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,62,This gap analysis demonstrated that acquisition projects to meet the capability gaps fell into three broad categories:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,63,a. Projects that are critical to avoiding failure to achieve policy objectives.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,64,"The projects consist of “enabling capabilities” that are necessary to facilitate operational missions (for example, joint command and control system, airfield infrastructure maintenance), and operational capabilities that are fundamental to meet defence policy objectives.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,65,b. Projects that are necessary to avoid significant policy risks.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,66,These projects affect the degree to which policy objectives can be achieved and the manner in which they are fulfilled.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,67,c. Projects that carry a lower level of risk affecting the degree to which policy objectives are met and the manner in which they are fulfilled.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,68,2.6,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,69,The gap analysis considered the five defence policy objectives to be equally important.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,70,A sensitivity analysis assessed the impact of weighting the importance of each objective.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,71,"It demonstrated that the projects within the top category remained constant, and confirmed their importance to avoid policy failure.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,72,"2.7 As a further check, the list of high priority projects was compared with the priorities set out in the Defence Policy Framework, which states that:",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,73,A capital investment programme will concentrate defence resources in a range of affordable and sustainable military capabilities that contribute to meeting our objectives.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,74,Priority will be given to the acquisition and maintenance of essential equipment.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,75,"Our core requirement is for wellequipped, combat trained land forces which are also able to act as effective peacekeepers, supported by the Navy and Air Force.[3]",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,76,"2.8 To be consistent with this statement, higher priority was accorded to a number of projects that are necessary to provide well-equipped, combat trained land forces, also able to act as effective peacekeepers.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,77,2.9 Projects already approved in principle by the Government are treated in the prioritisation as a separate category.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,78,Other considerations that affect the sequencing of high priority projects were also taken into account.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,79,These include the projected end-of-life of current equipment and the amount of pre-acquisition work that is required.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,80,"3 Defence Policy Framework, June 2000, para. 31.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,81,Long-Term Development Plan Priorities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,82,2.10 The projects under each category are:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,83,Projects Approved in Principle by Government Light Operational Vehicle Multi-Role Vessel Patrol Vessels P-3 Mission Systems Upgrade C-130 Life Extension P-3 Communications and Navigation Systems Upgrade C-130 Communications and Navigation Systems Upgrade Boeing 727 Replacement Direct Fire Support Weapon – Area Medium Range Anti-Armour Weapon,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,84,Projects Necessary to Avoid the Failure of Policy NZDF Helicopter Capability Special Operations Capability Joint Command and Control System,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,85,Projects Necessary to Provide a Well-Equipped Land Force Land Intelligence Surveillance Reconnaissance Army Tactical Trunk Communications Combat Service Support Vehicles Army Engineering Equipment Army In-Service Weapon Replacement Very Low Level Air Defence,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,86,Projects Necessary to Avoid Significant Risks to Policy ANZAC Self-defence Upgrade NZDF Torpedo Replacement C-130/P-3 Self-Protection Anti-Ship Missiles Joint Communications Modernisation Ohakea Hardstanding Reconstruction,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,87,Projects that have Benefit but are Less Critical to Achieving Policy Objectives High Readiness Infantry Company Short Range Air Patrol Modifications to enable MRV/OPV to operate in the Ross Sea Remote Mine Detection Army Manoeuvre Range Indirect Fire Support Weapon Infrastructure Projects,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,88,2.11 The list does not indicate the order in which projects will be completed.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,89,3 FUNDING,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,90,Funding Guidelines,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,91,"3.1 Following a review of the financial effects caused by revaluation of the NZDF’s assets on the LTDP (CAB Min (03) 11/4), the Government directed financial parameters are now:",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,92,"a. up to $1 billion, in nominal terms, in capital injections over the next 10 years;",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,93,b. any inflationary pressure to be managed within these constraints until 2005/06; and,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,94,c. leasing options may be considered where there is a neutral trade-off between capital and operating expenditure.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,95,"Affordability, Options and Trade-Offs",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,96,"3.2 Funding constraints, cash flow management (both from depreciation and new capital) and defence industry considerations will also affect priorities, timing and the overall affordability of the LTDP.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,97,Trade-offs within and between projects are necessary.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,98,The projects presented in the LTDP take into account the Government’s existing funding parameters.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,99,Solutions have been developed to provide capabilities within the financial parameters that are appropriate for New Zealand’s circumstances and will deliver the Government’s policy.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,100,"For most projects, however, present costing information is not refined.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,101,"It is acknowledged that in order to determine the affordability of the LTDP, Defence needs to improve the individual costing data on which the plan is based, on a project-by-project basis.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,102,3.3,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,103,In order to provide more robust decision-making information the process by which costing for acquisition projects is developed is being reviewed.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,104,"A revised costing review process will consider all elements of defence capital expenditure, including acquisition costs, through-life costs and cost/risk mitigation.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,105,Life cycle costing policy is being developed and through-life costs are being obtained for projects currently at the acquisition phase.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,106,The full introduction of life cycle costing into long-term development will take some time to be implemented.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,107,NZDF and Treasury officials are continuing to work on strategies to minimise financial risks.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,108,"3.4 By changing levels of capability, cost and policy compliance it is possible to identify options within projects.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,109,"These options, which will be investigated for each project, could include phasing projects to spread the cash flow or reducing the size and/or scope of a project.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,110,Reducing the level of capability acquired could affect the NZDF's ability to deliver outputs designed to achieve the Government’s policy objectives.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,111,Financial Risks,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,112,3.5 There are several financial risks associated with the LTDP that will have to be managed to ensure the plan remains affordable.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,113,a. Inflation.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,114,Estimated costs need to reflect inflation.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,115,b. Foreign Exchange Movements.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,116,The majority of the project costs included in the revised LTDP have been converted from USD into NZD using exchange rate projections advised by Treasury (below).,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,117,Any change to these projections will result in changes to project costs.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,118,FY 02/03 FY 03/04 FY 04/05 Onwards,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,119,0.56 0.55 0.53,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,120,c. Upgrades.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,121,Military equipment requires regular upgrades to ensure that it is able to provide the required capability.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,122,Upgrades are also important to keep pace with technological changes and to maintain interoperability with other defence forces.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,123,Known upgrades have been included in the LTDP.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,124,Other unpredicted upgrades may be required during the life of the equipment.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,125,d. Personnel and Operating Costs.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,126,"Operating baseline changes will need to be managed to take account of pay increases and changes in NZDF personnel numbers, training requirements, maintenance and operating resulting from new equipment.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,127,Projects Currently ‘Below the Funding Line’,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,128,"3.6 The LTDP contains those projects currently deemed necessary to deliver the capability required by the Government, and which are being processed by the NZDF.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,129,"Given the current financial parameters, however, projects in the category of those that have benefit but are less critical to achieving policy objectives are unlikely to be funded.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,130,This underlines the importance of reviewing projects that are ‘above the line’ in order to realise potential savings.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,131,"These projects will still require work to clarify their scope, utility across the policy objectives and cost, and will be included in future reviews of the LTDP.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,132,Changing strategic circumstances could result in reprioritisation of projects.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,133,FY 02/03 FY 03/04 FY 04/05 Onwards,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,134,0.56 0.55 0.53,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,135,4 MANAGING THE LTDP,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,136,4.1 Several processes have been developed to ensure that the LTDP will be a core decision-making tool for the Government.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,137,Updating the LTDP,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,138,4.2 It is important that the LTDP is updated regularly to provide the best information possible to inform decisions on defence acquisitions and the budget cycle.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,139,"The following processes will, therefore, be a feature of managing the LTDP:",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,140,a. An updated LTDP and accompanying report from officials will be submitted to Ministers to inform their considerations during the strategic phase of the budget process.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,141,b.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,142,"The LTDP will be treated as a dynamic, evolutionary document and updated on a regular basis as warranted by the availability of new and more accurate information.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,143,c.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,144,"The LTDP will be updated whenever there is a significant change in the Government’s financial circumstances, a change in policy, or to support the financial impact of NZDF asset revaluations.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,145,d.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,146,An updated LTDP will be made available whenever acquisition proposals are submitted for government consideration and approval.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,147,"This will permit Ministers to consider each project within the overall context of total planned acquisitions and with a clear view of priorities, risks and trade-offs.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,148,4.3 It is also important that Ministers have confidence that projects are well managed and that acquisition activity is consistent with the LTDP and government direction.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,149,This has been achieved by the use of the following processes by the MoD and the NZDF:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,150,a. Government approval will be sought to proceed with acquisition activity for each project.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,151,b.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,152,The Minister of Defence will be consulted prior to commencing major project definition studies.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,153,c.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,154,The Minister of Defence will be consulted prior to documentation being made available to commercial suppliers.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,155,d.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,156,The Minister of Defence will be advised of the outcome of the evaluation of the responses from commercial suppliers.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,157,e.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,158,"The Minister of Defence will be consulted prior to documentation being made available to short-listed suppliers, and on the criteria to be used for evaluating the responses.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,159,f.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,160,"The Minister of Defence will be advised of the outcome of the tender evaluation, including an analysis of the ability of the equipment to be",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,161,"acquired to meet the capability, and on contract negotiations with the preferred supplier(s).",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,162,"g. On completion of the contract negotiations, Ministerial approval will be sought to enter into contract with the preferred supplier(s) and for the appropriation of funds.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,163,Capability Management Framework,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,164,4.4 Defence is developing a Capability Management Framework setting out governance arrangements and procedures to provide a robust and sustainable basis for the NZDF/MoD to progress capability development and implementation.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,165,"The Framework will ensure that the projects on the LTDP are defined, costed and presented to Ministers in a timely manner.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,166,"The Framework will also allow HQ NZDF, single Services, and the MoD to plan for, and allocate appropriate resources to, those projects that have a higher priority on the LTDP.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,167,5 PROJECTS APPROVED IN PRINCIPLE BY GOVERNMENT Light Operational Vehicle (LOV),0
+newzealand_2003_DefenceLongTermDevelopmentPlan,168,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,169,"5.1 This project provides the Army and Special Forces with a modern, light operational, military vehicle.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,170,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,171,"5.2 The LOV provides an essential capability to enable the Army and Special Forces to train and to participate in operations in the South Pacific, Asia-Pacific region and globally.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,172,"LOVs are the primary means of transport used by the Army and Special Forces in peacekeeping operations and also in peace enforcement operations, including in support of the LAV.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,173,"In addition, the LOVs may provide support for evacuation operations in the South Pacific.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,174,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,175,5.3 The Army’s military mobility needs are currently met by the obsolete fleet of Land Rovers.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,176,The Land Rovers have reached the end of their economic life.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,177,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,178,5.4 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,179,- Light Armoured Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,180,- Air transport,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,181,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,182,- Land Intelligence Surveillance Reconnaissance,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,183,- Medium Range Anti-Armour Weapon,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,184,- Direct Fire Support Weapon – (Area),0
+newzealand_2003_DefenceLongTermDevelopmentPlan,185,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,186,5.5 Acquisition needs to occur as soon as possible to ensure that the Army and Special Forces can continue to meet the Government’s policy requirements.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,187,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,188,"5.6 The Ministry of Defence has invited tenders for three LOV variants: armoured, non-armoured military, and special operations.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,189,Evaluation of the Best and Final Offer is nearing completion.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,190,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,191,5.7 This project is expected to cost $60 million - $110 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,192,Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,193,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,194,"5.8 This project involves the purchase of a Multi-Role Vessel (MRV) to provide tactical sealift for the NZDF, to support disaster relief and peace support operations, to conduct resource protection patrols, to provide diplomatic/military presence, and for training.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,195,The vessel will replace HMNZS Canterbury.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,196,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,197,"5.9 The MRV would be used in the South Pacific and Asia-Pacific region for contributing to peace support operations, evacuations of personnel during civil emergencies, and disaster relief.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,198,"A tactical sealift capability, to off-load people and equipment without access to a port facility, will be particularly useful in meeting the Government’s policy objectives in the South Pacific.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,199,"The MRV will also be able to undertake patrol and presence operations in New Zealand's EEZ and the South Pacific, and provide the Government with an additional option for global deployments (or allow the ANZAC frigates to be deployed for global tasks).",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,200,The MRV will provide additional berths for sea training purposes.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,201,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,202,5.10 The NZDF has no tactical sealift capability and cannot easily deploy land force personnel and equipment into areas without port facilities.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,203,Tactical sealift vessels cannot be chartered.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,204,Without a MRV New Zealand will continue to rely on the tactical sealift capabilities of our allies and friends in the region for deploying to peace support operations and evacuating our nationals from trouble spots.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,205,"5.11 The MRV, in conjunction with the frigates and the offshore patrol vessels, will provide additional capacity for tasks such as presence, support to land operations, patrol and disaster relief, and for training.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,206,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,207,5.12 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,208,- Light Armoured Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,209,- Light Operational Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,210,- Patrol Vessels,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,211,- NZDF Helicopter Capability,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,212,- P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,213,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,214,5.13 It is intended that the MRV will be brought into service to replace Canterbury when she is retired in 2005.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,215,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,216,"5.14 The Ministry of Defence, in consultation with the NZDF and other departments and agencies as appropriate, has developed functional descriptions of the capabilities required for the MRV as the basis of tender documents.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,217,"The Request for Proposals, including functional and performance specifications, was issued to the six short-listed companies in May 2003.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,218,Responses are due in late October 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,219,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,220,5.15 The total cost of the MRV and patrol vessels is not to exceed $500 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,221,The cost of the MRV is capped at US$100 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,222,Patrol Vessels,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,223,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,224,5.16,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,225,This project proposes the acquisition of patrol capabilities to meet inshore and offshore requirements for maritime surface surveillance in New Zealand's EEZ and the South Pacific.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,226,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,227,5.17 Patrol vessels are an important element in the surveillance of New Zealand's EEZ and other maritime areas of interest.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,228,They work in conjunction with maritime patrol aircraft to protect our natural resources and detect and deter maritime transnational threats.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,229,"Patrol vessels will meet many government agencies’ needs, including the Ministry of Fisheries, the New Zealand Customs Service, the Department of Conservation, the Police, the Maritime Safety Authority and others.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,230,"Offshore patrol vessels will also be able to support maritime counter-terrorism, and provide a presence in the South Pacific to support peace and stability and help with disaster relief.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,231,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,232,"5.18 New Zealand currently has a very limited maritime surface patrol capability, provided by three frigates (and by 2005, two ANZAC class frigates).",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,233,The largest gap is in New Zealand's ability to patrol the inshore zone around New Zealand where the majority of civilian patrol requirements – primarily Ministry of Fisheries and Customs – are situated.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,234,There is also very limited capacity to undertake counter-terrorism operations at sea.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,235,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,236,5.19 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,237,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,238,- P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,239,- NZDF Helicopter Capability,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,240,- Special Operations Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,241,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,242,5.20,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,243,The introduction into service of the patrol vessels will depend upon a number of factors.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,244,"These include: the Navy’s ability to crew new vessels, the length of time required to design and build new vessels, and capital and operating funding constraints.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,245,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,246,"5.21 The Ministry of Defence, in consultation with the NZDF and other departments and agencies as appropriate, has developed functional descriptions of the capabilities required for the patrol vessels as the basis of tender documents.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,247,"The Request for Proposals, including functional and performance specifications, was",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,248,issued to the six short-listed companies in May 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,249,Responses are due in late October 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,250,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,251,5.22 The total cost of the MRV and patrol vessels is not to exceed $500 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,252,Possible Options,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,253,5.23 Final decisions on the fleet composition will not be made until proposals from industry have been evaluated.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,254,P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,255,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,256,5.24 This project proposes to upgrade the sensors and mission management systems required for the P-3 Orion maritime patrol aircraft to conduct surface surveillance tasks.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,257,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,258,5.25,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,259,The capability provided by the P-3 is central to meeting a broad range of civilian roles and tasks and for many functions required of the NZDF across the range of the Government’s five defence policy objectives.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,260,"The P-3 undertakes surveillance of New Zealand’s EEZ and the Southern Ocean, meets our South Pacific search and rescue obligations, and provides surveillance assistance to Pacific Island countries.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,261,The P-3 has a high utility for a wide range of civilian and military operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,262,It is one of the primary force elements contributing to our defence relationships with Australia and Five Power Defence Arrangement (FPDA) partners.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,263,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,264,5.26 The obsolescent mission systems onboard the P-3 are limiting availability for surveillance flights and other missions due to repeated equipment failures.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,265,"Without an upgrade, the Government may be faced with policy failure in meeting its objectives for EEZ and Southern Ocean surveillance and assisting South Pacific countries with surveillance of their EEZs.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,266,The Government would also have difficulty meeting commitments to Australia and the FPDA.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,267,Associated Projects,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,268,"5.27 The P-3 communications and navigation systems also need to be upgraded to address equipment obsolescence, meet operational requirements, and comply with evolving international air traffic regulations.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,269,The communications and navigation upgrade requirements are covered in a separate project.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,270,"5.28 The P-3 also lacks self-protection capability against man-portable, infrared missiles.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,271,This deficiency is also addressed in a separate project.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,272,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,273,5.29 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,274,- Patrol Vessels,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,275,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,276,- Land Intelligence Surveillance Reconnaissance,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,277,- Joint Command and Control System,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,278,- NZDF Torpedo Replacement,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,279,- Anti-Ship Missile,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,280,- P-3/C-130 Self-Protection,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,281,- P-3 Communications and Navigation Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,282,- ANZAC frigates,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,283,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,284,5.30 The tender and evaluation process will be conducted through 2003 with the intention of signing a contract by mid 2004.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,285,"The first mission capable aircraft is expected to be in service in 2006, with fleet modernisation complete in 2008/9.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,286,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,287,"5.31 On 9 December 2002 Cabinet noted the options for upgrading both the P-3 mission systems and communications and navigation systems, and authorised the Ministry of Defence to seek proposals from industry.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,288,The Request for Tender will be released in June 2003 to the four short-listed companies with responses due in October 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,289,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,290,5.32 This project is expected to cost $150 million - $220 million depending on the extent of the upgrade.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,291,C-130 Life Extension,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,292,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,293,5.33 This project proposes to extend the life of the C-130 aircraft by upgrading the avionics and aircraft systems and undertaking some structural refurbishment work.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,294,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,295,5.34 The C-130 is a critical enabler for many NZDF operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,296,"It provides essential air transport for the deployment of NZDF personnel and equipment, within New Zealand, to the South Pacific, Australia, the Asia-Pacific region and globally.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,297,"Air transport is a critical capability for a number of roles and tasks, including: supporting counter-terrorist operations; peace support operations; evacuations of New Zealanders from trouble spots; disaster relief and humanitarian operations; supporting the civil power; and supporting New Zealand's Antarctic programme.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,298,The C-130 has particular utility where runways are short or in poor condition.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,299,Capability Gaps,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,300,5.35 The declining availability of C-130 air transport is a major capability gap that will increasingly impinge on the NZDF’s ability to deploy and support personnel.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,301,This is due to the age of the airframe and systems.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,302,"There is a risk of policy failure, particularly in the New Zealand, South Pacific and Asia-Pacific contexts, if this project is not carried out, as the NZDF would not have sufficient air transport to support deployments and perform other tasks.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,303,Associate Projects,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,304,5.36 The C-130 communications and navigation systems also need to be upgraded to address equipment obsolescence and comply with evolving international air traffic regulations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,305,The communications and navigation upgrade requirements for the C130 are covered in a separate project.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,306,5.37 The C-130 also lacks an adequate self-protection system against manportable infrared missiles.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,307,This deficiency is also addressed in a separate project.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,308,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,309,5.38 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,310,- Boeing 727 Replacement,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,311,- Light Armoured Vehicles,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,312,- Light Operational Vehicles,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,313,- Special Forces Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,314,- C-130/P-3 Self-Protection,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,315,- C-130 Communications and Navigation Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,316,- Deployment of other capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,317,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,318,5.39 On 18 November 2002 Cabinet agreed that the C-130 should undergo a 15year life extension and authorised the Ministry of Defence to seek proposals from industry to complete the necessary work.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,319,The tender and evaluation process will be conducted through 2003 with the intention of signing a contract by mid 2004.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,320,"The first mission capable aircraft is expected to be in service in 2006, with fleet modernisation complete in 2008.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,321,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,322,5.40 Defence officials are preparing the Request for Tender for release to the five short-listed companies in early July 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,323,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,324,5.41 A 15-year life extension is expected to cost $100 million - $170 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,325,P-3 Communications and Navigation Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,326,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,327,"5.42 This project involves the upgrade of the P-3 communications and navigation systems to address equipment obsolescence, meet operational requirements and comply with evolving international air traffic regulations.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,328,This project has been separated from the previous C-130/P-3 Communications and Navigation Systems Upgrade project due to the differing requirements of the P-3 and C-130.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,329,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,330,5.43,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,331,The capability provided by the P-3 is central to meeting a broad range of civilian roles and tasks and for many functions required of the NZDF across the range of the Government’s five defence policy objectives.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,332,"The P-3 undertakes surveillance of New Zealand’s EEZ and the Southern Ocean, meets our South Pacific search and rescue obligations and provides surveillance assistance to Pacific Island countries.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,333,"The P-3 has a high utility for peace support operations, particularly peace enforcement, both regionally and globally.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,334,It is one of the primary force elements contributing to our defence relationships with Australia and FPDA partners.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,335,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,336,5.44,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,337,The global air traffic system is being progressively upgraded to increase system capacity and improve flight efficiency within required flight safety standards.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,338,"This upgrade is designed to enable greater use of automated systems, with less reliance on human input and ground-based systems.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,339,5.45 The P-3s have systems designed for an earlier generation.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,340,They are not compliant with the new air traffic regulations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,341,They also have limited ability to exchange operational information and will not adequately interface with modernised NZDF and defence partner capabilities.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,342,"5.46 Without upgrading the P-3 communication and navigation systems, the Government will be faced with policy failure in meeting its objectives relating to aerial surveillance.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,343,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,344,5.47 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,345,- P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,346,- Maritime surveillance,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,347,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,348,"5.48 On 9 December 2002 Cabinet noted the options for upgrading both the P-3 mission systems and communications and navigation systems, and authorised the Ministry of Defence to seek proposals from industry.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,349,The communications and navigation systems upgrade will be undertaken in conjunction with the P-3 Mission Systems Upgrade project.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,350,The tender and evaluation process will be conducted through 2003 with the intention of signing a contract by mid 2004.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,351,The first mission,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,352,"capable aircraft is expected to be in service in 2006, with fleet modernisation complete in 2008/9.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,353,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,354,5.49 The requirements for this project have been incorporated into the Request for Tender documents that will be issued in June 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,355,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,356,5.50 This project is expected to cost $60 million - $100 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,357,C-130 Communications and Navigation Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,358,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,359,5.51 This project involves the upgrade of the C-130 communications and navigation systems to address equipment obsolescence and comply with evolving international air traffic regulations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,360,This project has been separated from the previous C-130/P-3 Communications and Navigation Systems Upgrade project due to the differing requirements of the P-3 and the C-130.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,361,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,362,5.52,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,363,The C-130 is a critical enabler for many NZDF operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,364,"It provides essential air transport for the deployment of NZDF personnel and some equipment, within New Zealand, to the South Pacific, Australia, the Asia-Pacific region and globally.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,365,"Air transport is a critical capability for a number of roles and tasks, including: supporting counter-terrorist operations; peace support operations; evacuations of New Zealanders from trouble spots; disaster relief and humanitarian operations; supporting the civil power; and supporting New Zealand's Antarctic programme.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,366,The C-130 has particular utility where runways are short or in poor condition.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,367,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,368,5.53 The global air traffic system is being progressively upgraded to increase system capacity and improve flight efficiency within required flight safety standards.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,369,"This upgrade is designed to enable greater use of automated systems, with less reliance on human input and ground-based systems.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,370,5.54 The C-130s have systems designed for an earlier generation.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,371,They are not compliant with the new air traffic regulations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,372,"As more stringent rules and procedures are implemented, the C-130s will be increasingly restricted in their operation, and ultimately will be unable to operate.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,373,"5.55 Without upgrading the C-130 communication and navigation systems, the Government will be faced with policy failure in meeting its objectives relating to air transport.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,374,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,375,5.56 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,376,- C-130 Life Extension,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,377,- Air transport,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,378,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,379,5.57 On 18 November 2002 Cabinet agreed that the C-130 should undergo a 15year life extension and authorised the Ministry of Defence to seek proposals from industry to complete the necessary work.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,380,The communications and navigation systems upgrade will be undertaken in conjunction with the C-130 Life Extension project.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,381,The tender and evaluation process will be conducted through 2003 with the,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,382,intention of signing a contract by mid 2004.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,383,"The first mission capable aircraft is expected to be in service in 2006, with fleet modernisation complete in 2008.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,384,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,385,5.58 The requirements for this project have been incorporated into the Request for Tender documents that will be issued in June 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,386,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,387,5.59 This project is expected to cost $100 million - $150 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,388,Boeing 727 Replacement,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,389,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,390,5.60 This project proposes to replace the Boeing 727 aircraft with commercial jet aircraft with greater range and payload capacity.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,391,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,392,"5.61 In addition to the C-130s, New Zealand requires a strategic airlift capability provided by jet transport aircraft.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,393,This was previously provided by two Boeing 727 aircraft.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,394,"Strategic airlift is an enabler for the same roles and tasks as the C-130, particularly the deployment and sustainment of NZDF forces on overseas deployments and the evacuation of New Zealand citizens.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,395,Capability Gaps,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,396,5.62 The declining availability of air transport is a major capability gap that will increasingly impinge on the NZDF’s ability to deploy and support forces.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,397,"This decline is related to both the age of the airframe and systems, and developments in international navigation/communications requirements.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,398,"There is a risk of policy failure, particularly in the New Zealand, South Pacific and Asia-Pacific contexts, if this project is not carried out, as the NZDF would not have sufficient air transport to support deployments and perform other tasks.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,399,5.63 The growing pressures on C-130 availability are partly due to the extra use of C-130s to make up for the declining capability of the Boeing 727.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,400,C-130 availability will decline further when aircraft are taken out of service to undergo a life extension upgrade.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,401,"In order to avoid a serious shortfall in the NZDF’s total airlift capacity, it is desirable to have the Boeing 727 replacement in service before the C-130 life extension programme commences.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,402,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,403,5.64 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,404,- C-130 Life Extension,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,405,- Deployment of other NZDF capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,406,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,407,"5.65 On 18 November 2002 Cabinet agreed to purchase two Boeing 757 aircraft, including necessary modifications, and authorised the Ministry of Defence to proceed with the acquisition process.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,408,"Two Boeing 757 aircraft, in a passenger configuration, are expected to be in service by mid 2003.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,409,"Modifications (cargo door, strengthened floor, airstairs and long range fuel tanks) necessary to meet the full capability requirements will be undertaken over the following 18 months.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,410,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,411,5.66 Two aircraft have been purchased in a passenger configuration.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,412,The first aircraft arrived in New Zealand in early May and the second aircraft is scheduled to arrive in June.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,413,The required modifications will be made to the aircraft in 2004.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,414,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,415,5.67 This project is expected to cost $100 million - $200 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,416,Direct Fire Support Weapon – Area,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,417,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,418,5.68 The area direct fire support weapon (DFSW-A) project will provide land forces with the ability to engage groups of enemy at a range of up to two kilometres.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,419,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,420,5.69 DFSW-A forms an element of any significant land force contribution to peace enforcement operations in the Asia-Pacific region and globally where land forces may face a threat on the ground.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,421,The DFSW-A is also important in peacekeeping operations for self-protection and as a deterrent to escalation.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,422,The weapon may have some utility in higher-threat situations in the South Pacific.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,423,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,424,5.70 The New Zealand Army presently lacks this capability.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,425,"This limits the effectiveness and self-protection capability of land forces, particularly during peace enforcement operations in the Asia-Pacific region and globally.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,426,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,427,5.71 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,428,- Light Armoured Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,429,- Light Operational Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,430,- Medium Range Anti-Armour Weapon,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,431,- Land Intelligence Surveillance Reconnaissance,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,432,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,433,5.72 The optimum entry into service for DFSW-A would be during 2004 to coincide with introduction of the LAV into service.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,434,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,435,5.73 On 9 December 2002 Cabinet authorised the Ministry of Defence to seek proposals from industry.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,436,The acquisition process is now underway.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,437,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,438,5.74 This project is expected to cost $15 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,439,Medium Range Anti-Armour Weapon,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,440,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,441,5.75 This project proposes to provide protection for our land forces from armoured threats.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,442,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,443,5.76 The Medium Range Anti-Armour Weapon (MRAAW) provides land forces with a medium-range capability against armoured vehicles and other targets.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,444,It is a critical part of any contribution to peace enforcement operations where land forces may face an armoured vehicle threat.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,445,The MRAAW also has some utility in peacekeeping operations in the Asia-Pacific region and globally for self-protection in the event of an escalation in the threat to ground forces.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,446,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,447,"5.77 New Zealand land forces are currently very vulnerable to threats from tanks, armoured vehicles or other anti-armour weapons.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,448,There is a need for a capability to engage these threats at the greatest distance practicable.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,449,5.78,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,450,"The Army currently has a short-range anti-armour weapon, but it is limited in range and lethality.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,451,"A medium-range anti-armour weapon is required to defeat threats at a greater range (2,300 metres) than the current weapon.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,452,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,453,5.79 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,454,- Light Armoured Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,455,- Light Operational Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,456,- Direct Fire Support Weapon,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,457,- Land Intelligence Surveillance Reconnaissance,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,458,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,459,5.80 The optimum entry into service for MRAAW would be during 2004 to coincide with introduction of the LAV into service.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,460,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,461,5.81 On 9 December 2002 Cabinet authorised the Ministry of Defence to acquire Javelin missiles.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,462,The acquisition process is now underway.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,463,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,464,5.82 This project is expected to cost $22 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,465,6 PROJECTS NECESSARY TO AVOID THE FAILURE OF POLICY NZDF Helicopter Capability,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,466,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,467,6.1 This project proposes to replace the Iroquois utility and Sioux training helicopters with a capability that meets the NZDF’s contemporary needs.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,468,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,469,"6.2 Utility helicopters provide essential support to the Army, particularly in the South Pacific and in peace support operations.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,470,Helicopters are important for supporting police operations in New Zealand.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,471,"In addition, utility helicopters are able to provide a range of support functions within New Zealand and the South Pacific, such as search and rescue and disaster relief.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,472,6.3,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,473,"The introduction into service of the MRV will create an additional role for utility helicopters in supporting the Army ashore, especially in the South Pacific.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,474,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,475,"6.4 The Iroquois no longer provide the capability required by a modern, mobile land force.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,476,These 36-year-old aircraft are becoming increasingly difficult to support because of their age.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,477,"With helicopters assuming greater importance for mobility and tasks in peace support operations, there is a risk that the Army will be unable adequately to perform its policy roles and tasks if the Iroquois is not upgraded or replaced to meet current requirements.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,478,6.5 The Sioux training helicopter is of 1950s vintage and is inadequate to meet training needs.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,479,It does not provide an adequate step in pilot training progression from the Airtrainer aircraft to operational utility and maritime helicopters.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,480,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,481,6.6 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,482,- Special Operations Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,483,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,484,- Army capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,485,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,486,6.7 The Iroquois is becoming increasingly difficult and costly to support.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,487,The United States military has begun to withdraw support of the Iroquois to foreign owners in advance of retiring that aircraft from United States Army service by 2004.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,488,"As the Iroquois no long adequately meets NZDF capability requirements, there will be some operational limitations until the aircraft is replaced, although these will be manageable.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,489,A replacement should be in service around 2007.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,490,6.8 There is some urgency to replace the Sioux training helicopter.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,491,It dates from the 1950s and does not provide an adequate training capability for converting pilots to helicopter operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,492,"This has caused difficulties in maintaining training standards and placed an increased burden on the Iroquois, as extra training time is required on the Iroquois to compensate for the deficiencies of the Sioux.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,493,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,494,6.9 Defence has commenced a project to identify the policy and operational requirements for an NZDF helicopter capability and then develop costed options.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,495,"Once the costed options have been developed, a paper will be brought forward for Cabinet consideration in August 2003.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,496,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,497,6.10 Replacement of the Iroquois is expected to cost $400-550 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,498,Replacement of the Sioux with a dedicated training helicopter is expected to cost around $11 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,499,The lower end of the cost range is based on 12 helicopters at the lower end of the capability range replacing the 14 Iroquois.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,500,Special Operations Capability,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,501,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,502,6.11 This project provides the Army with equipment to undertake special operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,503,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,504,6.12 Army special operations capabilities have utility in meeting a range of the Government’s defence policy objectives and also in supporting policing operations in New Zealand and the South Pacific.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,505,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,506,6.13 This project has links to the following capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,507,- Light Operational Vehicles (Special Forces variant),0
+newzealand_2003_DefenceLongTermDevelopmentPlan,508,- Land Intelligence Surveillance Reconnaissance,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,509,- NZDF Helicopter Capability,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,510,- C-130 Life Extension,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,511,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,512,6.14 Work is underway to identify the immediate capability requirements that will make up this project and the Government will be able to consider options by the end of August 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,513,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,514,6.15 This project is expected to cost around $10 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,515,Joint Command and Control System,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,516,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,517,6.16 The Joint Command and Control System (JCCS) project is a programme to implement an automated command and control system for the NZDF.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,518,"This IT system will collect, collate, process, display, store, disseminate and protect command and control information in near real-time.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,519,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,520,6.17 Joint command and control is an enabling capability for all of the policy roles and tasks required of the NZDF.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,521,Joint command and control enables elements from all three services to work together efficiently and effectively by enhancing decisionmaking processes.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,522,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,523,6.18 The NZDF’s current command and control systems are largely manual and paper based.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,524,Experience in recent operations and exercises have shown that the NZDF system is dated and inefficient.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,525,This has impacted on the effectiveness of the Joint Force Headquarters.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,526,The slower and less accurate decision making cycle currently available to commanders is likely to lead to policy failure as it becomes increasingly difficult for the NZDF to plan operations and effectively co-ordinate its own operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,527,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,528,6.19 The JCCS is an overarching capability that contributes to all NZDF outputs.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,529,"6.20 While the JCCS will give the NZDF the ability to manage command and control information, the project does not provide the ability to communicate data.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,530,"The JCCS will therefore depend on the ability of a suitable communications infrastructure, part of which will be provided by the:",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,531,- Joint Communications Modernisation,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,532,- Army Tactical Trunk Communications,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,533,"6.21 These two projects will, however, be directly influenced by the JCCS as the JCCS will largely determine the requirements for future improvements to the communications infrastructure.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,534,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,535,"6.22 A Project Definition Study (PDS) to investigate, provide advice and options, and make recommendations on a JCCS to meet the NZDF’s command and control and interoperability requirements commenced in November 2002.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,536,"The PDS is planned for completion in October 2003, following which proposals will be brought forward to Cabinet.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,537,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,538,6.23,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,539,The joint NZDF/MoD project team for the JCCS is currently managing the PDS acquisition process under State Services Commission and Treasury guidelines for major IT projects.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,540,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,541,6.24,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,542,This project is expected to cost $15 million - $30 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,543,7 PROJECTS NECESSARY TO PROVIDE A WELL- EQUIPPED LAND FORCE Land Intelligence Surveillance Reconnaissance,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,544,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,545,7.1 This project proposes to equip the Army with an improved land Intelligence Surveillance Reconnaissance (ISR) capability.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,546,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,547,7.2 An improved land ISR capability provides land forces with the ability to detect threats at greater distances and with greater certainty.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,548,An improved land ISR capability is an important element in operations where land forces face a demanding threat environment and need to know what is happening around them.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,549,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,550,"7.3 Land forces require integral capabilities to identify personnel and vehicles, both static and moving.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,551,"Current ISR capabilities are limited to foot, vehicle and motorcycle patrols and include night vision and some ground sensors.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,552,"A significantly larger area, up to 100 by 60 square kilometres, will need to be observed when the LAV is introduced into service.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,553,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,554,7.4,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,555,This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,556,- Special Operations Capability,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,557,- Light Operational Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,558,- Light Armoured Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,559,- P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,560,- NZDF Helicopter Capability,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,561,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,562,"7.5 A land ISR capability has linkages to a number of projects including the introduction of the LAV into service, which will start in 2004.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,563,Timing of the introduction of land ISR into service will be calibrated with these projects.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,564,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,565,"7.6 Further studies are required to assess joint contributions to land ISR needs, assess the best mix and numbers of sensors and review personnel issues.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,566,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,567,7.7 This project is expected to cost $25 million - $52 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,568,Army Tactical Trunk Communications,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,569,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,570,7.8 This project proposes to replace and/or upgrade existing Army short-range communications systems to provide a high bandwidth (high capacity) digital theatre communication system to support command and control requirements of the NZDF Battalion Group operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,571,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,572,7.9,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,573,"The Army Tactical Trunk Communications system will provide an enhanced capability to exercise command and control over an NZDF battalion group, as well as communicate with allied forces.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,574,"It forms an important component of any battalion group deployment, particularly in peace enforcement operations where good command, control and communications enhance the safety and effectiveness of land forces.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,575,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,576,"7.10 Current Army tactical trunk communications systems are voice oriented, technologically old, and are comprised of ad hoc and short-term systems.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,577,This limits the Army’s ability to exchange information between deployed Army sub-units.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,578,An upgraded system would provide short-range communications that interface between medium/long range communications and the tactical units.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,579,This system needs to be military specification equipment.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,580,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,581,"7.11 The Army tactical trunk communications system will need to be interoperable with other NZDF communications systems, particularly the JCCS and the Joint Modernisation Communications.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,582,Timing and Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,583,7.12 This capability needs to be implemented following the outcome of the JCCS project definition study and on completion of a separate study to determine the work required to achieve an integrated communications infrastructure.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,584,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,585,7.13 This project is expected to cost up to $10 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,586,Combat Service Support Vehicles,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,587,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,588,7.14 This project has two parts:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,589,"- Additional combat service support trucks, to provide support to the LAV.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,590,"LAV support vehicles include fuel, water and bulk-handling equipment (moving containers/pallets over rough terrain).",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,591,"- Later in the decade, a replacement for the Unimog general service trucks that provide service, maintenance and sustainability to the motorised battalions, specifically LAV and LOV logistic support.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,592,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,593,7.15 Combat service support vehicles are a critical enabler for LAV motorised operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,594,"They sustain and resupply the LAVs with fuel, personnel and spares and provide maintenance support.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,595,Their utility in meeting policy objectives is in peace support operations in the Asia-Pacific region and globally.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,596,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,597,7.16,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,598,The introduction of the LAV will create an additional requirement for combat service support trucks beyond the Army’s current capabilities.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,599,"7.17 In addition, the current fleet of Unimog general service trucks (2.5 and 4 tonne) will be 25 years old in 2008.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,600,At this age they will be approaching the end of their economic life and will require replacement.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,601,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,602,7.18 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,603,- Light Armoured Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,604,- Light Operational Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,605,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,606,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,607,7.19 The optimum start time for the introduction into service of the additional combat service support capabilities would be during 2004 to coincide with introduction of the LAV into service.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,608,7.20,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,609,The Unimogs will need to be replaced from around 2008/9.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,610,Timing will depend on the levels of serviceability of the Unimogs..,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,611,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,612,7.21 Defence officials are preparing options for the Government to consider towards the end of 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,613,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,614,7.22 This project is expected to cost $10 million for immediate needs and $20 million from 2008/09 to replace the Unimogs.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,615,Army Engineering Equipment,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,616,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,617,7.23 This project proposes to enhance Army engineering equipment to support mobility of the motorised land force.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,618,Equipment includes:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,619,- Combat engineering tractors,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,620,- 20 metre light bridging equipment,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,621,- Lane way track laying equipment (metal carpet rolled in front of a truck),0
+newzealand_2003_DefenceLongTermDevelopmentPlan,622,- Water purification/storage,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,623,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,624,7.24 Additional engineering equipment will enable LAVs and LOVs to cross obstacles that may be encountered.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,625,Some engineering equipment may also be necessary to enable landing operations from the MRV.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,626,7.25,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,627,The policy utility of this equipment will be in supporting the LAVs when deployed on peace support operations in the Asia-Pacific region and globally.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,628,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,629,7.26 Current engineering capabilities are very limited and not oriented towards motorisation.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,630,Additional capabilities are necessary to provide for the increase in the scale of mobility requirements associated with the increased number of vehicles in the motorised battalion.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,631,"This also includes providing for the crossing of gaps and broken or soft ground, potentially including beach crossing from the MRV.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,632,7.27 The Army lacks water purification and storage capacity.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,633,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,634,7.28,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,635,This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,636,- Light Armoured Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,637,- Light Operational Vehicle,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,638,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,639,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,640,"7.29 The engineering equipment is required to coincide with introduction of the LAV into service, starting in 2004.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,641,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,642,7.30 Defence officials are preparing options for the Government to consider towards the end of 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,643,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,644,7.31 This project is expected to cost around $15 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,645,Army In-Service Weapon Replacement,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,646,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,647,7.32 This project proposes to replace the following in-service weapons when they become due for replacement around 2007-2009:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,648,- 1000 C9 light machine guns,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,649,- Special Forces miscellaneous weapons,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,650,- Carl Gustav light anti-armour weapons,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,651,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,652,7.33,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,653,The above small arms are integral to the full range of land force operations and have applications in a host of policy roles.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,654,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,655,7.34 Current weapons are serviceable but will require replacement around 2007– 2009.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,656,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,657,7.35 The weapons do not require replacement until 2007-2009.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,658,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,659,7.36.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,660,No action required at this stage.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,661,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,662,7.37 This project is expected to cost around $8 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,663,Very Low Level Air Defence,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,664,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,665,7.38 This project proposes to purchase additional equipment to bring the Mistral Air Defence System up to operational standard.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,666,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,667,7.39 An air defence capability is necessary to protect critical land force elements from air threats such as low flying aircraft and armed helicopters.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,668,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,669,7.40 The current system is not fully operational.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,670,"Target detection, identification and tracking rely on visual observation.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,671,"To be fully effective and minimise risk to friendly aircraft, the system requires an auto cueing and identification friend or foe (IFF) capability.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,672,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,673,7.41,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,674,This project should proceed as soon as possible.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,675,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,676,7.42 Work is underway to identify the best option to bring the system up to a fully operational standard.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,677,"Once updated cost information is received, a submission will be brought forward to Cabinet seeking approval to proceed with acquisition of the required components.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,678,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,679,7.43 This project is estimated to cost $12 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,680,8 PROJECTS NECESSARY TO AVOID SIGNIFICANT RISKS TO POLICY ANZAC Self-Defence Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,681,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,682,8.1 This project proposes to upgrade the ANZAC frigates’ self-defence systems to protect the Naval Combat Force against increasingly sophisticated anti-ship systems and to address equipment obsolescence.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,683,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,684,"8.2 The role of the Naval Combat Force is to meet military tasks, particularly in support of the Government’s regional and global objectives.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,685,"The ANZACs are critical to the protection of New Zealand/Australian territorial sovereignty, for participating in FPDA activities, supporting our relationships with regional partners, and undertaking peace support operations in the Asia-Pacific region and beyond.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,686,"These environments contain significantly higher threats to surface vessels than exist in New Zealand’s immediate area, including air and sub-surface threats.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,687,"To continue operating in these environments, and therefore meet the Government’s policy requirements, the ANZACs will require an upgrade to their defensive systems to meet the changing threat levels in these areas.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,688,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,689,"8.3 By the end of the decade, the increase in air, surface and sub-surface threats, and the sophistication of these threats, within the Australia/Asia-Pacific region and beyond will mean that the defensive systems onboard the ANZACs will become increasingly ineffective.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,690,"Consequently, the operational capability of the ANZACs will decline to the point where their ability to operate in these environments would carry serious risks.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,691,8.4 The design of the majority of self-defence equipment on the ANZACs will be approaching 25 years of age by 2010.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,692,Support will become increasingly difficult and operating costs will rise.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,693,"In some cases, such as the anti-air missile, existing systems are becoming increasingly difficult to support.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,694,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,695,8.5 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,696,- NZDF Torpedo Replacement,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,697,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,698,- Anti-Ship Missiles,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,699,- P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,700,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,701,8.6 This project needs to be implemented from around the end of this decade.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,702,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,703,8.7 Preliminary work is underway to scope the project and determine the best way to implement the package of required work.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,704,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,705,8.8 This project is expected to cost around $300 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,706,Possible Options,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,707,8.9 It may be possible to share in economies of scale with the Australian project to upgrade ANZAC self-defence systems.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,708,The self-defence capability comprises a number of components and these may be able to be implemented in a phased manner.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,709,NZDF Torpedo Replacement,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,710,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,711,"8.10 This project proposes to replace the torpedoes for the ANZAC frigates, P-3 Orions and SH-2G Seasprite helicopters to maintain the ANZAC’s basic self-defence capability against sub-surface threats and the P-3’s area anti-submarine capability.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,712,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,713,"8.11 The role of the Naval Combat Force is to meet military tasks, particularly in support of the Government’s regional and global objectives.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,714,"The ANZACs are critical to the protection of New Zealand/Australia territorial sovereignty, for participating in FPDA activities, supporting our relationships with regional partners, and undertaking peace support operations in the Asia-Pacific region and beyond.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,715,"These environments contain significantly higher threats to surface vessels than exist in New Zealand’s immediate environs, including air and sub-surface threats.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,716,"Torpedoes provide a basic self-defence capability against sub-surface threats, and enable the ANZACs to be safely deployed in these environments.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,717,8.12 The P-3s require a torpedo replacement to maintain their current capability to fulfil the above policy roles.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,718,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,719,8.13,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,720,"The current torpedoes will reach the end of their life around 2007, limiting the ability of the ANZACs to be deployed to areas beyond the South Pacific where subsurface threats may be encountered.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,721,"This would impact most significantly on the ability of the ANZACs to provide support for peace enforcement operations, such as during INTERFET.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,722,It would also limit the utility of the ANZACs as a contribution to the protection of New Zealand/Australia territorial sovereignty.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,723,8.14 The absence of a torpedo capability will mean that the P-3 aircraft will be unable to provide area protection for New Zealand naval vessels against submarine threats.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,724,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,725,8.15 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,726,- ANZAC Self-Defence Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,727,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,728,- Anti-Ship Missiles,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,729,- P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,730,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,731,8.16,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,732,The current Mark 46 Mod 2 torpedo will not be supportable beyond about 2007.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,733,A replacement will need to be in service before the current torpedoes become unsupportable.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,734,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,735,8.17 Work is underway to consider options to replace the current torpedo.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,736,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,737,8.18 This project is expected to cost around $30 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,738,C-130/P-3 Self-Protection,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,739,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,740,"8.19 This project proposes to equip the C-130 and P-3 with a self-protection capability against likely threats, primarily man-portable infrared (IR) missiles.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,741,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,742,8.20,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,743,The C-130 is a critical enabler for many NZDF operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,744,"It provides essential air transport for a number of roles and tasks, including: supporting counterterrorist operations; peace support operations; evacuations of New Zealanders from trouble spots; disaster relief and humanitarian operations; supporting the civil power; and supporting New Zealand's Antarctic programme.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,745,8.21,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,746,The capability provided by the P-3 is critical to meeting many of the roles and tasks required of the NZDF across the range of the Government’s five defence policy objectives.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,747,The P-3 is critical for the surveillance of New Zealand’s EEZ and the Southern Ocean.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,748,It is also critical to meeting our South Pacific obligations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,749,"The P-3 is one of the primary capabilities that contributes to our defence relationships with Australia and FPDA partners, and is of high utility for peace support operations.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,750,8.22 C-130s and P-3s are expensive assets and moreover carry a significant number of people.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,751,It is important therefore to protect those assets and minimise the risks to people onboard.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,752,Capability Gaps,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,753,8.23 The current C-130 self-protection fit was installed in the early 1990s.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,754,Since that time there has been a significant increase in the sophistication and availability of missiles.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,755,The current system is no longer appropriate for today’s threat environment.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,756,8.24 The P-3 currently has no dedicated self-protection equipment.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,757,The aircraft’s sensors inherently provide protection from long-range and/or obvious threats.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,758,"Manportable missiles are easy to conceal, however, and detection may not be possible before the aircraft has closed within range of the weapon.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,759,It is therefore necessary to be able to detect the missile launch and use countermeasure techniques to defeat it.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,760,"8.25 In the last 15 years, 90 percent of all aircraft lost in combat have been attributed to infrared (IR) guided missiles.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,761,"Specifically, these aircraft have fallen to man-portable missile systems.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,762,These shoulder-launched systems are widespread globally.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,763,Lack of a self-protection capability could limit the use of our C-130s or P-3s in humanitarian or peace support operations globally.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,764,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,765,8.26 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,766,- C-130 Life Extension,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,767,- P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,768,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,769,8.27 This project should be considered to allow this project to be completed during the upgrade projects for the C-130 and P-3.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,770,"This project will, however, be tendered separately.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,771,"Ideally, a self-protection capability would be available as the upgraded aircraft return to service.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,772,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,773,8.28 Work is underway to determine the appropriate self-protection requirement and the Government will be able to consider options by mid-2004.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,774,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,775,8.29 This project is expected to cost around $30 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,776,Anti-Ship Missiles,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,777,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,778,8.30 This project proposes to equip the P-3 aircraft with an anti-ship missile capability.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,779,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,780,"8.31 Equipping the P-3 aircraft with an anti-ship missile capability would significantly enhance the value of these aircraft in fulfilling policy roles relating to the territorial sovereignty of New Zealand and Australia, playing an appropriate role in the maintenance of security in the Asia-Pacific region, and participating in the FPDA.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,781,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,782,8.32 Disbanding the Air Combat Force has resulted in the loss of the maritime strike capability.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,783,The P-3s provide targeting information but do not have an anti-ship capability.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,784,"The inability to take immediate action against surface threats limits the P3’s ability to provide force protection for New Zealand naval vessels, particularly the frigates and, in future, the MRV.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,785,Links to other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,786,8.33 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,787,- P-3 Mission Systems Upgrade,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,788,- Multi-Role Vessel,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,789,- ANZAC frigates,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,790,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,791,8.34 The timing of this project is dependent on the completion of the P-3 mission systems upgrade.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,792,The modification required to enable the P-3 to launch anti-ship missiles is relatively straightforward and could be done during routine maintenance.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,793,"A minimum number of missiles would need to be purchased, with the rest obtainable through an access arrangement.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,794,"Before a missile capability is added, the mission systems upgrade would be necessary to provide sensors capable of locating and properly identifying targets.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,795,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,796,8.35 A study will be conducted in due course to determine the appropriate weapons for the P-3.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,797,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,798,8.36 This project is expected to cost $10 million to equip the P-3 with the capability to launch anti-ship missiles and a further $10 million - $15 million for the missiles.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,799,Joint Communications Modernisation,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,800,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,801,"8.37 This project proposes to modernise the NZDF’s long-range and medium-range communications capability to ensure that the NZDF maintains a reliable, integrated, world-wide communications infrastructure.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,802,"This communications infrastructure will support NZDF deployed forces, ships and aircraft operating outside short-range radio coverage and enable communications between force elements deployed to different parts of a theatre of operations.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,803,"8.38 The modernisation will support higher data transfer rates and modern communication protocols, with a mix of military and commercial communications services.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,804,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,805,"8.39 As communications are critical in almost all roles, the modernisation of the communications infrastructure is important in the achievement of defence policy objectives in New Zealand’s environs, the South Pacific, the Asia-Pacific region and, potentially, in contributions to global security and peacekeeping.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,806,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,807,"8.40 Current communications systems are single Service oriented, technologically dated, and comprise ad hoc and short-term systems.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,808,"Communications between the Joint Force Headquarters and units deployed or operating beyond short-range radio coverage will not meet requirements, resulting in an inability to exchange information between NZDF units and allies.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,809,"Deferral of this project will limit the type and timeliness of information that can be exchanged and thus will limit the ability of the NZDF to develop a modern, integrated command control communications and intelligence capability.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,810,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,811,8.41 Long-range and medium-range communication systems form an essential part of the NZDF communications infrastructure and contribute to all NZDF outputs.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,812,This project is dependent on the completion of the JCCS project definition study and is linked to the Army Tactical Communications System.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,813,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,814,8.42 Modernisation of this capability needs to be started around 2005 to fully realise the benefits of the JCCS and the enhanced communications systems being introduced with other projects such as the P-3 mission systems upgrade and the MRV.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,815,"To provide a fully effective command, control, communications and intelligence capability, the communications infrastructure must match the capability of the JCCS.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,816,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,817,8.43 A study is underway to determine the programme of work required to achieve an integrated communications infrastructure.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,818,"This study, along with input from the JCCS project definition study, will assist in developing a strategy to implement this project.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,819,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,820,8.44 This project is expected to cost $20 million - $40 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,821,Ohakea Hardstanding Reconstruction,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,822,Description,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,823,8.45 This project proposes to reconstruct the Ohakea hardstanding and taxiways to keep the airfield fully operational for military and commercial use.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,824,Policy Value,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,825,8.46 The Government has agreed in principle to vacate Whenuapai and consolidate RNZAF operational capability at Ohakea.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,826,"Ohakea will be the sole operational airfield for the Air Force supporting the operations of the maritime surveillance aircraft, air transport aircraft, and helicopters.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,827,Capability Gap,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,828,8.47 The hexagonal block construction of the hardstanding area and taxiways is failing due to irregular aircraft usage far above the original design limits.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,829,"Eventually, the hardstanding and taxiways will become unusable and restrict aircraft operation.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,830,An upgrade of these areas is essential for Ohakea to continue as an operational base and to support an increase in air traffic.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,831,Restrictions on aircraft operations at Ohakea impact on the ability of the Air Force to operate.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,832,Links to Other Capabilities,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,833,8.48 This project has links to the following projects and capabilities:,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,834,- Ohakea Runway Reconstruction (now completed),0
+newzealand_2003_DefenceLongTermDevelopmentPlan,835,- Air Force consolidation at Ohakea,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,836,- Air transport,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,837,- Maritime surveillance,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,838,Timing,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,839,8.49 Reconstruction work needs to be undertaken around 2010.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,840,Current Status,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,841,8.50 Ongoing monitoring of hardstanding and taxiway condition.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,842,Costs,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,843,8.51 This project is expected to cost $8 million.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,844,9 PROJECTS THAT HAVE BENEFIT BUT ARE LESS CRITICAL TO ACHIEVING POLICY OBJECTIVES,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,845,High Readiness Infantry Company,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,846,9.1 The Army does not maintain a high readiness infantry company that can undertake many short-notice tasks.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,847,This represents a policy gap and affects deployment times.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,848,Short Range Air Patrol,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,849,9.2 The Maritime Patrol Review identified a need for a short-medium range air patrol capability to complement the long range P-3.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,850,Options include provision of patrol services by a commercial contractor or by the Air Force.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,851,A commercial contract is estimated to cost in the order of $8-10 million annually.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,852,The Air Force could potentially provide the service at a lower annual cost by combining this task with existing training requirements or increasing P-3 surveillance hours.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,853,"The Ministry of Fisheries is undertaking a study of coastal and mid-range air patrol capabilities and this work will consider the options available, including RNZAF aircraft and commercial service providers amongst others, and assess their cost-effectiveness.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,854,A final report to departments – including Defence – is due by 31 October 2003.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,855,Modifications to enable MRV/OPV to operate in the Ross Sea,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,856,9.3 The Maritime Forces Review identified a requirement for patrolling in the Southern Ocean and in the Ross Sea.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,857,At least one of the vessels (the MRV and/or OPVs) should be capable of conducting operations in these waters.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,858,Advice will be sought from industry as to the marginal cost of including an ice-strenthened capability in the vessel design.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,859,Funding for this capability is included in the $500 million allocated for the naval surface fleet.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,860,Remote Mine Detection,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,861,9.4 The Maritime Forces Review identified a requirement to protect New Zealand's major ports by developing a capacity to detect and dispose of mines and other explosives underwater.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,862,The Review concluded that the mine countermeasures role should be retained.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,863,The capability of the Navy to detect mine-like objects is becoming increasingly difficult as current equipment reaches the end of its economical life.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,864,"Upgrading this capability would significantly improve the safety of personnel and ships over the current inadequate, emergency only, systems.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,865,Army Manoeuvre Range,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,866,9.5 A moving target range enables soldiers and commanders to practice skills necessary to conduct motorised operations.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,867,The range would allow the practice of low level manoeuvre (up to platoon level) while engaging static and moving targets.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,868,Indirect Fire Support Weapon,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,869,9.6 Army currently has 81mm mortars and the 105mm artillery howitzer.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,870,"Based on current usage and firing wear and tear, both weapons are expected to require replacement around 2012.",0
+newzealand_2003_DefenceLongTermDevelopmentPlan,871,Infrastructure projects,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,872,9.7 There are a range of infrastructure requirements that will need to be addressed over the next ten years.,0
+newzealand_2003_DefenceLongTermDevelopmentPlan,873,These projects will upgrade or replace existing facilities and may reduce infrastructure and operating costs.,0

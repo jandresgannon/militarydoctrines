@@ -1,0 +1,622 @@
+doc_name,sentence_number,sentence,translated
+kenya_2017_WhitePaper,1,TABLE OF CONTENTS,0
+kenya_2017_WhitePaper,2,ABBREVIATIONS AND ACRONYMS.........................iv,0
+kenya_2017_WhitePaper,3,FOREWORD.................................................................viii,0
+kenya_2017_WhitePaper,4,PREFACE......................................................................xii,0
+kenya_2017_WhitePaper,5,ACKNOWLEDGEMENT..............................................xiv,0
+kenya_2017_WhitePaper,6,EXECUTIVE SUMMARY...............................................xvi,0
+kenya_2017_WhitePaper,7,Page Para PART I FOUNDATIONS OF THE NATIONAL DEFENCE POLICY,0
+kenya_2017_WhitePaper,8,Introduction................................................................1 1.1 - 1.3,0
+kenya_2017_WhitePaper,9,National Interests.......................................................2 1.4 - 1.5,0
+kenya_2017_WhitePaper,10,National Security and Foreign Policy .......................3 1.6 - 1.7,0
+kenya_2017_WhitePaper,11,Kenya’s Foreign Policy Objectives............................3 1.8,0
+kenya_2017_WhitePaper,12,The Guiding Principles...............................................4 1.9 - 1.10,0
+kenya_2017_WhitePaper,13,National Responsibility for Defence.........................4 1.11 - 1.15,0
+kenya_2017_WhitePaper,14,Objectives of the Defence Policy..............................7 1.16 PART II THREATS AND OPPORTUNITIES,0
+kenya_2017_WhitePaper,15,The Global Environment............................................8 2.1 - 2.6,0
+kenya_2017_WhitePaper,16,Regional Security Environment.................................9 2.7 - 2.9,0
+kenya_2017_WhitePaper,17,The National Security Environment.........................10,0
+kenya_2017_WhitePaper,18,The Geostrategic Environment ...............................10 2.10 - 2.13,0
+kenya_2017_WhitePaper,19,The National Environment........................................11 2.14 - 2.18,0
+kenya_2017_WhitePaper,20,PART III FRAMEWORK FOR DEFENCE,0
+kenya_2017_WhitePaper,21,Dealing with Military Threats....................................13 3.1 - 3.2,0
+kenya_2017_WhitePaper,22,Terrorism.....................................................................13 3.3,0
+kenya_2017_WhitePaper,23,Regional and International Peace Security.............14 3.4,0
+kenya_2017_WhitePaper,24,Cyber Threats.............................................................14 3.5,0
+kenya_2017_WhitePaper,25,National Health Security Threats.............................14 3.6,0
+kenya_2017_WhitePaper,26,Exploitation of the EEZ.............................................15 3.7,0
+kenya_2017_WhitePaper,27,Environmental Degradation....................................15 3.8,0
+kenya_2017_WhitePaper,28,National Economic Development Activities.........15 3.9 - 3.10,0
+kenya_2017_WhitePaper,29,National and Defence Industrial,0
+kenya_2017_WhitePaper,30,Development Activities............................................16 3.11,0
+kenya_2017_WhitePaper,31,Space Science and Defence,0
+kenya_2017_WhitePaper,32,Research Development (R & D)...............................16 3.12,0
+kenya_2017_WhitePaper,33,Resource Management............................................16 3.13 - 3.14,0
+kenya_2017_WhitePaper,34,Human Resource Development..............................17 3.15 - 3.17,0
+kenya_2017_WhitePaper,35,Building Capacity for the Civilian Component......18 3.18,0
+kenya_2017_WhitePaper,36,Gender Mainstreaming.............................................18 3.19,0
+kenya_2017_WhitePaper,37,Land for Military Use.................................................18 3.20 PART IV RESPONSIBILITIES FOR NATIONAL DEFENCE,0
+kenya_2017_WhitePaper,38,Roles and Structures of the Defence Forces .........19 4.1 - 4.3,0
+kenya_2017_WhitePaper,39,The Kenya Army........................................................20 4.4,0
+kenya_2017_WhitePaper,40,The Kenya Air Force.................................................20 4.5,0
+kenya_2017_WhitePaper,41,The Kenya Navy........................................................21 4.6,0
+kenya_2017_WhitePaper,42,Multi Agency Cooperation......................................21 4.7,0
+kenya_2017_WhitePaper,43,Reserves Forces........................................................21 4.8,0
+kenya_2017_WhitePaper,44,Need for Reserve Forces.........................................21 4.9,0
+kenya_2017_WhitePaper,45,The Role of National Security Agencies................22 4.10,0
+kenya_2017_WhitePaper,46,CONCLUSION..........................................................23 4.11 ABBREVIATIONS AND ACRONYMS,0
+kenya_2017_WhitePaper,47,APSA - African Peace and Security Architecture,0
+kenya_2017_WhitePaper,48,AQ - Al Qaeda,0
+kenya_2017_WhitePaper,49,ARCSS-,0
+kenya_2017_WhitePaper,50,Agreement for the Resolution of the Conflict in the,0
+kenya_2017_WhitePaper,51,Republic of South Sudan,0
+kenya_2017_WhitePaper,52,AU - African Union,0
+kenya_2017_WhitePaper,53,"C4IS - Command, Control, Communications, Computers and",0
+kenya_2017_WhitePaper,54,Integrated Systems,0
+kenya_2017_WhitePaper,55,CDF - Chief of the Defence Forces,0
+kenya_2017_WhitePaper,56,CSIC - County Security Intelligence Committee,0
+kenya_2017_WhitePaper,57,DFA - Defence Forces Act,0
+kenya_2017_WhitePaper,58,DRC - Democratic Republic of Congo,0
+kenya_2017_WhitePaper,59,EAC - East African Community,0
+kenya_2017_WhitePaper,60,EASF - Eastern Africa Standby Force,0
+kenya_2017_WhitePaper,61,ECS - Extended Continental Shelf,0
+kenya_2017_WhitePaper,62,EEZ - Exclusive Economic Zone,0
+kenya_2017_WhitePaper,63,ICGLR - International Conference on the Great Lakes Region,0
+kenya_2017_WhitePaper,64,HAZMAT Hazardous Material,0
+kenya_2017_WhitePaper,65,HCA - Humanitarian Civic Action,0
+kenya_2017_WhitePaper,66,HOA - Horn of Africa,0
+kenya_2017_WhitePaper,67,INCSR - International Narcotics Control Strategy Report,0
+kenya_2017_WhitePaper,68,ISIL - Islamic States in the Levant,0
+kenya_2017_WhitePaper,69,IT - Information Technology,0
+kenya_2017_WhitePaper,70,KDF - Kenya Defence Forces,0
+kenya_2017_WhitePaper,71,KFS - Kenya Forest Service,0
+kenya_2017_WhitePaper,72,KM - Kilometers,0
+kenya_2017_WhitePaper,73,KWS - Kenya Wildlife Service,0
+kenya_2017_WhitePaper,74,MDGs - Millennium Development Goals,0
+kenya_2017_WhitePaper,75,MI - Mile,0
+kenya_2017_WhitePaper,76,Nm - Nautical Mile,0
+kenya_2017_WhitePaper,77,NGOs - Non -Governmental Organizations,0
+kenya_2017_WhitePaper,78,NIS - National Intelligence Service,0
+kenya_2017_WhitePaper,79,NPS - National Police Service,0
+kenya_2017_WhitePaper,80,NSC - National Security Council,0
+kenya_2017_WhitePaper,81,NSAC - National Security Advisory Committee,0
+kenya_2017_WhitePaper,82,NYS - National Youth Service,0
+kenya_2017_WhitePaper,83,PSO - Peace Support Operations,0
+kenya_2017_WhitePaper,84,R&D - Research and Development,0
+kenya_2017_WhitePaper,85,RECs - Regional Economic Communities,0
+kenya_2017_WhitePaper,86,ROEs - Rules of Engagement,0
+kenya_2017_WhitePaper,87,UN - United Nations,0
+kenya_2017_WhitePaper,88,SDGs - Sustainable Development Goals (SDGs),0
+kenya_2017_WhitePaper,89,SOPs - Standard Operations Procedures,0
+kenya_2017_WhitePaper,90,Sq - Square QUOTE,0
+kenya_2017_WhitePaper,91,“You must work together and uphold the highest levels of coordination…..,0
+kenya_2017_WhitePaper,92,"The government is providing all the support required by the security forces, including modern equipment to perform their duties”",0
+kenya_2017_WhitePaper,93,President Uhuru Kenyatta on the occasion of swearing in of General S J Mwathethe as Chief of the Defence Forces on 6th May 2015.,0
+kenya_2017_WhitePaper,94,His Excellency Hon Uhuru Kenyatta CGH,0
+kenya_2017_WhitePaper,95,President of the Republic of Kenya and,0
+kenya_2017_WhitePaper,96,Commander-in-Chief of the Defence Forces FOREWORD,0
+kenya_2017_WhitePaper,97,he security and defence of the people of Kenya and their property is the cardinal function of the Government.,0
+kenya_2017_WhitePaper,98,"To this end, a coherent action plan on defence is contained in this document.",0
+kenya_2017_WhitePaper,99,T,0
+kenya_2017_WhitePaper,100,This White Paper contains an analysis of the possible threats facing Kenya and prescribes measures that may be taken to ensure our defence and security.,0
+kenya_2017_WhitePaper,101,"Additionally, it offers guidelines on the organization, administration and employment of military power in order to discharge its rightful role in pursuance of Kenya’s national interests.",0
+kenya_2017_WhitePaper,102,Kenya desires to live in peace with all her neighbours and the world at large.,0
+kenya_2017_WhitePaper,103,We shall cooperate with all those willing to cooperate with us and respect the sovereignty and territorial integrity of all states within their present borders.,0
+kenya_2017_WhitePaper,104,"We shall spare no effort in promoting peace and understanding within our region, but we are equally determined to use all means at our disposal, including military force to uphold our sovereignty and territorial integrity to ensure the security of our people.",0
+kenya_2017_WhitePaper,105,"The White Paper recognises that in our dealings with other states, force is the option of last recourse.",0
+kenya_2017_WhitePaper,106,"Our military posture will therefore remain defensive, however, should our nation be subjected to aggression, our forces should be able to deal with the aggressor decisively.",0
+kenya_2017_WhitePaper,107,"In the past, our forces and our overall capacity for national defence has been small and fairly limited in scope.",0
+kenya_2017_WhitePaper,108,"Lately, our operations in Somalia have demonstrated the mettle and quality of our forces.",0
+kenya_2017_WhitePaper,109,Increasing conflicts in the region have compelled Kenya to review her ability to defend the nation against the more threatening aspects of these conflicts.,0
+kenya_2017_WhitePaper,110,"In response to these threats, our Defence Forces have to expand both in capacity and capability.",0
+kenya_2017_WhitePaper,111,"This document offers continuous guidance and the direction of our Defence, covering the following:",0
+kenya_2017_WhitePaper,112,a. Identifying Kenya’s security interests and the threats,0
+kenya_2017_WhitePaper,113,facing them.,0
+kenya_2017_WhitePaper,114,b.,0
+kenya_2017_WhitePaper,115,Spelling out Kenya’s intentions in dealing with threats,0
+kenya_2017_WhitePaper,116,to National Security.,0
+kenya_2017_WhitePaper,117,c. Spelling out the role of the Defence Forces in dealing with,0
+kenya_2017_WhitePaper,118,"the security challenges, and offer guidelines on their",0
+kenya_2017_WhitePaper,119,"organization, administration and employment in",0
+kenya_2017_WhitePaper,120,discharging their roles.,0
+kenya_2017_WhitePaper,121,Those charged with the responsibility of defending our nation have the onerous duty of ensuring that the provisions of this document are interpreted and implemented in the spirit of true patriotism.,0
+kenya_2017_WhitePaper,122,"In turn, the nation is proud in the knowledge that its security is in capable hands and that its highest ideals will be upheld at all times.",0
+kenya_2017_WhitePaper,123,It needs no emphasis that conditions and relationships within our region are bound to change with time.,0
+kenya_2017_WhitePaper,124,"In this regard, we must therefore be pragmatic in our perspective and responsive in our thinking such that our national policies, including the White Paper are periodically reviewed, as dictated by emerging strategic circumstances.",0
+kenya_2017_WhitePaper,125,"Hon Uhuru Kenyatta, CGH President of the Republic of Kenya and Commander -in- Chief of the Defence Forces",0
+kenya_2017_WhitePaper,126,PREFACE,0
+kenya_2017_WhitePaper,127,"ince independence, Kenya has weathered many a storm and intends to keep guaranteeing the defence of her territory, people and their property.",0
+kenya_2017_WhitePaper,128,"As a nation, we must develop a White Paper to anchor our Defence Strategy.",0
+kenya_2017_WhitePaper,129,S,0
+kenya_2017_WhitePaper,130,This White Paper highlights the threats to Kenya’s interests and proposes counter-measures.,0
+kenya_2017_WhitePaper,131,"The role of the Kenya Defence Forces as provided for in the Constitution has been recognised when allocating tasks during peacetime, crisis or war.",0
+kenya_2017_WhitePaper,132,It is pursuant to this constitutional mandate that the capacity and capability of the KDF is developed.,0
+kenya_2017_WhitePaper,133,It is necessary that KDF is configured to seamlessly support the civil authorities and ultimately defend the sovereignty and territorial integrity of the Republic of Kenya in the event of external aggression.,0
+kenya_2017_WhitePaper,134,"The first chapters herein give an analysis of Kenya’s development in the political, social and economic spheres with the threats that may arise from each.",0
+kenya_2017_WhitePaper,135,Further chapters propose ways and means of tackling these threats.,0
+kenya_2017_WhitePaper,136,The end state of this White Paper is to guarantee the protection against internal and external threats to Kenya’s sovereignty and territorial integrity.,0
+kenya_2017_WhitePaper,137,This will ensure that economic prosperity and socio-political integration are optimally achieved.,0
+kenya_2017_WhitePaper,138,Amb.,0
+kenya_2017_WhitePaper,139,"Raychelle Omamo, SC, EGH",0
+kenya_2017_WhitePaper,140,Defence Cabinet Secretary Amb.,0
+kenya_2017_WhitePaper,141,"Raychelle Omamo, SC, EGH Defence Cabinet Secretary",0
+kenya_2017_WhitePaper,142,ACKNOWLEDGEMENT,0
+kenya_2017_WhitePaper,143,his White Paper is a broad guideline from which the KDF draws the ways and means with which to carry out its obligations.,0
+kenya_2017_WhitePaper,144,The KDF subscribes to civil prerogative from which its duties and tasks emanate.,0
+kenya_2017_WhitePaper,145,T,0
+kenya_2017_WhitePaper,146,"To promote economic prosperity and elevate the social status of the people of Kenya, the defence of the nation must be stoic, visionary and dynamic.",0
+kenya_2017_WhitePaper,147,"In this regard therefore, KDF is enhancing its capacity in; logistics and maintenance, C4IS systems, counter-terror techniques, disaster mitigation capacities and HCA assets among others.",0
+kenya_2017_WhitePaper,148,"There is a deliberate emphasis on infrastructure development, R&D and technology transfer to foster self reliance.",0
+kenya_2017_WhitePaper,149,KDF is the last bastion of defence when the sovereignty and territorial integrity of our nation is threatened.,0
+kenya_2017_WhitePaper,150,It is a calling and duty we take with humility and unwavering loyalty.,0
+kenya_2017_WhitePaper,151,"In the course of service to the nation, some of our KDF colleagues have paid the ultimate price.",0
+kenya_2017_WhitePaper,152,I humbly salute our departed heroes and acknowledge their sacrifice in the defence of our nation.,0
+kenya_2017_WhitePaper,153,"Further, I salute the fortitude of their families and all Kenyans for their unflinching support.",0
+kenya_2017_WhitePaper,154,"Going forward, the lessons learnt from past engagements emphasise the need for multi-agency operations (jointmanship) as this will continue to enrich the doctrine and future engagements of KDF.",0
+kenya_2017_WhitePaper,155,"KDF aspires to remain a premier, credible and mission capable force deeply rooted in professionalism.",0
+kenya_2017_WhitePaper,156,General Samson Mwathethe EGH MBS DCO ‘ndc’ (K) ‘psc’ (UK),0
+kenya_2017_WhitePaper,157,Chief of the Defence Forces,0
+kenya_2017_WhitePaper,158,General Samson Mwathethe EGH MBS DCO ‘ndc’ (K) ‘psc’ (UK) Chief of the Defence Forces,0
+kenya_2017_WhitePaper,159,EXECUTIVE SUMMARY,0
+kenya_2017_WhitePaper,160,"n order to maintain our independence, ensure socio- economic development and security of our citizens we need a capability to defend our sovereignty and territorial integrity against all forms of threats.",0
+kenya_2017_WhitePaper,161,"To acquire and administer the necessary capability, we have to adopt and uphold measures that emphasize the need to",0
+kenya_2017_WhitePaper,162,minimize the use of force.,0
+kenya_2017_WhitePaper,163,"However, should our interests be threatened, I",0
+kenya_2017_WhitePaper,164,force will be applied to restore peace on most favourable terms in the shortest time possible.,0
+kenya_2017_WhitePaper,165,"Our political independence, the integrity of our national territory, the security and socio-economic well-being of our people comprise our basic national interests.",0
+kenya_2017_WhitePaper,166,We have a duty to safeguard these interests with all means at our disposal.,0
+kenya_2017_WhitePaper,167,"In doing so, emphasis will be on political and diplomatic efforts, rather than military means as the first recourse.",0
+kenya_2017_WhitePaper,168,Kenya’s foreign policy objectives aim to reduce tension and potential for conflict in our region and the world at large and to foster mutual respect and cooperation between states.,0
+kenya_2017_WhitePaper,169,The global security environment is dynamic and unpredictable.,0
+kenya_2017_WhitePaper,170,"Globalization has resulted in a smaller world, where security threats anywhere in the world cause security concerns in our country.",0
+kenya_2017_WhitePaper,171,"To surmount these threats, there is need for cooperation with other Ministries, Departments and Agencies within the whole of Government approach concept.",0
+kenya_2017_WhitePaper,172,"At the same time, collaboration with other international organizations and partners is critical in combating these threats including participation in Peace Support Operations.",0
+kenya_2017_WhitePaper,173,Terrorism is and continues to be the greatest threat to international peace and security.,0
+kenya_2017_WhitePaper,174,"The systematic dismantling of the Al Qaeda (AQ) terror organization by neutralization of its key leadership at the international level has seen it mutate into numerous international/ regional/local terror groups like ISIL, Al Shabaab, Boko Haram etc.",0
+kenya_2017_WhitePaper,175,The basic role of the Defence Forces of Kenya therefore is to deal with military threats.,0
+kenya_2017_WhitePaper,176,It is responsible for the defence and protection of the sovereignty and territorial integrity of the state; assist and co-operate with other authorities in situations of emergency or disaster and report to the National Assembly whenever deployed in such circumstances.,0
+kenya_2017_WhitePaper,177,It may also be deployed to restore peace in any part of Kenya affected by unrest or instability only with approval of the National Assembly.,0
+kenya_2017_WhitePaper,178,"To effectively execute this mandate, self-sustenance is key.",0
+kenya_2017_WhitePaper,179,"In this regard, the Ministry is proactively pursuing capacity development in support of the national industrialization process through research based technological innovations and transfer of appropriate technology in the development of Defence Industrial Capacity.",0
+kenya_2017_WhitePaper,180,"In developing its human resource, the Ministry takes cognizance of the constitutional requirement of fulfilling gender mainstreaming and making use of all available talent.",0
+kenya_2017_WhitePaper,181,Continuous training is a major component of military capacity building.,0
+kenya_2017_WhitePaper,182,"To this end, access to land for training activities and for Defence security purposes calls for clear understanding of the need to reserve land for military use. .",0
+kenya_2017_WhitePaper,183,This calls for the development of new ways of enhancing relationships between the Ministry and the devolved governments.,0
+kenya_2017_WhitePaper,184,0° Col2 Col3 Col4 Col5 Col6 Col7,0
+kenya_2017_WhitePaper,185,10°E 20°E 30°E 40°E 50°E CHA,0
+kenya_2017_WhitePaper,186,60°E,0
+kenya_2017_WhitePaper,187,! ! !,0
+kenya_2017_WhitePaper,188,! .,0
+kenya_2017_WhitePaper,189,. . .,0
+kenya_2017_WhitePaper,190,"&M &M &M &M &M&M R i v e G a l a n a "" "" "" "" "" D REPUBLIC TANZANIA MK Chale Reef Leve J Mwamba Kitungamwe T-A T-B T-C T-D Kwale Mombasa Kinango Kaloleni Mariakani REPUBLIC OF KEN ¬",0
+kenya_2017_WhitePaper,191,"&MRas Ngomeni ""Mambrui r ""Malindi &MLeopard Reef 200400 600 800 ""Kilifi 1000 1200 1 Jumba La Mtwana en Reef a n a R i v e r ""Hola ""Ijara T a n a R i v e r ""Garsen ""Lamu ""Witu C &MMwamba wa Punju YA 400 16001800 2000 2200 2400 2KENY 000 3A REPUBLIC OF iaT -D aIUA",0
+kenya_2017_WhitePaper,192,DAMAS &MDiua Damasc!.,0
+kenya_2017_WhitePaper,193,c &MKiungamwina Drying Reef &MMwamba Hasaani 200 225500 600 800 'S EXCLUSIVE ECONOM 3200 3400 SOMALIA CIACA IC ZONE 3600 3800 E-C !.,0
+kenya_2017_WhitePaper,194,4200 4000 !.E-B !.E-DIUA D !.E-A 4600 4400 AR Approx.,0
+kenya_2017_WhitePaper,195,"103, 32 AMASCIACA EXT CONTINEN 4800 4800 EA 2 0 Km O N A",0
+kenya_2017_WhitePaper,196,I ENDED TAL SHELF,0
+kenya_2017_WhitePaper,197,PART I FOUNDATIONS OF THE DEFENCE WHITE PAPER,0
+kenya_2017_WhitePaper,198,Introduction,0
+kenya_2017_WhitePaper,199,1.1 Kenya is located in Eastern Africa region on the Indian Ocean,0
+kenya_2017_WhitePaper,200,coast between Somalia and Tanzania.,0
+kenya_2017_WhitePaper,201,"It covers a total area of 582,367 km[2] with land boundaries covering a total of 3,568 km with the following neighbouring countries: Ethiopia 867 km, Somalia 682 km, Tanzania 769 km, Uganda 933 km, South Sudan 317 km and 536 km coastline along the Indian Ocean.",0
+kenya_2017_WhitePaper,202,"The maritime claims for Kenya are: Exclusive Economic Zone (EEZ) of 200nm (142,000 km[2]) with an extended Continental Shelf of 103,320 km[2] and territorial waters of 12 nm.",0
+kenya_2017_WhitePaper,203,The population of Kenya as per the last census in 2011 was approximately 41 million.,0
+kenya_2017_WhitePaper,204,Males of the ages 16 - 49 are over 9.7 million and females of the same age bracket are over 9.4 million.,0
+kenya_2017_WhitePaper,205,"Of these, a combined force of 12 million are fit for military service while about 800,000 Kenyans of both sexes attain the mandatory military service age annually.",0
+kenya_2017_WhitePaper,206,1.2,0
+kenya_2017_WhitePaper,207,"In order to maintain our independence and ensure socio economic development, we need the capability to defend our territory and protect our interests against all forms of threats.",0
+kenya_2017_WhitePaper,208,"In the acquisition and administration of the necessary capability, we have to adopt and uphold measures that emphasize the need to minimize the use of our Defence Forces.",0
+kenya_2017_WhitePaper,209,"However, should the sovereignty and territorial integrity of the Republic be threatened, force will be applied to restore peace on terms favourable to Kenya in the shortest time possible.",0
+kenya_2017_WhitePaper,210,These measures are set out in the succeeding paragraphs and they embody Kenya’s policy for defence.,0
+kenya_2017_WhitePaper,211,They express our desire to enjoy peace and security in freedom and in keeping with the principle of good neighbourliness.,0
+kenya_2017_WhitePaper,212,1.3 A growing economy is essential for maintenance of defence,0
+kenya_2017_WhitePaper,213,capability and provides ability to respond quickly to the demands of crisis or war.,0
+kenya_2017_WhitePaper,214,Kenya’s economy must therefore continue to grow in order to support the capability needed for national security.,0
+kenya_2017_WhitePaper,215,"National security on the other hand, ensures that Kenya conducts her affairs in peace and freedom and guarantees a conducive environment for economic growth and development.",0
+kenya_2017_WhitePaper,216,"The Kenya Defence Forces, safeguards the country against all aggression, hence ensuring a peaceful environment necessary for economic growth.",0
+kenya_2017_WhitePaper,217,National Interests,0
+kenya_2017_WhitePaper,218,"1.4 Our political independence, the integrity of our national",0
+kenya_2017_WhitePaper,219,"territory, and the security and socio-economic well-being of our people comprise our basic national interests.",0
+kenya_2017_WhitePaper,220,We have a duty to safeguard these interests with all the means at our disposal.,0
+kenya_2017_WhitePaper,221,"In doing this, emphasis will be on political, rather than military means as a first recourse.",0
+kenya_2017_WhitePaper,222,This is the general thrust of our grand strategy on which this White Paper is anchored.,0
+kenya_2017_WhitePaper,223,"1.5 The Defence White Paper is informed by our national interests,",0
+kenya_2017_WhitePaper,224,values and principles.,0
+kenya_2017_WhitePaper,225,"Our interests are to be protected, advanced and promoted at all times as they pertain to the survival of Kenya as a strong and stable state.",0
+kenya_2017_WhitePaper,226,Kenya’s interests include the following:,0
+kenya_2017_WhitePaper,227,a. Sovereignty and territorial integrity.,0
+kenya_2017_WhitePaper,228,b. National security.,0
+kenya_2017_WhitePaper,229,c. Economic prosperity and well-being of Kenyans.,0
+kenya_2017_WhitePaper,230,d. National prestige.,0
+kenya_2017_WhitePaper,231,National Security and Foreign Policy,0
+kenya_2017_WhitePaper,232,1.6 Kenya’s National Security objectives are aimed at safeguarding,0
+kenya_2017_WhitePaper,233,the country’s independence and promoting the security and welfare of all citizens.,0
+kenya_2017_WhitePaper,234,"The attainment of this is based on a credible national defence, democratic civil institutions, a consistent foreign policy as well as active participation in regional and international peace and security activities.",0
+kenya_2017_WhitePaper,235,National security therefore plays a critical role in the national economy by creating an enabling environment upon which all economic activities take place.,0
+kenya_2017_WhitePaper,236,"It is a prerequisite for restoring economic growth, macro-economic stability, equity and poverty reduction.",0
+kenya_2017_WhitePaper,237,1.7 Kenya’s Foreign Policy on the other hand aims at reducing,0
+kenya_2017_WhitePaper,238,tension and potential for conflict in our region and the world at large.,0
+kenya_2017_WhitePaper,239,It further fosters mutual respect and cooperation between states.,0
+kenya_2017_WhitePaper,240,The Foreign Policy revolves around the increasingly important role of Regional Economic Communities (RECs) as critical tools for regional integration.,0
+kenya_2017_WhitePaper,241,The overarching objective being improvement of Kenya’s competitiveness for foreign direct investments and that of its export products.,0
+kenya_2017_WhitePaper,242,Kenya’s Foreign Policy Objectives,0
+kenya_2017_WhitePaper,243,1.8 Kenya’s foreign policy seeks to pursue the following national,0
+kenya_2017_WhitePaper,244,objectives:,0
+kenya_2017_WhitePaper,245,a. Protect Kenya’s sovereignty and territorial integrity.,0
+kenya_2017_WhitePaper,246,b. Promote sub-regional and regional integration and,0
+kenya_2017_WhitePaper,247,co-operation.,0
+kenya_2017_WhitePaper,248,c. Enhance regional and global peace and security.,0
+kenya_2017_WhitePaper,249,d. Advance the economic prosperity of Kenya and her people.,0
+kenya_2017_WhitePaper,250,e. Project Kenya’s image and prestige.,0
+kenya_2017_WhitePaper,251,f.,0
+kenya_2017_WhitePaper,252,Promote international cooperation and multilateralism.,0
+kenya_2017_WhitePaper,253,g. Promote and protect the interests of Kenyans abroad.,0
+kenya_2017_WhitePaper,254,h. Enhance partnership with the Kenya Diaspora and,0
+kenya_2017_WhitePaper,255,descendants The Guiding Principles,0
+kenya_2017_WhitePaper,256,1.9 The execution of Kenya’s Foreign Policy and the conduct of her,0
+kenya_2017_WhitePaper,257,international relations are guided by the following principles:,0
+kenya_2017_WhitePaper,258,a. Sanctity of sovereignty and territorial integrity of the Republic,0
+kenya_2017_WhitePaper,259,of Kenya.,0
+kenya_2017_WhitePaper,260,b. Peaceful co-existence with neighbours and other nations.,0
+kenya_2017_WhitePaper,261,c. Resolution of conflicts by peaceful means.,0
+kenya_2017_WhitePaper,262,d. Promotion of regional integration.,0
+kenya_2017_WhitePaper,263,"e. Respect for the equality, sovereignty and territorial integrity",0
+kenya_2017_WhitePaper,264,of states.,0
+kenya_2017_WhitePaper,265,"f. Respect for international norms, customs and laws.",0
+kenya_2017_WhitePaper,266,1.10 Whereas we endeavor to remain loyal to the spirit of these,0
+kenya_2017_WhitePaper,267,"principles, it would be naïve to believe that our security can depend on the goodwill of others.",0
+kenya_2017_WhitePaper,268,We must develop and maintain the physical ability to deter foreign interference in our national affairs and to enforce respect for our sovereignty and the integrity of our territory.,0
+kenya_2017_WhitePaper,269,Our commitment and resolve to use force to ensure security should therefore be visible and credible.,0
+kenya_2017_WhitePaper,270,National Responsibility for Defense,0
+kenya_2017_WhitePaper,271,1.11 The inherent right of the people of Kenya to defend their country,0
+kenya_2017_WhitePaper,272,is unanimous and resolute.,0
+kenya_2017_WhitePaper,273,The Government will maintain and enhance effective Defence Forces at a level that secures and guarantees internal security and integrity of our borders.,0
+kenya_2017_WhitePaper,274,"Specifically the Kenya Army, the Kenya Air Force and the Kenya Navy will stay tuned and equipped to defend Kenya against any external aggression.",0
+kenya_2017_WhitePaper,275,Our armed strength exists for the sole purpose of defending and protecting the people and their will shall therefore be upheld.,0
+kenya_2017_WhitePaper,276,1.12 A potential aggressor would aim at depriving Kenyans of,0
+kenya_2017_WhitePaper,277,"their sovereignty and territorial integrity which anchors their rights, freedoms, property, peace, stability and prosperity as guaranteed in the",0
+kenya_2017_WhitePaper,278,Constitution at Article 238.,0
+kenya_2017_WhitePaper,279,"This calls for a comprehensive and decisive response that must not be confined to military measures alone, but must include participation by other national authorities and the nation as a whole.",0
+kenya_2017_WhitePaper,280,"There must be conscious and universal support for the maintenance of our freedom and way of life and the Government has made the propagation of this awareness one of its major objectives as it was very clearly propagated by the founding President, Mzee Jomo Kenyatta in his speech during the 1965 Madaraka Day celebrations “The safety and security of our people and the integrity of our country comprise the first responsibility of the Government…(But)…Let me remind you that the defence of this country will depend on the loyalty and devotion of all our people, just as much as on the uniformed Services”.",0
+kenya_2017_WhitePaper,281,1.13 The task of defending our nation would be incomplete if we,0
+kenya_2017_WhitePaper,282,did not appreciate the need to keep other national activities running simultaneously with military ones.,0
+kenya_2017_WhitePaper,283,Some of these activities do not only contribute to the overall defence effort but also directly to the military mission as well.,0
+kenya_2017_WhitePaper,284,"When planning for defence, we must therefore include measures that will ensure that other national activities continue to run.",0
+kenya_2017_WhitePaper,285,These include but not limited to the following:,0
+kenya_2017_WhitePaper,286,a. Maintenance of law and order.,0
+kenya_2017_WhitePaper,287,b. Protection of the civil population.,0
+kenya_2017_WhitePaper,288,c. Continued functioning of civil authorities and essential,0
+kenya_2017_WhitePaper,289,national and devolved institutions.,0
+kenya_2017_WhitePaper,290,d. Support of the Defence Forces and the civil population with,0
+kenya_2017_WhitePaper,291,supplies and other necessary amenities and services.,0
+kenya_2017_WhitePaper,292,1.14,0
+kenya_2017_WhitePaper,293,The effort of maintaining these activities calls for a deliberate co ordination and interoperability between civil and military authorities.,0
+kenya_2017_WhitePaper,294,This is the concept of overall defence which we have adopted and whose basic responsibility rests with the civil authorities.,0
+kenya_2017_WhitePaper,295,"In order to ensure co-ordination and liaison and achieve interoperability between the civil and military authorities, an efficient means of communication between the two is essential.",0
+kenya_2017_WhitePaper,296,d1.15 This document articulates the Government’s position on the aims and objectives of Kenya’s National Security interests and provides a framework for the employment of our Defence Forces.,0
+kenya_2017_WhitePaper,297,"The White Paper is based on the assessment of Kenya’s security situation in line with global, regional and internal issues and thereafter establishes the role of the Kenya Defence Forces in the defence of the country’s security interests.",0
+kenya_2017_WhitePaper,298,"In developing this document, the following principles have been considered:",0
+kenya_2017_WhitePaper,299,a. Kenya’s security environment and the actions recommended,0
+kenya_2017_WhitePaper,300,are those that best serve the country’s interests.,0
+kenya_2017_WhitePaper,301,b. Kenya’s Foreign Policy as relates to national security interests.,0
+kenya_2017_WhitePaper,302,c.,0
+kenya_2017_WhitePaper,303,The roles of the Kenya Defence Forces as provided for in the,0
+kenya_2017_WhitePaper,304,Constitution.,0
+kenya_2017_WhitePaper,305,d. Cooperation with other nations in the search for regional,0
+kenya_2017_WhitePaper,306,and international peace and security.,0
+kenya_2017_WhitePaper,307,Objectives of the Defence Policy,0
+kenya_2017_WhitePaper,308,1.16 Kenya’s Defence Policy aims at achieving the following:,0
+kenya_2017_WhitePaper,309,a. Quick response to varying degrees of threat without risking,0
+kenya_2017_WhitePaper,310,escalation of the level of conflict.,0
+kenya_2017_WhitePaper,311,b.,0
+kenya_2017_WhitePaper,312,"In peacetime, a balance of power that does not encourage",0
+kenya_2017_WhitePaper,313,an arms race and a defence capability that is convincing,0
+kenya_2017_WhitePaper,314,enough to deter coercion or aggression.,0
+kenya_2017_WhitePaper,315,c.,0
+kenya_2017_WhitePaper,316,"In time of crisis, a readiness for effective defence that is easily",0
+kenya_2017_WhitePaper,317,and immediately demonstrated in order to solve crises,0
+kenya_2017_WhitePaper,318,without resorting to the use of lethal force.,0
+kenya_2017_WhitePaper,319,PART II THREATS AND OPPORTUNITIES,0
+kenya_2017_WhitePaper,320,The Global Environment,0
+kenya_2017_WhitePaper,321,2.1 The prevailing strategic security environment is characterised,0
+kenya_2017_WhitePaper,322,"by social, economic and environmental concerns.",0
+kenya_2017_WhitePaper,323,"From a social perspective, the world is faced with a population explosion estimated to rise to 10 billion by 2050 according to UN projections.",0
+kenya_2017_WhitePaper,324,The implication will be increased competition over diminishing resources resulting in an increase of conflicts.,0
+kenya_2017_WhitePaper,325,The failure of the MDGs to attain all of its objectives has partly contributed to the current causes of conflicts.,0
+kenya_2017_WhitePaper,326,"However, the international community has recognized these shortcomings and has come up with Sustainable Development Goals (SDGs) with a pledge to end poverty everywhere permanently by 2030.",0
+kenya_2017_WhitePaper,327,It is expected that these will lead to an improved global security environment.,0
+kenya_2017_WhitePaper,328,2.2,0
+kenya_2017_WhitePaper,329,The global economic outlook is on the decline with resultant,0
+kenya_2017_WhitePaper,330,effect on markets hence a reduction in security budgets across the globe at a time of increased insecurity.,0
+kenya_2017_WhitePaper,331,The continued strengthening of the Sino-Africa relationship while hailed as positive to African economies has the potential of straining international relations with traditional allies.,0
+kenya_2017_WhitePaper,332,This calls for innovative ways of designing or developing security strategies.,0
+kenya_2017_WhitePaper,333,2.3,0
+kenya_2017_WhitePaper,334,The current wave of religious extremism and armed conflicts,0
+kenya_2017_WhitePaper,335,"sweeping through Syria, Iraq, Yemen and Libya has had a ripple effect contributing to insecurity in Sub Saharan Africa with the potential of destabilizing states in the extremists’ quest to create a Caliphate.",0
+kenya_2017_WhitePaper,336,2.4 Terrorism continues to be a challenge to Global Peace,0
+kenya_2017_WhitePaper,337,and Security.,0
+kenya_2017_WhitePaper,338,The systematic dismantling of the Al Qaeda (AQ) terror organization by the neutralization of its key leadership at the international level has seen it mutate into numerous regional/local terror groups with or without mainstream AQ support.,0
+kenya_2017_WhitePaper,339,"Some of these terror groups like Al Shabaab and its off shoots like Jesh Ayman, Boko Haram and ISIL are difficult to predict and continue to terrorize innocent civilians despite international armed efforts to neutralize them.",0
+kenya_2017_WhitePaper,340,2.5,0
+kenya_2017_WhitePaper,341,The recent massive flocking of immigrants from the Middle,0
+kenya_2017_WhitePaper,342,East and Northern Africa to Europe and USA has posed new security challenges not witnessed before in these countries.,0
+kenya_2017_WhitePaper,343,"Increased cases of terror attacks in Europe especially Germany, France, Belgium, Britain, Russia and USA have been attributed to the upsurge of refugees from these regions.",0
+kenya_2017_WhitePaper,344,These terror incidents have a ripple effect of hurting the tourism sector in Kenya through travel advisories issued by these countries who contribute over 70% of tourists annually.,0
+kenya_2017_WhitePaper,345,2.6,0
+kenya_2017_WhitePaper,346,The escalating global warming resulting in climate change has,0
+kenya_2017_WhitePaper,347,exacerbated environmental related conflicts across the globe.,0
+kenya_2017_WhitePaper,348,Regional Security Environment,0
+kenya_2017_WhitePaper,349,2.7 The continental security overview is one characterised by,0
+kenya_2017_WhitePaper,350,challenges and opportunities.,0
+kenya_2017_WhitePaper,351,"The establishment of the African Peace and Security Architecture (APSA) within the AU, with its institutional mechanisms to mitigate continental peace and security, has had a positive impact in conflict resolution.",0
+kenya_2017_WhitePaper,352,"Since the inception of APSA more than a decade ago, the continent has been proactive in the efforts to resolve conflicts in Comoros, Burundi, South Sudan, Mali, DR Congo, Central Africa Republic and Somalia amongst others.",0
+kenya_2017_WhitePaper,353,This effort has been reinforced through the establishment of a ten member Eastern Africa Standby Force (EASF) as part of APSA framework whose mandate is to respond to the multidimensional security threats in the region.,0
+kenya_2017_WhitePaper,354,"The EASF which attained Full Operational Capability (FOC) in December 2014 comprises ten (10) Member States namely; Burundi,",0
+kenya_2017_WhitePaper,355,"Comoros, Djibouti, Ethiopia, Kenya, Rwanda, Seychelles, Somalia, Sudan and Uganda.",0
+kenya_2017_WhitePaper,356,"On the downside however, the continental full ownership of the mechanism through funding and capacity building remains a key challenge.",0
+kenya_2017_WhitePaper,357,2.8 The EAC cooperation on peace and security has played a key,0
+kenya_2017_WhitePaper,358,role in promoting and developing collective security mechanisms among the Member States.,0
+kenya_2017_WhitePaper,359,The signing of the Defence Pact by the EAC Partner States has re-emphasized the importance of cooperation on matters of foreign relations and security.,0
+kenya_2017_WhitePaper,360,The Pact recognizes the need for peace and security as prerequisites for successful integration.,0
+kenya_2017_WhitePaper,361,The potential for enlarged cooperation will be realized with the acceptance of the Republic of Sudan and the Federal Democratic Republic of Ethiopia as members.,0
+kenya_2017_WhitePaper,362,2.9 Boko Haram in West Africa and Al Shabaab in East Africa,0
+kenya_2017_WhitePaper,363,have openly declared allegiance to the ISIL extremist group.,0
+kenya_2017_WhitePaper,364,This will continue posing regional and continental security challenges if these terror groups are allowed to grow.,0
+kenya_2017_WhitePaper,365,"In the Eastern African region, AU and IGAD have been at the forefront in finding solutions to conflicts in Burundi, South Sudan, The Sudan and Somalia.",0
+kenya_2017_WhitePaper,366,The National Security Environment,0
+kenya_2017_WhitePaper,367,The Geostrategic Environment,0
+kenya_2017_WhitePaper,368,2.10 The end of the last century saw drastic geo-political changes,0
+kenya_2017_WhitePaper,369,in our region.,0
+kenya_2017_WhitePaper,370,"Some of our neighbours have undergone complete ideological realignment and revolution, while nearly all underwent changes of political leadership through violence.",0
+kenya_2017_WhitePaper,371,There have been wars and insurrections as well as deteriorating economic conditions fuelled mostly by corruption and mismanagement of public resources that have aggravated the situation.,0
+kenya_2017_WhitePaper,372,"These developments have created a state of instability in the region, giving rise to suspicion and loss of mutual trust.",0
+kenya_2017_WhitePaper,373,"In the midst of the turmoil within the region, our national security has been constantly threatened by the various conflicts spilling",0
+kenya_2017_WhitePaper,374,"over the borders thereby burdening our social services through influx of refugees, proliferation of small arms and light weapons and disruption of social order.",0
+kenya_2017_WhitePaper,375,2.11 The international threat posed by ISIL with its training cells,0
+kenya_2017_WhitePaper,376,in neighbouring Somalia poses one of the key external security challenges for Kenya.,0
+kenya_2017_WhitePaper,377,The country continues to be a target for international terrorism mainly due to its cordial relationship with the West.,0
+kenya_2017_WhitePaper,378,"At the regional level, the Al-Shabaab operatives affiliated to ISIL in Somalia continue to propagate Somali irredentism across the Horn of Africa, while they masquerade as Islamists.",0
+kenya_2017_WhitePaper,379,"2.12 Besides sowing the seeds of potential socio-political conflict,",0
+kenya_2017_WhitePaper,380,"the turmoil of the 1970’s encouraged growth of large military forces in the region and in recent times, many of these forces have been reorganized and modernized.",0
+kenya_2017_WhitePaper,381,The sizes and capabilities of these forces exceed the needs of legitimate defence.,0
+kenya_2017_WhitePaper,382,"Some are engaged in the internal security duties of their respective countries, while others have found use outside national borders.",0
+kenya_2017_WhitePaper,383,The continued presence of these forces should be of concern to us.,0
+kenya_2017_WhitePaper,384,"2.13 In the spirit of good neighbourliness, we believe in peaceful",0
+kenya_2017_WhitePaper,385,"co-existence with our neighbours, and we have no undue reason to doubt the sincerity of our neighbours’ intentions to live in peace with us.",0
+kenya_2017_WhitePaper,386,Nonetheless Kenya reserves the sovereign right to resort to the use of force to protect her interests.,0
+kenya_2017_WhitePaper,387,The National Environment,0
+kenya_2017_WhitePaper,388,2.14 National cohesion and economic advancement of our people,0
+kenya_2017_WhitePaper,389,are vital national objectives as they are the key territorial determinants of national security as was stated by Rtd President Daniel Arap Moi in his speech during the opening of Parliament on 12th March 2002 that “We in Kenya have always recognised that our strength as a nation lies in our unity of purpose.,0
+kenya_2017_WhitePaper,390,I urge honourable members and all leaders ….,0
+kenya_2017_WhitePaper,391,to pursue peace and unity for the success and prosperity of our nation”.,0
+kenya_2017_WhitePaper,392,"Kenya’s national environment has been threatened by ethnic and political tensions, which have resulted in tribal clashes and other related conflicts.",0
+kenya_2017_WhitePaper,393,"Other internal security threats include terrorism, radicalization, religious intolerance, banditry, drug trafficking, alcohol and drug abuse, corruption, youth unemployment, proliferation of small arms and light weapons, HIV/AIDs, poverty, environmental degradation, disasters (manmade and natural), organized crime among others.",0
+kenya_2017_WhitePaper,394,2.15 Kenya’s national security environment is influenced by its,0
+kenya_2017_WhitePaper,395,geopolitical location in the greater Horn of Africa (HOA) and Western Indian Ocean.,0
+kenya_2017_WhitePaper,396,"With five neighbours and a relatively long coastline, Kenya’s security should be viewed in relation to its geopolitical location and her neighbours, some of whom are fragile states.",0
+kenya_2017_WhitePaper,397,"Since independence, Kenya has enjoyed relative calm and peace in a turbulent region.",0
+kenya_2017_WhitePaper,398,"However, the internal security environment is characterized by sporadic internal conflicts over resources.",0
+kenya_2017_WhitePaper,399,2.16,0
+kenya_2017_WhitePaper,400,"The terrorist and extremist group Al Shabaab, which is being",0
+kenya_2017_WhitePaper,401,"engaged by AMISOM in Somalia, remains one of the key internal and external security challenges for the country.",0
+kenya_2017_WhitePaper,402,This threat has increased due to Al Shabaab’s collaboration with local criminal organizations.,0
+kenya_2017_WhitePaper,403,This White Paper seeks to address the existential threats to national security.,0
+kenya_2017_WhitePaper,404,2.17,0
+kenya_2017_WhitePaper,405,The recent discovery of oil in Turkana County presents economic,0
+kenya_2017_WhitePaper,406,opportunities in regions which have previously been perceived as disadvantaged as the country progresses towards a middle income status by 2030.,0
+kenya_2017_WhitePaper,407,This is one of the many Flagship Projects identified through the Kenya Vision 2030 Strategy articulated by Rtd President Mwai Kibaki during his speech at the launch of Vision 2030 on 30th October 2006 that “We cannot afford to allow certain areas of our country to lag behind in development; we must also ensure that all sections of our society participate fully in the development of our country”.,0
+kenya_2017_WhitePaper,408,This strategy coincides with the SDGs of the UN.,0
+kenya_2017_WhitePaper,409,"On the downside, however, these opportunities have the potential to create new security challenges.",0
+kenya_2017_WhitePaper,410,2.18 The territorial integrity of the country is threatened because the,0
+kenya_2017_WhitePaper,411,borders that were inherited at independence are yet to be conclusively delineated and demarcated.,0
+kenya_2017_WhitePaper,412,PART III FRAMEWORK FOR THE DEFENCE WHITE PAPER,0
+kenya_2017_WhitePaper,413,Dealing with Military Threats,0
+kenya_2017_WhitePaper,414,3.1,0
+kenya_2017_WhitePaper,415,The basic role of the Kenya Defence Forces is the defence,0
+kenya_2017_WhitePaper,416,and protection of the sovereignty and territorial integrity of the Republic.,0
+kenya_2017_WhitePaper,417,"Further, KDF is mandated to assist and co-operate with other authorities in situations of emergency or disaster, and report to the National Assembly whenever deployed in such circumstances.",0
+kenya_2017_WhitePaper,418,It may also be deployed to restore peace in any part of Kenya affected by unrest or instability only with approval of the National Assembly.,0
+kenya_2017_WhitePaper,419,"3.2 In dealing with external threats, Kenya adheres to the concept",0
+kenya_2017_WhitePaper,420,"that diplomacy is the first line of defence and will ensure strategic monitoring, intelligence gathering to include cyber security and implementation of confidence-building and conflict prevention.",0
+kenya_2017_WhitePaper,421,"During times of crisis or conflict, the Kenya Defence Forces will respond in consistency with the decisions of the National Military Authority and with resources sufficient to achieve national objectives.",0
+kenya_2017_WhitePaper,422,"Appropriate rules of engagement will be formulated and implemented, reflective of our international obligations.",0
+kenya_2017_WhitePaper,423,Terrorism,0
+kenya_2017_WhitePaper,424,3.3 Kenya’s strategic position within the Horn of Africa and Great,0
+kenya_2017_WhitePaper,425,Lakes region and its proximity to Somalia has exposed it to terrorism.,0
+kenya_2017_WhitePaper,426,"Terrorist groups including Al Shabaab, ISIL and their affiliates continue to threaten national security.",0
+kenya_2017_WhitePaper,427,KDF in conjunction with other National,0
+kenya_2017_WhitePaper,428,Security Agencies and International Security Organisations and Partners will continue to take robust measures to counter these threats.,0
+kenya_2017_WhitePaper,429,Regional and International Peace and Security,0
+kenya_2017_WhitePaper,430,3.4 As United Nations member number 112 since 16th December,0
+kenya_2017_WhitePaper,431,"1963, Kenya has continued to contribute to international peace and security through peacekeeping operations under the auspices of the UN and AU.",0
+kenya_2017_WhitePaper,432,"The Ministry of Defence through KDF will continue to build appropriate capacity in support of these efforts through personnel, equipment as well as applied research in peace support operations.",0
+kenya_2017_WhitePaper,433,Cyber Threats,0
+kenya_2017_WhitePaper,434,"3.5 Information technology, web based communication and use",0
+kenya_2017_WhitePaper,435,of electronic devices for storage predisposes sensitive Government information to organized cyber attacks which can undermine state security.,0
+kenya_2017_WhitePaper,436,The Ministry of Defence in collaboration with other stakeholders must develop appropriate capacity and institute measures to safeguard Information systems infrastructure.,0
+kenya_2017_WhitePaper,437,National Health Security Threats,0
+kenya_2017_WhitePaper,438,3.6 Emerging and re-emerging infectious diseases including,0
+kenya_2017_WhitePaper,439,"haemorrhagic fevers like Ebola, Marbug Fever, Avian Flu and the scourge of HIV and AIDS including threats posed by potential use of HAZMAT such as Nuclear, Biological and Chemical (NBC) agents in terrorist attacks poses security challenge.",0
+kenya_2017_WhitePaper,440,"The upsurge of lifestyle diseases such as cancer, diabetes, hypertension, etc are all health threats to national security.",0
+kenya_2017_WhitePaper,441,Effective control requires strengthening national surveillance and response systems.,0
+kenya_2017_WhitePaper,442,The Ministry in collaboration with both local and international healthcare agencies and research institutions will develop appropriate capacity for intervention.,0
+kenya_2017_WhitePaper,443,Exploitation of the EEZ,0
+kenya_2017_WhitePaper,444,"3.7 The Kenyan Exclusive Economic Zone is 142,000 km2 with",0
+kenya_2017_WhitePaper,445,"an extended Continental Shelf of 103,320 km2.",0
+kenya_2017_WhitePaper,446,Maritime security therefore is imperative considering the enormous potential in the Blue Economy.,0
+kenya_2017_WhitePaper,447,Kenya Navy in conjunction with other security agencies will continue to secure maritime resources from illegal exploitation.,0
+kenya_2017_WhitePaper,448,Environmental Degradation,0
+kenya_2017_WhitePaper,449,3.8 Climate change and environmental degradation have a,0
+kenya_2017_WhitePaper,450,distinct connection to resource based conflicts.,0
+kenya_2017_WhitePaper,451,Erratic climate patterns resulting in scarcity of resources such as water and pasture will continue to escalate internal conflicts.,0
+kenya_2017_WhitePaper,452,Military activities should aim at minimizing the destruction of environment and degradation of the habitat for both wildlife and human habitation.,0
+kenya_2017_WhitePaper,453,National Economic Development Activities,0
+kenya_2017_WhitePaper,454,3.9 The Defence Forces will continue to be involved in development,0
+kenya_2017_WhitePaper,455,"activities that contribute to poverty alleviation through projects such as borehole drilling, dam construction and desilting, road and bridge construction and participate in provision of medical and veterinary services.",0
+kenya_2017_WhitePaper,456,3.10 The capabilities of the Kenya Defence Forces that can be,0
+kenya_2017_WhitePaper,457,"directly applied to economic development include the Kenya Army Corps of Engineers, Medical, Air, Transport and Maritime resources.",0
+kenya_2017_WhitePaper,458,Improvement of social infrastructure is one of the ways of nurturing sustainable peace and addressing destructive cultures such as cattle rustling.,0
+kenya_2017_WhitePaper,459,Such development activities are geared towards poverty reduction and improvement of the lives of the communities living in the affected regions.,0
+kenya_2017_WhitePaper,460,"They will continue being achieved through increasing collaboration between the defence forces and other Government Ministries, Departments and Agencies.",0
+kenya_2017_WhitePaper,461,National and Defence Industrial Development Activities,0
+kenya_2017_WhitePaper,462,"3.11 In line with Kenya Vision 2030, the Ministry of Defence continues",0
+kenya_2017_WhitePaper,463,to support National Industrialization Process through research based technological innovations and transfer of appropriate technology in the development of Defence Industrial Capacity.,0
+kenya_2017_WhitePaper,464,"The Defence Industrial Capacity will include but not limited to military equipment, food processing and clothing for self-sustenance and spurring of economic growth through utilization of local resources.",0
+kenya_2017_WhitePaper,465,Space Science and Defence Research and Development (R&D),0
+kenya_2017_WhitePaper,466,"3.12 The Ministry of Defence recognizes Space Science, Research",0
+kenya_2017_WhitePaper,467,and Development as key components of technological advancement.,0
+kenya_2017_WhitePaper,468,The National Space Agency which is domiciled in the Ministry continues to partner with other National and International Institutions to explore opportunities available in the space arena.,0
+kenya_2017_WhitePaper,469,"To this end, KDF will continue to support activities in Space Science, Research and Development linking it to industry in support of defence operational capability.",0
+kenya_2017_WhitePaper,470,Resource Management,0
+kenya_2017_WhitePaper,471,3.13 Treasury has over the years been the only source of funds for,0
+kenya_2017_WhitePaper,472,the defence activities.,0
+kenya_2017_WhitePaper,473,"Resources allocated must therefore, be used prudently.",0
+kenya_2017_WhitePaper,474,The well-being of the country depends on how well the country is protected; hence the Kenyan people expect returns in form of delivery of defence and protection.,0
+kenya_2017_WhitePaper,475,It must be understood that Force capabilities and preparedness are tied up to availability of resources.,0
+kenya_2017_WhitePaper,476,3.14 The present financial and material resources management,0
+kenya_2017_WhitePaper,477,will be reviewed regularly for efficiency.,0
+kenya_2017_WhitePaper,478,"Emphasis will be on three areas; cost-effectiveness, prioritization and best practices in resource management.",0
+kenya_2017_WhitePaper,479,The objective of our resource management is the judicious and efficient use of limited resources.,0
+kenya_2017_WhitePaper,480,Transparency and accountability should characterize all the resource management activities of the Defence Forces.,0
+kenya_2017_WhitePaper,481,Human Resource Development,0
+kenya_2017_WhitePaper,482,3.15 Recruitment will continue being voluntary but measures will,0
+kenya_2017_WhitePaper,483,be taken to reflect regional balance in accordance with the national demographic outlook and gender mainstreaming.,0
+kenya_2017_WhitePaper,484,Recruitment shall be programmed to enlist youth with requisite qualifications.,0
+kenya_2017_WhitePaper,485,3.16,0
+kenya_2017_WhitePaper,486,The effective defence of our country rests on the quality of our,0
+kenya_2017_WhitePaper,487,regular fighting force and the mobilized force.,0
+kenya_2017_WhitePaper,488,The focus of defence in human resource development is twofold:,0
+kenya_2017_WhitePaper,489,a. To be able to attract and retain quality personnel.,0
+kenya_2017_WhitePaper,490,b.,0
+kenya_2017_WhitePaper,491,To enhance the professionalism of personnel.,0
+kenya_2017_WhitePaper,492,3.17,0
+kenya_2017_WhitePaper,493,The objective of Human Resource Development is to be able,0
+kenya_2017_WhitePaper,494,"to put the right soldier, airman or sailor in the right job at the right time and place, supported by a component of civilian work Force.",0
+kenya_2017_WhitePaper,495,It forms part of a coherent approach intended to meet our long term quality of service.,0
+kenya_2017_WhitePaper,496,The focus will be to leverage on skills and competences that will serve our institutions.,0
+kenya_2017_WhitePaper,497,Human Resource Development efforts will centre on the following:,0
+kenya_2017_WhitePaper,498,a. Development of a highly professional strategically minded,0
+kenya_2017_WhitePaper,499,military and civilian leadership through a combination of,0
+kenya_2017_WhitePaper,500,"education and training, professional assignments and self",0
+kenya_2017_WhitePaper,501,development programmes.,0
+kenya_2017_WhitePaper,502,b. Enhancement of managerial and technical expertise,0
+kenya_2017_WhitePaper,503,particularly in the fields of research and development and,0
+kenya_2017_WhitePaper,504,systems acquisition.,0
+kenya_2017_WhitePaper,505,c. Enhancement of competence and merit-based human,0
+kenya_2017_WhitePaper,506,resource management systems that reflect justice and fairness,0
+kenya_2017_WhitePaper,507,in all its spheres.,0
+kenya_2017_WhitePaper,508,Building Capacity for the Civilian Component,0
+kenya_2017_WhitePaper,509,3.18 Civilian personnel in the Ministry plays a critical role in the,0
+kenya_2017_WhitePaper,510,delivery of Defence to the nation.,0
+kenya_2017_WhitePaper,511,"In this regard, it is necessary to continuously build competences in the areas of administration, finance, human resource, policy and strategy and defence diplomacy.",0
+kenya_2017_WhitePaper,512,Gender Mainstreaming,0
+kenya_2017_WhitePaper,513,3.19 The Ministry of Defence takes cognizance of the constitutional,0
+kenya_2017_WhitePaper,514,requirement of gender mainstreaming and making use of all available talent.,0
+kenya_2017_WhitePaper,515,"This provision is progressively being fulfilled taking into consideration the peculiarity of the military profession through recruitment, training, promotions and appointments.",0
+kenya_2017_WhitePaper,516,Land for Military Use,0
+kenya_2017_WhitePaper,517,3.20 Competition over access to land for economic activities and,0
+kenya_2017_WhitePaper,518,for Defence and Security purposes calls for the need to reserve land for security activities.,0
+kenya_2017_WhitePaper,519,"In this regard, the Ministry of Defence will create mechanisms and structures to engage all stakeholders both at the National and County levels to safeguard this valuable resource for effective operations and training.",0
+kenya_2017_WhitePaper,520,PART IV RESPONSIBILITIES FOR NATIONAL DEFENCE,0
+kenya_2017_WhitePaper,521,Roles and Structures of the Defence Forces,0
+kenya_2017_WhitePaper,522,4.1 Kenya’s Defence Forces are the military instruments of national,0
+kenya_2017_WhitePaper,523,power available for the defence of the country and have a primarily defensive posture.,0
+kenya_2017_WhitePaper,524,"They consist of the Kenya Army, the Kenya Air Force and the Kenya Navy.",0
+kenya_2017_WhitePaper,525,They are established under Article 241 of the Constitution and the Kenya Defence Forces Act (No 44 of 2016),0
+kenya_2017_WhitePaper,526,Sec 8 (1).,0
+kenya_2017_WhitePaper,527,4.2 The need to direct and control application of force cannot be,0
+kenya_2017_WhitePaper,528,over emphasized.,0
+kenya_2017_WhitePaper,529,"In order to ensure that the committed Force achieves the desired objectives, specific Standing Operating Procedures (SOPs) and Rules of Engagement (ROEs) will be issued to cover all operations and activities of the Defence forces.",0
+kenya_2017_WhitePaper,530,"In the conduct of operations, the Kenya Defence Forces shall adhere to the International Law of Armed Conflict.",0
+kenya_2017_WhitePaper,531,"In discharging their mission and other assigned duties, the Defence forces shall be a balanced, modern and technologically advanced military Force capable of executing its tasks effectively and efficiently.",0
+kenya_2017_WhitePaper,532,"The Defence Forces will play specific roles in peacetime, crisis and war.",0
+kenya_2017_WhitePaper,533,These roles are:,0
+kenya_2017_WhitePaper,534,a. Peacetime.,0
+kenya_2017_WhitePaper,535,The task of the Defence Forces in war determines,0
+kenya_2017_WhitePaper,536,their structure and activities in peacetime.,0
+kenya_2017_WhitePaper,537,Their primary task,0
+kenya_2017_WhitePaper,538,is training of personnel and the maintenance of their,0
+kenya_2017_WhitePaper,539,equipment to ensure the highest operational readiness for,0
+kenya_2017_WhitePaper,540,"deployment in the event of war, which contributes to",0
+kenya_2017_WhitePaper,541,deterrence.,0
+kenya_2017_WhitePaper,542,b.,0
+kenya_2017_WhitePaper,543,In Crisis.,0
+kenya_2017_WhitePaper,544,The Defence Forces may be required to assist in the,0
+kenya_2017_WhitePaper,545,management of crisis.,0
+kenya_2017_WhitePaper,546,"In such an event, they will robustly",0
+kenya_2017_WhitePaper,547,demonstrate their immediate readiness to execute the,0
+kenya_2017_WhitePaper,548,assigned tasks.,0
+kenya_2017_WhitePaper,549,c.,0
+kenya_2017_WhitePaper,550,In war.,0
+kenya_2017_WhitePaper,551,"During war, the role of KDF will be to defend the",0
+kenya_2017_WhitePaper,552,"citizens, and Kenya’s sovereignty and territorial integrity,",0
+kenya_2017_WhitePaper,553,against external threats.,0
+kenya_2017_WhitePaper,554,The KDF will restore and maintain,0
+kenya_2017_WhitePaper,555,peace and security on terms most favourable to Kenya’s,0
+kenya_2017_WhitePaper,556,interests.,0
+kenya_2017_WhitePaper,557,4.3 In order to comprehensively address the respective tasks in the,0
+kenya_2017_WhitePaper,558,"overall defence mandate, individual Services of Land, Air and Naval Forces are assigned specific roles.",0
+kenya_2017_WhitePaper,559,"Each Service may discharge its specific roles independently, jointly or in support of the others as may be determined by the appropriate authority.",0
+kenya_2017_WhitePaper,560,The Kenya Army,0
+kenya_2017_WhitePaper,561,4.4 The Kenya Army is mandated with the defence and protection,0
+kenya_2017_WhitePaper,562,of the sovereignty of the Republic against land based threats.,0
+kenya_2017_WhitePaper,563,Further it will assist and cooperate with other authorities in situations of emergency or disaster.,0
+kenya_2017_WhitePaper,564,"Additionally, the Army may be called upon to restore peace in any part of Kenya affected by unrest or instability only with the approval of the National Assembly.",0
+kenya_2017_WhitePaper,565,The Kenya Air Force,0
+kenya_2017_WhitePaper,566,4.5 The Kenya Air Force is mandated to defend the Republic,0
+kenya_2017_WhitePaper,567,"against external air aggression, provide support to sister Services in their pursuance of national objectives; and assist and cooperate with other government authorities in situations of emergency or disaster.",0
+kenya_2017_WhitePaper,568,"Additionally, the Air Force may be called upon to restore peace in any part of Kenya affected by unrest or instability only with the approval of the National Assembly.",0
+kenya_2017_WhitePaper,569,The Kenya Navy,0
+kenya_2017_WhitePaper,570,4.6 The Kenya Navy is mandated to defend the Republic against all,0
+kenya_2017_WhitePaper,571,armed threats from the sea.,0
+kenya_2017_WhitePaper,572,"In accomplishing this mandate, the Navy’s role is to engage and destroy forces before they reach our shores, keep maritime approaches to our ports secure and open to commercial shipping.",0
+kenya_2017_WhitePaper,573,"The Kenya Navy also protects Kenya’s economic resources, facilities and activities at sea from illegal interference and render aid to civil authorities in the maintenance of order in civil emergencies.",0
+kenya_2017_WhitePaper,574,"Additionally, the Navy may be called upon to restore peace in any part of Kenya affected by unrest or instability only with the approval of the National Assembly.",0
+kenya_2017_WhitePaper,575,Multi-Agency Cooperation,0
+kenya_2017_WhitePaper,576,"4.7 To effectively meet our defence responsibilities, the Defence",0
+kenya_2017_WhitePaper,577,"Forces must be able to operate in a combined, joint and in a multiagency role.",0
+kenya_2017_WhitePaper,578,"Through the Ministry, KDF will cooperate and coordinate its activities with Ministries, Departments and Agencies as part of the whole of government approach concept.",0
+kenya_2017_WhitePaper,579,Reserve Forces,0
+kenya_2017_WhitePaper,580,4.8 Reserve Forces are those Forces which are not immediately,0
+kenya_2017_WhitePaper,581,committed in any military duty but are readily available to do so at a short notice on call-up.,0
+kenya_2017_WhitePaper,582,"Reserve Forces may be Regular, Volunteer or Auxiliary as provided for in the KDF Act.",0
+kenya_2017_WhitePaper,583,The Need for Reserve Forces,0
+kenya_2017_WhitePaper,584,4.9 The need for cost-effectiveness dictates that a large portion of,0
+kenya_2017_WhitePaper,585,our country’s military strength is kept in reserve.,0
+kenya_2017_WhitePaper,586,Reserve Forces provide pre-trained manpower which can quickly integrate with Regular Forces without recourse to initial training.,0
+kenya_2017_WhitePaper,587,They improve national deterrence capacity and provide qualified civilian professionals who may be,0
+kenya_2017_WhitePaper,588,needed for specialized military tasks at critical times.,0
+kenya_2017_WhitePaper,589,"In wartime, Reserves will be deployed to provide replacements for combat losses.",0
+kenya_2017_WhitePaper,590,They can also be used to form new units and formations to augment the Regular Forces.,0
+kenya_2017_WhitePaper,591,"In addition, reservists may undertake tasks such as garrison duties, manning air defences, internal security and guarding of key points such as supply depots thus freeing up regular troops.",0
+kenya_2017_WhitePaper,592,"In peacetime, reservists can also be deployed in internal security duties and disaster relief thus reducing reliance on the Regular Forces.",0
+kenya_2017_WhitePaper,593,The Role of National Security Agencies,0
+kenya_2017_WhitePaper,594,4.10 The Kenya Defence Forces maintains continuous relationship,0
+kenya_2017_WhitePaper,595,with other security agencies through the following committees:,0
+kenya_2017_WhitePaper,596,a. National Security Council (NSC).,0
+kenya_2017_WhitePaper,597,The NSC is the top most,0
+kenya_2017_WhitePaper,598,security coordination committee chaired by the Commander in-Chief as constituted in Article 240 (2) of the Constitution.,0
+kenya_2017_WhitePaper,599,b. National Security Advisory Committee (NSAC).,0
+kenya_2017_WhitePaper,600,This is an,0
+kenya_2017_WhitePaper,601,inter-ministerial security committee under the auspices of,0
+kenya_2017_WhitePaper,602,the Office of the President that provides national operational,0
+kenya_2017_WhitePaper,603,guidance and general direction in the employment of,0
+kenya_2017_WhitePaper,604,available resources and efforts.,0
+kenya_2017_WhitePaper,605,c.,0
+kenya_2017_WhitePaper,606,The Kenya Intelligence Committee.,0
+kenya_2017_WhitePaper,607,This committee,0
+kenya_2017_WhitePaper,608,coordinates all national intelligence matters and Defence,0
+kenya_2017_WhitePaper,609,Forces are represented by the CDF.,0
+kenya_2017_WhitePaper,610,d. County Security Intelligence Committee (CSIC).,0
+kenya_2017_WhitePaper,611,The Defence,0
+kenya_2017_WhitePaper,612,Forces will have permanent membership in some County,0
+kenya_2017_WhitePaper,613,"security Intelligence Committees, where our units are based/",0
+kenya_2017_WhitePaper,614,deployed.,0
+kenya_2017_WhitePaper,615,CONCLUSION,0
+kenya_2017_WhitePaper,616,4.11 The Kenya Defence Forces will remain a crucial element of,0
+kenya_2017_WhitePaper,617,our national power with capacity to respond to threats to our national interests.,0
+kenya_2017_WhitePaper,618,"The tasks they will be required to undertake range from combat operations, counter terrorism, peace support operations, and HCA activities demand that our Forces must be flexible, agile and responsive enough to achieve the desired outcomes.",0
+kenya_2017_WhitePaper,619,This policy document provides the Kenya Defence Forces with the direction they require to carry out duty to the nation in the dynamic and unpredictable security environment.,0
+kenya_2017_WhitePaper,620,"The Defence White Paper has set out to explain to the people of Kenya, the expectations and aspirations for defence.",0
+kenya_2017_WhitePaper,621,"Our national defence requires every citizen to be aware of our national approach to provide effective defence of the country, to deter aggression and to support the socio-economic programmes of the Government as well as to promote regional and international peace and security.",0

@@ -4,160 +4,59 @@
     "href": "content/Papers.html",
     "title": "Paper",
     "section": "",
-    "text": "Gannon, J Andrés. “A Text-as-Data Approach to Measuring Interstate Relations Using National Security Strategies.” Working paper.\nAbstract: How states regard one another – which states command attention, and with what evaluative orientation – is central to international relations, yet it is measured with proxies that are largely binary, symmetric, and slow-moving because they are built for other purposes. I develop and validate a text-as-data method that recovers directed dyad-year indices of a state’s expressed salience (prominence) and affinity (evaluative stance) toward other states from its national security strategy. The method automates the judgments a careful reader would make – which states a government names, how prominently, and in what evaluative terms – and makes them consistently across hundreds of documents. Applied to a new public corpus of 438 national security strategy documents issued by 92 countries (1962–2024) – to date the most comprehensive cross-national, multi-decade collection of security-strategy texts – the approach produces continuous, directional, and time-varying measures of interstate posture. Because governments revise these documents every few years rather than every few decades, the measures register shifts in stated posture as they happen, an early signal alongside slower-moving indicators such as UN votes and alliances. The measures converge with benchmarks such as alliance portfolio similarity and UN voting patterns where they should, track human judgments of expressed orientation, and diverge from the benchmarks where expressed and behavioral alignment part ways. In application, the scores add incremental predictive validity for militarized interstate dispute onset and diplomatic visits beyond these benchmarks, and reveal an asymmetry – cooperation tracks both a target’s prominence and its warmth, while conflict tracks prominence most strongly, with expressed hostility contributing a smaller association. The corpus, processing code, and derived measures are publicly released, providing a replicable tool for extracting conveyed relationships from political texts.\n\n\n\n\n\n\n\n\n\n\nPre-print (November 2026)\n\n\n\n\n\n\n\n\n\n\n\nGitHub repo (forthcoming)\n\n\n\n\n\nThe paper analyzes a subset of this website’s catalog: English-language documents from the core corpus, with the selection rules described in the paper. The Data page lists every catalogued document.",
+    "text": "Gannon, J Andrés. “Measuring Expressed Relations: Salience and Affinity in National Security Strategies.” Working paper.\nAbstract: How states regard one another – which states command attention, and with what evaluative orientation – is central to international relations, yet it is measured with proxies that are largely binary, symmetric, and slow-moving because they are built for other purposes. I develop and validate a text-as-data method that recovers directed dyad-year indices of a state’s expressed salience (prominence) and affinity (evaluative stance) toward other states from its national security strategy. The method automates the judgments a careful reader would make – which states a government names, how prominently, and in what evaluative terms – and makes them consistently across hundreds of documents. Applied to a new public corpus of 438 national security strategy documents issued by 92 countries (1962–2024) – to date the most comprehensive cross-national, multi-decade collection of security-strategy texts – the approach produces continuous, directional, and time-varying measures of interstate posture. Because governments revise these documents every few years rather than every few decades, the measures register shifts in stated posture as they happen, an early signal alongside slower-moving indicators such as UN votes and alliances. The measures converge with benchmarks such as alliance portfolio similarity and UN voting patterns where they should, track human judgments of expressed orientation, and diverge from the benchmarks where expressed and behavioral alignment part ways. In application, the scores add incremental predictive validity for militarized interstate dispute onset and diplomatic visits beyond these benchmarks, and reveal an asymmetry – cooperation tracks both a target’s prominence and its warmth, while conflict tracks prominence most strongly, with expressed hostility contributing a smaller association. The corpus, processing code, and derived measures are publicly released, providing a replicable tool for extracting conveyed relationships from political texts.\n\n\n\n\n\n\n\n\n\n\nPre-print (November 2026)\n\n\n\n\n\n\n\n\n\n\n\nGitHub repo (forthcoming)\n\n\n\n\n\nThe paper analyzes a subset of this website’s catalog: English-language documents from the core corpus, with the selection rules described in the paper. The Data page lists every catalogued document.",
     "crumbs": [
       "Paper"
     ]
   },
   {
-    "objectID": "content/changelog.html",
-    "href": "content/changelog.html",
-    "title": "Changelog",
+    "objectID": "content/data_copy/measure/CODEBOOK.html",
+    "href": "content/data_copy/measure/CODEBOOK.html",
+    "title": "Dyad-year measure of salience and affinity: codebook",
     "section": "",
-    "text": "Releases are named by year and month. Cite the version you used (see How to cite).",
-    "crumbs": [
-      "Changelog"
-    ]
+    "text": "Version 2026.12 of the Military Doctrines corpus (militarydoctrines.com). This codebook describes the dyad-year measure file, nss_dyad_year_measure.csv. The documents, full texts, chunked texts, English translations and sentence files are described on the website’s codebook page.\n\n\nEach row records how one state’s national security strategy (or equivalent document) treats another state it names:\n\nSalience: how prominent the named state is in the document, from 0 to 1. It averages how early the document first names the state and how often it names it, relative to the state the document names most often.\nAffinity: how warmly or coldly the document describes the named state, from −1 (hostile) to 1 (warm).\n\nThe measures and their validation are introduced in Gannon, “Measuring Expressed Relations: Salience and Affinity in National Security Strategies” (see Citation).\n\n\n\nUnit: the directed dyad-year. One row is one issuing state’s document in one year and one state that document names. The key is (origin_country, year, target_country); doc_name identifies the source document.\nAs of version 2026.12:\n\n17,594 rows from 572 documents, 1962–2025.\n112 issuing states and territories, 200 named states, 5,472 distinct directed pairs.\n2,548 rows come from 102 documents measured through English machine translation (translated = 1); the rest come from documents published in English, including the English columns of five bilingual two-column documents (Greece 2014, Italy 2005, Poland 2001 and 2017, Slovenia 2019).\nThe measure reads 601 documents from 116 countries and territories (495 in English, 106 translated). Documents that name no state other than the issuer contribute no rows.\nFour issuers are not states in the Correlates of War system (Aruba, Bermuda, the Cook Islands, Greenland). Their rows are included, with ccode1 missing.\n\nA row exists only when a document names the target. A state the document does not name has no row: silence is the absence of salience, and affinity is undefined without text about the target. Rows exist only for years in which the issuing state published a document; nothing is interpolated between publications.\n\n\n\n\nPassages. Each document’s text is split into chunks of about 128 tokens. Every sentence that names another state, with one sentence on either side, is a passage about that state. State names are matched with a list of names, short forms, capitals and demonyms for every state in the Correlates of War state system; a name that the chunking cuts in two (“Papua | New Guinea”) is matched across the boundary and counted once, for the chunk it belongs to.\nStance. A natural language inference model fine-tuned on hand-coded passages from this corpus (Political DEBATE, a DeBERTa-based classifier) labels each passage’s stance toward the named state as support, threat or neutral.\nIntensity. The VADER sentiment lexicon scores how strongly the passage is worded.\nAffinity. Each passage’s VADER intensity is placed within its stance band: support in [0.5, 1], threat in [−1, −0.5], neutral in (−0.5, 0.5). Affinity is the mean over the state’s passages in the document.\nSalience. The average of two components, each scaled to [0, 1]: the position of the document’s first passage about the state (1 = the first state the document names), and the state’s number of passages divided by the number for the state the document names most often.\nTranslation. Documents that exist only in another language are machine-translated into English with open translation models at fixed versions (OPUS-MT; NLLB for Kyrgyz) before step 1. A document that also exists in English is always measured from its English text.\n\n\n\n\nThe file holds the 18 variables the paper uses.\nIdentifiers\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\norigin_country\nIssuing state (name). Count and join dyads on names, not codes: four issuers have no COW code.\n\n\nyear\nYear of the document.\n\n\ntarget_country\nState the document names.\n\n\nccode1, ccode2\nCorrelates of War codes of the issuing and named state. ccode1 is missing for Aruba, Bermuda, the Cook Islands and Greenland.\n\n\ndoc_name\nSource document (file stem country_year_Title; _noneng_mten marks a document measured through its English translation).\n\n\n\nSalience\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\nsalience_addition\nSalience, in [0, 1]: 0.5 × salienceB_firstchunkpercentile + 0.5 × max_normalized_countshare (step 5).\n\n\nsalienceB_firstchunkpercentile\nFirst-mention component: (L − f + 1) / L, where L is the number of the document’s chunks that name some state and f is the position, among them, of the first chunk naming the target; 1 = named in the first one.\n\n\nmax_normalized_countshare\nFrequency component: the target’s number of passages divided by the number for the document’s most-named state; 1 = the most-named state.\n\n\n\nAffinity\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\naffinity\nAffinity, in [−1, 1]: the mean passage score (step 4).\n\n\naffinity_anchored\nAffinity re-expressed against the issuing state’s own baseline, for comparing levels across issuing states: (affinity − μ) / σ, where μ and σ are the mean and standard deviation, across all the targets the issuer names, of its affinity toward each target averaged over years. 0 is the issuer’s average tone; 1 is one standard deviation warmer. Not bounded. Missing when the issuer names only one target.\n\n\nnum_mentions\nNumber of passages about the target: the n behind affinity. 39.5% of rows rest on a single passage.\n\n\naffinity_sd\nStandard deviation of the passage scores (missing when num_mentions = 1). Shows how mixed the passages are.\n\n\nse_directed_vader\nStandard error of affinity (= affinity_sd / √num_mentions). It shrinks with n even when passages are mixed; read it beside affinity_sd.\n\n\navg_stance\nMean stance label of the passages (support = 1, neutral = 0, threat = −1).\n\n\navg_vader\nMean raw VADER compound score of the passages, before the stance bands are applied.\n\n\n\nDocument attributes\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\ngenre\nthreat_intel: national threat assessments and intelligence-service annual reports (Lithuania’s National Threat Assessments, Estonia’s International Security and Estonia); annual: periodic annual-report series (Defense of Japan, India’s Ministry of Defence Annual Reports, Slovenia’s Annual Defence Reports); strategy: everything else, the national security and defense strategies and white papers that make up most of the corpus.\n\n\ntranslated\n1 if the document was measured through English machine translation.\n\n\n\n\n\n\nThe measure supports comparing how one state’s salience and affinity toward a target change across its own documents, comparing the targets named within one document, and using the measures as directed covariates or outcomes in the years a state publishes. Some uses call for care:\n\nLevels across issuing states. States differ in drafting style: some write warmly about everyone. Comparisons of affinity levels across issuers mix that style with the relationship, so use affinity_anchored for them; comparisons within an issuer can use affinity.\nGenres. Threat assessments name even close partners inside threat sentences, and annual defense reports are written in a more neutral register. Condition on genre before pooling.\nSingle passages. Rows with num_mentions = 1 rest on one passage; use num_mentions and affinity_sd to weight or filter.\nTranslated documents. Translation adds error, benchmarked language by language in the paper’s appendix. Use translated to separate or compare them.\nYears between documents. The file does not fill them. Whether and how to carry a document forward is the user’s analytical choice.\nSilence. A state’s absence from a document is not neutral affinity.\n\nThe measure records what a government chooses to say publicly about other states. It does not measure private preferences or intentions.\n\n\n\nGannon, J Andrés. 2026. Military Doctrines: A Corpus of National Security Strategy Documents. Version 2026.12. https://militarydoctrines.com/\nGannon, J Andrés. “Measuring Expressed Relations: Salience and Affinity in National Security Strategies.” Working paper."
   },
   {
-    "objectID": "content/changelog.html#section",
-    "href": "content/changelog.html#section",
-    "title": "Changelog",
-    "section": "2026.11",
-    "text": "2026.11\n\nArchived on Harvard Dataverse: https://doi.org/10.7910/DVN/OHOMP8.\nCorpus synchronized with the project’s master document inventory; text and chunked-text files are now named exactly as in the metadata, which fixes links that previously failed for 36 documents.\nAdded New Zealand’s 2000 Government Defence Policy, Argentina’s 2018 National Defence Policy, and the English-language edition of Croatia’s 2018 Strategic Defence Review.\nRe-extracted text for Taiwan 2008, Bulgaria 2010, and Denmark 2010 to repair spacing and extraction errors.\nRemoved text files that did not correspond to a catalogued document.\nNew: one searchable table for all documents with per-document PDF, TXT, and CSV links; bulk zip downloads of all texts and all chunked texts; downloads of any search or filter result (metadata, texts, or chunked texts); a codebook; this changelog.\nThe headline document count now covers the full catalog, including documents outside the core corpus.",
-    "crumbs": [
-      "Changelog"
-    ]
-  },
-  {
-    "objectID": "content/changelog.html#section-1",
-    "href": "content/changelog.html#section-1",
-    "title": "Changelog",
-    "section": "2025.12",
-    "text": "2025.12\n\nAdded the United States 2025 National Security Strategy.",
-    "crumbs": [
-      "Changelog"
-    ]
-  },
-  {
-    "objectID": "content/changelog.html#section-2",
-    "href": "content/changelog.html#section-2",
-    "title": "Changelog",
-    "section": "2025.04",
-    "text": "2025.04\n\nText (.txt) and chunked-text (.csv) versions of each document made available to view and download.",
-    "crumbs": [
-      "Changelog"
-    ]
-  },
-  {
-    "objectID": "content/changelog.html#section-3",
-    "href": "content/changelog.html#section-3",
-    "title": "Changelog",
-    "section": "2024.09",
-    "text": "2024.09\n\nWebsite launched.",
-    "crumbs": [
-      "Changelog"
-    ]
-  },
-  {
-    "objectID": "content/codebook.html",
-    "href": "content/codebook.html",
-    "title": "Codebook",
+    "objectID": "content/data_copy/measure/CODEBOOK.html#what-the-measure-is",
+    "href": "content/data_copy/measure/CODEBOOK.html#what-the-measure-is",
+    "title": "Dyad-year measure of salience and affinity: codebook",
     "section": "",
-    "text": "One record is one document: a national security strategy, defense white paper, military doctrine, or related strategy document issued by a government (or the European Union) in a given year. The catalog currently holds 823 documents, of which 586 form the core corpus (see keep below).",
-    "crumbs": [
-      "Codebook"
-    ]
+    "text": "Each row records how one state’s national security strategy (or equivalent document) treats another state it names:\n\nSalience: how prominent the named state is in the document, from 0 to 1. It averages how early the document first names the state and how often it names it, relative to the state the document names most often.\nAffinity: how warmly or coldly the document describes the named state, from −1 (hostile) to 1 (warm).\n\nThe measures and their validation are introduced in Gannon, “Measuring Expressed Relations: Salience and Affinity in National Security Strategies” (see Citation)."
   },
   {
-    "objectID": "content/codebook.html#unit-and-scope",
-    "href": "content/codebook.html#unit-and-scope",
-    "title": "Codebook",
+    "objectID": "content/data_copy/measure/CODEBOOK.html#unit-and-coverage",
+    "href": "content/data_copy/measure/CODEBOOK.html#unit-and-coverage",
+    "title": "Dyad-year measure of salience and affinity: codebook",
     "section": "",
-    "text": "One record is one document: a national security strategy, defense white paper, military doctrine, or related strategy document issued by a government (or the European Union) in a given year. The catalog currently holds 823 documents, of which 586 form the core corpus (see keep below).",
-    "crumbs": [
-      "Codebook"
-    ]
+    "text": "Unit: the directed dyad-year. One row is one issuing state’s document in one year and one state that document names. The key is (origin_country, year, target_country); doc_name identifies the source document.\nAs of version 2026.12:\n\n17,594 rows from 572 documents, 1962–2025.\n112 issuing states and territories, 200 named states, 5,472 distinct directed pairs.\n2,548 rows come from 102 documents measured through English machine translation (translated = 1); the rest come from documents published in English, including the English columns of five bilingual two-column documents (Greece 2014, Italy 2005, Poland 2001 and 2017, Slovenia 2019).\nThe measure reads 601 documents from 116 countries and territories (495 in English, 106 translated). Documents that name no state other than the issuer contribute no rows.\nFour issuers are not states in the Correlates of War system (Aruba, Bermuda, the Cook Islands, Greenland). Their rows are included, with ccode1 missing.\n\nA row exists only when a document names the target. A state the document does not name has no row: silence is the absence of salience, and affinity is undefined without text about the target. Rows exist only for years in which the issuing state published a document; nothing is interpolated between publications."
   },
   {
-    "objectID": "content/codebook.html#file-naming",
-    "href": "content/codebook.html#file-naming",
-    "title": "Codebook",
-    "section": "File naming",
-    "text": "File naming\nEvery file shares a stem built from the metadata:\n{country_name}_{year}_{TitleWithoutSpaces}[_noneng]\nThe _noneng suffix marks documents not written in English. The same stem names the PDF (.pdf), the full text (.txt), and the chunked text (_chunks.csv), so the three versions of a document can always be matched.",
-    "crumbs": [
-      "Codebook"
-    ]
-  },
-  {
-    "objectID": "content/codebook.html#metadata-nss_metadata.csv",
-    "href": "content/codebook.html#metadata-nss_metadata.csv",
-    "title": "Codebook",
-    "section": "Metadata (nss_metadata.csv)",
-    "text": "Metadata (nss_metadata.csv)\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\nfile_names\nName of the original PDF; the stem links it to the text files.\n\n\ncountry_name\nIssuing country, lowercase with spaces removed (e.g. southkorea, us, eu).\n\n\nyear\nYear of publication.\n\n\ntitle\nDocument title (English translation for non-English documents).\n\n\nlanguage\neng for English-language documents, noneng otherwise.\n\n\nkeep\n1 = core corpus: whole-of-government national security and defense strategy documents. 0 = catalogued but outside that scope, such as sectoral strategies (cyber, counterterrorism), corporate and investment plans, foreign-policy white papers, and duplicate editions. Both are available for download.\n\n\ntype\nIssue-specific strategies: cyber or terrorism; blank for general strategy documents.",
-    "crumbs": [
-      "Codebook"
-    ]
-  },
-  {
-    "objectID": "content/codebook.html#full-text-.txt",
-    "href": "content/codebook.html#full-text-.txt",
-    "title": "Codebook",
-    "section": "Full text (.txt)",
-    "text": "Full text (.txt)\nText extracted from the PDF and saved as Markdown-flavored plain text. Documents with clean digital text were extracted with pymupdf4llm; scanned or difficult documents were processed with the OCR-based Marker pipeline. The text keeps headings, tables, and page furniture as extracted, so it can contain OCR errors, image placeholders such as ![](...), and running headers. Non-English documents are provided in their original language.",
-    "crumbs": [
-      "Codebook"
-    ]
-  },
-  {
-    "objectID": "content/codebook.html#chunked-text-_chunks.csv",
-    "href": "content/codebook.html#chunked-text-_chunks.csv",
-    "title": "Codebook",
-    "section": "Chunked text (_chunks.csv)",
-    "text": "Chunked text (_chunks.csv)\nEach document’s text split into chunks of at most about 128 tokens within Markdown sections, for text-as-data work. Text is lowercased.\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\nchunk_id\nPosition of the chunk within the document, starting at 1.\n\n\ntext\nChunk text.\n\n\nchar_length, word_count, token_count\nLength of the chunk in characters, words, and model tokens.\n\n\nsection_index\nIndex of the document section the chunk belongs to.\n\n\nsource_file\nText file the chunk was built from.\n\n\nprocessed_date\nWhen the chunk was produced.",
-    "crumbs": [
-      "Codebook"
-    ]
-  },
-  {
-    "objectID": "content/codebook.html#all-texts-in-one-table",
-    "href": "content/codebook.html#all-texts-in-one-table",
-    "title": "Codebook",
-    "section": "All texts in one table",
-    "text": "All texts in one table\nThe single-file download holds page-level text for every document, with columns doc_text, doc_type, doc_number (page), doc_name (file stem), year, country, cow_code, and cow_alpha (Correlates of War country codes).",
-    "crumbs": [
-      "Codebook"
-    ]
-  },
-  {
-    "objectID": "content/codebook.html#citation",
-    "href": "content/codebook.html#citation",
-    "title": "Codebook",
-    "section": "Citation",
-    "text": "Citation\nIf you use the corpus, please cite the dataset and the paper that introduces it:\n\nGannon, J Andrés. 2026. Military Doctrines: A Corpus of National Security Strategy Documents. Version 2026.11. Harvard Dataverse. https://doi.org/10.7910/DVN/OHOMP8.\n\n\nGannon, J Andrés. “A Text-as-Data Approach to Measuring Interstate Relations Using National Security Strategies.” Working paper.",
-    "crumbs": [
-      "Codebook"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Military Doctrines Dataset",
+    "objectID": "content/data_copy/measure/CODEBOOK.html#how-the-measures-are-built",
+    "href": "content/data_copy/measure/CODEBOOK.html#how-the-measures-are-built",
+    "title": "Dyad-year measure of salience and affinity: codebook",
     "section": "",
-    "text": "The Military Doctrines dataset is a catalog of 823 national security strategies, defense white papers, and related strategy documents issued by 112 countries, territories, and organizations from 1962 to 2025. The documents are collected from government websites and other online repositories in their original PDF format and converted into machine-readable text and chunked CSV formats. All three versions can be browsed and downloaded; the codebook documents the files and variables, and the changelog records what changed in each release.\nThe Military Doctrines project is led by J Andrés Gannon, Assistant Professor of Political Science at Vanderbilt University.",
-    "crumbs": [
-      "Home"
-    ]
+    "text": "Passages. Each document’s text is split into chunks of about 128 tokens. Every sentence that names another state, with one sentence on either side, is a passage about that state. State names are matched with a list of names, short forms, capitals and demonyms for every state in the Correlates of War state system; a name that the chunking cuts in two (“Papua | New Guinea”) is matched across the boundary and counted once, for the chunk it belongs to.\nStance. A natural language inference model fine-tuned on hand-coded passages from this corpus (Political DEBATE, a DeBERTa-based classifier) labels each passage’s stance toward the named state as support, threat or neutral.\nIntensity. The VADER sentiment lexicon scores how strongly the passage is worded.\nAffinity. Each passage’s VADER intensity is placed within its stance band: support in [0.5, 1], threat in [−1, −0.5], neutral in (−0.5, 0.5). Affinity is the mean over the state’s passages in the document.\nSalience. The average of two components, each scaled to [0, 1]: the position of the document’s first passage about the state (1 = the first state the document names), and the state’s number of passages divided by the number for the state the document names most often.\nTranslation. Documents that exist only in another language are machine-translated into English with open translation models at fixed versions (OPUS-MT; NLLB for Kyrgyz) before step 1. A document that also exists in English is always measured from its English text."
   },
   {
-    "objectID": "index.html#how-to-cite",
-    "href": "index.html#how-to-cite",
-    "title": "Military Doctrines Dataset",
-    "section": "How to cite",
-    "text": "How to cite\nIf you use the corpus, please cite the dataset and the paper that introduces it:\n\nGannon, J Andrés. 2026. Military Doctrines: A Corpus of National Security Strategy Documents. Version 2026.11. Harvard Dataverse. https://doi.org/10.7910/DVN/OHOMP8.\n\n\nGannon, J Andrés. “A Text-as-Data Approach to Measuring Interstate Relations Using National Security Strategies.” Working paper.",
-    "crumbs": [
-      "Home"
-    ]
+    "objectID": "content/data_copy/measure/CODEBOOK.html#variables",
+    "href": "content/data_copy/measure/CODEBOOK.html#variables",
+    "title": "Dyad-year measure of salience and affinity: codebook",
+    "section": "",
+    "text": "The file holds the 18 variables the paper uses.\nIdentifiers\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\norigin_country\nIssuing state (name). Count and join dyads on names, not codes: four issuers have no COW code.\n\n\nyear\nYear of the document.\n\n\ntarget_country\nState the document names.\n\n\nccode1, ccode2\nCorrelates of War codes of the issuing and named state. ccode1 is missing for Aruba, Bermuda, the Cook Islands and Greenland.\n\n\ndoc_name\nSource document (file stem country_year_Title; _noneng_mten marks a document measured through its English translation).\n\n\n\nSalience\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\nsalience_addition\nSalience, in [0, 1]: 0.5 × salienceB_firstchunkpercentile + 0.5 × max_normalized_countshare (step 5).\n\n\nsalienceB_firstchunkpercentile\nFirst-mention component: (L − f + 1) / L, where L is the number of the document’s chunks that name some state and f is the position, among them, of the first chunk naming the target; 1 = named in the first one.\n\n\nmax_normalized_countshare\nFrequency component: the target’s number of passages divided by the number for the document’s most-named state; 1 = the most-named state.\n\n\n\nAffinity\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\naffinity\nAffinity, in [−1, 1]: the mean passage score (step 4).\n\n\naffinity_anchored\nAffinity re-expressed against the issuing state’s own baseline, for comparing levels across issuing states: (affinity − μ) / σ, where μ and σ are the mean and standard deviation, across all the targets the issuer names, of its affinity toward each target averaged over years. 0 is the issuer’s average tone; 1 is one standard deviation warmer. Not bounded. Missing when the issuer names only one target.\n\n\nnum_mentions\nNumber of passages about the target: the n behind affinity. 39.5% of rows rest on a single passage.\n\n\naffinity_sd\nStandard deviation of the passage scores (missing when num_mentions = 1). Shows how mixed the passages are.\n\n\nse_directed_vader\nStandard error of affinity (= affinity_sd / √num_mentions). It shrinks with n even when passages are mixed; read it beside affinity_sd.\n\n\navg_stance\nMean stance label of the passages (support = 1, neutral = 0, threat = −1).\n\n\navg_vader\nMean raw VADER compound score of the passages, before the stance bands are applied.\n\n\n\nDocument attributes\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\ngenre\nthreat_intel: national threat assessments and intelligence-service annual reports (Lithuania’s National Threat Assessments, Estonia’s International Security and Estonia); annual: periodic annual-report series (Defense of Japan, India’s Ministry of Defence Annual Reports, Slovenia’s Annual Defence Reports); strategy: everything else, the national security and defense strategies and white papers that make up most of the corpus.\n\n\ntranslated\n1 if the document was measured through English machine translation."
+  },
+  {
+    "objectID": "content/data_copy/measure/CODEBOOK.html#using-the-measure",
+    "href": "content/data_copy/measure/CODEBOOK.html#using-the-measure",
+    "title": "Dyad-year measure of salience and affinity: codebook",
+    "section": "",
+    "text": "The measure supports comparing how one state’s salience and affinity toward a target change across its own documents, comparing the targets named within one document, and using the measures as directed covariates or outcomes in the years a state publishes. Some uses call for care:\n\nLevels across issuing states. States differ in drafting style: some write warmly about everyone. Comparisons of affinity levels across issuers mix that style with the relationship, so use affinity_anchored for them; comparisons within an issuer can use affinity.\nGenres. Threat assessments name even close partners inside threat sentences, and annual defense reports are written in a more neutral register. Condition on genre before pooling.\nSingle passages. Rows with num_mentions = 1 rest on one passage; use num_mentions and affinity_sd to weight or filter.\nTranslated documents. Translation adds error, benchmarked language by language in the paper’s appendix. Use translated to separate or compare them.\nYears between documents. The file does not fill them. Whether and how to carry a document forward is the user’s analytical choice.\nSilence. A state’s absence from a document is not neutral affinity.\n\nThe measure records what a government chooses to say publicly about other states. It does not measure private preferences or intentions."
+  },
+  {
+    "objectID": "content/data_copy/measure/CODEBOOK.html#citation",
+    "href": "content/data_copy/measure/CODEBOOK.html#citation",
+    "title": "Dyad-year measure of salience and affinity: codebook",
+    "section": "",
+    "text": "Gannon, J Andrés. 2026. Military Doctrines: A Corpus of National Security Strategy Documents. Version 2026.12. https://militarydoctrines.com/\nGannon, J Andrés. “Measuring Expressed Relations: Salience and Affinity in National Security Strategies.” Working paper."
   },
   {
     "objectID": "content/about.html",
@@ -200,11 +99,201 @@
     ]
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Military Doctrines Dataset",
+    "section": "",
+    "text": "The Military Doctrines dataset is a catalog of 893 national security strategies, defense white papers, and related strategy documents issued by 119 countries, territories, and organizations from 1962 to 2025. The documents are collected from government websites and other online repositories in their original PDF format and converted into machine-readable text and chunked CSV formats. All three versions can be browsed and downloaded; the codebook documents the files and variables, and the changelog records what changed in each release.\nThe Military Doctrines project is led by J Andrés Gannon, Assistant Professor of Political Science at Vanderbilt University.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#how-to-cite",
+    "href": "index.html#how-to-cite",
+    "title": "Military Doctrines Dataset",
+    "section": "How to cite",
+    "text": "How to cite\nIf you use the corpus, please cite the dataset and the paper that introduces it:\n\nGannon, J Andrés. 2026. Military Doctrines: A Corpus of National Security Strategy Documents. Version 2026.12. https://militarydoctrines.com/.\n\n\nGannon, J Andrés. “Measuring Expressed Relations: Salience and Affinity in National Security Strategies.” Working paper.\n\nThe archived, citable version on Harvard Dataverse is version 2026.11 (https://doi.org/10.7910/DVN/OHOMP8); it will be updated when the paper is published.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html",
+    "href": "content/codebook.html",
+    "title": "Codebook",
+    "section": "",
+    "text": "One record is one document: a national security strategy, defense white paper, military doctrine, or related strategy document issued by a government (or the European Union) in a given year. The catalog currently holds 893 documents, of which 641 form the core corpus (see keep below).",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#unit-and-scope",
+    "href": "content/codebook.html#unit-and-scope",
+    "title": "Codebook",
+    "section": "",
+    "text": "One record is one document: a national security strategy, defense white paper, military doctrine, or related strategy document issued by a government (or the European Union) in a given year. The catalog currently holds 893 documents, of which 641 form the core corpus (see keep below).",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#file-naming",
+    "href": "content/codebook.html#file-naming",
+    "title": "Codebook",
+    "section": "File naming",
+    "text": "File naming\nEvery file shares a stem built from the metadata:\n{country_name}_{year}_{TitleWithoutSpaces}[_noneng]\nThe _noneng suffix marks documents not written in English. The same stem names the PDF (.pdf), the full text (.txt), and the chunked text (_chunks.csv), so the three versions of a document can always be matched.",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#metadata-nss_metadata.csv",
+    "href": "content/codebook.html#metadata-nss_metadata.csv",
+    "title": "Codebook",
+    "section": "Metadata (nss_metadata.csv)",
+    "text": "Metadata (nss_metadata.csv)\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\nfile_names\nName of the original PDF; the stem links it to the text files.\n\n\ncountry_name\nIssuing country, lowercase with spaces removed (e.g. southkorea, us, eu).\n\n\nyear\nYear of publication.\n\n\ntitle\nDocument title (English translation for non-English documents).\n\n\nlanguage\neng for English-language documents, noneng otherwise.\n\n\nkeep\n1 = core corpus: whole-of-government national security and defense strategy documents. 0 = catalogued but outside that scope, such as sectoral strategies (cyber, counterterrorism), corporate and investment plans, foreign-policy white papers, and duplicate editions. Both are available for download.\n\n\ntype\nIssue-specific strategies: cyber or terrorism; blank for general strategy documents.\n\n\nmeasure_status\nWhether the document enters the dyad-year measure: english (measured from its English text), translated (measured from an English machine translation), or not_measured (outside the core corpus, a second document for the same state and year, or in a language the pipeline does not translate).",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#full-text-.txt",
+    "href": "content/codebook.html#full-text-.txt",
+    "title": "Codebook",
+    "section": "Full text (.txt)",
+    "text": "Full text (.txt)\nText extracted from the PDF and saved as Markdown-flavored plain text. pymupdf4llm reads the text embedded in a PDF; the OCR-based Marker pipeline reads documents with no usable embedded text and scanned documents whose embedded text came from the scanning software, which it OCRs afresh. For every document in the measure, this file is exactly the text the measure was computed from. The text keeps headings, tables, and page furniture as extracted, so it can contain OCR errors, image placeholders such as ![](...), and running headers. Non-English documents are provided in their original language; their English translations are in the next file.",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#chunked-text-_chunks.csv",
+    "href": "content/codebook.html#chunked-text-_chunks.csv",
+    "title": "Codebook",
+    "section": "Chunked text (_chunks.csv)",
+    "text": "Chunked text (_chunks.csv)\nEach document’s text split into chunks of at most about 128 tokens within Markdown sections, for text-as-data work. Text is lowercased.\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\nchunk_id\nPosition of the chunk within the document, starting at 1.\n\n\ntext\nChunk text.\n\n\nchar_length, word_count, token_count\nLength of the chunk in characters, words, and model tokens.\n\n\nsection_index\nIndex of the document section the chunk belongs to.\n\n\nsource_file\nText file the chunk was built from.\n\n\nprocessed_date\nWhen the chunk was produced.",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#english-translation-_en.txt",
+    "href": "content/codebook.html#english-translation-_en.txt",
+    "title": "Codebook",
+    "section": "English translation (_en.txt)",
+    "text": "English translation (_en.txt)\nFor each non-English document in the measure, the English machine translation the measure reads. Translations were made sentence by sentence with open neural translation models at fixed versions (OPUS-MT for most languages, NLLB for Kyrgyz), so they can be reproduced exactly; they are machine output and have not been edited. Documents published officially in English are never translated.",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#sentences-_sentences.csv",
+    "href": "content/codebook.html#sentences-_sentences.csv",
+    "title": "Codebook",
+    "section": "Sentences (_sentences.csv)",
+    "text": "Sentences (_sentences.csv)\nFor each document in the measure, its English text (the original, or the translation) with Markdown removed and split into sentences by spaCy’s en_core_web_sm model, the sentence splitter the measure uses.\n\n\n\n\n\n\n\nVariable\nDescription\n\n\n\n\ndoc_name\nFile stem.\n\n\nsentence_number\nPosition of the sentence in the document, starting at 1.\n\n\nsentence\nSentence text, original case.\n\n\ntranslated\n1 if the text is a machine translation.",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#dyad-year-measure-nss_dyad_year_measure.csv",
+    "href": "content/codebook.html#dyad-year-measure-nss_dyad_year_measure.csv",
+    "title": "Codebook",
+    "section": "Dyad-year measure (nss_dyad_year_measure.csv)",
+    "text": "Dyad-year measure (nss_dyad_year_measure.csv)\nSalience and affinity, the two measures introduced in the paper below: one row for each issuing state, year, and state its strategy names, with the source document (doc_name). Salience records how prominently the strategy treats the named state (how early and how often it names it); affinity records how warmly or coldly it describes it, from −1 to 1. The codebook that accompanies the file defines every column and the processing behind it.",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#all-texts-in-one-table",
+    "href": "content/codebook.html#all-texts-in-one-table",
+    "title": "Codebook",
+    "section": "All texts in one table",
+    "text": "All texts in one table\nThe single-file download holds page-level text for every document, with columns doc_text, doc_type, doc_number (page), doc_name (file stem), year, country, cow_code, and cow_alpha (Correlates of War country codes).",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/codebook.html#citation",
+    "href": "content/codebook.html#citation",
+    "title": "Codebook",
+    "section": "Citation",
+    "text": "Citation\nIf you use the corpus, please cite the dataset and the paper that introduces it:\n\nGannon, J Andrés. 2026. Military Doctrines: A Corpus of National Security Strategy Documents. Version 2026.12. https://militarydoctrines.com/.\n\n\nGannon, J Andrés. “Measuring Expressed Relations: Salience and Affinity in National Security Strategies.” Working paper.\n\nThe archived, citable version on Harvard Dataverse is version 2026.11 (https://doi.org/10.7910/DVN/OHOMP8); it will be updated when the paper is published.",
+    "crumbs": [
+      "Codebook"
+    ]
+  },
+  {
+    "objectID": "content/changelog.html",
+    "href": "content/changelog.html",
+    "title": "Changelog",
+    "section": "",
+    "text": "Releases are named by year and month. Cite the version you used (see How to cite).",
+    "crumbs": [
+      "Changelog"
+    ]
+  },
+  {
+    "objectID": "content/changelog.html#section",
+    "href": "content/changelog.html#section",
+    "title": "Changelog",
+    "section": "2026.12",
+    "text": "2026.12\n\nAdded 81 documents (68 in the core corpus), including the first documents from Angola, Fiji, Ghana, Greenland, Kazakhstan, Namibia, and Saint Kitts and Nevis. The catalog now holds 893 documents from 119 issuers.\nAdded English editions of five bilingual originals (Greece 2014, Italy 2005, Poland 2001 and 2017, Slovenia 2019), taken from the English column of the two-column original.\nRemoved nine duplicate or mis-dated copies: Belarus 2002 (English), Bulgaria 2009 and 2011, Denmark 2010, Georgia 2010, Hungary 2007, Niger 2002, Portugal 2017, and Romania 1999.\nRe-dated Guatemala’s Strategic Security Agenda (2024 to 2020) and Taiwan’s native-language National Defense Report (“1993” to 2004).\nReplaced the United States 2000 file, which was a second copy of the December 1999 strategy, with the December 2000 A National Security Strategy for a Global Age.\nMoved five documents outside the core corpus (keep = 0): Albania’s 2012 and 2013 Military Review, Portugal 2021, the United Kingdom’s 1999 Strategic Defence Review, and the United States’ 1982 NSDD-32.\nNew: English machine translations of the 106 non-English documents in the measure, sentence files for the 600 measured documents, the dyad-year salience and affinity measure with its codebook, and a measure_status column in the metadata.",
+    "crumbs": [
+      "Changelog"
+    ]
+  },
+  {
+    "objectID": "content/changelog.html#section-1",
+    "href": "content/changelog.html#section-1",
+    "title": "Changelog",
+    "section": "2026.11",
+    "text": "2026.11\n\nArchived on Harvard Dataverse: https://doi.org/10.7910/DVN/OHOMP8.\nCorpus synchronized with the project’s master document inventory; text and chunked-text files are now named exactly as in the metadata, which fixes links that previously failed for 36 documents.\nAdded New Zealand’s 2000 Government Defence Policy, Argentina’s 2018 National Defence Policy, and the English-language edition of Croatia’s 2018 Strategic Defence Review.\nRe-extracted text for Taiwan 2008, Bulgaria 2010, and Denmark 2010 to repair spacing and extraction errors.\nRemoved text files that did not correspond to a catalogued document.\nNew: one searchable table for all documents with per-document PDF, TXT, and CSV links; bulk zip downloads of all texts and all chunked texts; downloads of any search or filter result (metadata, texts, or chunked texts); a codebook; this changelog.\nThe headline document count now covers the full catalog, including documents outside the core corpus.",
+    "crumbs": [
+      "Changelog"
+    ]
+  },
+  {
+    "objectID": "content/changelog.html#section-2",
+    "href": "content/changelog.html#section-2",
+    "title": "Changelog",
+    "section": "2025.12",
+    "text": "2025.12\n\nAdded the United States 2025 National Security Strategy.",
+    "crumbs": [
+      "Changelog"
+    ]
+  },
+  {
+    "objectID": "content/changelog.html#section-3",
+    "href": "content/changelog.html#section-3",
+    "title": "Changelog",
+    "section": "2025.04",
+    "text": "2025.04\n\nText (.txt) and chunked-text (.csv) versions of each document made available to view and download.",
+    "crumbs": [
+      "Changelog"
+    ]
+  },
+  {
+    "objectID": "content/changelog.html#section-4",
+    "href": "content/changelog.html#section-4",
+    "title": "Changelog",
+    "section": "2024.09",
+    "text": "2024.09\n\nWebsite launched.",
+    "crumbs": [
+      "Changelog"
+    ]
+  },
+  {
     "objectID": "content/data.html",
     "href": "content/data.html",
     "title": "Data",
     "section": "",
-    "text": "File\nContents\n\n\n\n\nMetadata (.csv)\nOne row per document: country, year, title, language, type, core-corpus flag. See the codebook.\n\n\nAll full texts (.zip, 54 MB)\nOne .txt file per document, plus the metadata.\n\n\nAll chunked texts (.zip, 54 MB)\nOne _chunks.csv file per document, plus the metadata.\n\n\nAll texts in one table (.csv, ~190 MB)\nPage-level text for every document in a single file.\n\n\nHarvard Dataverse archive\nThe versioned, citable release (2026.11): metadata, full texts, chunked texts, and PDFs, with a DOI.\n\n\nAll PDFs (.zip, ~10 GB) · PDF folder\nThe original documents as published.",
+    "text": "File\nContents\n\n\n\n\nMetadata (.csv)\nOne row per document: country, year, title, language, type, core-corpus flag. See the codebook.\n\n\nAll full texts (.zip, 56 MB)\nOne .txt file per document, plus the metadata.\n\n\nAll chunked texts (.zip, 56 MB)\nOne _chunks.csv file per document, plus the metadata.\n\n\nAll English translations (.zip, 7 MB)\nOne _en.txt file per non-English document in the measure: the machine translation the measure reads, plus the metadata. The original-language text is in the full-text zip.\n\n\nAll sentence files (.zip, 47 MB)\nOne _sentences.csv file per document in the measure: its English text (original or translation) split into sentences, plus the metadata.\n\n\nDyad-year measure (.csv, 3 MB) · codebook\nSalience and affinity for every state each strategy names: one row per issuing state, year and named state, with the source document.\n\n\nAll texts in one table (.csv, ~190 MB)\nPage-level text for every document in a single file.\n\n\nHarvard Dataverse archive\nThe versioned, citable release: metadata, full texts, chunked texts, translations, sentence files, the measure, and PDFs, with a DOI.\n\n\nAll PDFs (.zip, ~10 GB) · PDF folder\nThe original documents as published.",
     "crumbs": [
       "Data"
     ]
@@ -214,7 +303,7 @@
     "href": "content/data.html#bulk-downloads",
     "title": "Data",
     "section": "",
-    "text": "File\nContents\n\n\n\n\nMetadata (.csv)\nOne row per document: country, year, title, language, type, core-corpus flag. See the codebook.\n\n\nAll full texts (.zip, 54 MB)\nOne .txt file per document, plus the metadata.\n\n\nAll chunked texts (.zip, 54 MB)\nOne _chunks.csv file per document, plus the metadata.\n\n\nAll texts in one table (.csv, ~190 MB)\nPage-level text for every document in a single file.\n\n\nHarvard Dataverse archive\nThe versioned, citable release (2026.11): metadata, full texts, chunked texts, and PDFs, with a DOI.\n\n\nAll PDFs (.zip, ~10 GB) · PDF folder\nThe original documents as published.",
+    "text": "File\nContents\n\n\n\n\nMetadata (.csv)\nOne row per document: country, year, title, language, type, core-corpus flag. See the codebook.\n\n\nAll full texts (.zip, 56 MB)\nOne .txt file per document, plus the metadata.\n\n\nAll chunked texts (.zip, 56 MB)\nOne _chunks.csv file per document, plus the metadata.\n\n\nAll English translations (.zip, 7 MB)\nOne _en.txt file per non-English document in the measure: the machine translation the measure reads, plus the metadata. The original-language text is in the full-text zip.\n\n\nAll sentence files (.zip, 47 MB)\nOne _sentences.csv file per document in the measure: its English text (original or translation) split into sentences, plus the metadata.\n\n\nDyad-year measure (.csv, 3 MB) · codebook\nSalience and affinity for every state each strategy names: one row per issuing state, year and named state, with the source document.\n\n\nAll texts in one table (.csv, ~190 MB)\nPage-level text for every document in a single file.\n\n\nHarvard Dataverse archive\nThe versioned, citable release: metadata, full texts, chunked texts, translations, sentence files, the measure, and PDFs, with a DOI.\n\n\nAll PDFs (.zip, ~10 GB) · PDF folder\nThe original documents as published.",
     "crumbs": [
       "Data"
     ]
@@ -224,7 +313,7 @@
     "href": "content/data.html#browse-documents",
     "title": "Data",
     "section": "Browse documents",
-    "text": "Browse documents\nSearch across all columns, or filter a column using the box under its header. 823 documents in total. The PDF link opens the original document; TXT opens the extracted text; CSV downloads the chunked text.\nDownload your results. The buttons below download whatever the table currently shows: type United States in the search box, for example, and Texts (.zip) returns every US document’s text. The metadata file includes a pdf_url column with a direct link to each document’s PDF.\n\n  Download results:\n  Metadata (.csv)\n  Texts (.zip)\n  Chunked texts (.zip)",
+    "text": "Browse documents\nSearch across all columns, or filter a column using the box under its header. 893 documents in total. The PDF link opens the original document; TXT opens the extracted text; CSV downloads the chunked text; EN opens the English translation of a non-English document; SENT downloads the sentence file. Measure says whether the document enters the dyad-year measure, in English or through translation.\nDownload your results. The buttons below download whatever the table currently shows: type United States in the search box, for example, and Texts (.zip) returns every US document’s text. The metadata file includes a pdf_url column with a direct link to each document’s PDF.\n\n  Download results:\n  Metadata (.csv)\n  Texts (.zip)\n  Chunked texts (.zip)\n  Translations (.zip)\n  Sentences (.zip)",
     "crumbs": [
       "Data"
     ]

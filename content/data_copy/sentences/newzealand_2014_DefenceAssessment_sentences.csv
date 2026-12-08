@@ -1,0 +1,1442 @@
+doc_name,sentence_number,sentence,translated
+newzealand_2014_DefenceAssessment,1,DEFENCE ASSESSMENT 2014,0
+newzealand_2014_DefenceAssessment,2,Published in May 2015 by the Ministry of Defence,0
+newzealand_2014_DefenceAssessment,3,Available online at: http://defence.govt.nz,0
+newzealand_2014_DefenceAssessment,4, Crown Copyright,0
+newzealand_2014_DefenceAssessment,5,This copyright work is licensed under the Creative Commons Attribution 3.0 New Zealand licence.,0
+newzealand_2014_DefenceAssessment,6,"In essence, you are free to copy, distribute and adapt the work, as long as you attribute the work to the Ministry of Defence and abide by the other licence terms.",0
+newzealand_2014_DefenceAssessment,7,"To view a copy of this licence, visit http://creativecommons.org/licenses/by/3.0/nz/. Please note that no",0
+newzealand_2014_DefenceAssessment,8,"Ministry of Defence or New Zealand Government emblem, logo or Coat of Arms may be used in any way which infringes any provision of the Flags, Emblems, and Names Protection Act 1981 or would infringe such provision if the relevant use occurred within New Zealand.",0
+newzealand_2014_DefenceAssessment,9,"Attribution to the Ministry of Defence should be in written form and not by reproduction of any such emblem, logo or Coat of Arms.",0
+newzealand_2014_DefenceAssessment,10,DEFENCE ASSESSMENT 2014 ii,0
+newzealand_2014_DefenceAssessment,11,CONTENTS,0
+newzealand_2014_DefenceAssessment,12,Contents iii,0
+newzealand_2014_DefenceAssessment,13,Figures iv,0
+newzealand_2014_DefenceAssessment,14,Introduction i,0
+newzealand_2014_DefenceAssessment,15,1. Trends and factors influencing conflict and cooperation 3,0
+newzealand_2014_DefenceAssessment,16,1.1.,0
+newzealand_2014_DefenceAssessment,17,Conflict trends 3,0
+newzealand_2014_DefenceAssessment,18,1.2.,0
+newzealand_2014_DefenceAssessment,19,Conflict trends conclusions 7,0
+newzealand_2014_DefenceAssessment,20,1.3.,0
+newzealand_2014_DefenceAssessment,21,Drivers of conflict and cooperation 8,0
+newzealand_2014_DefenceAssessment,22,1.4.,0
+newzealand_2014_DefenceAssessment,23,Evolving areas of interest 20,0
+newzealand_2014_DefenceAssessment,24,2. Geographic strategic assessment 25,0
+newzealand_2014_DefenceAssessment,25,2.1.,0
+newzealand_2014_DefenceAssessment,26,New Zealand 25,0
+newzealand_2014_DefenceAssessment,27,2.2.,0
+newzealand_2014_DefenceAssessment,28,Antarctica and the Southern Ocean 30,0
+newzealand_2014_DefenceAssessment,29,2.3.,0
+newzealand_2014_DefenceAssessment,30,Australia 32,0
+newzealand_2014_DefenceAssessment,31,2.4.,0
+newzealand_2014_DefenceAssessment,32,South Pacific 34,0
+newzealand_2014_DefenceAssessment,33,2.5.,0
+newzealand_2014_DefenceAssessment,34,North Asia 38,0
+newzealand_2014_DefenceAssessment,35,2.6.,0
+newzealand_2014_DefenceAssessment,36,South East Asia 42,0
+newzealand_2014_DefenceAssessment,37,2.7.,0
+newzealand_2014_DefenceAssessment,38,South Asia 48,0
+newzealand_2014_DefenceAssessment,39,2.8.,0
+newzealand_2014_DefenceAssessment,40,North America and the Arctic 50,0
+newzealand_2014_DefenceAssessment,41,2.9.,0
+newzealand_2014_DefenceAssessment,42,Europe and the North Atlantic Treaty Organisation 53,0
+newzealand_2014_DefenceAssessment,43,2.10.,0
+newzealand_2014_DefenceAssessment,44,The Middle East and North Africa 57,0
+newzealand_2014_DefenceAssessment,45,2.12.,0
+newzealand_2014_DefenceAssessment,46,Sub-Saharan Africa 60,0
+newzealand_2014_DefenceAssessment,47,DEFENCE ASSESSMENT 2014 iii,0
+newzealand_2014_DefenceAssessment,48,FIGURES,0
+newzealand_2014_DefenceAssessment,49,Figure 1-1: Types and Numbers of Conflict 4,0
+newzealand_2014_DefenceAssessment,50,Figure 1-2: Missions Directed by the UN Department of Peacekeeping Operations 5,0
+newzealand_2014_DefenceAssessment,51,Figure 1-3: Multi-Component Global Power Index 9,0
+newzealand_2014_DefenceAssessment,52,Figure 1-4: Shares of Global Power Index 9,0
+newzealand_2014_DefenceAssessment,53,Figure 1-5: Real Defence Spending Changes Since the 2008 Financial Crisis 10,0
+newzealand_2014_DefenceAssessment,54,Figure 1-6: Changing Contribution to Global Growth as Percentage of GDP 11,0
+newzealand_2014_DefenceAssessment,55,Figure 1-7: Glacial Melt and Future Water Security in the Tibetan Plateau Region 13,0
+newzealand_2014_DefenceAssessment,56,Figure 1-8: Projected Median Population Age by Country for 2015-2040 15,0
+newzealand_2014_DefenceAssessment,57,Figure 1-9: Accelerating Adoption of Technology 17,0
+newzealand_2014_DefenceAssessment,58,Figure 2-1: Maritime Boundaries 27,0
+newzealand_2014_DefenceAssessment,59,Figure 2-2: Antarctic Region Map 30,0
+newzealand_2014_DefenceAssessment,60,Figure 2-3: Average Increase in Percentage Point Share of GDP 39,0
+newzealand_2014_DefenceAssessment,61,Figure 2-4: Defence Spending Trends in the Asia-Pacific 44,0
+newzealand_2014_DefenceAssessment,62,Figure 2-5: Association of South East Asian Nations Related Diplomatic Architecture 46,0
+newzealand_2014_DefenceAssessment,63,Figure 2-6: Defence Spending Trends in Europe 54,0
+newzealand_2014_DefenceAssessment,64,DEFENCE ASSESSMENT 2014 iv,0
+newzealand_2014_DefenceAssessment,65,INTRODUCTION,0
+newzealand_2014_DefenceAssessment,66,The international environment is characterised by constant change.,0
+newzealand_2014_DefenceAssessment,67,"Change in the position and relative influence of various states, the role and influence of international institutions and non-state actors, and change in what constitutes internationally acceptable behaviour.",0
+newzealand_2014_DefenceAssessment,68,"It is an environment that is shaped by action and reaction, dialogue and dispute, coercion and cooperation.",0
+newzealand_2014_DefenceAssessment,69,It is therefore important that all elements of national strategy are examined regularly and systematically.,0
+newzealand_2014_DefenceAssessment,70,"In order to effectively set a nation’s defence policy priorities, the contemporary strategic environment and the shape it may take in the future must be well understood.",0
+newzealand_2014_DefenceAssessment,71,This in turn underpins decisions on the appropriate mix of military capabilities and relationships needed to advance national security interests.,0
+newzealand_2014_DefenceAssessment,72,This document provides an assessment of the strategic environment out to 2040 and will inform the development of a new Defence White Paper 2015.,0
+newzealand_2014_DefenceAssessment,73,DEFENCE ASSESSMENT 2014 1,0
+newzealand_2014_DefenceAssessment,74,DEFENCE ASSESSMENT 2014 2,0
+newzealand_2014_DefenceAssessment,75,1. TRENDS AND FACTORS INFLUENCING CONFLICT AND COOPERATION,0
+newzealand_2014_DefenceAssessment,76,"In order to effectively set a nation’s defence policy priorities, the contemporary strategic environment and the shape it may take in the future must be well understood.",0
+newzealand_2014_DefenceAssessment,77,This in turn underpins decisions on the appropriate mix of military capabilities and relationships needed to advance national security interests.,0
+newzealand_2014_DefenceAssessment,78,This Chapter is divided into three sections.,0
+newzealand_2014_DefenceAssessment,79,Section one details major trends in the characteristics of contemporary conflict.,0
+newzealand_2014_DefenceAssessment,80,Section two assesses the key themes that are broadly encouraging or deterring future conflict.,0
+newzealand_2014_DefenceAssessment,81,"Section three then assesses a number of evolving, thematic areas that are likely to affect future conflicts.",0
+newzealand_2014_DefenceAssessment,82,"The following Chapter rounds out this analysis, expanding on the observations made in the previous three sections through a geographic lens.",0
+newzealand_2014_DefenceAssessment,83,"All sections seek to place identified trends within short, medium or long term contexts.",0
+newzealand_2014_DefenceAssessment,84,1.1.,0
+newzealand_2014_DefenceAssessment,85,CONFLICT TRENDS,0
+newzealand_2014_DefenceAssessment,86,CHARACTER OF CONFLICT,0
+newzealand_2014_DefenceAssessment,87,1.,0
+newzealand_2014_DefenceAssessment,88,"Conflict is traditionally divided into two types: between states (inter-state) and within states (intra-state) and is understood to exist across a spectrum of intensity.[1] Generally, inter-state conflict has tended to be characterised by high intensity combat between conventional military forces operating according to the Laws of Armed Conflict.[2] Intra-state conflict has generally been distinguished by lower intensities, and non-conventional military tactics (such as the use of improvised explosive devices) used by non-state groups which seek out new, innovative and asymmetric ways of fighting larger, more powerful armed forces.",0
+newzealand_2014_DefenceAssessment,89,These groups make use of civilian populations and may disregard the restrictions and norms of international law.,0
+newzealand_2014_DefenceAssessment,90,"1 Intensity of conflict (high, medium, low) refers to the overall tempo, degree of violence and technological sophistication of the violence employed and/or encountered.",0
+newzealand_2014_DefenceAssessment,91,The rate of consumption of resources can also be a measure of intensity.,0
+newzealand_2014_DefenceAssessment,92,The intensity of a conflict is high when the violence is continuous or when the encounters between combatants are particularly violent; medium when violence is frequent; and low when violence is occasional.,0
+newzealand_2014_DefenceAssessment,93,2,0
+newzealand_2014_DefenceAssessment,94,"The Law of Armed Conflict comprises a set of rules, established by treaty or custom, that seek to protect persons and property/objects that are (or may be) affected by armed conflict and limits the rights of parties to a conflict to use methods and means of warfare of their choice.",0
+newzealand_2014_DefenceAssessment,95,DEFENCE ASSESSMENT 2014 3,0
+newzealand_2014_DefenceAssessment,96,Figure 1-1: Types and Numbers of Conflict,0
+newzealand_2014_DefenceAssessment,97,2.,0
+newzealand_2014_DefenceAssessment,98,The distinction between inter-state and intra-state warfare is important when considering the likelihood of conflict at the very high end of the spectrum (i.e. major interstate war).,0
+newzealand_2014_DefenceAssessment,99,Outside of this low likelihood scenario however the distinction between inter and intra-state conflict has less relevance than it once did in terms of the potential threat environment that armed forces are operating in.,0
+newzealand_2014_DefenceAssessment,100,"Some intra-state conflicts exhibit high threat, high intensity environments with well-armed and organised adversary forces.",0
+newzealand_2014_DefenceAssessment,101,NUMBERS OF CONFLICTS HOLDING STEADY,0
+newzealand_2014_DefenceAssessment,102,3.,0
+newzealand_2014_DefenceAssessment,103,"The number of active conflicts over the past decade has remained relatively static, between 31 and 38 (see Figure 1-1 above).",0
+newzealand_2014_DefenceAssessment,104,"In 2012, 31 of 32 active conflicts were within states.",0
+newzealand_2014_DefenceAssessment,105,They ranged from reasonably isolated conflicts with low numbers of fatalities (e.g. the Baloch insurgency in Pakistan) to mid intensity conflict between multiple state and nonstate actors with substantial military capabilities such as in South Sudan or Libya.,0
+newzealand_2014_DefenceAssessment,106,"Although the risk of inter-state conflict remains low, it is rising primarily due to tensions between major actors in the Asia-Pacific (discussed further on page 40).",0
+newzealand_2014_DefenceAssessment,107,RISING EXTERNAL INVOLVEMENT,0
+newzealand_2014_DefenceAssessment,108,4.,0
+newzealand_2014_DefenceAssessment,109,Perhaps more important than the number of armed conflicts is the nature of the active participants.,0
+newzealand_2014_DefenceAssessment,110,In the last five years there has been a significant increase in the number of active intra-state conflicts with external troop involvement.,0
+newzealand_2014_DefenceAssessment,111,The current conflicts in Syria and Iraq are good examples.,0
+newzealand_2014_DefenceAssessment,112,"These conflicts are more likely to be sustained because of external support, and the wider region is also more likely to be negatively affected.",0
+newzealand_2014_DefenceAssessment,113,Such conflicts are also associated with much higher death rates.,0
+newzealand_2014_DefenceAssessment,114,The number of deaths resulting from intra-state conflicts with external involvement has been rising steadily since 2005.,0
+newzealand_2014_DefenceAssessment,115,5.,0
+newzealand_2014_DefenceAssessment,116,"As a trend, the involvement of external actors in intra-state conflicts is projected to continue, although without a high confidence level given the myriad factors in play.",0
+newzealand_2014_DefenceAssessment,117,It will,0
+newzealand_2014_DefenceAssessment,118,DEFENCE ASSESSMENT 2014 4,0
+newzealand_2014_DefenceAssessment,119,"be determined in part by how aggressively certain countries seek to re-establish traditional spheres of influence, and the continuing inability of many states to retain control of all of their territory.",0
+newzealand_2014_DefenceAssessment,120,6.,0
+newzealand_2014_DefenceAssessment,121,The number and diversity of participating non-state or semi-state (such as government-backed militias) actors is increasing.,0
+newzealand_2014_DefenceAssessment,122,"The conflicts in Syria, Iraq and Ukraine appear to involve state-backed militia either as reinforcement to conventional forces, or as a method of employing force with deniability.",0
+newzealand_2014_DefenceAssessment,123,Their success in doing so is likely to encourage other states to utilise this tactic in the future.,0
+newzealand_2014_DefenceAssessment,124,Should this trend continue it will have negative implications for international security as conflicts are sustained and it becomes more difficult to attribute military actions to specific national forces including in the event of human rights abuses.,0
+newzealand_2014_DefenceAssessment,125,"7. Should New Zealand choose to involve itself in such conflicts in the future, an increasingly congested operating environment – with state, semi-state and non-state actor involvement – will complicate Defence Force actions from intelligence, planning, legal and operating perspectives.",0
+newzealand_2014_DefenceAssessment,126,"Threat levels in peace support operations, such as the deployment of our Provincial Reconstruction Team to Bamyan in Afghanistan, could be similar to more traditional, higher threat combat operations.",0
+newzealand_2014_DefenceAssessment,127,"Source: United Nations, April 2014",0
+newzealand_2014_DefenceAssessment,128,Figure 1-2: Missions Directed by the UN Department of Peacekeeping Operations,0
+newzealand_2014_DefenceAssessment,129,DEFENCE ASSESSMENT 2014 5,0
+newzealand_2014_DefenceAssessment,130,UNITED NATIONS PEACE SUPPORT OPERATIONS: INCREASING THREATS AND COMPLICATIONS,0
+newzealand_2014_DefenceAssessment,131,8.,0
+newzealand_2014_DefenceAssessment,132,The number of United Nations peace support operations and personnel fielded has remained reasonably stable over the past five years.,0
+newzealand_2014_DefenceAssessment,133,"As at 30 September 2014, there were 17 missions in operation with approximately 120,000 personnel (see Figure 1-2 for names and whereabouts of each mission).[3] Approximately 80% of all currently deployed United Nations personnel are in Sub-Saharan Africa and 60% of all current United Nations missions are located there.",0
+newzealand_2014_DefenceAssessment,134,"With conflict levels overall remaining relatively constant, it is likely that there will continue to be at least one new mission established each year, as well as one disestablished.",0
+newzealand_2014_DefenceAssessment,135,9.,0
+newzealand_2014_DefenceAssessment,136,"Although numbers have remained stable, the nature of United Nations operations has continued to evolve.",0
+newzealand_2014_DefenceAssessment,137,"The majority of new missions[4] since 2010 have been deployed into intra-state conflicts, with on-going violence between actors, significant external involvement in the conflict, and with more robust United Nations mandates relating to the use of force and the protection of civilians.",0
+newzealand_2014_DefenceAssessment,138,"United Nations troops and United Nations civilians are increasingly becoming targets themselves, raising the risk of the United Nations troop contributing countries taking casualties.",0
+newzealand_2014_DefenceAssessment,139,10.,0
+newzealand_2014_DefenceAssessment,140,"United Nations missions are at times being preceded by operations conducted under United Nations mandate by “coalitions of the willing” often made up of advanced developed country forces, such as the United Nations mission in Mali.",0
+newzealand_2014_DefenceAssessment,141,"There are also more “hybrid” missions being conducted where a regional body, such as the African Union, conducts the mission jointly with the United Nations as in Darfur, Sudan.",0
+newzealand_2014_DefenceAssessment,142,The majority of personnel on “hybrid” and United Nations missions continue to be sourced from developing nations in South Asia and Africa.,0
+newzealand_2014_DefenceAssessment,143,11.,0
+newzealand_2014_DefenceAssessment,144,"Undertaking more robust, multidimensional mandates in higher threat environments is driving a shift towards incorporating the kind of advanced military capabilities and equipment normally fielded in traditional combat operations, such as armoured vehicles, remotely piloted systems and helicopter gunships.",0
+newzealand_2014_DefenceAssessment,145,"There is also an on-going shortage of military “enablers” in many missions, such as aerial intelligence, planning, reconnaissance and surveillance, and air transport capabilities.",0
+newzealand_2014_DefenceAssessment,146,The United Nations is conducting a “once in 15 year” review of all aspects of United Nations peace support over 2015.,0
+newzealand_2014_DefenceAssessment,147,Any recommendations that flow from the United Nations’ report will be carefully assessed for their implications for New Zealand’s national interests and the Defence Force’s ability to conduct its roles and tasks.,0
+newzealand_2014_DefenceAssessment,148,"3 United Nations, Peace Keeping Fact Sheet 30 September 2014, downloaded from United Nations Peacekeeping at http://www.un.org/en/peacekeeping/ 4 New missions since the last defence assessment include a larger, more robust UN mission in the Democratic Republic of Congo, a UN mission in Abyei (the province disputed between Sudan and South Sudan), and United Nations missions in South Sudan, Mali and the Central African Republic.",0
+newzealand_2014_DefenceAssessment,149,DEFENCE ASSESSMENT 2014 6,0
+newzealand_2014_DefenceAssessment,150,1.2.,0
+newzealand_2014_DefenceAssessment,151,CONFLICT TRENDS CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,152,Character of conflict,0
+newzealand_2014_DefenceAssessment,153,The distinction between inter and intra-state conflict has less relevance than it once did.,0
+newzealand_2014_DefenceAssessment,154,"Some intra-state conflicts exhibit high threat, high intensity environments with well-armed and organised adversary forces.",0
+newzealand_2014_DefenceAssessment,155,"Although the risk of inter-state conflict remains low, it is rising primarily due to tensions between major actors in the Asia-Pacific.",0
+newzealand_2014_DefenceAssessment,156,Conflict numbers holding steady,0
+newzealand_2014_DefenceAssessment,157,"The number of active conflicts has remained relatively steady over the past decade, between 31 and 38.",0
+newzealand_2014_DefenceAssessment,158,"In 2012, 31 of 32 active conflicts were within states.",0
+newzealand_2014_DefenceAssessment,159,Rising external involvement,0
+newzealand_2014_DefenceAssessment,160,In the last five years there has been a significant increase in the number of active intra-state conflicts with external troop involvement.,0
+newzealand_2014_DefenceAssessment,161,"These conflicts are more likely to be sustained because of external support, and the wider region is also more likely to be negatively affected.",0
+newzealand_2014_DefenceAssessment,162,Such conflicts are also associated with much higher death rates.,0
+newzealand_2014_DefenceAssessment,163,The number of deaths resulting from intra-state conflicts with external involvement has been rising steadily since 2005.,0
+newzealand_2014_DefenceAssessment,164,Rising external involvement cont,0
+newzealand_2014_DefenceAssessment,165,The number and diversity of participating nonstate or semi-state actors is increasing.,0
+newzealand_2014_DefenceAssessment,166,"In all likelihood the conflicts in Syria, Iraq and Ukraine involve state-backed militia either as",0
+newzealand_2014_DefenceAssessment,167,"reinforcement to conventional forces, or as a method of employing force with deniability.",0
+newzealand_2014_DefenceAssessment,168,Should this trend continue it will have negative implications for international security as it becomes more difficult to attribute military actions to specific national forces.,0
+newzealand_2014_DefenceAssessment,169,Nature of new operations,0
+newzealand_2014_DefenceAssessment,170,"The majority of new United Nations missions since 2010 have been deployed into intra-state conflicts, with ongoing violence between actors and more robust United Nations mandates relating to the use of force and the protection of civilians.",0
+newzealand_2014_DefenceAssessment,171,United Nations troops and,0
+newzealand_2014_DefenceAssessment,172,United Nations civilians are increasingly,0
+newzealand_2014_DefenceAssessment,173,"becoming targets themselves, raising the risk of the troop contributing countries taking casualties.",0
+newzealand_2014_DefenceAssessment,174,"Should New Zealand choose to involve itself in such conflicts in the future, threat levels in peace support operations, such as the deployment of our Provincial Reconstruction Team to Bamyan in Afghanistan, could be similar to more traditional combat operations.",0
+newzealand_2014_DefenceAssessment,175,DEFENCE ASSESSMENT 2014 7,0
+newzealand_2014_DefenceAssessment,176,1.3.,0
+newzealand_2014_DefenceAssessment,177,DRIVERS OF CONFLICT AND COOPERATION,0
+newzealand_2014_DefenceAssessment,178,12.,0
+newzealand_2014_DefenceAssessment,179,"In any potential conflict there is a unique set of both internal and external drivers at play that may cause it to erupt, escalate, be sustained, conclude, or be prevented from occurring in the first place.",0
+newzealand_2014_DefenceAssessment,180,These drivers can be strongly or weakly inter-related and are likely to change over time.,0
+newzealand_2014_DefenceAssessment,181,"It is therefore challenging to accurately predict where and when the next conflict will occur, its duration, and its consequences.",0
+newzealand_2014_DefenceAssessment,182,13.,0
+newzealand_2014_DefenceAssessment,183,"Nevertheless, the presence of such drivers can provide an indication of a state or region’s susceptibility to tension or conflict.",0
+newzealand_2014_DefenceAssessment,184,"They can be broadly grouped into environmental, demographic, economic, political, military, and technological categories.",0
+newzealand_2014_DefenceAssessment,185,"More generally, the state of the global political system itself can play a role in increasing or reducing the likelihood of conflict.",0
+newzealand_2014_DefenceAssessment,186,1.3.1.,0
+newzealand_2014_DefenceAssessment,187,EASTWARD SHIFT IN GLOBAL POWER,0
+newzealand_2014_DefenceAssessment,188,14.,0
+newzealand_2014_DefenceAssessment,189,"Over the past five years the trend of global power shifting from West to East has continued apace, helped in part by the Global Financial Crisis disproportionately affecting developed nations.[5]",0
+newzealand_2014_DefenceAssessment,190,"By 2030 Asia is expected to have surpassed North America and Europe combined in terms of global power based on gross domestic product, population size, military spending and technological investment (see Figures 1-3, 1-4, and 1-5 over page).",0
+newzealand_2014_DefenceAssessment,191,"The Goldman Sachs “next eleven”, which includes South Korea, Philippines, Vietnam, and Indonesia, is expected to overtake the European Union in global power by 2030.[6]",0
+newzealand_2014_DefenceAssessment,192,"Although these countries are not expected to act as a bloc, it demonstrates that the continued shift of global power away from the West is not restricted to India and China.",0
+newzealand_2014_DefenceAssessment,193,5 National Power describes the aggregate of all elements that is available to a nation in pursuit of national objectives.,0
+newzealand_2014_DefenceAssessment,194,"While difficult to separate into discrete groups, it is useful to apply some form of classification to aid understanding.",0
+newzealand_2014_DefenceAssessment,195,"They include geography; population; natural resources; economic, political and military power; and psychological and informational factors (commonly referred to as soft power).",0
+newzealand_2014_DefenceAssessment,196,6,0
+newzealand_2014_DefenceAssessment,197,"The “next eleven” was coined by Goldman Sachs in 2007 and refers to the eleven emerging economies in additional to the so-called “BRICS” which consist of Brazil, Russia, India, China and South Africa.",0
+newzealand_2014_DefenceAssessment,198,"The full list is Bangladesh, Egypt, Indonesia, Iran, Pakistan, Mexico, Nigeria, the Philippines, South Korea, Turkey and Vietnam.",0
+newzealand_2014_DefenceAssessment,199,DEFENCE ASSESSMENT 2014 8,0
+newzealand_2014_DefenceAssessment,200,Source Global Trends 2030 (2012),0
+newzealand_2014_DefenceAssessment,201,Figure 1-3: Multi-Component Global Power Index,0
+newzealand_2014_DefenceAssessment,202,Source: OECD Development Centre,0
+newzealand_2014_DefenceAssessment,203,Figure 1-4: Shares of Global Power Index,0
+newzealand_2014_DefenceAssessment,204,DEFENCE ASSESSMENT 2014 9,0
+newzealand_2014_DefenceAssessment,205,"1For each country, defence spending levels (in local currency) were first adjusted for inflation before being rebased to a 100 index, with 2008 defence spending levels set at 100.",0
+newzealand_2014_DefenceAssessment,206,"This graphic depicts the real change in defence spending for selected states between 2008 and 2013, relative to their spending levels in 2008.",0
+newzealand_2014_DefenceAssessment,207,"In the five years following the 2008 financial crisis, real",0
+newzealand_2014_DefenceAssessment,208,"defence spending has fallen in many advanced economies, particularly in Europe.",0
+newzealand_2014_DefenceAssessment,209,"By contrast, real defence",0
+newzealand_2014_DefenceAssessment,210,"spending has risen in many non-Western states, with",0
+newzealand_2014_DefenceAssessment,211,particularly large increases seen in China and Russia.,0
+newzealand_2014_DefenceAssessment,212,"1For each country, defence spending levels (in local currency) were first adjusted for inflation before being rebased to a 100 index,",0
+newzealand_2014_DefenceAssessment,213,Source: The Military Balance,0
+newzealand_2014_DefenceAssessment,214,Figure 1-5: Real Defence Spending Changes in Selected States Since the 2008 Financial Crisis,0
+newzealand_2014_DefenceAssessment,215,1.3.2.,0
+newzealand_2014_DefenceAssessment,216,RISING RISK OF MAJOR CONFLICT,0
+newzealand_2014_DefenceAssessment,217,15.,0
+newzealand_2014_DefenceAssessment,218,"Although the risk of conflict is heightened during the shift of economic, military, political and soft power, it is not inevitable.",0
+newzealand_2014_DefenceAssessment,219,"Multiple powers – including China, India, Brazil, and Indonesia – are rising at the same time, though at different speeds.",0
+newzealand_2014_DefenceAssessment,220,16.,0
+newzealand_2014_DefenceAssessment,221,There are a number of factors moderating the risk of major conflict that have not been present during previous shifts in the global balance of power.,0
+newzealand_2014_DefenceAssessment,222,"The world is more interconnected economically than it has ever been before, encouraging a shared interest in a prosperous and stable economic environment; there is a strong, documented memory of past conflicts and their catastrophic impacts; public opinion to varying degrees in both democratic and non-democratic states, and their ubiquitous access to immediate information from across the globe, places limits on decision-makers’ ability to use force; and global norms and international diplomatic mechanisms encouraging the prevention or de-escalation of conflict have strengthened since the end of the Cold War.",0
+newzealand_2014_DefenceAssessment,223,1.3.3.,0
+newzealand_2014_DefenceAssessment,224,INCREASING CHALLENGES TO STATE BORDERS,0
+newzealand_2014_DefenceAssessment,225,17.,0
+newzealand_2014_DefenceAssessment,226,"Since the end of World War Two and the establishment of the United Nations, state borders have been largely frozen across much of the world (a notable exception being the decolonisation process across Africa and Asia and the break up of Yugoslavia).",0
+newzealand_2014_DefenceAssessment,227,"Many of the borders drawn up by former colonial powers did not necessarily reflect traditional cultural, ethnic or sectarian boundaries and in the past five years they have come under increasing challenge across a number of regions, most especially in the Middle East.",0
+newzealand_2014_DefenceAssessment,228,18.,0
+newzealand_2014_DefenceAssessment,229,"When a group seeks to forge a new state out of two or more other states, this presents a particular challenge to international peace and security.",0
+newzealand_2014_DefenceAssessment,230,"Recent examples include Basque separatists in Spain and France, and Kurdish guerrillas in south eastern Turkey and northern Iraq.",0
+newzealand_2014_DefenceAssessment,231,"Groups seeking to leave one country and join another, such as in the current conflict in Ukraine, also present significant challenges which the international",0
+newzealand_2014_DefenceAssessment,232,DEFENCE ASSESSMENT 2014 10,0
+newzealand_2014_DefenceAssessment,233,system is not well placed to address.,0
+newzealand_2014_DefenceAssessment,234,Should these trends continue it will have a substantial negative impact on world security.,0
+newzealand_2014_DefenceAssessment,235,1.3.4.,0
+newzealand_2014_DefenceAssessment,236,DIFFUSION OF POWER AND INCREASING INFLUENCE OF INFORMAL NETWORKS,0
+newzealand_2014_DefenceAssessment,237,19.,0
+newzealand_2014_DefenceAssessment,238,"Non-state entities, from multinational corporations like Google and British Petroleum to non-governmental organisations like Greenpeace and Transparency International, are likely to continue to increase in influence over the coming decades.",0
+newzealand_2014_DefenceAssessment,239,Communications technologies are increasing the power of companies that have control over the rich data sets generated by social media networks and the ubiquitous use of search engines across the globe.,0
+newzealand_2014_DefenceAssessment,240,20.,0
+newzealand_2014_DefenceAssessment,241,"Information technology is also enabling diverse, sometimes geographically distant groups of state and non-state actors to form in support of a particular issue and then disperse once the issue is addressed (or interest wanes).",0
+newzealand_2014_DefenceAssessment,242,"Although formal state-based alliances like the North Atlantic Treaty Organisation will endure, it is likely that these informal networks will increasingly come together in pursuit of shared goals or policy objectives.",0
+newzealand_2014_DefenceAssessment,243,"The most prominent example of this is international advocacy in support of reducing the impacts of human-induced climate change, which has brought together businesses, non-government organisations, states and international organisations in pursuit of a common objective.",0
+newzealand_2014_DefenceAssessment,244,21.,0
+newzealand_2014_DefenceAssessment,245,The increasing number of actors involved may at times complicate or slow down the ability to take collective action.,0
+newzealand_2014_DefenceAssessment,246,"Conversely many states, particularly the less powerful, may seek to establish or join such groups in order to leverage off the group’s collective power.",0
+newzealand_2014_DefenceAssessment,247,1.3.5.,0
+newzealand_2014_DefenceAssessment,248,ECONOMIC INTERDEPENDENCE: CONFLICT MODERATOR,0
+newzealand_2014_DefenceAssessment,249,22.,0
+newzealand_2014_DefenceAssessment,250,The global economy is more interconnected now than at any other time in history.,0
+newzealand_2014_DefenceAssessment,251,"Technological advances are reducing the costs of communication and transportation, and trade policies around the world have undergone significant liberalisation over the past 30 years.",0
+newzealand_2014_DefenceAssessment,252,Changing Contribution to Global Growth as Percentage of Global gross domestic product,0
+newzealand_2014_DefenceAssessment,253,"Long-term Growth Scenarios, OECD Economics Department Working Paper No.1000",0
+newzealand_2014_DefenceAssessment,254,Figure 1-6: Changing Contribution to Global Growth as Percentage of Global Gross Domestic Product,0
+newzealand_2014_DefenceAssessment,255,DEFENCE ASSESSMENT 2014 11,0
+newzealand_2014_DefenceAssessment,256,23.,0
+newzealand_2014_DefenceAssessment,257,"The performance of major developed states is no longer as important to the health of the global economy, as Figure 1-6 on the previous page illustrates.",0
+newzealand_2014_DefenceAssessment,258,"The relative contribution of advanced economies to global growth declined from 70% between 1973 and 1985, to 57% between 1986 and 2007, and then to 6% from 2008-2009 during the Global Financial Crisis.",0
+newzealand_2014_DefenceAssessment,259,"Although the United States economic recovery and slowdowns in China and India is likely to reverse this trend, it is unlikely that the West will again dominate global growth to the degree seen previously.",0
+newzealand_2014_DefenceAssessment,260,The West’s economic prosperity,0
+newzealand_2014_DefenceAssessment,261,Interconnected Economy,0
+newzealand_2014_DefenceAssessment,262,will remain tied to the fortunes of emerging,0
+newzealand_2014_DefenceAssessment,263,Parts for the new Boeing 787 ‘Dreamliner’ were,0
+newzealand_2014_DefenceAssessment,264,nations.,0
+newzealand_2014_DefenceAssessment,265,sourced from seven separate countries across the,0
+newzealand_2014_DefenceAssessment,266,24.,0
+newzealand_2014_DefenceAssessment,267,"Alongside the shift in economic power United States, Europe and Asia before being from West to East is the growth in trade assembled in America.",0
+newzealand_2014_DefenceAssessment,268,Even during the Global,0
+newzealand_2014_DefenceAssessment,269,Financial Crisis states generally chose to pursue,0
+newzealand_2014_DefenceAssessment,270,between emerging powers.,0
+newzealand_2014_DefenceAssessment,271,Between 2000,0
+newzealand_2014_DefenceAssessment,272,policies of economic stimulus or austerity rather,0
+newzealand_2014_DefenceAssessment,273,"and 2010, India increased its percentage of",0
+newzealand_2014_DefenceAssessment,274,than increase protection of domestic industry.,0
+newzealand_2014_DefenceAssessment,275,exports to other emerging economies from 46% to 65%.,0
+newzealand_2014_DefenceAssessment,276,"The rest of Asia, excluding India and China, increased from 44% to 60%.",0
+newzealand_2014_DefenceAssessment,277,25.,0
+newzealand_2014_DefenceAssessment,278,The implications for international security are both positive and negative.,0
+newzealand_2014_DefenceAssessment,279,"Historically, a state had to conquer territory to access its resources.",0
+newzealand_2014_DefenceAssessment,280,"Globalised trade and investment encourages the purchase of land, resources or products instead.",0
+newzealand_2014_DefenceAssessment,281,"Where this may not apply is in situations where a resource is particularly scarce or lucrative, such as oil and gas.",0
+newzealand_2014_DefenceAssessment,282,"Global economic interdependence provides states with an incentive to cooperate, as their economic wellbeing is tied to the health of the economies with which they trade.",0
+newzealand_2014_DefenceAssessment,283,"Similarly, it encourages the de-escalation of emergent conflicts before they significantly affect trade and domestic economies.",0
+newzealand_2014_DefenceAssessment,284,26.,0
+newzealand_2014_DefenceAssessment,285,"Interdependence, particularly where there is an imbalance in power or trade, however, also gives countries the ability to use that imbalance as leverage in a dispute.",0
+newzealand_2014_DefenceAssessment,286,"Most obviously, this includes the use of United Nations-mandated or unilateral trade sanctions.",0
+newzealand_2014_DefenceAssessment,287,"Perhaps less obviously, and certainly less openly, it includes a state’s slowing or cutting of a crucial export.",0
+newzealand_2014_DefenceAssessment,288,One recent example of this is Russia’s use of “gas diplomacy” during its conflict with Ukraine.,0
+newzealand_2014_DefenceAssessment,289,"As a tool short of war during times of tension, it is likely that we will continue to see this occurring in the future.",0
+newzealand_2014_DefenceAssessment,290,1.3.6. RISING RESOURCE SCARCITY EXACERBATED BY CLIMATE CHANGE,0
+newzealand_2014_DefenceAssessment,291,27.,0
+newzealand_2014_DefenceAssessment,292,"Resource scarcity is strongly linked to rising populations, increasing affluence, and static, low or falling rates of agricultural productivity.",0
+newzealand_2014_DefenceAssessment,293,The global population is expected to increase from 7.1 billion today to 8.3 billion by 2030.,0
+newzealand_2014_DefenceAssessment,294,"At the same time the size of the global middle class, which consumes greater amounts of protein-rich food, water and energy per capita, is expected to increase from one to two or even three billion.",0
+newzealand_2014_DefenceAssessment,295,DEFENCE ASSESSMENT 2014 12,0
+newzealand_2014_DefenceAssessment,296,28.,0
+newzealand_2014_DefenceAssessment,297,"The trend towards increasing scarcity is likely to worsen over the next 15 years, although its effects will be felt unevenly.",0
+newzealand_2014_DefenceAssessment,298,"The demand for energy, food and water is expected to increase by 50%, 35% and 40% respectively by 2030.",0
+newzealand_2014_DefenceAssessment,299,"The impact of climate change, although uneven across the globe, is already negatively affecting overall global food production and water distribution, an effect that will only increase over time given the continued increase in global greenhouse gas emissions.[7] Such scarcity has the potential to fuel tension in areas where there are significant untapped natural resources and improving access, such as the Arctic and Antarctic.",0
+newzealand_2014_DefenceAssessment,300,The Himalayan glaciers are the sources of major river systems of the Tibetan Plateau and supply water to almost 1.5 billion people in Asia.,0
+newzealand_2014_DefenceAssessment,301,Increased glacier melt could cause significant disruption to the region’s water security.,0
+newzealand_2014_DefenceAssessment,302,"With regional population expected to increase to 2.2 billion by 2050, access to safe water will be challenging, particularly noting the potential decreased supply due to climate changes.",0
+newzealand_2014_DefenceAssessment,303,Source: Future Directions International,0
+newzealand_2014_DefenceAssessment,304,Figure 1-7: Glacial Melt and Future Water Security in the Tibetan Plateau Region,0
+newzealand_2014_DefenceAssessment,305,29.,0
+newzealand_2014_DefenceAssessment,306,"A number of factors may slow or reverse this trend over the longer term, although it is difficult to assess their likelihood with any confidence.",0
+newzealand_2014_DefenceAssessment,307,This could include increased technological transfer of advanced irrigation and agricultural techniques; an agreement to limit global greenhouse gas emissions to the point that warming does not increase beyond two degrees centigrade; and the widespread adoption and public acceptance of droughtresistant genetically modified crops.,0
+newzealand_2014_DefenceAssessment,308,7,0
+newzealand_2014_DefenceAssessment,309,"Although some regions at high latitudes, such as Canada, Russia, may see increased agricultural productivity as temperatures rise, this is expected to be offset by areas that will receive less rainfall, such as the Middle East and North Africa.",0
+newzealand_2014_DefenceAssessment,310,DEFENCE ASSESSMENT 2014 13,0
+newzealand_2014_DefenceAssessment,311,30.,0
+newzealand_2014_DefenceAssessment,312,"Resource scarcity and climate change are not likely to cause conflict in and of themselves but they can aggravate existing tensions within and between fragile states or regions with existing or historical tensions, such as Egypt and Sudan over the Nile River.",0
+newzealand_2014_DefenceAssessment,313,"There has also been widespread resentment across Africa, for instance, directed towards states purchasing land or long-term leases for food security purposes.",0
+newzealand_2014_DefenceAssessment,314,Limiting access to a scarce resource could also be used as a tool of war.,0
+newzealand_2014_DefenceAssessment,315,31.,0
+newzealand_2014_DefenceAssessment,316,"Conversely, resource scarcity may at times also encourage greater cooperation between countries with an interest in conserving a shared resource.",0
+newzealand_2014_DefenceAssessment,317,"Historically, waterrelated tensions have led to more water-sharing agreements than violent conflicts.[8]",0
+newzealand_2014_DefenceAssessment,318,1.3.7.,0
+newzealand_2014_DefenceAssessment,319,DEMOGRAPHY: UNEVEN EFFECTS,0
+newzealand_2014_DefenceAssessment,320,32.,0
+newzealand_2014_DefenceAssessment,321,Since the 1970s roughly 80% of all conflicts have originated in countries with relatively young (average age under 25) populations.,0
+newzealand_2014_DefenceAssessment,322,This is due in part to countries with young populations having difficulty generating sufficient employment opportunities for the increasing number of people entering the workforce.,0
+newzealand_2014_DefenceAssessment,323,33.,0
+newzealand_2014_DefenceAssessment,324,"Overall, the world’s population is ageing (see Figure 1-8 over page for demographic projections out to 2040).",0
+newzealand_2014_DefenceAssessment,325,Between 2010 and 2030 the number and geographic spread of youthful countries is expected to decline from 80 to 50 countries.,0
+newzealand_2014_DefenceAssessment,326,"This indicates that youthful demographics will over time become less of a factor influencing where conflict emerges, as well as potentially the overall number of conflicts.",0
+newzealand_2014_DefenceAssessment,327,"Despite the positive overall trend, however, Sub-Saharan Africa, and parts of the Middle East, South Asia and the Pacific, are expected to continue to have growing, youthful populations which will strain states’ ability to provide sufficient employment to the extent that tension or unrest continues in these regions.",0
+newzealand_2014_DefenceAssessment,328,34.,0
+newzealand_2014_DefenceAssessment,329,"Conversely, many developed and developing countries will soon face, if they do not already, the effects of declining proportions of working age people relative to the overall population.",0
+newzealand_2014_DefenceAssessment,330,"Most drastically, in Russia the population has already begun to decline, and is expected to decline a further 16% by 2050.",0
+newzealand_2014_DefenceAssessment,331,"Japan, along with Germany and other developed states, is also expected to have a declining population out beyond 2040.",0
+newzealand_2014_DefenceAssessment,332,Such countries may face lower or stagnating economic growth rates unless they accept significant inward migration.,0
+newzealand_2014_DefenceAssessment,333,35.,0
+newzealand_2014_DefenceAssessment,334,The implications of an ageing population on security are less clear.,0
+newzealand_2014_DefenceAssessment,335,"Slower or stagnant economic growth could contribute to social unrest when combined with other factors, while a greater proportion of spending on health, aged care and pensions may reduce some states’ spending on military capabilities.",0
+newzealand_2014_DefenceAssessment,336,It may also make them more risk averse (due to their cost) when it comes to discretionary deployments such as peace support operations.,0
+newzealand_2014_DefenceAssessment,337,8 Such as the 1995 United Nations Fish stocks agreement and the United Nations Food and Agriculture Organisation International Plan of Action.,0
+newzealand_2014_DefenceAssessment,338,DEFENCE ASSESSMENT 2014 14,0
+newzealand_2014_DefenceAssessment,339,Figure 1-8: Projected Median Population Age by Country for 2015-2040,0
+newzealand_2014_DefenceAssessment,340,DEFENCE ASSESSMENT 2014 15,0
+newzealand_2014_DefenceAssessment,341,1.3.8.,0
+newzealand_2014_DefenceAssessment,342,RISING ECONOMIC INEQUALITY,0
+newzealand_2014_DefenceAssessment,343,36.,0
+newzealand_2014_DefenceAssessment,344,The present era of globalisation has produced vast increases in wealth and productivity.,0
+newzealand_2014_DefenceAssessment,345,In China alone it is estimated that 500 million people have been lifted out of poverty since it began liberalising its economy in the late 1970s.,0
+newzealand_2014_DefenceAssessment,346,"The benefits of globalisation, however, have not been evenly spread within and between countries.",0
+newzealand_2014_DefenceAssessment,347,"Overall, the difference between the richest and poorest nations in gross domestic product per capita terms has increased, even while many developing countries have increased their share of world gross domestic product and grown wealthier in an absolute sense.",0
+newzealand_2014_DefenceAssessment,348,37.,0
+newzealand_2014_DefenceAssessment,349,"Perhaps more importantly, inequality within both developed and developing countries has generally been on an upward trend since the 1980s.",0
+newzealand_2014_DefenceAssessment,350,"In developed, democratic countries dissatisfaction has manifested in the various anti-capitalist movements and rises in the popularity of far left and right political parties which reject current economic and political orthodoxies.",0
+newzealand_2014_DefenceAssessment,351,"The effects of the Global Financial Crisis, such as unemployment and government bail-outs of financial institutions, have exacerbated this dissatisfaction.",0
+newzealand_2014_DefenceAssessment,352,38.,0
+newzealand_2014_DefenceAssessment,353,"In countries with lower levels of economic development, and where certain ethnic, age, cultural or religious groups are disproportionally affected, or where the state is already fragile, inequality can lead to a greater probability of conflict.",0
+newzealand_2014_DefenceAssessment,354,"The rapid growth that globalisation can deliver has the potential to, equally rapidly, intensify or create significant inequalities if the benefits are not broadly shared.",0
+newzealand_2014_DefenceAssessment,355,Inequality will continue to be a driver of conflict in the decades to come unless the benefits of globalisation are more evenly distributed across societies.,0
+newzealand_2014_DefenceAssessment,356,"It will also encourage higher levels of both legal and illegal migration, as people seek economic opportunities.",0
+newzealand_2014_DefenceAssessment,357,1.3.9.,0
+newzealand_2014_DefenceAssessment,358,INCREASING EXTREMISM,0
+newzealand_2014_DefenceAssessment,359,39.,0
+newzealand_2014_DefenceAssessment,360,"Extremism – be it religious, nationalist or ideological – tends to increase during times of economic dislocation, and can be exacerbated by poor governance, repression or discrimination against a particular cultural, ethnic or religious group.",0
+newzealand_2014_DefenceAssessment,361,40.,0
+newzealand_2014_DefenceAssessment,362,Extremism helps adherents to unite against an outside enemy and can encourage them to take collective action in the name of their group against a real or notional “other”.,0
+newzealand_2014_DefenceAssessment,363,The strength of group identity – which can transcend loyalty to the state – can be a deciding factor in whether groups can be mobilised to violence.,0
+newzealand_2014_DefenceAssessment,364,"So long as large segments of a population remain marginalised, extremist groups will continue to present challenges to the dominant political order, including though the use of violence.",0
+newzealand_2014_DefenceAssessment,365,1.3.10.,0
+newzealand_2014_DefenceAssessment,366,WEAPONS OF MASS DESTRUCTION PROLIFERATION: INCREASING RISKS,0
+newzealand_2014_DefenceAssessment,367,41.,0
+newzealand_2014_DefenceAssessment,368,"As diplomatic action over the Syrian regime’s use of chemical weapons demonstrated, the international norm against the use of chemical, biological radiological or nuclear weapons of mass destruction remains strong, reducing the likelihood of countries with existing stockpiles using them.",0
+newzealand_2014_DefenceAssessment,369,"Despite this, the acquisition of weapons of mass destruction (as opposed to their use) continues to be attractive to certain states with perceptions of vulnerability, acting as a disincentive to external intervention.",0
+newzealand_2014_DefenceAssessment,370,42.,0
+newzealand_2014_DefenceAssessment,371,The acquisition of weapons of mass destruction by one state has the potential to generate a cascading effect.,0
+newzealand_2014_DefenceAssessment,372,"Although an outline agreement over Iran’s nuclear capability was made in April 2015, it remains a possibility that a final, comprehensive agreement will not be concluded.",0
+newzealand_2014_DefenceAssessment,373,If Iran declares that it has a nuclear weapons capability (or the ability to,0
+newzealand_2014_DefenceAssessment,374,DEFENCE ASSESSMENT 2014 16,0
+newzealand_2014_DefenceAssessment,375,"do so at short notice) other countries in the region could seek nuclear weapons of their own, though their success in doing so would be by no means certain.",0
+newzealand_2014_DefenceAssessment,376,43.,0
+newzealand_2014_DefenceAssessment,377,"The proliferation of weapons of mass destruction to a greater number of states, and potentially terrorist groups (which continue to seek their acquisition), will remain an important challenge to national and international security given their potential catastrophic impact.",0
+newzealand_2014_DefenceAssessment,378,"For this reason, it is critical that any use of such weapons results in international action against the user, alongside continued multilateral efforts to prevent their proliferation.",0
+newzealand_2014_DefenceAssessment,379,1.3.11.,0
+newzealand_2014_DefenceAssessment,380,QUICKENING TECHNOLOGY ADOPTION: POSITIVES AND NEGATIVES,0
+newzealand_2014_DefenceAssessment,381,44.,0
+newzealand_2014_DefenceAssessment,382,"Although the speed of technological change is difficult to assess with any certainty, it is clear that the time in which a new technology is adopted en-masse is accelerating (see Figure 1-9 below).",0
+newzealand_2014_DefenceAssessment,383,"It took more than 50 years for 50% of the United States households to have a telephone following its commercial release, approximately 20 years for mobile phone adoption and roughly 10 years for 50% smart phone adoption.",0
+newzealand_2014_DefenceAssessment,384,Source: New York Times,0
+newzealand_2014_DefenceAssessment,385,Figure 1-9: Accelerating Adoption of Technology,0
+newzealand_2014_DefenceAssessment,386,45.,0
+newzealand_2014_DefenceAssessment,387,The accelerating adoption of technology within and between states is due in part to globalised supply chains and the internet.,0
+newzealand_2014_DefenceAssessment,388,"This is likely to be affected by the increasing use and lowering price of distributed manufacturing, including 3D printing.",0
+newzealand_2014_DefenceAssessment,389,"As a trend it has both positive and negative implications for international peace and security as greater number of state and non-state actors are able to obtain access to information or technology, including those with military applications.",0
+newzealand_2014_DefenceAssessment,390,46.,0
+newzealand_2014_DefenceAssessment,391,Better access to information and technology has obvious benefits in terms of improving people’s livelihoods.,0
+newzealand_2014_DefenceAssessment,392,The spread of banking via mobile phone in parts of Africa enabling farmers to access credit and improve their productivity is a good example of this trend.,0
+newzealand_2014_DefenceAssessment,393,The development of cheaper fuel cell or solar power units offering electricity off,0
+newzealand_2014_DefenceAssessment,394,DEFENCE ASSESSMENT 2014 17,0
+newzealand_2014_DefenceAssessment,395,"traditional, capital-intensive transmission grids could have a similarly positive impact should it occur.",0
+newzealand_2014_DefenceAssessment,396,1.3.12. DRIVERS OF CONFLICT AND COOPERATION CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,397,Eastward shift in global power,0
+newzealand_2014_DefenceAssessment,398,Over the past five years the trend of global power shifting from West to East has continued apace.,0
+newzealand_2014_DefenceAssessment,399,"By 2030 Asia is expected to have surpassed North America and Europe combined in terms of global power based on gross domestic product, population size, military spending and",0
+newzealand_2014_DefenceAssessment,400,technological investment.,0
+newzealand_2014_DefenceAssessment,401,Increasing interconnection,0
+newzealand_2014_DefenceAssessment,402,"Although the risk of conflict is heightened during the shift of economic, military, political and soft power eastwards, conflict is not inevitable.",0
+newzealand_2014_DefenceAssessment,403,There are a number of factors moderating the risk of major conflict.,0
+newzealand_2014_DefenceAssessment,404,"Primarily, the world is more interconnected economically than it has ever been before, encouraging a shared interest in a prosperous and stable economic environment.",0
+newzealand_2014_DefenceAssessment,405,Global norms and international diplomatic,0
+newzealand_2014_DefenceAssessment,406,mechanisms encouraging the prevention or deescalation of conflict have also strengthened since the end of the Cold War.,0
+newzealand_2014_DefenceAssessment,407,Increasing challenges to state borders,0
+newzealand_2014_DefenceAssessment,408,"Many of the borders drawn up by former colonial powers did not necessarily reflect traditional cultural, ethnic or sectarian boundaries.",0
+newzealand_2014_DefenceAssessment,409,"In the past five years they have come under increasing challenge across a number of regions, most especially in the Middle East.",0
+newzealand_2014_DefenceAssessment,410,This presents a challenge to international peace and security that the international system is not well placed to address.,0
+newzealand_2014_DefenceAssessment,411,Resource scarcity,0
+newzealand_2014_DefenceAssessment,412,"The demand for energy, food and water is expected to increase by 50%, 35% and 40% respectively by 2030.",0
+newzealand_2014_DefenceAssessment,413,"Resource scarcity and climate change are not likely to cause conflict in and of themselves, but they can aggravate existing tensions within and between fragile states or regions with existing or historical tensions.",0
+newzealand_2014_DefenceAssessment,414,"Tension can also be fuelled in areas where there are significant untapped natural resources, such as the South China Sea, or improving access, such as the Arctic and Antarctic.",0
+newzealand_2014_DefenceAssessment,415,Demography: uneven effects,0
+newzealand_2014_DefenceAssessment,416,Since the 1970s roughly 80% of all conflicts have originated in countries with relatively young (average age under 25) populations.,0
+newzealand_2014_DefenceAssessment,417,Countries with young populations have difficulty generating sufficient employment opportunities for the increasing number of people entering the workforce.,0
+newzealand_2014_DefenceAssessment,418,"Conversely, many developed and developing countries will soon face, if they do not already, the effects of declining proportions of working age people relative to the overall population.",0
+newzealand_2014_DefenceAssessment,419,"Slower or stagnant economic growth could contribute to social unrest when combined with other factors, while a greater proportion of spending on health, aged care and pensions may reduce some states’ spending on military capabilities.",0
+newzealand_2014_DefenceAssessment,420,Rising economic inequality,0
+newzealand_2014_DefenceAssessment,421,"In countries with lower levels of economic development, and where certain ethnic, age, cultural or religious groups are disproportionally affected, or where the state is already fragile, inequality can lead to a greater probability of conflict.",0
+newzealand_2014_DefenceAssessment,422,Inequality will continue to be a driver of conflict in the decades to come unless the benefits of globalisation are more evenly,0
+newzealand_2014_DefenceAssessment,423,distributed across societies.,0
+newzealand_2014_DefenceAssessment,424,"It will also encourage higher levels of both legal and illegal migration, as people seek economic opportunities.",0
+newzealand_2014_DefenceAssessment,425,DEFENCE ASSESSMENT 2014 18,0
+newzealand_2014_DefenceAssessment,426,Increasing extremism,0
+newzealand_2014_DefenceAssessment,427,"Extremism – be it religious, nationalist or ideological – tends to increase during times of economic dislocation, and can be exacerbated by poor governance, repression or discrimination against a particular cultural, ethic or religious group.",0
+newzealand_2014_DefenceAssessment,428,"So long as large segments of a population remain marginalised, extremist groups",0
+newzealand_2014_DefenceAssessment,429,will,0
+newzealand_2014_DefenceAssessment,430,"continue to present challenges to the dominant political order, including through the use of violence.",0
+newzealand_2014_DefenceAssessment,431,Quickening technology adoption: positives and negatives,0
+newzealand_2014_DefenceAssessment,432,The time in which a new technology is adopted en-masse in accelerating.,0
+newzealand_2014_DefenceAssessment,433,This has benefits in terms of improving people’s livelihoods.,0
+newzealand_2014_DefenceAssessment,434,Increasing speeds of adoption also means that in the future operations the Defence Force may face increasing threats from groups that would not have previously been able to field high-end capabilities.,0
+newzealand_2014_DefenceAssessment,435,DEFENCE ASSESSMENT 2014 19,0
+newzealand_2014_DefenceAssessment,436,1.4.,0
+newzealand_2014_DefenceAssessment,437,EVOLVING AREAS OF INTEREST,0
+newzealand_2014_DefenceAssessment,438,1.4.1.,0
+newzealand_2014_DefenceAssessment,439,TERRORISM:,0
+newzealand_2014_DefenceAssessment,440,A CONTINUING THREAT,0
+newzealand_2014_DefenceAssessment,441,47.,0
+newzealand_2014_DefenceAssessment,442,"A terrorist attack has the potential to cause loss of life, have negative economic impacts and can cause psychological trauma on a societal scale.",0
+newzealand_2014_DefenceAssessment,443,"Unless backed by a state sponsor (such as Al Qa’eda in Afghanistan under the Taliban), terrorist groups tend to base themselves in areas where central state control is weak or non-existent and recruitment conditions are favourable, such as areas of high unemployment or political, cultural or religious discrimination.",0
+newzealand_2014_DefenceAssessment,444,What is the Islamic State of Iraq and the Levant?,0
+newzealand_2014_DefenceAssessment,445,The Islamic State of Iraq and the Levant’s origins lie in the Al Qaeda in Iraq movement that sparked the 2006 Iraqi civil war and formed a shadow government in Sunni areas until a number of tribes turned against it.,0
+newzealand_2014_DefenceAssessment,446,"It re-emerged as a faction in the Syrian civil war, before splitting with the central leadership of Al Qaeda over the utility of beheading Iraqi Shia captives.",0
+newzealand_2014_DefenceAssessment,447,cultural or religious discrimination.,0
+newzealand_2014_DefenceAssessment,448,Following rapid territorial gains across both,0
+newzealand_2014_DefenceAssessment,449,"countries, it declared the establishment of an",0
+newzealand_2014_DefenceAssessment,450,48.,0
+newzealand_2014_DefenceAssessment,451,The Syrian civil war has proven to be a,0
+newzealand_2014_DefenceAssessment,452,Islamic Caliphate in mid-2014 and changed its,0
+newzealand_2014_DefenceAssessment,453,catalyst for the resurgence of Sunni Islamist name to Islamic State.,0
+newzealand_2014_DefenceAssessment,454,"Media reports suggest extremism, though Shia groups such as that that the Islamic State of Iraq and the Hezbollah (based in Lebanon) also pose a Levant’s current strength is estimated to be",0
+newzealand_2014_DefenceAssessment,455,"approximately 20,000-30,000 fighters.",0
+newzealand_2014_DefenceAssessment,456,threat to Western interests.,0
+newzealand_2014_DefenceAssessment,457,"The success of the Islamic State of Iraq and the Levant in controlling a large amount of territory across both Iraq and Syria has rapidly increased its influence within the extremist community, drawing in further funding and fighters (both foreign and local).",0
+newzealand_2014_DefenceAssessment,458,49.,0
+newzealand_2014_DefenceAssessment,459,"In the face of the Islamic State of Iraq and the Levant’s rise, Al Qaeda’s senior leadership in Pakistan is struggling for relevance.",0
+newzealand_2014_DefenceAssessment,460,"It continues to seek to play an ideological guidance function, with its regional affiliates[9] across the Middle East and North Africa providing operational expertise, though the latter have conspicuously hedged their bets by publicly calling for reconciliation between the two organisations (see text box for further information).",0
+newzealand_2014_DefenceAssessment,461,50.,0
+newzealand_2014_DefenceAssessment,462,The Islamic State of Iraq and the Levant is encouraging its supporters to conduct terrorist attacks in the West independent of their control.,0
+newzealand_2014_DefenceAssessment,463,"The threat of home-grown, “lonewolf” attacks such as the 2013 Boston Marathon bombing – which are extremely difficult to detect – therefore remains.",0
+newzealand_2014_DefenceAssessment,464,Al Qaeda’s senior leadership and its regional affiliates also continue to seek to conduct attacks in the West and against Western interests,0
+newzealand_2014_DefenceAssessment,465,51.,0
+newzealand_2014_DefenceAssessment,466,Terrorism will remain an enduring threat to the West beyond 2020.,0
+newzealand_2014_DefenceAssessment,467,The risk of New Zealanders being caught up in a terrorist attack outside of the West is also an ever present danger.,0
+newzealand_2014_DefenceAssessment,468,"The countries where Al Qaeda affiliates and the Islamic State of Iraq and the Levant operates (such as Yemen, Somalia, Libya, Syria and Iraq) are expected to remain in a fragile or failed state for some time (see Middle East section on page 57 for further details).",0
+newzealand_2014_DefenceAssessment,469,"9 This includes Al Qa’eda in the Arabian Peninsula, Al Qa’eda in the Islamic Maghreb, and Al-Nusra in Syria and Al-Shabaab in Somalia.",0
+newzealand_2014_DefenceAssessment,470,DEFENCE ASSESSMENT 2014 20,0
+newzealand_2014_DefenceAssessment,471,1.4.2.,0
+newzealand_2014_DefenceAssessment,472,USE OF REMOTELY PILOTED AND AUTONOMOUS VEHICLES,0
+newzealand_2014_DefenceAssessment,473,52.,0
+newzealand_2014_DefenceAssessment,474,Two areas of overlapping change with significant military and legal implications are Remote versus autonomous systems the development of remotely piloted systems Remote piloted systems are controlled in some and autonomous military systems.,0
+newzealand_2014_DefenceAssessment,475,manner via a signal by a human.,0
+newzealand_2014_DefenceAssessment,476,Autonomous,0
+newzealand_2014_DefenceAssessment,477,vehicles can operate without any direct human,0
+newzealand_2014_DefenceAssessment,478,53.,0
+newzealand_2014_DefenceAssessment,479,The use of remotely piloted systems has control and can have the ability to make continued to proliferate over the past five decisions without human intervention.,0
+newzealand_2014_DefenceAssessment,480,An years.,0
+newzealand_2014_DefenceAssessment,481,This is due to a maturing of the emerging example of an autonomous vehicle is a technology and a reduction in the cost of self-driving car.,0
+newzealand_2014_DefenceAssessment,482,some of the more simple systems.,0
+newzealand_2014_DefenceAssessment,483,"Over the While there are increasing amounts of assessment period, remotely piloted automation in developing remote piloted",0
+newzealand_2014_DefenceAssessment,484,"systems, particularly around control systems,",0
+newzealand_2014_DefenceAssessment,485,systems will increasingly be deployed on the,0
+newzealand_2014_DefenceAssessment,486,there is considerable debate about the ability for,0
+newzealand_2014_DefenceAssessment,487,surface and sub-surface of the sea and in,0
+newzealand_2014_DefenceAssessment,488,machines to make lethal decisions without,0
+newzealand_2014_DefenceAssessment,489,the land and air environments.,0
+newzealand_2014_DefenceAssessment,490,More human intervention.,0
+newzealand_2014_DefenceAssessment,491,"militaries will acquire these systems, as well as hostile non-state actors, and they will increasingly be used by civilian government agencies and businesses.",0
+newzealand_2014_DefenceAssessment,492,54.,0
+newzealand_2014_DefenceAssessment,493,The deployment of fully autonomous systems in a military environment that are capable of operating independently while making complex decisions is unlikely to occur until further advances are made in the software needed to enable the system to act in a safe manner (such as differentiating between friend and foe and civilian and military targets).,0
+newzealand_2014_DefenceAssessment,494,"Although some experts believe this could occur in the next decade, it is more likely that such systems will not be fielded until 2040.",0
+newzealand_2014_DefenceAssessment,495,55.,0
+newzealand_2014_DefenceAssessment,496,"One potential implication is that the increased use of remotely piloted systems, using more precise munitions, could reduce barriers to the use of force due to the reduced risk of human casualties (both pilot and civilians near a target).",0
+newzealand_2014_DefenceAssessment,497,"If the use of force is viewed as a more acceptable option for resolving disputes this could have negative implications for global security, and the number of conflicts occurring around the world may rise from its currently static overall figure.",0
+newzealand_2014_DefenceAssessment,498,56.,0
+newzealand_2014_DefenceAssessment,499,More generally the increasing sophistication of weaponry will continue to raise ethical issues as new and novel technologies emerge.,0
+newzealand_2014_DefenceAssessment,500,"Such weapons may be used with little regard for existing legal norms, with specific international norms around new weapons often lagging far behind their use.",0
+newzealand_2014_DefenceAssessment,501,Trends in this subject area will need to be closely monitored.,0
+newzealand_2014_DefenceAssessment,502,1.4.3.,0
+newzealand_2014_DefenceAssessment,503,GROWING THREATS TO SPACE-BASED INFRASTRUCTURE,0
+newzealand_2014_DefenceAssessment,504,57.,0
+newzealand_2014_DefenceAssessment,505,"The number of satellites continues to increase, along with the range of tasks they undertake or support, from communications to providing precise global positioning information.",0
+newzealand_2014_DefenceAssessment,506,Reliance on space-based systems is increasing correspondingly.,0
+newzealand_2014_DefenceAssessment,507,"A vast range of everyday activities, from financial transactions that rely on time signals, through to weather forecasting and military command and control, now rely on space-based systems.",0
+newzealand_2014_DefenceAssessment,508,58.,0
+newzealand_2014_DefenceAssessment,509,"Space-based technologies are at risk from a growing range of manmade threats and natural hazards, such as solar flares.",0
+newzealand_2014_DefenceAssessment,510,"The primary changes in space since the last assessment are an increasing amount of space debris from defunct satellites, and an upward trend in earth-based systems being reliant on space-based infrastructure.",0
+newzealand_2014_DefenceAssessment,511,DEFENCE ASSESSMENT 2014 21,0
+newzealand_2014_DefenceAssessment,512,59.,0
+newzealand_2014_DefenceAssessment,513,Some countries are also developing anti-satellite weapons that can physically destroy a satellite in orbit.,0
+newzealand_2014_DefenceAssessment,514,"Physical destruction of satellites is particularly concerning as it increases the amount of space debris, which has significant collateral damage impacts for all space users and activities.",0
+newzealand_2014_DefenceAssessment,515,1.4.4.,0
+newzealand_2014_DefenceAssessment,516,CYBER THREATS: EVOLVING RAPIDLY,0
+newzealand_2014_DefenceAssessment,517,60.,0
+newzealand_2014_DefenceAssessment,518,"Information technology is evolving rapidly, making accurate predictions around the development of cyber threats beyond the short term extremely difficult.",0
+newzealand_2014_DefenceAssessment,519,"The amount of data stored digitally, and the number of devices connected to each other and the internet, is rising rapidly.",0
+newzealand_2014_DefenceAssessment,520,This increase in the volume of data and the number of connected devices represents an exponential expansion in importance and scope of what is referred to as cyberspace.,0
+newzealand_2014_DefenceAssessment,521,61.,0
+newzealand_2014_DefenceAssessment,522,"Cyberspace is not like the traditional maritime, land and air domains.",0
+newzealand_2014_DefenceAssessment,523,It is a human construct and comprises both physical (computer and information networks) and intangible elements (information and data).,0
+newzealand_2014_DefenceAssessment,524,"Much of the physical infrastructure is privately owned, ranging from an individual’s computers through to a telecommunication company’s international networks.",0
+newzealand_2014_DefenceAssessment,525,"This has important implications for the use of cyberspace by the Government, and also for the military.",0
+newzealand_2014_DefenceAssessment,526,62.,0
+newzealand_2014_DefenceAssessment,527,"The cyber threat to all nations, including New Zealand, is growing markedly.",0
+newzealand_2014_DefenceAssessment,528,Observed malicious cyber activity in New Zealand is increasing.,0
+newzealand_2014_DefenceAssessment,529,This increasing threat has implications for the Defence Force.,0
+newzealand_2014_DefenceAssessment,530,1.4.5.,0
+newzealand_2014_DefenceAssessment,531,INCREASING INFORMATION CHALLENGES,0
+newzealand_2014_DefenceAssessment,532,63.,0
+newzealand_2014_DefenceAssessment,533,Increasing speeds of technology adoption mean that maintaining an information advantage in future operations will become a more difficult task.,0
+newzealand_2014_DefenceAssessment,534,"The proliferation of information technologies means that actors which would not have previously been able to field high-end capabilities may have sophisticated and effective influencing,",0
+newzealand_2014_DefenceAssessment,535,"communications, intelligence, surveillance, reconnaissance and command and control capabilities.",0
+newzealand_2014_DefenceAssessment,536,"Conversely, when undertaking operations, advanced militaries will also be faced with effectively managing and using increased volumes and diverse information sources.",0
+newzealand_2014_DefenceAssessment,537,64.,0
+newzealand_2014_DefenceAssessment,538,"To maintain a comparative advantage, armed forces will need to become proficient at utilising the information resources and the tools available to them.",0
+newzealand_2014_DefenceAssessment,539,They will also need to develop doctrine and systems for responding to the information activities of adversaries.,0
+newzealand_2014_DefenceAssessment,540,The increasing adoption of information technology has implications for the pace at which the Defence Force chooses to adopt new technologies or capabilities.,0
+newzealand_2014_DefenceAssessment,541,These implications will need to be explored further.,0
+newzealand_2014_DefenceAssessment,542,DEFENCE ASSESSMENT 2014 22,0
+newzealand_2014_DefenceAssessment,543,1.4.6.,0
+newzealand_2014_DefenceAssessment,544,EVOLVING AREAS OF INTEREST CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,545,Terrorism: a continuing threat,0
+newzealand_2014_DefenceAssessment,546,Terrorism will remain an enduring threat to the West beyond 2020.,0
+newzealand_2014_DefenceAssessment,547,"The Syrian civil war has proven to be a catalyst for the resurgence of Sunni Islamist extremism, though Shia groups such as Hezbollah also pose a threat to Western interests.",0
+newzealand_2014_DefenceAssessment,548,The return of radicalised fighters from the conflict in Syria and Iraq is a growing global concern.,0
+newzealand_2014_DefenceAssessment,549,Use of remotely piloted systems,0
+newzealand_2014_DefenceAssessment,550,The use of remotely piloted systems has continued to proliferate over the past five years.,0
+newzealand_2014_DefenceAssessment,551,"More militaries will acquire these systems, and they will increasingly be used by civilian organisations.",0
+newzealand_2014_DefenceAssessment,552,Growing threats to space-based infrastructure,0
+newzealand_2014_DefenceAssessment,553,All advanced economies are highly reliant on space-based systems for their economic,0
+newzealand_2014_DefenceAssessment,554,prosperity and defence and security.,0
+newzealand_2014_DefenceAssessment,555,Spacebased technologies are at risk from a growing range of manmade threats and natural hazards like solar flares.,0
+newzealand_2014_DefenceAssessment,556,Satellites are also increasingly vulnerable with some countries developing antisatellite weapons that can physically destroy a satellite in orbit.,0
+newzealand_2014_DefenceAssessment,557,Cyber threat,0
+newzealand_2014_DefenceAssessment,558,A number of high profile cyber attacks have highlighted how cyber is now a business as usual element of a nation’s defence and security.,0
+newzealand_2014_DefenceAssessment,559,The number of states with such capabilities is increasing over time.,0
+newzealand_2014_DefenceAssessment,560,"The cyber threat to all nations, including New Zealand, is growing markedly.",0
+newzealand_2014_DefenceAssessment,561,"Information technology is evolving rapidly, making accurate predictions around the development of cyber threats beyond the short term extremely difficult.",0
+newzealand_2014_DefenceAssessment,562,Increasing information challenges,0
+newzealand_2014_DefenceAssessment,563,Increasing speeds of technology adoption mean that maintaining an information advantage in future operations will become a more difficult task.,0
+newzealand_2014_DefenceAssessment,564,"Actors which would not have previously been able to field high-end capabilities may have sophisticated and effective influencing,",0
+newzealand_2014_DefenceAssessment,565,"communications, and command and control capabilities.",0
+newzealand_2014_DefenceAssessment,566,"This has implications, which will need to be explored further, for the pace at which the Defence Force chooses to adopt new",0
+newzealand_2014_DefenceAssessment,567,technologies and capabilities.,0
+newzealand_2014_DefenceAssessment,568,DEFENCE ASSESSMENT 2014 23,0
+newzealand_2014_DefenceAssessment,569,2. GEOGRAPHIC STRATEGIC ASSESSMENT,0
+newzealand_2014_DefenceAssessment,570,Chapter Two assesses the trends identified in the previous chapter through a geographic lens.,0
+newzealand_2014_DefenceAssessment,571,"Beginning with New Zealand, it moves onto Antarctica, Australia, the South Pacific, the Asia-Pacific and then the rest of the world.",0
+newzealand_2014_DefenceAssessment,572,"All sections seek to place identified trends within short, medium or long-term contexts.",0
+newzealand_2014_DefenceAssessment,573,2.1 NEW ZEALAND,0
+newzealand_2014_DefenceAssessment,574,Multiple challenges,0
+newzealand_2014_DefenceAssessment,575,65.,0
+newzealand_2014_DefenceAssessment,576,"New Zealand’s vulnerability to risks and threats is heavily influenced by our small size, isolated location, unique geology, and exposure to natural hazards.",0
+newzealand_2014_DefenceAssessment,577,"But we also have a particular combination of other factors – including the structure of our economy, export dependence, and a vast maritime domain – which influence our national security in a fundamental way.",0
+newzealand_2014_DefenceAssessment,578,Our understanding of threats to New Zealand is based on an “all hazards / all risks” approach in which government agencies work in concert on their mitigation.,0
+newzealand_2014_DefenceAssessment,579,"This includes geological threats (earthquakes, tsunamis and",0
+newzealand_2014_DefenceAssessment,580,"volcanic eruptions); meteorological threats (strong wind, heavy rain and snow); biological threats (pandemics, and animal and plant pests affecting primary production); and all forms of transnational and organised crime (discussed further in the managing maritime threats section below).",0
+newzealand_2014_DefenceAssessment,581,2.1.1.,0
+newzealand_2014_DefenceAssessment,582,NO DIRECT THREAT TO NEW ZEALAND’S TERRITORIAL INTEGRITY,0
+newzealand_2014_DefenceAssessment,583,66.,0
+newzealand_2014_DefenceAssessment,584,New Zealand does not presently face a direct threat of physical invasion and occupation of New Zealand territory.,0
+newzealand_2014_DefenceAssessment,585,"The likelihood of such a threat to the Cook Islands, Niue, Tokelau and territory over which we have a sovereign claim, emerging before 2040 is judged to be very low, and would be preceded by significant change to the international security environment.",0
+newzealand_2014_DefenceAssessment,586,New Zealand could therefore expect to have a reasonable amount of time to re-orientate its defence priorities should this be necessary.,0
+newzealand_2014_DefenceAssessment,587,DEFENCE ASSESSMENT 2014 25,0
+newzealand_2014_DefenceAssessment,588,2.1.2.,0
+newzealand_2014_DefenceAssessment,589,EVOLVING THREATS,0
+newzealand_2014_DefenceAssessment,590,67.,0
+newzealand_2014_DefenceAssessment,591,"Although there is no direct threat to our territorial integrity, New Zealand faces a range of other threats from state and non-state actors, including cyber threats and terrorism.",0
+newzealand_2014_DefenceAssessment,592,68.,0
+newzealand_2014_DefenceAssessment,593,New Zealand’s relative geographical isolation offers little or no protection from cyber threats.,0
+newzealand_2014_DefenceAssessment,594,"This threat is likely to continue to increase as the number of state, and to a lesser extent non-state, actors with offensive cyber capabilities increases.",0
+newzealand_2014_DefenceAssessment,595,This is a significant change for New Zealand as our geography has provided a considerable defensive advantage against physical threats.,0
+newzealand_2014_DefenceAssessment,596,69.,0
+newzealand_2014_DefenceAssessment,597,"As more systems, including those of the Defence Force, come to depend on interconnected networks this will increase opportunities for remote disruption, increasing its vulnerability.",0
+newzealand_2014_DefenceAssessment,598,The diffusion of offensive cyber capabilities means that all future Defence Force operations will need to be cognisant of this threat and take appropriate protective and defensive measures.,0
+newzealand_2014_DefenceAssessment,599,70.,0
+newzealand_2014_DefenceAssessment,600,New Zealand is a potential terrorist target.,0
+newzealand_2014_DefenceAssessment,601,The risk of a terrorist attack in New Zealand increased from very low to low in October 2014.,0
+newzealand_2014_DefenceAssessment,602,"This was due primarily to the small number of New Zealand citizens that are engaged in terrorism-related activities in conflict zones, such as Syria and Iraq.",0
+newzealand_2014_DefenceAssessment,603,The threat to New Zealand relates largely to how such individuals behave should they return to New Zealand.,0
+newzealand_2014_DefenceAssessment,604,2.1.3.,0
+newzealand_2014_DefenceAssessment,605,RELIANCE ON SPACE-BASED SYSTEMS,0
+newzealand_2014_DefenceAssessment,606,71.,0
+newzealand_2014_DefenceAssessment,607,"Like all nations, New Zealand relies on space-based systems for basic services such as time-keeping, navigation and meteorology.",0
+newzealand_2014_DefenceAssessment,608,Significant disruption would have a severe impact on the New Zealand’s economic prosperity and potentially public safety.,0
+newzealand_2014_DefenceAssessment,609,"With only one undersea fibre optic cable, the resilience offered by space-based systems may make it comparatively more important to New Zealand than for some other nations.",0
+newzealand_2014_DefenceAssessment,610,The Defence Force’s critical infrastructure also relies on space-based technologies.,0
+newzealand_2014_DefenceAssessment,611,Imagery and navigation services are also of vital importance to military and civilian activities.,0
+newzealand_2014_DefenceAssessment,612,2.1.4.,0
+newzealand_2014_DefenceAssessment,613,INCREASING CHALLENGES TO MANAGING MARITIME THREATS,0
+newzealand_2014_DefenceAssessment,614,72.,0
+newzealand_2014_DefenceAssessment,615,"The size of New Zealand’s maritime domain, its intrinsic value, and challenges around its management underlines the significance of maritime threats to New Zealand.",0
+newzealand_2014_DefenceAssessment,616,"The Defence Force is the only agency that maintains disciplined forces available at short notice with large-scale, integrated fleets of vehicles, ships, and aircraft.",0
+newzealand_2014_DefenceAssessment,617,It is therefore able to undertake or support a range of tasks as part of an all-of-government effort directed by civil authorities.,0
+newzealand_2014_DefenceAssessment,618,"This includes maritime resource protection, humanitarian assistance and disaster relief, search and rescue, constabulary tasks such as preventing transnational crime, including people smuggling, responding to maritime pollution incidents and providing support to the Department of Conservation’s efforts to protect endangered species on our offshore islands.",0
+newzealand_2014_DefenceAssessment,619,DEFENCE ASSESSMENT 2014 26,0
+newzealand_2014_DefenceAssessment,620,73.,0
+newzealand_2014_DefenceAssessment,621,The requirement to undertake such tasks within our Exclusive Economic Zone – as well as our wider maritime search and rescue area of responsibility which stretches from Antarctica to the equator – is expected to increase over time.,0
+newzealand_2014_DefenceAssessment,622,(see Figure 2-1 below).,0
+newzealand_2014_DefenceAssessment,623,Such a large area to monitor tests the Defence Force’s ability to understand what is occurring within our maritime domain.,0
+newzealand_2014_DefenceAssessment,624,Further work in this area is required.,0
+newzealand_2014_DefenceAssessment,625,Figure 2-1: Maritime Boundaries,0
+newzealand_2014_DefenceAssessment,626,Figure 2-1: Maritime Boundaries,0
+newzealand_2014_DefenceAssessment,627,74.,0
+newzealand_2014_DefenceAssessment,628,"Nevertheless, there are a number of indicators which point to how the Defence Force’s future tasking requirements might change.",0
+newzealand_2014_DefenceAssessment,629,"One area that bears close scrutiny in the future given its importance to our economy is the risk of illegal, unregulated and unreported fishing within our Exclusive Economic Zone.",0
+newzealand_2014_DefenceAssessment,630,"The New Zealand fisheries management system currently uses a mix of controls on both the total amount of fish that can be taken and on fishing methods, seasons, and size limits.",0
+newzealand_2014_DefenceAssessment,631,"Although illegal, unregulated and unreported fishing within our Exclusive Economic Zone is not thought to be a major problem presently, predicted scarcity in other regions may make New Zealand’s Exclusive Economic Zone a far more attractive target in the future.",0
+newzealand_2014_DefenceAssessment,632,75.,0
+newzealand_2014_DefenceAssessment,633,The National Maritime Coordination Centre is starting to receive requests for monitoring of oil pollution from foreign fishing vessels using the Defence Force’s maritime patrol and aerial surveillance capabilities.,0
+newzealand_2014_DefenceAssessment,634,Such requests are likely to increase in the future.,0
+newzealand_2014_DefenceAssessment,635,76.,0
+newzealand_2014_DefenceAssessment,636,"Although the number of pleasure craft / recreational vessels arriving in New Zealand has plateaued in recent years, the number of cruise ships is expected to continue to increase.",0
+newzealand_2014_DefenceAssessment,637,While the increase does not mean an incident requiring a search and rescue,0
+newzealand_2014_DefenceAssessment,638,DEFENCE ASSESSMENT 2014 27,0
+newzealand_2014_DefenceAssessment,639,"response is inevitable, the likelihood of one occurring is elevated as the market grows in size.",0
+newzealand_2014_DefenceAssessment,640,77.,0
+newzealand_2014_DefenceAssessment,641,The requirement for the protection of offshore oil and gas drilling platforms from those seeking to interfere with companies’ lawful activities may increase in the future depending on the extent of future drilling.,0
+newzealand_2014_DefenceAssessment,642,"In the medium term, such protection may also be necessary to protect sea-bed mining activities.",0
+newzealand_2014_DefenceAssessment,643,78.,0
+newzealand_2014_DefenceAssessment,644,There are indications that people smugglers are showing an increasing interest in New Zealand and / or New Zealand Realm countries in the South Pacific.,0
+newzealand_2014_DefenceAssessment,645,2.1.5.,0
+newzealand_2014_DefenceAssessment,646,MORE DOMESTIC DISASTER RESPONSE AND RECOVERY,0
+newzealand_2014_DefenceAssessment,647,79.,0
+newzealand_2014_DefenceAssessment,648,"New Zealand faces significant geological hazards (earthquakes, tsunami and volcanic activity), associated with its location on the boundary of the Australian and Pacific plates.",0
+newzealand_2014_DefenceAssessment,649,"It also faces meteorological hazards including flooding, severe winds, extreme cold and droughts.",0
+newzealand_2014_DefenceAssessment,650,"Climate change is exacerbating many of these hazards through long-term trends towards higher temperatures, more hot extremes, fewer cold extremes, and shifting rainfall patterns in some regions.",0
+newzealand_2014_DefenceAssessment,651,"More change is expected including sea level rise, shifts in wind speed and direction and increased risk of wildfire.",0
+newzealand_2014_DefenceAssessment,652,The Defence Force can therefore expect a steadily increasing requirement for domestic disaster response and recovery out to 2040.,0
+newzealand_2014_DefenceAssessment,653,2.1.6.,0
+newzealand_2014_DefenceAssessment,654,CHALLENGING DEMOGRAPHICS,0
+newzealand_2014_DefenceAssessment,655,80.,0
+newzealand_2014_DefenceAssessment,656,New Zealand’s population is projected to continue its slow growth from 4.4 million in 2012 to 5.4 million in 2036.,0
+newzealand_2014_DefenceAssessment,657,Also increasing is the percentage of people aged 65 and over.,0
+newzealand_2014_DefenceAssessment,658,"The number of people aged 20-24, however, is expected to remain roughly static over this period.",0
+newzealand_2014_DefenceAssessment,659,"As this is the prime demographic group for recruitment into the Defence Force, a static population size could present difficulties should the size of the Defence Force need to be increased substantially in the future.",0
+newzealand_2014_DefenceAssessment,660,DEFENCE ASSESSMENT 2014 28,0
+newzealand_2014_DefenceAssessment,661,2.1.7.,0
+newzealand_2014_DefenceAssessment,662,NEW ZEALAND ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,663,No direct military threat to New Zealand’s territorial integrity,0
+newzealand_2014_DefenceAssessment,664,New Zealand does not presently face a direct military threat of physical invasion and,0
+newzealand_2014_DefenceAssessment,665,occupation of New Zealand territory.,0
+newzealand_2014_DefenceAssessment,666,"The likelihood of such a threat to the Cook Islands, Niue, Tokelau and territory over which we have a sovereign claim, emerging before 2040 is judged to be very low, and would be preceded by significant change to the international security environment.",0
+newzealand_2014_DefenceAssessment,667,Evolving threats,0
+newzealand_2014_DefenceAssessment,668,New Zealand’s relative geographical isolation offers little or no protection from cyber threats.,0
+newzealand_2014_DefenceAssessment,669,This threat is likely to continue to increase as the number of actors with cyber capabilities,0
+newzealand_2014_DefenceAssessment,670,increases.,0
+newzealand_2014_DefenceAssessment,671,The probability of a terrorist attack in,0
+newzealand_2014_DefenceAssessment,672,New Zealand was increased from very low to low in October 2014.,0
+newzealand_2014_DefenceAssessment,673,"This is due primarily to the small number of New Zealand citizens that are engaged in terrorism-related activities in conflict zones, such as Syria and Iraq.",0
+newzealand_2014_DefenceAssessment,674,High reliance on space-based systems,0
+newzealand_2014_DefenceAssessment,675,"Like all nations, New Zealand relies on spacebased systems for basic services such as timekeeping, navigation and meteorology.",0
+newzealand_2014_DefenceAssessment,676,Significant disruption would have a severe impact on the New Zealand’s economic prosperity and,0
+newzealand_2014_DefenceAssessment,677,potentially public safety.,0
+newzealand_2014_DefenceAssessment,678,"With only one undersea fibre optic cable, the resilience offered by spacebased systems may make it comparatively more important to New Zealand than for some other nations.",0
+newzealand_2014_DefenceAssessment,679,The Defence Force’s critical,0
+newzealand_2014_DefenceAssessment,680,infrastructure is also highly reliant on spacebased technologies.,0
+newzealand_2014_DefenceAssessment,681,Increasing challenges to managing maritime threats,0
+newzealand_2014_DefenceAssessment,682,"The size of New Zealand’s maritime domain, its intrinsic value, and challenges around its",0
+newzealand_2014_DefenceAssessment,683,management underlines the significance of maritime threats to New Zealand.,0
+newzealand_2014_DefenceAssessment,684,The,0
+newzealand_2014_DefenceAssessment,685,requirement to undertake tasks within our Exclusive Economic Zone – as well as our wider maritime search and rescue area of responsibility which stretches from Antarctica to the equator – is expected to increase over time.,0
+newzealand_2014_DefenceAssessment,686,More domestic disaster response and recovery,0
+newzealand_2014_DefenceAssessment,687,"The Defence Force can expect a steadily increasing requirement for domestic disaster response and recovery out to 2040 due to the effects of climate change: higher temperatures, more hot extremes, fewer cold extremes, and shifting rainfall patterns in some regions.",0
+newzealand_2014_DefenceAssessment,688,Challenging demographics,0
+newzealand_2014_DefenceAssessment,689,New Zealand’s population is projected to continue its slow growth from 4.4 million in 2012 to 5.4 million in 2036.,0
+newzealand_2014_DefenceAssessment,690,"The number of people aged 2024, however, is expected to remain roughly static.",0
+newzealand_2014_DefenceAssessment,691,"As this is the prime demographic group for recruitment into the Defence Force, a static population size could present difficulties should the size of the Defence Force need to be increased substantially in the future.",0
+newzealand_2014_DefenceAssessment,692,DEFENCE ASSESSMENT 2014 29,0
+newzealand_2014_DefenceAssessment,693,2.2.,0
+newzealand_2014_DefenceAssessment,694,ANTARCTICA AND THE SOUTHERN OCEAN,0
+newzealand_2014_DefenceAssessment,695,Rising international interest,0
+newzealand_2014_DefenceAssessment,696,Figure 2-2: Antarctic Region Map,0
+newzealand_2014_DefenceAssessment,697,DEFENCE ASSESSMENT 2014 30,0
+newzealand_2014_DefenceAssessment,698,81.,0
+newzealand_2014_DefenceAssessment,699,New Zealand has maintained a right of,0
+newzealand_2014_DefenceAssessment,700,Antarctic Treaty System,0
+newzealand_2014_DefenceAssessment,701,"sovereignty over the Ross Dependency in Antarctica since 1923, and has maintained The Antarctic Treaty System has been in force a permanent scientific presence at Scott over Antarctica since 1961 and limits the use of Base since 1962.",0
+newzealand_2014_DefenceAssessment,702,"International interest in Antarctica to peaceful, primarily scientific",0
+newzealand_2014_DefenceAssessment,703,purposes.,0
+newzealand_2014_DefenceAssessment,704,"It prohibits military activities, although",0
+newzealand_2014_DefenceAssessment,705,Antarctica and its surrounding waters is,0
+newzealand_2014_DefenceAssessment,706,military forces are able to conduct non-military,0
+newzealand_2014_DefenceAssessment,707,growing due to its abundant fish stocks and tasks such as resupply of bases.,0
+newzealand_2014_DefenceAssessment,708,expectations of substantial unexploited,0
+newzealand_2014_DefenceAssessment,709,mineral resources.,0
+newzealand_2014_DefenceAssessment,710,A number of countries have publicly expressed an interest in resource extraction in Antarctica.,0
+newzealand_2014_DefenceAssessment,711,Camps and bases enable access to the region in which they are located and are increasing in number.,0
+newzealand_2014_DefenceAssessment,712,2.2.1.,0
+newzealand_2014_DefenceAssessment,713,INCREASINGLY CONGESTED,0
+newzealand_2014_DefenceAssessment,714,82.,0
+newzealand_2014_DefenceAssessment,715,"Total tourist numbers in the Antarctic are also increasing, although still below their 2007-2008 peak of 34,000.",0
+newzealand_2014_DefenceAssessment,716,"Even with the recent dip in numbers, tourism in Antarctica is growing at an unprecedented rate.",0
+newzealand_2014_DefenceAssessment,717,"Numbers are conservatively estimated to reach 60,000 annually by 2020 as reductions in sea ice ease passage.",0
+newzealand_2014_DefenceAssessment,718,83.,0
+newzealand_2014_DefenceAssessment,719,New Zealand has an international legal search and rescue obligation in the Ross Sea region of Antarctica.,0
+newzealand_2014_DefenceAssessment,720,"We conduct maritime aerial surveillance patrols each Antarctic summer to deter illegal, unregulated and unreported fishing.",0
+newzealand_2014_DefenceAssessment,721,As traffic and activity increases in the region so too will the requirement for such patrolling.,0
+newzealand_2014_DefenceAssessment,722,2.2.2.,0
+newzealand_2014_DefenceAssessment,723,ANTARCTICA AND SOUTHERN OCEAN ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,724,Rising international interest,0
+newzealand_2014_DefenceAssessment,725,Increasing congestion,0
+newzealand_2014_DefenceAssessment,726,International interest in Antarctica and its surrounding waters is growing due to its abundant fish stocks and expectations of substantial unexploited mineral resources.,0
+newzealand_2014_DefenceAssessment,727,The number of camps and bases are steadily increasing.,0
+newzealand_2014_DefenceAssessment,728,"Tourist numbers to Antarctica and the Southern Ocean are increasing, as reductions in sea ice ease passage, along with increasing interest in its fisheries resource.",0
+newzealand_2014_DefenceAssessment,729,New Zealand has an,0
+newzealand_2014_DefenceAssessment,730,international legal search and rescue obligation in the Ross Sea region of Antarctica.,0
+newzealand_2014_DefenceAssessment,731,As traffic and activity increases in the region so too will the requirement for patrolling in the region.,0
+newzealand_2014_DefenceAssessment,732,DEFENCE ASSESSMENT 2014 31,0
+newzealand_2014_DefenceAssessment,733,2.3.,0
+newzealand_2014_DefenceAssessment,734,AUSTRALIA,0
+newzealand_2014_DefenceAssessment,735,New Zealand’s most important bilateral relationship,0
+newzealand_2014_DefenceAssessment,736,84.,0
+newzealand_2014_DefenceAssessment,737,Our most significant security partnership is with our treaty ally Australia.,0
+newzealand_2014_DefenceAssessment,738,"Through its size, location and strategic reach Australia contributes significantly to New Zealand’s security.",0
+newzealand_2014_DefenceAssessment,739,New Zealand therefore has an abiding interest in contributing to a safe and secure Australia.,0
+newzealand_2014_DefenceAssessment,740,A direct armed attack on Australia is unlikely and Australia remains vigilant in the face of continued non-traditional threats such as terrorism and cyber security.,0
+newzealand_2014_DefenceAssessment,741,2.3.1.,0
+newzealand_2014_DefenceAssessment,742,SHARED SECURITY INTERESTS AND,0
+newzealand_2014_DefenceAssessment,743,PERSPECTIVES,0
+newzealand_2014_DefenceAssessment,744,85.,0
+newzealand_2014_DefenceAssessment,745,New Zealand and Australia share similar,0
+newzealand_2014_DefenceAssessment,746,"perspectives on, and an enduring interest in, the security and prosperity of the South Pacific.",0
+newzealand_2014_DefenceAssessment,747,"Our militaries have operated together in Timor-Leste and Solomon Islands over the past 15 years and although these deployments have come to an end, we will continue to work together in support of building the capability and resilience of Pacific Island countries’ security sectors.",0
+newzealand_2014_DefenceAssessment,748,New Zealand and Australia also share a common interest in the peaceful accommodation of China’s rise within the existing rules-based international order.,0
+newzealand_2014_DefenceAssessment,749,Both countries advocate for the peaceful resolution of maritime boundary disputes in the East and South China Seas.,0
+newzealand_2014_DefenceAssessment,750,86.,0
+newzealand_2014_DefenceAssessment,751,Comprehensive government efforts to combat sea-borne people smuggling have successfully reduced the number of illegal migrants seeking to enter Australian territory by sea over the past few years.,0
+newzealand_2014_DefenceAssessment,752,2.3.2.,0
+newzealand_2014_DefenceAssessment,753,COMPLEMENTARY CAPABILITIES,0
+newzealand_2014_DefenceAssessment,754,87.,0
+newzealand_2014_DefenceAssessment,755,Increasing the interoperability of our forces will continue to be a strong focus for the future.,0
+newzealand_2014_DefenceAssessment,756,"Current levels of interoperability are high, with good commonality across doctrine, tactics, standards and procedures and strong people-to-people links through training, exercising and exchanges.",0
+newzealand_2014_DefenceAssessment,757,"It is now a matter of course that interoperability is considered as an important factor during our capability development process, including the possibility of joint purchases of military equipment where appropriate.",0
+newzealand_2014_DefenceAssessment,758,88.,0
+newzealand_2014_DefenceAssessment,759,"Although our capabilities will differ in their sophistication, interoperability will be maintained by ensuring that our communications, command and control, and data transfer systems can talk to each other.",0
+newzealand_2014_DefenceAssessment,760,Personnel exchanges and regular exercises are also important in this regard.,0
+newzealand_2014_DefenceAssessment,761,DEFENCE ASSESSMENT 2014 32,0
+newzealand_2014_DefenceAssessment,762,2.3.3.,0
+newzealand_2014_DefenceAssessment,763,AUSTRALIA ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,764,New Zealand’s most important bilateral relationship,0
+newzealand_2014_DefenceAssessment,765,Our most significant security partnership is with our treaty ally Australia.,0
+newzealand_2014_DefenceAssessment,766,"Australia contributes significantly to New Zealand’s security through its size, location and strategic reach.",0
+newzealand_2014_DefenceAssessment,767,New Zealand therefore has an abiding interest in contributing to a safe and secure Australia.,0
+newzealand_2014_DefenceAssessment,768,Complementary capabilities,0
+newzealand_2014_DefenceAssessment,769,"Due to the highly advanced nature of many of Australia’s planned acquisitions, the gap in capability between our forces is expected to increase.",0
+newzealand_2014_DefenceAssessment,770,"This will not affect our level of interoperability (which remains high) or our ability to operate together in the South Pacific, where it matters most.",0
+newzealand_2014_DefenceAssessment,771,Shared security interests and perspectives,0
+newzealand_2014_DefenceAssessment,772,"New Zealand and Australia share similar perspectives on, and an enduring interest in, the security and prosperity of the South Pacific.",0
+newzealand_2014_DefenceAssessment,773,New Zealand and Australia also share a common interest in the peaceful accommodation of China’s rise within the existing rules-based international order.,0
+newzealand_2014_DefenceAssessment,774,Government efforts to combat sea-borne people smuggling have been highly successful.,0
+newzealand_2014_DefenceAssessment,775,DEFENCE ASSESSMENT 2014 33,0
+newzealand_2014_DefenceAssessment,776,2.4.,0
+newzealand_2014_DefenceAssessment,777,SOUTH PACIFIC,0
+newzealand_2014_DefenceAssessment,778,Enduring New Zealand interests,0
+newzealand_2014_DefenceAssessment,779,89.,0
+newzealand_2014_DefenceAssessment,780,"New Zealand has a direct and enduring interest in the security, stability and prosperity of the South Pacific.",0
+newzealand_2014_DefenceAssessment,781,"The region constitutes our immediate neighbourhood, with",0
+newzealand_2014_DefenceAssessment,782,"strong people links underpinned by historical, cultural and economic connections.",0
+newzealand_2014_DefenceAssessment,783,We have legal,0
+newzealand_2014_DefenceAssessment,784,obligations towards the Cook,0
+newzealand_2014_DefenceAssessment,785,"Islands, Niue and Tokelau, a special relationship with Samoa, and Pacific leaders generally turn to us in times of need, particularly in response to natural disasters.",0
+newzealand_2014_DefenceAssessment,786,90.,0
+newzealand_2014_DefenceAssessment,787,"What happens in the Pacific region, and how we respond, affects migration, development assistance and security.",0
+newzealand_2014_DefenceAssessment,788,New Zealand and Australia look to work closely with Pacific Island governments on security and other issues in the region.,0
+newzealand_2014_DefenceAssessment,789,Our engagement in the Pacific will continue to be important to our domestic and international,0
+newzealand_2014_DefenceAssessment,790,interests in the future.,0
+newzealand_2014_DefenceAssessment,791,Importance of fisheries to Pacific well-being,0
+newzealand_2014_DefenceAssessment,792,"The Pacific tuna stock is valued at about US$2.4 billion annually and is the main source of income in the Pacific, contributing US$260 million to combined gross domestic product and providing over 13,000 jobs to Pacific Island people.",0
+newzealand_2014_DefenceAssessment,793,91.,0
+newzealand_2014_DefenceAssessment,794,"The South Pacific region is defined by differences, even within its sub-regions of Polynesia and Melanesia.",0
+newzealand_2014_DefenceAssessment,795,Generalised region-wide assessment is therefore difficult.,0
+newzealand_2014_DefenceAssessment,796,"That said, overall the region continues to face difficulties stemming from narrow economic bases (Papua New Guinea being the exception), low resilience to frequent natural disasters, rising transnational organised crime and in some cases poor governance and corruption.",0
+newzealand_2014_DefenceAssessment,797,"Of the two sub regions Melanesia faces the most chronic social, economic, and environmental stresses.",0
+newzealand_2014_DefenceAssessment,798,92.,0
+newzealand_2014_DefenceAssessment,799,"It is likely that over the next ten years, New Zealand will deploy military and other assets in support of a Pacific Islands Forum member in crisis beyond standard disaster response support.",0
+newzealand_2014_DefenceAssessment,800,2.4.1.,0
+newzealand_2014_DefenceAssessment,801,NO DIRECT MILITARY THREAT BUT INCREASING CHALLENGES,0
+newzealand_2014_DefenceAssessment,802,93.,0
+newzealand_2014_DefenceAssessment,803,"Like New Zealand, the South Pacific is not expected to face a direct military threat from outside the region over the assessment period.",0
+newzealand_2014_DefenceAssessment,804,"Threats in the South Pacific stem largely from the stability and sustainability of each nation, related to both internal and external economic, political, demographic, military, and environmental factors.",0
+newzealand_2014_DefenceAssessment,805,94.,0
+newzealand_2014_DefenceAssessment,806,"A significant vulnerability for Pacific countries, given their wide geographic dispersion is effectively controlling their borders.",0
+newzealand_2014_DefenceAssessment,807,"Although there is no direct military threat, transnational organised crime is an increasing challenge to Pacific states.",0
+newzealand_2014_DefenceAssessment,808,"Illegal,",0
+newzealand_2014_DefenceAssessment,809,DEFENCE ASSESSMENT 2014 34,0
+newzealand_2014_DefenceAssessment,810,unregulated and unreported fishing in particular is a rising transnational threat with losses estimated to be up to NZ$400 million per year.,0
+newzealand_2014_DefenceAssessment,811,95.,0
+newzealand_2014_DefenceAssessment,812,"Pacific Island nations lose not only valuable income, but the viability of their own fishing ventures as it becomes uneconomic for them to fish legally in competition with illegal, unregulated and unreported fishing vessels.",0
+newzealand_2014_DefenceAssessment,813,This has flow-on effects for economic and social stability.,0
+newzealand_2014_DefenceAssessment,814,"Global demand for fish is expected to continue to increase and inevitably this will place more pressure on Pacific pelagic fisheries, including from distant water fishing nations.",0
+newzealand_2014_DefenceAssessment,815,"With most Pacific states relying heavily on fisheries to support their economies, their depletion will increase dependence on foreign developmental assistance.",0
+newzealand_2014_DefenceAssessment,816,96.,0
+newzealand_2014_DefenceAssessment,817,"Transnational organised crime groups are increasing in number and becoming further entrenched in the Pacific, carrying with it high economic and social costs.",0
+newzealand_2014_DefenceAssessment,818,The impact of transnational organised crime can be disproportionately large given their generally small populations.,0
+newzealand_2014_DefenceAssessment,819,"Activities include trafficking in illicit commodities such as drugs, wildlife and firearms; people smuggling; and financial and cyber-crime.",0
+newzealand_2014_DefenceAssessment,820,"Transnational organised crime groups’ activities also present an indirect threat to New Zealand, as well as Pacific states, as a destination for illicit goods.",0
+newzealand_2014_DefenceAssessment,821,2.4.2.,0
+newzealand_2014_DefenceAssessment,822,SECURITY SECTOR,0
+newzealand_2014_DefenceAssessment,823,97.,0
+newzealand_2014_DefenceAssessment,824,"Three Pacific nations have formal defence forces: Papua New Guinea, Fiji and Tonga.",0
+newzealand_2014_DefenceAssessment,825,"In countries without defence forces, such as Vanuatu and Samoa, the police seek to fulfil tasks performed by militaries elsewhere, such as surveillance of Exclusive Economic Zones.",0
+newzealand_2014_DefenceAssessment,826,New Zealand (and Australia) can expect continued requests for support in this area.,0
+newzealand_2014_DefenceAssessment,827,98.,0
+newzealand_2014_DefenceAssessment,828,The region shares generally similar views on the importance of disaster response capabilities.,0
+newzealand_2014_DefenceAssessment,829,Fiji also makes substantial contributions to international peace support operations.,0
+newzealand_2014_DefenceAssessment,830,Pacific Island Military Forces,0
+newzealand_2014_DefenceAssessment,831,Papua New Guinea Defence Force: Approximately 2500 personnel.,0
+newzealand_2014_DefenceAssessment,832,"It consists of a land element with two light infantry and one engineer battalion, an air element with limited light fixed wing transport and helicopters, and a maritime element with two landing craft and four Pacific-class patrol boats.",0
+newzealand_2014_DefenceAssessment,833,His Majesty’s Armed Forces (Tonga): Consists of a small 600-strong force with operational land experience.,0
+newzealand_2014_DefenceAssessment,834,The naval element is equipped with three Pacific-class patrol boats.,0
+newzealand_2014_DefenceAssessment,835,"Republic of Fiji Military Forces: Approximately 3,600 personnel.",0
+newzealand_2014_DefenceAssessment,836,"The land element has one regular light infantry battalion based in Fiji and another two permanently deployed overseas on multinational peacekeeping operations, as well as an engineer regiment and a territorial force.",0
+newzealand_2014_DefenceAssessment,837,The naval element operates three Pacific-class patrol boats and two coastal patrol craft.,0
+newzealand_2014_DefenceAssessment,838,2.4.3.,0
+newzealand_2014_DefenceAssessment,839,ECONOMIC PROSPECTS,0
+newzealand_2014_DefenceAssessment,840,99.,0
+newzealand_2014_DefenceAssessment,841,"With the exception of Papua New Guinea and its vast natural gas resources, most Pacific economies are relatively small, narrowly based, and vulnerable to external financial shocks and the impacts of natural disasters.",0
+newzealand_2014_DefenceAssessment,842,"Given these factors, improving economic and trade prospects is a challenging undertaking.",0
+newzealand_2014_DefenceAssessment,843,"A mixture of remittances, tourism, income from fisheries, low income inequality, and other resources, such as labour mobility, are expected to largely prevent economic factors from driving instability in the region.",0
+newzealand_2014_DefenceAssessment,844,DEFENCE ASSESSMENT 2014 35,0
+newzealand_2014_DefenceAssessment,845,2.4.4.,0
+newzealand_2014_DefenceAssessment,846,DEMOGRAPHIC CHANGE: MIXED TRENDS ACROSS THE REGION,0
+newzealand_2014_DefenceAssessment,847,100.,0
+newzealand_2014_DefenceAssessment,848,The Pacific’s population is expected to grow significantly over the coming decades – from 10 million in 2010 to an estimated 18 million in 2050.,0
+newzealand_2014_DefenceAssessment,849,"The distribution of the population will be highly uneven, with sustained population growth in Melanesia and Micronesia (Papua New Guinea’s growth rate is estimated to be 3.1%) contrasting with declining rates in some parts of Polynesia.",0
+newzealand_2014_DefenceAssessment,850,Strong population growth where it is occurring is generating very young societies (over 50% of the Pacific population is under the age of 25).,0
+newzealand_2014_DefenceAssessment,851,"With surging working age populations, the majority of urbanised youth lack education and employment opportunities, which increases the likelihood of social and political unrest.",0
+newzealand_2014_DefenceAssessment,852,"In Polynesia a lack of population growth, combined with skills shortages generated by migration to New Zealand, Australia and further afield, presents its own set of problems.",0
+newzealand_2014_DefenceAssessment,853,101.,0
+newzealand_2014_DefenceAssessment,854,"At the same time, increasing numbers of expatriates and foreign workers, particularly from Asia, are migrating to many Pacific states.",0
+newzealand_2014_DefenceAssessment,855,Tensions between the different ethnicities are likely to be an on-going issue.,0
+newzealand_2014_DefenceAssessment,856,2.4.5.,0
+newzealand_2014_DefenceAssessment,857,INCREASING ENVIRONMENTAL CHALLENGES,0
+newzealand_2014_DefenceAssessment,858,102.,0
+newzealand_2014_DefenceAssessment,859,"Population growth, urbanisation, poor governance, and lack of planning are to varying degrees contributing to water pollution, coastal degradation, loss of indigenous forestry resources and unsustainable pressure on fisheries and other natural resources.",0
+newzealand_2014_DefenceAssessment,860,"These challenges are already being exacerbated by the effects of human-induced climate change, which are expected to continue to increase over time.",0
+newzealand_2014_DefenceAssessment,861,103.,0
+newzealand_2014_DefenceAssessment,862,"Sea levels in the Pacific will rise, perhaps by 1.2 meters by 2100, and temperatures anywhere between 1 and 4 degrees.",0
+newzealand_2014_DefenceAssessment,863,"Rainfall will be less predictable, and cyclones and storm surges are likely to be more intense and frequent.",0
+newzealand_2014_DefenceAssessment,864,"This will result in immediate damage to infrastructure, power and water supplies, as well has having longer term effects on agricultural productivity and migratory fisheries.",0
+newzealand_2014_DefenceAssessment,865,"There is limited capacity in the Pacific to build preparedness for, and resilience to, climate-related disasters.",0
+newzealand_2014_DefenceAssessment,866,104.,0
+newzealand_2014_DefenceAssessment,867,Climate-induced migration is not likely to become a pressing issue in the short-term but could become more prominent in the coming decades as low-lying atoll states are increasingly affected by sea level rise.,0
+newzealand_2014_DefenceAssessment,868,"If mass migration is necessary there will be significant questions to be addressed with regards to where environmental migrants will resettle, as well as the status of a country’s Exclusive Economic Zone if it is no longer above the water line.",0
+newzealand_2014_DefenceAssessment,869,2.4.6.,0
+newzealand_2014_DefenceAssessment,870,RISING INFLUENCE OF NON-TRADITIONAL ACTORS,0
+newzealand_2014_DefenceAssessment,871,105.,0
+newzealand_2014_DefenceAssessment,872,"Access to natural resources, the region’s 14 United Nations General Assembly votes, and general competition for global influence is driving an increasing number of states towards engagement with Pacific states.",0
+newzealand_2014_DefenceAssessment,873,Pacific states themselves are also seeking to develop stronger international linkages.,0
+newzealand_2014_DefenceAssessment,874,106.,0
+newzealand_2014_DefenceAssessment,875,"A greater range of countries are developing relationships with Pacific states, including defence relationships in some cases.",0
+newzealand_2014_DefenceAssessment,876,New Zealand will continue to maintain our enduring people-to-people links and significant development assistance programmes.,0
+newzealand_2014_DefenceAssessment,877,We will continue to be among the first responders in the event of a humanitarian disaster.,0
+newzealand_2014_DefenceAssessment,878,"New donors in the region also provide expanded partnership opportunities, such as New Zealand’s solar power project with the United Arab Emirates in Tonga.",0
+newzealand_2014_DefenceAssessment,879,"The partnership between France, Australia and New Zealand (known as FRANZ) remains in good stead,",0
+newzealand_2014_DefenceAssessment,880,DEFENCE ASSESSMENT 2014 36,0
+newzealand_2014_DefenceAssessment,881,"with France expected to retain a strong presence in the Pacific, the United States and European Union also retain significant development programmes and interests in the region.",0
+newzealand_2014_DefenceAssessment,882,2.4.7.,0
+newzealand_2014_DefenceAssessment,883,SOUTH PACIFIC ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,884,Enduring New Zealand interests,0
+newzealand_2014_DefenceAssessment,885,"New Zealand has a direct and enduring interest in the security, stability and prosperity of the South Pacific.",0
+newzealand_2014_DefenceAssessment,886,"We have legal obligations towards the Cook Islands, Niue and Tokelau, a special relationship with Samoa, and Pacific leaders generally turn to us in times of need, particularly in response to natural disasters.",0
+newzealand_2014_DefenceAssessment,887,The international community expects,0
+newzealand_2014_DefenceAssessment,888,New Zealand and Australia to take the lead on security and other issues in the region.,0
+newzealand_2014_DefenceAssessment,889,Our engagement in the Pacific will therefore continue to be important to our domestic and international interests in the future.,0
+newzealand_2014_DefenceAssessment,890,Pacific challenges,0
+newzealand_2014_DefenceAssessment,891,The region continues to face substantial,0
+newzealand_2014_DefenceAssessment,892,"difficulties stemming from narrow and difficult to grow economic bases (Papua New Guinea being the exception), low resilience to frequent natural disasters, and rising trans-national organised crime.",0
+newzealand_2014_DefenceAssessment,893,"Of the two sub regions Melanesia faces the most chronic social, economic, and",0
+newzealand_2014_DefenceAssessment,894,environmental stresses.,0
+newzealand_2014_DefenceAssessment,895,"It is likely that over the next ten years, New Zealand will deploy military and other assets in support of a Pacific Islands Forum member in crisis beyond standard disaster response support.",0
+newzealand_2014_DefenceAssessment,896,Rising influence of non-traditional actors,0
+newzealand_2014_DefenceAssessment,897,"A greater range of are developing relationships with Pacific states, including defence",0
+newzealand_2014_DefenceAssessment,898,relationships in some cases.,0
+newzealand_2014_DefenceAssessment,899,New Zealand will continue to maintain our enduring people-to-people links and significant development assistance programmes.,0
+newzealand_2014_DefenceAssessment,900,We will continue to be among the first responders in the event of a humanitarian disaster.,0
+newzealand_2014_DefenceAssessment,901,DEFENCE ASSESSMENT 2014 37,0
+newzealand_2014_DefenceAssessment,902,2.5.,0
+newzealand_2014_DefenceAssessment,903,NORTH ASIA,0
+newzealand_2014_DefenceAssessment,904,Vital to our national interests,0
+newzealand_2014_DefenceAssessment,905,107.,0
+newzealand_2014_DefenceAssessment,906,"As home to two of the world’s four largest economies (China and Japan), the security and prosperity of North Asia is vital to our national interests.",0
+newzealand_2014_DefenceAssessment,907,"Any major conflict in North Asia would have the potential to draw in actors from outside the region, including New Zealand and Australia.",0
+newzealand_2014_DefenceAssessment,908,The Defence Force remains an important element of New Zealand’s overall approach to promoting regional peace and security.,0
+newzealand_2014_DefenceAssessment,909,2.5.1.,0
+newzealand_2014_DefenceAssessment,910,RAPIDLY INCREASING CHINESE,0
+newzealand_2014_DefenceAssessment,911,POWER,0
+newzealand_2014_DefenceAssessment,912,108.,0
+newzealand_2014_DefenceAssessment,913,"Nowhere is the shift in global influence eastwards more striking than in North Asia, driven primarily by three decades of sustained economic growth in China.",0
+newzealand_2014_DefenceAssessment,914,The latest projections suggest that China will become the world’s largest economy over the next decade.,0
+newzealand_2014_DefenceAssessment,915,109.,0
+newzealand_2014_DefenceAssessment,916,"Like other states in Asia, China’s rapid economic growth has enabled an increase in its defence spending.",0
+newzealand_2014_DefenceAssessment,917,China’s publicly reported defence expenditure increased from US$38 billion in 2004 to,0
+newzealand_2014_DefenceAssessment,918,"US$115 billion in 2013, representing double digit year-on-year increases but a static spend in terms of gross domestic product, at 1.3%.",0
+newzealand_2014_DefenceAssessment,919,The United States rebalancing to the Asia-Pacific,0
+newzealand_2014_DefenceAssessment,920,"The United States Government is increasing its diplomatic, economic, strategic and military",0
+newzealand_2014_DefenceAssessment,921,US$38 billion in 2004 to investment in the Asia-Pacific.,0
+newzealand_2014_DefenceAssessment,922,Part of the rebalancing,0
+newzealand_2014_DefenceAssessment,923,involves a change in global military posture to,0
+newzealand_2014_DefenceAssessment,924,"US$115 billion in 2013, representing",0
+newzealand_2014_DefenceAssessment,925,strengthen United States military capabilities in the,0
+newzealand_2014_DefenceAssessment,926,double digit year-on-year increases,0
+newzealand_2014_DefenceAssessment,927,region including increasing the number and size of,0
+newzealand_2014_DefenceAssessment,928,"but a static spend in terms of gross exercises in the Pacific and the development of domestic product, at 1.3%.",0
+newzealand_2014_DefenceAssessment,929,permanent rotational deployments in Singapore and,0
+newzealand_2014_DefenceAssessment,930,Darwin.,0
+newzealand_2014_DefenceAssessment,931,The United States is also seeking to expand,0
+newzealand_2014_DefenceAssessment,932,110.,0
+newzealand_2014_DefenceAssessment,933,Chinese military power will its partnerships and strengthen its alliances in the continue to increase in relative and region.,0
+newzealand_2014_DefenceAssessment,934,absolute terms.,0
+newzealand_2014_DefenceAssessment,935,"Much of its spending is focused on developing capabilities that expand China’s ability to conduct military operations in areas outside of its own territory, including a larger more capable submarine fleet, advanced combat aircraft, aircraft carriers, ballistic and cruise missile programmes, and cyber capabilities.",0
+newzealand_2014_DefenceAssessment,936,2.5.2.,0
+newzealand_2014_DefenceAssessment,937,MULTIPLE FACTORS DRIVING TENSION IN THE REGION,0
+newzealand_2014_DefenceAssessment,938,111.,0
+newzealand_2014_DefenceAssessment,939,"As noted on page 10, changes in the balance of power tend to increase the likelihood of conflict as states acclimatise and adapt to new political dynamics.",0
+newzealand_2014_DefenceAssessment,940,"A period of natural tension in Asia is being exacerbated, however, by a number of aggravating factors.",0
+newzealand_2014_DefenceAssessment,941,112.,0
+newzealand_2014_DefenceAssessment,942,Competition for control of hydro-carbon rich territory is adding to tension across the region.,0
+newzealand_2014_DefenceAssessment,943,"Attempts to lay claim to contested territory via regular patrolling, occupation of islands, and over-flights, increases the risks of minor clashes escalating into more serious conflict.",0
+newzealand_2014_DefenceAssessment,944,DEFENCE ASSESSMENT 2014 38,0
+newzealand_2014_DefenceAssessment,945,Source: Global Trends 2030,0
+newzealand_2014_DefenceAssessment,946,Source: Global Trends 2030,0
+newzealand_2014_DefenceAssessment,947,Figure 2-3: Average Increase in Percentage Point Share of Global Gross Domestic Product,0
+newzealand_2014_DefenceAssessment,948,113.,0
+newzealand_2014_DefenceAssessment,949,China’s rise is also occurring at an unprecedented pace.,0
+newzealand_2014_DefenceAssessment,950,Between 2000 and 2020 China’s share of global gross domestic product will increase by just over 5% per decade.,0
+newzealand_2014_DefenceAssessment,951,"In comparison, in the 50 years leading up to the peak of United States global gross domestic product in 1950, its increase was just over 2% per decade (see Figure 2-3 above).",0
+newzealand_2014_DefenceAssessment,952,China’s rapid rise is decreasing the amount of time other countries have in which to adapt to changing power dynamics.,0
+newzealand_2014_DefenceAssessment,953,114.,0
+newzealand_2014_DefenceAssessment,954,"In addition to its regular provocations, North Korea’s nuclear missile programme is a further factor exacerbating tension in the region.",0
+newzealand_2014_DefenceAssessment,955,2.5.3.,0
+newzealand_2014_DefenceAssessment,956,RESPONDING TO RISING TENSIONS AND THE CHANGING BALANCE OF,0
+newzealand_2014_DefenceAssessment,957,POWER,0
+newzealand_2014_DefenceAssessment,958,115.,0
+newzealand_2014_DefenceAssessment,959,Countries in the region are responding to the changing balance of power with a variety of strategies.,0
+newzealand_2014_DefenceAssessment,960,"Defence spending across the region has risen by 23% since 2010, including the purchase of submarines, anti-ship missiles, warships and maritime surveillance assets.",0
+newzealand_2014_DefenceAssessment,961,116.,0
+newzealand_2014_DefenceAssessment,962,"In 2013, Japan announced the first percentage increase in its nominal defence budget in 11 years, to US$51 billion, including the purchase of helicopter-carriers and Joint Strike Fighters.",0
+newzealand_2014_DefenceAssessment,963,"2014 has also seen the Japanese government reinterpret Article 9 of its constitution to allow for military action in conjunction with its allies in pursuit of collective self defence, as well as relaxing restrictions on Japanese involvement in United Nations peace support operations.",0
+newzealand_2014_DefenceAssessment,964,117.,0
+newzealand_2014_DefenceAssessment,965,"Reflecting its enduring interests in the region, the United States has been seeking to “rebalance” its political and military focus away from the Middle East and South Asia",0
+newzealand_2014_DefenceAssessment,966,DEFENCE ASSESSMENT 2014 39,0
+newzealand_2014_DefenceAssessment,967,towards the Asia-Pacific.[10],0
+newzealand_2014_DefenceAssessment,968,"The “rebalance”, as it has become known, is driven by the increasing economic importance of the region.",0
+newzealand_2014_DefenceAssessment,969,"It includes strengthening its traditional alliance relationships with South Korea, Japan, Philippines and Thailand, as well as bolstering relations with Malaysia, Indonesia, Singapore and Vietnam.",0
+newzealand_2014_DefenceAssessment,970,118.,0
+newzealand_2014_DefenceAssessment,971,"In a practical military sense this includes the rotational deployment of 2500 United States Marines in Darwin; the positioning of two additional missile defence destroyers in Japan, and up to four littoral combat ships in Singapore; naval deployments to the Philippines for the first time since 1992; and a commitment to increase the number of carrier strike groups in the Asia-Pacific from five to six (out of ten total).",0
+newzealand_2014_DefenceAssessment,972,119.,0
+newzealand_2014_DefenceAssessment,973,"Like the United States, Russia is increasing its focus on North Asia.",0
+newzealand_2014_DefenceAssessment,974,"It is seeking new markets for its primary exports (weapons, oil and gas and other natural resources) and is attempting to reduce its reliance on Europe.",0
+newzealand_2014_DefenceAssessment,975,"This includes the construction of a $420 billion, 4,000km long natural gas pipeline from Eastern Siberia to China.",0
+newzealand_2014_DefenceAssessment,976,"Russia has also increased maritime and aerial patrolling, improved the capability of its military forces in the region and increased the readiness of its forces through major military exercises.",0
+newzealand_2014_DefenceAssessment,977,Its influence and importance in the region could increase in the future should the Northern Passage across Russia’s northern coastline become a feasible alternative shipping route between Europe and Asia.,0
+newzealand_2014_DefenceAssessment,978,2.5.4. OUTLOOK:,0
+newzealand_2014_DefenceAssessment,979,RISING TENSIONS BUT GROUNDS FOR CAUTIOUS OPTIMISM,0
+newzealand_2014_DefenceAssessment,980,120.,0
+newzealand_2014_DefenceAssessment,981,"Historically, the rise of a newly powerful state was often characterised by conflict with the existing power.",0
+newzealand_2014_DefenceAssessment,982,"Germany challenged the United Kingdom and United States in the early 20[th] century, Japan and Germany likewise in the 1930s and 1940s, and the Soviet Union challenged the West during the Cold War, though primarily through proxy conflicts and espionage activities.",0
+newzealand_2014_DefenceAssessment,983,121.,0
+newzealand_2014_DefenceAssessment,984,"Overall, the risk of major inter-state conflict in the region is rising.",0
+newzealand_2014_DefenceAssessment,985,"Clashes in the maritime domain, combined with the more sophisticated military capabilities being fielded by many actors, are increasing the risk of escalation or miscalculation leading to major conflict.",0
+newzealand_2014_DefenceAssessment,986,"Hot spots abound, from maritime disputes in the East and South China Seas; cross-strait relations; and on-going tension on the Korean Peninsula.",0
+newzealand_2014_DefenceAssessment,987,122.,0
+newzealand_2014_DefenceAssessment,988,Despite the rising tensions outlined above the likelihood of major conflict remains low.,0
+newzealand_2014_DefenceAssessment,989,"Unlike the Cold War, all states in Asia (with the exception of North Korea) are fully integrated into the global economy.",0
+newzealand_2014_DefenceAssessment,990,"This provides a powerful incentive for all regional actors to maintain a stable environment, conducive to economic growth and trade.",0
+newzealand_2014_DefenceAssessment,991,"10 Although there is no clear cut definition of what constitutes the Asia-Pacific, it commonly includes South Asia, South East Asia, North Asia, and all states within and bordering the Pacific.",0
+newzealand_2014_DefenceAssessment,992,DEFENCE ASSESSMENT 2014 40,0
+newzealand_2014_DefenceAssessment,993,2.5.5.,0
+newzealand_2014_DefenceAssessment,994,NORTH ASIA ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,995,Fundamental New Zealand interests,0
+newzealand_2014_DefenceAssessment,996,"Home to two of the world’s four largest economies (China and Japan), the security and prosperity of North Asia is of intense interest to New Zealand.",0
+newzealand_2014_DefenceAssessment,997,As New Zealand’s largest trading partner the bilateral relationship with China is one of our most important.,0
+newzealand_2014_DefenceAssessment,998,"Japan is a valuable strategic partner to New Zealand, our fourth largest trading partner, and is a major source of tourists, international students, and foreign investment.",0
+newzealand_2014_DefenceAssessment,999,New Zealand also maintains a solid relationship with South Korea.,0
+newzealand_2014_DefenceAssessment,1000,Rapidly increasing Chinese power,0
+newzealand_2014_DefenceAssessment,1001,"China’s rapid economic growth has enabled an increase in its defence spending, much of which is focused on developing force projection capabilities Chinese military power will continue to increase in relative and absolute terms.",0
+newzealand_2014_DefenceAssessment,1002,Multiple factors driving tension in the region,0
+newzealand_2014_DefenceAssessment,1003,"Competition for control of hydro-carbon rich territory, the unprecedented pace of China’s rise in influence and North Korea’s nuclear missile programme is adding to tension across the region.",0
+newzealand_2014_DefenceAssessment,1004,Attempts to lay claim to contested increases the risks of minor clashes escalating into more serious conflict.,0
+newzealand_2014_DefenceAssessment,1005,Responding to rising tensions and the changing balance of power,0
+newzealand_2014_DefenceAssessment,1006,Defence spending across the region has risen by 23% since 2010.,0
+newzealand_2014_DefenceAssessment,1007,"Force posture is also changing, demonstrated by the Japanese Government’s reinterpretation of its constitution to allow for military action in conjunction with its allies in pursuit of collective self defence.",0
+newzealand_2014_DefenceAssessment,1008,The United States has also been seeking to “rebalance” its political and military focus away from the Middle East and South Asia towards the Asia-Pacific.,0
+newzealand_2014_DefenceAssessment,1009,Outlook: rising tensions but grounds for cautious optimism,0
+newzealand_2014_DefenceAssessment,1010,Overall the risk of major inter-state conflict in the region is rising.,0
+newzealand_2014_DefenceAssessment,1011,Despite this the likelihood of major conflict remains low.,0
+newzealand_2014_DefenceAssessment,1012,"Unlike the Cold War, all states (with the exception of North Korea) are fully integrated into the global economy.",0
+newzealand_2014_DefenceAssessment,1013,"This provides a powerful incentive for all regional actors to maintain a stable environment,",0
+newzealand_2014_DefenceAssessment,1014,conducive to economic growth and trade.,0
+newzealand_2014_DefenceAssessment,1015,DEFENCE ASSESSMENT 2014 41,0
+newzealand_2014_DefenceAssessment,1016,2.6.,0
+newzealand_2014_DefenceAssessment,1017,SOUTH EAST ASIA,0
+newzealand_2014_DefenceAssessment,1018,Growing New Zealand interests,0
+newzealand_2014_DefenceAssessment,1019,123.,0
+newzealand_2014_DefenceAssessment,1020,The ten nations that comprise the,0
+newzealand_2014_DefenceAssessment,1021,Association of South East Asian Nations[11] are becoming increasingly important to,0
+newzealand_2014_DefenceAssessment,1022,New Zealand’s future.,0
+newzealand_2014_DefenceAssessment,1023,"Already our 4[th] largest trading partner, the South East Asian region represents one of the world’s strongest centres of economic growth and is therefore an attractive destination for New Zealand exports.",0
+newzealand_2014_DefenceAssessment,1024,124.,0
+newzealand_2014_DefenceAssessment,1025,The region is also important geopolitically to New Zealand and the wider world.,0
+newzealand_2014_DefenceAssessment,1026,"The world’s busiest shipping lane passes through the region from the Indian Ocean on its way to North Asia, which includes passing through the choke point of the Malacca Strait.",0
+newzealand_2014_DefenceAssessment,1027,The region is likely to remain a focus for great power competition for influence.,0
+newzealand_2014_DefenceAssessment,1028,In these respects South East Asia will have a pivotal influence over New Zealand’s immediate and long-term future.,0
+newzealand_2014_DefenceAssessment,1029,125.,0
+newzealand_2014_DefenceAssessment,1030,"Our security relationships with Malaysia and Singapore continue to be our most enduring in the region, based in part on the longstanding Five Power Defence Arrangements, which also includes Australia and the United Kingdom.",0
+newzealand_2014_DefenceAssessment,1031,"Although the Five Power Defence Arrangements has diminished in importance as a strategic defence arrangement, it retains its value diplomatically.",0
+newzealand_2014_DefenceAssessment,1032,"It provides us with an entry point into the region, demonstrates our enduring commitment to regional security and is a useful instrument through which to strengthen our wider bilateral relationships with Malaysia and Singapore.",0
+newzealand_2014_DefenceAssessment,1033,2.6.1.,0
+newzealand_2014_DefenceAssessment,1034,STEADY LEVELS OF INTER AND INTRA-STATE TENSION,0
+newzealand_2014_DefenceAssessment,1035,126.,0
+newzealand_2014_DefenceAssessment,1036,The region is expected to remain relatively free of internal tension in the short to medium term.,0
+newzealand_2014_DefenceAssessment,1037,"Where tension exists, outside of the areas outlined above, it is primarily a result of overlapping maritime claims in the South China Sea (see section 2.5.2 on page 38 for further details).",0
+newzealand_2014_DefenceAssessment,1038,127.,0
+newzealand_2014_DefenceAssessment,1039,"Low-level separatist activities are expected to continue in Southern Thailand, the Papua region of Indonesia, and may reduce in the Southern Philippines.",0
+newzealand_2014_DefenceAssessment,1040,"An agreement between the Philippines government and the Moro Islamic Liberation Front ending their insurgency in return for greater autonomy and economic development, should it be comprehensively implemented, would have a positive impact on the security of the region as the space for transnational terrorist groups such as Abu Sayaf to train and operate would be significantly reduced.",0
+newzealand_2014_DefenceAssessment,1041,128.,0
+newzealand_2014_DefenceAssessment,1042,"Myanmar has made progress towards democratic governance, though it continues to face significant challenges.",0
+newzealand_2014_DefenceAssessment,1043,"Fledging democracies are especially vulnerable to instability, particularly if improvements in economic well being are not immediately felt.",0
+newzealand_2014_DefenceAssessment,1044,"11 The ten nations that comprise Association of South East Asian Nations are Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, and Viet Nam.",0
+newzealand_2014_DefenceAssessment,1045,DEFENCE ASSESSMENT 2014 42,0
+newzealand_2014_DefenceAssessment,1046,"How the Myanmar government manages its relations with its ethnic minorities in a newly democratic environment, especially those with standing armies, will be a key challenge.",0
+newzealand_2014_DefenceAssessment,1047,129.,0
+newzealand_2014_DefenceAssessment,1048,The security situation in Timor-Leste has remained calm following the departure of the International Stabilisation Force and United Nations Mission in Timor-Leste at the end of 2012.There is a low likelihood of armed conflict in the short to medium term akin to the violence that erupted in 2006.,0
+newzealand_2014_DefenceAssessment,1049,2.6.2.,0
+newzealand_2014_DefenceAssessment,1050,INCREASING MILITARY CAPABILITY,0
+newzealand_2014_DefenceAssessment,1051,130.,0
+newzealand_2014_DefenceAssessment,1052,"Many nations of South East Asia have increased the capability of their armed forces since the last defence assessment, and are expected to continue to do so over the coming decades.",0
+newzealand_2014_DefenceAssessment,1053,There have been substantial increases in defence spending in absolute terms (see Figure 2-4 on page 44).,0
+newzealand_2014_DefenceAssessment,1054,"As a proportion of gross domestic product, however, defence spending has either reduced, or remained relatively static in line with their increasing wealth.",0
+newzealand_2014_DefenceAssessment,1055,131.,0
+newzealand_2014_DefenceAssessment,1056,"Drivers for the increase in spending and capability include many nations’ growing ability to allocate resources to externally-focussed capabilities in line with their rising wealth; support for domestic industry; and perceived threats from other nations, primarily in relation to territorial claims in the South China Sea.",0
+newzealand_2014_DefenceAssessment,1057,132.,0
+newzealand_2014_DefenceAssessment,1058,"Overall, South East Asian nations’ military capability is expected to continue to increase.",0
+newzealand_2014_DefenceAssessment,1059,"Capability acquisition is likely to focus on modern submarines, expanded surface fleets with advanced armaments, and ships and aircraft that enable the deployment and sustainment of military forces overseas.",0
+newzealand_2014_DefenceAssessment,1060,The growing military capability amongst South East Asian nations increases the possibility of confrontation or escalation between them or with external actors.,0
+newzealand_2014_DefenceAssessment,1061,DEFENCE ASSESSMENT 2014 43,0
+newzealand_2014_DefenceAssessment,1062,Source: Defence Economic Trends in the Asia-Pacific (2014),0
+newzealand_2014_DefenceAssessment,1063,Figure 2-4: Defence Spending Trends in the Asia-Pacific,0
+newzealand_2014_DefenceAssessment,1064,DEFENCE ASSESSMENT 2014 44,0
+newzealand_2014_DefenceAssessment,1065,2.6.3.,0
+newzealand_2014_DefenceAssessment,1066,REGIONAL SECURITY ARCHITECTURE: MEASURED EVOLUTION,0
+newzealand_2014_DefenceAssessment,1067,133.,0
+newzealand_2014_DefenceAssessment,1068,The region’s main multilateral security forums have emerged from the Association,0
+newzealand_2014_DefenceAssessment,1069,of South East Asian Nations and remain central to this grouping,0
+newzealand_2014_DefenceAssessment,1070,(see Figure 2-5 over page).[12],0
+newzealand_2014_DefenceAssessment,1071,Their pace and direction are largely determined by the organisation’s guiding principles of consensus and non-interference in one another’s affairs.,0
+newzealand_2014_DefenceAssessment,1072,134.,0
+newzealand_2014_DefenceAssessment,1073,"Cooperation is therefore likely to continue to be aimed at management, rather than the resolution, of regional tensions in order to maintain consensus among its members.",0
+newzealand_2014_DefenceAssessment,1074,"Given the differences in national interests among members, it is unlikely that the existing regional architecture will develop into a more integrated community along the lines of the North Atlantic Treaty Organisation in the short to medium term, although work towards the establishment of an integrated political-security community in 2015 continues.",0
+newzealand_2014_DefenceAssessment,1075,135.,0
+newzealand_2014_DefenceAssessment,1076,"Nevertheless, the past five years has seen a collective effort to invigorate the regional security architecture in order to build habits of dialogue on difficult issues, such as regional maritime disputes.",0
+newzealand_2014_DefenceAssessment,1077,"Willingness to work on less divisive issues, such as disaster relief and counter-terrorism, is also promoting cooperation and dialogue.",0
+newzealand_2014_DefenceAssessment,1078,"The establishment of the Association of South East Asian Nations Defence Ministers’ Meeting Plus in 2010, which includes the United States, India, Russia, China, Japan, South Korea, Australia and New Zealand, was a welcome development.",0
+newzealand_2014_DefenceAssessment,1079,"Before its inception there was no mechanism to bring the region’s defence Ministers together, or to support the kinds of practical military-to-military cooperation between the United States, China, Russia, Japan and India that the Ministers’ meeting now sponsors.",0
+newzealand_2014_DefenceAssessment,1080,"12 This includes the Association of South East Asian Nations Regional Forum, the East Asia Summit, and the Association of South East Asian Nations Defence Ministers’ Meeting Plus.",0
+newzealand_2014_DefenceAssessment,1081,DEFENCE ASSESSMENT 2014 45,0
+newzealand_2014_DefenceAssessment,1082,Figure 2-5: Association of South East Asian Nations (ASEAN) Related Diplomatic Architecture,0
+newzealand_2014_DefenceAssessment,1083,DEFENCE ASSESSMENT 2014 46,0
+newzealand_2014_DefenceAssessment,1084,2.6.4.,0
+newzealand_2014_DefenceAssessment,1085,SOUTH EAST ASIA ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,1086,Growing New Zealand interests,0
+newzealand_2014_DefenceAssessment,1087,Increasing military capability,0
+newzealand_2014_DefenceAssessment,1088,The ten nations that comprise the Association of South East Asian Nations are becoming,0
+newzealand_2014_DefenceAssessment,1089,increasingly important to New Zealand’s future.,0
+newzealand_2014_DefenceAssessment,1090,The region represents one of the world’s strongest centres of economic growth.,0
+newzealand_2014_DefenceAssessment,1091,The region is important geopolitically to,0
+newzealand_2014_DefenceAssessment,1092,New Zealand and the wider world.,0
+newzealand_2014_DefenceAssessment,1093,"The world’s busiest shipping lane passes through the region from the Indian Ocean on its way to North Asia, which includes passing through the choke point of the Malacca Strait.",0
+newzealand_2014_DefenceAssessment,1094,The region is likely to remain a focus for great power competition for influence.,0
+newzealand_2014_DefenceAssessment,1095,"Many of the South East Asia nations have increased the capability of their armed forces since the last defence assessment, and are expected to continue to do so over the coming decades.",0
+newzealand_2014_DefenceAssessment,1096,Drivers for the increase in spending and capability include many nations’ growing ability to allocate resources to externally-focussed,0
+newzealand_2014_DefenceAssessment,1097,capabilities in line with their rising wealth; support for domestic industry; and territorial claims in the South China Sea.,0
+newzealand_2014_DefenceAssessment,1098,Steady levels of inter and intra-state tension,0
+newzealand_2014_DefenceAssessment,1099,The region is expected to remain relatively free of internal tension in the short to medium term.,0
+newzealand_2014_DefenceAssessment,1100,Where tension exists it is primarily a result of overlapping maritime claims in the South China Sea.,0
+newzealand_2014_DefenceAssessment,1101,Regional security architecture: measured evolution,0
+newzealand_2014_DefenceAssessment,1102,The region’s main multilateral security fora have emerged from the Association of South East Asian Nations.,0
+newzealand_2014_DefenceAssessment,1103,"They will continue to be aimed at management, rather than the resolution, of regional tensions in order to maintain consensus among members.",0
+newzealand_2014_DefenceAssessment,1104,"Given the differences in national interests among members, it is unlikely that the existing regional architecture will develop into a more integrated community along the lines of North Atlantic Treaty Organisation in the short to medium term.",0
+newzealand_2014_DefenceAssessment,1105,DEFENCE ASSESSMENT 2014 47,0
+newzealand_2014_DefenceAssessment,1106,2.7.,0
+newzealand_2014_DefenceAssessment,1107,SOUTH ASIA,0
+newzealand_2014_DefenceAssessment,1108,Increasing strategic importance,0
+newzealand_2014_DefenceAssessment,1109,136.,0
+newzealand_2014_DefenceAssessment,1110,"South Asia is dominated by India, one of the world’s rising economic powers.",0
+newzealand_2014_DefenceAssessment,1111,By 2025 India is expected to have supplanted Japan as the third largest economy and will have overtaken China to be the most world’s populous state.,0
+newzealand_2014_DefenceAssessment,1112,"Its continued economic growth and associated military modernisation means that it will play an increasingly important role in the Indian Ocean and, potentially, further afield in South East Asia.",0
+newzealand_2014_DefenceAssessment,1113,137.,0
+newzealand_2014_DefenceAssessment,1114,"With the world’s busiest trade route now running through the Middle East, the Indian Ocean and into South East Asia, maritime security in the region is taking on increasing importance to a number of major actors, including India, the United States, Australia, China, and Indonesia.",0
+newzealand_2014_DefenceAssessment,1115,New Zealand too has an interest in the maintenance of a stable trade route through the region.,0
+newzealand_2014_DefenceAssessment,1116,138.,0
+newzealand_2014_DefenceAssessment,1117,In keeping with India’s rapidly increasing regional and global influence – and growing two-way trade – New Zealand is seeking to strengthen its bilateral relationship with India.,0
+newzealand_2014_DefenceAssessment,1118,This includes growing our defence links.,0
+newzealand_2014_DefenceAssessment,1119,2.7.1.,0
+newzealand_2014_DefenceAssessment,1120,SLOW BUT STEADY MILITARY MODERNISATION,0
+newzealand_2014_DefenceAssessment,1121,139.,0
+newzealand_2014_DefenceAssessment,1122,"India is in the process of improving its military projection capabilities through the acquisition of advanced submarines, new and second hand aircraft carriers, and maritime surveillance and stealth aircraft platforms.",0
+newzealand_2014_DefenceAssessment,1123,"Along with its traditional security concerns around Pakistan, these acquisitions are being driven by the increasing military capability of its neighbours and other major powers in the wider Asian region.",0
+newzealand_2014_DefenceAssessment,1124,2.7.2.,0
+newzealand_2014_DefenceAssessment,1125,SIGNIFICANT MEDIUM TERM SECURITY RISKS,0
+newzealand_2014_DefenceAssessment,1126,140.,0
+newzealand_2014_DefenceAssessment,1127,Pakistan’s security remains a serious concern.,0
+newzealand_2014_DefenceAssessment,1128,"Ageing infrastructure, high population growth and unemployment, a resilient anti-government insurgency, and ungoverned territory allowing the residence of Al-Qaeda senior leaders, all point to Pakistan as a medium to long-term risk to regional security.",0
+newzealand_2014_DefenceAssessment,1129,Afghanistan’s security is also expected to degrade over the next decade as Western military support and international aid declines.,0
+newzealand_2014_DefenceAssessment,1130,141.,0
+newzealand_2014_DefenceAssessment,1131,Bangladesh has many of the same structural problems as Pakistan.,0
+newzealand_2014_DefenceAssessment,1132,"As a densely populated, very low-lying country, it is at particular risk over the longer term of suffering the negative effects of sea level rise.",0
+newzealand_2014_DefenceAssessment,1133,If only a small percentage of its 157 million population seeks to migrate it could have a significant impact on regional relations.,0
+newzealand_2014_DefenceAssessment,1134,DEFENCE ASSESSMENT 2014 48,0
+newzealand_2014_DefenceAssessment,1135,2.7.3.,0
+newzealand_2014_DefenceAssessment,1136,SOUTH ASIA ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,1137,Increasing strategic importance,0
+newzealand_2014_DefenceAssessment,1138,"South Asia is dominated by India, one of the world’s rising powers.",0
+newzealand_2014_DefenceAssessment,1139,"Its continued economic growth and military modernisation means that it will play an increasingly important role in the Indian Ocean and, potentially, further afield in South East Asia.",0
+newzealand_2014_DefenceAssessment,1140,New Zealand is currently seeking to strengthen its bilateral relationship with India.,0
+newzealand_2014_DefenceAssessment,1141,This includes growing our defence links.,0
+newzealand_2014_DefenceAssessment,1142,"With the world’s busiest trade route now running through the Middle East, the Indian Ocean and into South East Asia, maritime security in the region is taking on increasing importance.",0
+newzealand_2014_DefenceAssessment,1143,Slow but steady military modernisation,0
+newzealand_2014_DefenceAssessment,1144,India is in the process of improving its military projection capabilities.,0
+newzealand_2014_DefenceAssessment,1145,These acquisitions are being driven by security concerns around Pakistan and the increasing military capability of its neighbours and other major powers in the wider Asian region.,0
+newzealand_2014_DefenceAssessment,1146,Significant medium term security risks,0
+newzealand_2014_DefenceAssessment,1147,Pakistan’s security and economic prospects remains a serious concern.,0
+newzealand_2014_DefenceAssessment,1148,Afghanistan’s,0
+newzealand_2014_DefenceAssessment,1149,security is also expected to degrade over the next decade as Western military support and international aid declines.,0
+newzealand_2014_DefenceAssessment,1150,Bangladesh has many of the same structural problems as Pakistan.,0
+newzealand_2014_DefenceAssessment,1151,"As a densely populated, very low-lying country it is at particular risk over the longer term of suffering the negative effects of sea level rise.",0
+newzealand_2014_DefenceAssessment,1152,DEFENCE ASSESSMENT 2014 49,0
+newzealand_2014_DefenceAssessment,1153,2.8.,0
+newzealand_2014_DefenceAssessment,1154,NORTH AMERICA AND THE ARCTIC,0
+newzealand_2014_DefenceAssessment,1155,Strengthening bilateral relations,0
+newzealand_2014_DefenceAssessment,1156,142.,0
+newzealand_2014_DefenceAssessment,1157,The New Zealand – United States relationship has steadily improved over the past decade or more.,0
+newzealand_2014_DefenceAssessment,1158,"It has also enabled a deepening of New Zealand’s engagement in the “Five-Eyes” network with the United States, Australia, the United Kingdom and Canada.",0
+newzealand_2014_DefenceAssessment,1159,2.8.1.,0
+newzealand_2014_DefenceAssessment,1160,UNITED STATES GLOBAL INFLUENCE: DECLINING YET STILL PEERLESS OUT TO 2040,0
+newzealand_2014_DefenceAssessment,1161,143.,0
+newzealand_2014_DefenceAssessment,1162,"The global influence of the United States will continue to diminish in relative terms over time, but from a high starting position.",0
+newzealand_2014_DefenceAssessment,1163,"The United States is likely to remain unparalleled in its ability and willingness to use force, including the deployment of ground forces, if required to directly protect national security.",0
+newzealand_2014_DefenceAssessment,1164,144.,0
+newzealand_2014_DefenceAssessment,1165,"The collapse of the Soviet Union in the early 1990s ushered in a period where United States power was unrivalled, including the capacity to act militarily across the globe.",0
+newzealand_2014_DefenceAssessment,1166,"Out to 2040 it will remain the most powerful global actor due to its continued, though steadily diminishing, military superiority; robust political institutions; an innovative economy; extensive alliance relationships; vast energy reserves; and highly influential cultural soft power.",0
+newzealand_2014_DefenceAssessment,1167,145.,0
+newzealand_2014_DefenceAssessment,1168,"The United States has shifted its counter-terrorism strategy towards the increasing use of air strikes (primarily by remotely piloted aircraft); intelligence and military support to local governments; and special forces operations, as demonstrated by the operation against Osama Bin Laden in 2011.",0
+newzealand_2014_DefenceAssessment,1169,146.,0
+newzealand_2014_DefenceAssessment,1170,"There are no contenders in the next 25 years to replace the United States as the world’s “indispensable nation” when it comes to international peace and security, including ensuring freedom of navigation.",0
+newzealand_2014_DefenceAssessment,1171,2.8.2.,0
+newzealand_2014_DefenceAssessment,1172,THE ARCTIC THAW: OPENING UP NEW POSSIBILITIES,0
+newzealand_2014_DefenceAssessment,1173,147.,0
+newzealand_2014_DefenceAssessment,1174,United States interest in the Arctic region may increase in the future.,0
+newzealand_2014_DefenceAssessment,1175,"Climate change is causing polar sea ice to retreat, opening up previously inaccessible areas to oil and gas exploration.",0
+newzealand_2014_DefenceAssessment,1176,"Regular ice-free summers by 2045 may allow a new shipping route to open up along the northern coast of Russia, reducing the cost and transit time of goods travelling between North Asia and Europe, and decreasing the strategic importance of the Suez Canal – Indian Ocean route.",0
+newzealand_2014_DefenceAssessment,1177,It would also increase the geo-strategic importance of Russia to global trade.,0
+newzealand_2014_DefenceAssessment,1178,DEFENCE ASSESSMENT 2014 50,0
+newzealand_2014_DefenceAssessment,1179,148.,0
+newzealand_2014_DefenceAssessment,1180,"Alongside the United States and Russia, Canada, Denmark, Norway, Iceland and Greenland all have direct interests in the Arctic region.",0
+newzealand_2014_DefenceAssessment,1181,"With some jockeying for position already evident,[13]",0
+newzealand_2014_DefenceAssessment,1182,it is probable that the delineation of Exclusive Economic Zone and continental shelf boundaries under United Nations Convention on the Law of the Sea will enable the peaceful settling of ownership of economic rights across the vast majority of Arctic region.,0
+newzealand_2014_DefenceAssessment,1183,"Nevertheless, the United States, Canada, Russia, Denmark and Norway are increasing their respective military capabilities to operate in the Arctic region as a hedge against potential conflict.",0
+newzealand_2014_DefenceAssessment,1184,"Should relations between Russia and North Atlantic Treaty Organisation states remain difficult due to the current conflict in the Ukraine, there is a possibility it could spill over into other regions (see Europe section on page 53 for further details).",0
+newzealand_2014_DefenceAssessment,1185,"13 In 2007, a Russian explorer and Member of Parliament placed a Russian flag on the seabed under the North Pole.",0
+newzealand_2014_DefenceAssessment,1186,DEFENCE ASSESSMENT 2014 51,0
+newzealand_2014_DefenceAssessment,1187,2.8.3.,0
+newzealand_2014_DefenceAssessment,1188,NORTH AMERICA AND THE ARCTIC ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,1189,Strengthening bilateral relations,0
+newzealand_2014_DefenceAssessment,1190,"The New Zealand – United States relationship has steadily improved over the past decade or more, enabling a deepening of New Zealand’s engagement in the “Five-Eyes” network with the United States, Australia, the United Kingdom and Canada.",0
+newzealand_2014_DefenceAssessment,1191,The Arctic thaw: opening up new possibilities,0
+newzealand_2014_DefenceAssessment,1192,"Climate change is causing polar sea ice to retreat, opening up previously inaccessible areas to oil and gas exploration.",0
+newzealand_2014_DefenceAssessment,1193,"By 2045 this may allow a new shipping route to open up along the northern coast of Russia, decreasing the strategic importance of the Suez Canal – Indian Ocean route.",0
+newzealand_2014_DefenceAssessment,1194,It would also increase the geo-strategic importance of Russia to global trade.,0
+newzealand_2014_DefenceAssessment,1195,United States willingness to use military force,0
+newzealand_2014_DefenceAssessment,1196,"The United States has shifted its counterterrorism strategy towards the increasing use of air, military support to local governments, and special forces operations.",0
+newzealand_2014_DefenceAssessment,1197,"The United States is likely to remain unparalleled in its ability and willingness to use force, including the deployment of ground forces, if required to directly protect national security.",0
+newzealand_2014_DefenceAssessment,1198,It will retain the ability to project military force across the globe.,0
+newzealand_2014_DefenceAssessment,1199,Increasing strategic importance of the Arctic,0
+newzealand_2014_DefenceAssessment,1200,"Alongside the United States and Russia, Canada, Denmark, Norway, Iceland and Greenland all have direct interests in the Arctic region.",0
+newzealand_2014_DefenceAssessment,1201,"While it is probable that the delineation of Exclusive Economic Zone and continental shelf boundaries will be settled peacefully, countries are increasing their respective military capabilities to operate in the Arctic region as a hedge against potential conflict.",0
+newzealand_2014_DefenceAssessment,1202,"Should relations between Russia and North Atlantic Treaty Organisation states continue to decline due to conflict in the Ukraine, there is a possibility that tension could spill over into the Arctic region.",0
+newzealand_2014_DefenceAssessment,1203,United States global influence: declining yet still peerless out to 2040,0
+newzealand_2014_DefenceAssessment,1204,"Out to 2040 the United States will remain the most powerful global actor due to its continued, though steadily diminishing, military superiority; robust political institutions; an innovative",0
+newzealand_2014_DefenceAssessment,1205,economy; extensive alliance relationships; vast energy reserves; and highly influential cultural soft power.,0
+newzealand_2014_DefenceAssessment,1206,DEFENCE ASSESSMENT 2014 52,0
+newzealand_2014_DefenceAssessment,1207,2.9.,0
+newzealand_2014_DefenceAssessment,1208,EUROPE AND THE NORTH ATLANTIC TREATY ORGANISATION,0
+newzealand_2014_DefenceAssessment,1209,New Zealand-European Union relations: holding steady,0
+newzealand_2014_DefenceAssessment,1210,149.,0
+newzealand_2014_DefenceAssessment,1211,"Although New Zealand, and much of the rest of the world, is increasingly looking to expand relations with growing Asian nations, our",0
+newzealand_2014_DefenceAssessment,1212,"relationship with many European states,",0
+newzealand_2014_DefenceAssessment,1213,"particularly the United Kingdom, remains",0
+newzealand_2014_DefenceAssessment,1214,important.,0
+newzealand_2014_DefenceAssessment,1215,"As a bloc, the European Union is our second-largest regional trading partner, and we retain shared historical links and a common outlook on the importance of democracy, human rights and the rule of law.",0
+newzealand_2014_DefenceAssessment,1216,150.,0
+newzealand_2014_DefenceAssessment,1217,New Zealand’s defence engagement with Europe is driven principally through our,0
+newzealand_2014_DefenceAssessment,1218,"engagement with the North Atlantic Treaty Organisation, as well as the acquisition of military equipment from European manufacturers.",0
+newzealand_2014_DefenceAssessment,1219,2.9.1.,0
+newzealand_2014_DefenceAssessment,1220,EUROPEAN UNION:,0
+newzealand_2014_DefenceAssessment,1221,DOWN,0
+newzealand_2014_DefenceAssessment,1222,BUT NOT OUT,0
+newzealand_2014_DefenceAssessment,1223,151.,0
+newzealand_2014_DefenceAssessment,1224,The Global Financial Crisis hit much of Europe particularly hard.,0
+newzealand_2014_DefenceAssessment,1225,"Inequality, unemployment and dissatisfaction with the existing political order has risen, with far right and left wing political movements increasing in popularity.",0
+newzealand_2014_DefenceAssessment,1226,"Economic underperformance is also driving rising calls for independence or increased autonomy within European Union states such as Spain, the United Kingdom, Greece and Belgium.",0
+newzealand_2014_DefenceAssessment,1227,There will be continued pressure on many European Union member states to return certain responsibilities back to state capitals but it is unlikely that the European Union will fracture or collapse.,0
+newzealand_2014_DefenceAssessment,1228,2.9.2.,0
+newzealand_2014_DefenceAssessment,1229,DEFENCE CUTS CRIMPING CAPABILITY,0
+newzealand_2014_DefenceAssessment,1230,152.,0
+newzealand_2014_DefenceAssessment,1231,"Outside of Eastern Europe, defence budgets across the European Union are largely static or falling.",0
+newzealand_2014_DefenceAssessment,1232,"Since 2010 real defence spending has declined at a compound annual growth rate of 1.9%, with reductions of 3.0% in 2011, 2.2% in 2012 and 2.4% in 2013.",0
+newzealand_2014_DefenceAssessment,1233,"Overall, real defence spending levels in 2013 were 7.4% lower than in 2010 (see Figure 26 over page).",0
+newzealand_2014_DefenceAssessment,1234,153.,0
+newzealand_2014_DefenceAssessment,1235,"Static or declining defence expenditure, accompanied in some cases by significant cuts in capability is reducing European states’ ability to deploy its forces outside of Europe.",0
+newzealand_2014_DefenceAssessment,1236,"Despite these reductions, however, European Union nations retain some of the most advanced military capabilities outside of the United States and Japan and will continue to provide support to United Nations or United Nations-mandated peace support operations, especially in countries close to Europe or former colonial possessions, such as Libya and Mali.",0
+newzealand_2014_DefenceAssessment,1237,DEFENCE ASSESSMENT 2014 53,0
+newzealand_2014_DefenceAssessment,1238,Figure 2-6: Defence Spending Trends in Europe,0
+newzealand_2014_DefenceAssessment,1239,2.9.3.,0
+newzealand_2014_DefenceAssessment,1240,NORTH ATLANTIC TREATY ORGANISATION,0
+newzealand_2014_DefenceAssessment,1241,"Source: Europe,The Military Balance.",0
+newzealand_2014_DefenceAssessment,1242,154.,0
+newzealand_2014_DefenceAssessment,1243,"Since the collapse of the Soviet Union, the North Atlantic Treaty Organisation has evolved from a traditional military alliance for collective defence into a politico-military organisation for security cooperation with a large and complex bureaucracy.",0
+newzealand_2014_DefenceAssessment,1244,The organisation has been able to remain relevant beyond the end of the Cold War due to its ability to re-orient its strategic direction and the historically consistent commonality of values and interests between North America and European states.,0
+newzealand_2014_DefenceAssessment,1245,DEFENCE ASSESSMENT 2014 54,0
+newzealand_2014_DefenceAssessment,1246,155.,0
+newzealand_2014_DefenceAssessment,1247,"There is debate over the North Atlantic Treaty Organisation’s core role given the differing military requirements of defending its members’ territory compared with contributing to peace support operations, tensions in relation to financial burden-sharing, and the current drift of some of its member nations toward geopolitical introversion.",0
+newzealand_2014_DefenceAssessment,1248,"Only four of the organisation’s 28 members currently maintain the collectively agreed upon defence-to-gross domestic product ratio of 2% or more (Turkey, the United States, France and the United Kingdom).",0
+newzealand_2014_DefenceAssessment,1249,156.,0
+newzealand_2014_DefenceAssessment,1250,"Most of these challenges aren’t new: internal divisions, an over-reliance on American resources and military funding discrepancies, have been problems since the organisation’s creation.",0
+newzealand_2014_DefenceAssessment,1251,The 2011 air campaign in Libya exposed the dependence of European alliance members’ on United States military support.,0
+newzealand_2014_DefenceAssessment,1252,157.,0
+newzealand_2014_DefenceAssessment,1253,"The North Atlantic Treaty Organisation will continue to forge partnerships with external countries, both in order to augment and add greater legitimacy to its operations, and to help distribute the financial burden of operations.",0
+newzealand_2014_DefenceAssessment,1254,158.,0
+newzealand_2014_DefenceAssessment,1255,The North Atlantic Treaty Organisation–New Zealand relationship reinforces bilateral relationships with many European nations while offering valuable defence training opportunities.,0
+newzealand_2014_DefenceAssessment,1256,The relationship has been strengthened over the course of more than a decade of joint operations in Afghanistan as well as counter-piracy activities around the Horn of Africa.,0
+newzealand_2014_DefenceAssessment,1257,"To maintain the bilateral relationship post Afghanistan, we signed an Individual Partnership and Cooperation Programme arrangement in 2012.",0
+newzealand_2014_DefenceAssessment,1258,2.9.4.,0
+newzealand_2014_DefenceAssessment,1259,RUSSIA RESURGENT,0
+newzealand_2014_DefenceAssessment,1260,159.,0
+newzealand_2014_DefenceAssessment,1261,"Russian actions in Ukraine are challenging the rules-based international order, particularly the inviolability of a country’s national borders.",0
+newzealand_2014_DefenceAssessment,1262,It is demonstrating an increasing willingness to use all levers of state power in the pursuit of its national interests.,0
+newzealand_2014_DefenceAssessment,1263,160.,0
+newzealand_2014_DefenceAssessment,1264,"United States–Russian tensions in relation to Syria, and United States–European Union criticism of Russia’s actions in the Ukraine, are fuelling speculation of a new Cold War between Russia and the West.",0
+newzealand_2014_DefenceAssessment,1265,This may represent a fundamental and long-lasting degradation of relations between Russia and Western nations.,0
+newzealand_2014_DefenceAssessment,1266,"Relations could further deteriorate should the North Atlantic Treaty Organisation expand its membership to include more of Russia’s neighbours, or Russia seeks to reclaim further territory (beyond the Crimean peninsula) lost following the dissolution of the Soviet Union.",0
+newzealand_2014_DefenceAssessment,1267,DEFENCE ASSESSMENT 2014 55,0
+newzealand_2014_DefenceAssessment,1268,2.9.5.,0
+newzealand_2014_DefenceAssessment,1269,EUROPE AND THE NORTH ATLANTIC TREATY ORGANISATION,0
+newzealand_2014_DefenceAssessment,1270,ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,1271,New Zealand-European Union relations: holding steady,0
+newzealand_2014_DefenceAssessment,1272,"Our relationship with many European states, particularly the United Kingdom, remains",0
+newzealand_2014_DefenceAssessment,1273,important.,0
+newzealand_2014_DefenceAssessment,1274,"As a bloc, the European Union is our second-largest regional trading partner, and we retain shared historical links and a common outlook on the importance of democracy, human rights and the rule of law.",0
+newzealand_2014_DefenceAssessment,1275,"New Zealand’s defence engagement with Europe is driven principally through our engagement with the North Atlantic Treaty Organisation, as well as the acquisition of military equipment from European manufacturers.",0
+newzealand_2014_DefenceAssessment,1276,European Union: down but not out,0
+newzealand_2014_DefenceAssessment,1277,The Global Financial Crisis hit much of Europe particularly hard.,0
+newzealand_2014_DefenceAssessment,1278,"Inequality, unemployment and dissatisfaction with the existing political order has risen, with far right and left wing political movements increasing in popularity.",0
+newzealand_2014_DefenceAssessment,1279,"It is unlikely that the European Union will fracture or collapse, but economic underperformance is driving calls for independence or increased autonomy within European Union states such as Spain, the United Kingdom and Belgium.",0
+newzealand_2014_DefenceAssessment,1280,Defence cuts crimping capability,0
+newzealand_2014_DefenceAssessment,1281,"Static or declining defence expenditure, and in some cases accompanied by significant cuts in capability, is reducing European states’ ability to deploy its forces outside of Europe.",0
+newzealand_2014_DefenceAssessment,1282,"European Union nations will, however, continue to provide some support to United Nations or",0
+newzealand_2014_DefenceAssessment,1283,United Nations-mandated peace support,0
+newzealand_2014_DefenceAssessment,1284,"operations, especially in countries close to Europe or former colonial possessions, such as Libya and Mali.",0
+newzealand_2014_DefenceAssessment,1285,North Atlantic Treaty Organisation,0
+newzealand_2014_DefenceAssessment,1286,There is internal debate over the North Atlantic Treaty Organisation’s core role given the differing military requirements of defending its members’ territory compared with contributing to peace support operations and other security challenges.,0
+newzealand_2014_DefenceAssessment,1287,"The North Atlantic Treaty Organisation will continue to forge partnerships with external countries, both in order to augment and add greater legitimacy to its operations, and to help distribute the financial burden of operations.",0
+newzealand_2014_DefenceAssessment,1288,Russia resurgent,0
+newzealand_2014_DefenceAssessment,1289,"Russian actions in Ukraine are challenging the rules-based international order, particularly the inviolability of a country’s national borders.",0
+newzealand_2014_DefenceAssessment,1290,This may represent a fundamental and long-lasting degradation of relations between Russia and Western nations.,0
+newzealand_2014_DefenceAssessment,1291,Relations could further,0
+newzealand_2014_DefenceAssessment,1292,"deteriorate should the North Atlantic Treaty Organisation expand its membership to include more of Russia’s neighbours, or Russia seeks to reclaim further territory.",0
+newzealand_2014_DefenceAssessment,1293,DEFENCE ASSESSMENT 2014 56,0
+newzealand_2014_DefenceAssessment,1294,2.10.,0
+newzealand_2014_DefenceAssessment,1295,THE MIDDLE EAST AND NORTH AFRICA,0
+newzealand_2014_DefenceAssessment,1296,New Zealand interests steady,0
+newzealand_2014_DefenceAssessment,1297,161.,0
+newzealand_2014_DefenceAssessment,1298,Outside of the Gulf Cooperation Council countries – with whom relations are expanding on the back of rapid economic growth – New Zealand’s economic interests in the region are slim.,0
+newzealand_2014_DefenceAssessment,1299,Nevertheless New Zealand has a strong strategic interest given the disproportionate effect events in the region have on international security and the global economy.,0
+newzealand_2014_DefenceAssessment,1300,2.10.1 CONTINUED CONFLICT,0
+newzealand_2014_DefenceAssessment,1301,162.,0
+newzealand_2014_DefenceAssessment,1302,"The Middle East and North Africa has undergone significant political change in the last five years, with limited political reform in Morocco; changes in regime in Tunisia, Libya, Yemen, and Egypt (twice); and civil war in Syria, Iraq and Yemen.",0
+newzealand_2014_DefenceAssessment,1303,"The region’s stability matters to the rest of the world because of its oil and gas production, the strategic importance of the Suez Canal to world trade, and the impact of terrorism.",0
+newzealand_2014_DefenceAssessment,1304,163.,0
+newzealand_2014_DefenceAssessment,1305,"There are a number of common, underlying factors driving political change in the region although they vary in their extent in each country: high population growth and unemployment; falling real incomes; corruption; scarcity of food, water and energy; cultural, ethnic and religious discrimination; and state borders that ignore traditional tribal boundaries.",0
+newzealand_2014_DefenceAssessment,1306,164.,0
+newzealand_2014_DefenceAssessment,1307,"With the underlying causes of instability and conflict in the region remaining largely unaddressed, it is highly likely that the region will face further conflict and turmoil over the assessment period.",0
+newzealand_2014_DefenceAssessment,1308,2.10.2.,0
+newzealand_2014_DefenceAssessment,1309,CHALLENGES TO STATE BOUNDARIES,0
+newzealand_2014_DefenceAssessment,1310,165.,0
+newzealand_2014_DefenceAssessment,1311,Two related developments in 2014 are significant for their potential future impact on the region.,0
+newzealand_2014_DefenceAssessment,1312,The declaration of an Islamic Caliphate by the Islamic State of Iraq and the Levant across territory in Syria and Iraq is the first time any group in the region has at least temporarily been able to re-draw the political boundaries established by the allied powers at the end of WWI and following the break up of the Ottoman Empire.,0
+newzealand_2014_DefenceAssessment,1313,166.,0
+newzealand_2014_DefenceAssessment,1314,"The Islamic State of Iraq and the Levant’s takeover of north-western Iraq has enabled long held ambitions in Iraqi Kurdistan to take control of Kurdish-majority territory, including the oil-rich region around Kirkuk.",0
+newzealand_2014_DefenceAssessment,1315,The Kurds in Syria are also building a basis for autonomy.,0
+newzealand_2014_DefenceAssessment,1316,DEFENCE ASSESSMENT 2014 57,0
+newzealand_2014_DefenceAssessment,1317,2.10.3.,0
+newzealand_2014_DefenceAssessment,1318,MORE TERRITORY FOR TERRORIST GROUPS,0
+newzealand_2014_DefenceAssessment,1319,167.,0
+newzealand_2014_DefenceAssessment,1320,"The conflict in Syria and Iraq is accelerating the shift, already underway, in the centre of gravity of Sunni Islamist terrorism from Pakistan to the Middle East and North Africa.",0
+newzealand_2014_DefenceAssessment,1321,"There is now more freedom for the training and planning of terrorist attacks on Western targets, and in an area much closer geographically to Europe.",0
+newzealand_2014_DefenceAssessment,1322,168.,0
+newzealand_2014_DefenceAssessment,1323,The conflict has attracted large numbers of Western volunteers seeking to fight on the side of their choice.,0
+newzealand_2014_DefenceAssessment,1324,"Their potential radicalisation, combined with any military training or experience received there, could increase the risk of extremism and terrorism in their countries of origin should they return.",0
+newzealand_2014_DefenceAssessment,1325,2.10.4.,0
+newzealand_2014_DefenceAssessment,1326,RECEDING PROSPECTS FOR THE MIDDLE EAST PEACE PROCESS,0
+newzealand_2014_DefenceAssessment,1327,169.,0
+newzealand_2014_DefenceAssessment,1328,"Regime change and conflict across the region has increased Israel’s threat perceptions, lessening the likelihood of any progress between Israel and the Palestinian Authority on moving towards a permanent two-state solution.",0
+newzealand_2014_DefenceAssessment,1329,"Continued settlement building in East Jerusalem and the West Bank is making an economically sustainable, contiguous Palestinian state even less likely over time.",0
+newzealand_2014_DefenceAssessment,1330,2.10.5.,0
+newzealand_2014_DefenceAssessment,1331,ONGOING IRANIAN NUCLEAR NEGOTIATIONS,0
+newzealand_2014_DefenceAssessment,1332,170.,0
+newzealand_2014_DefenceAssessment,1333,"An outline agreement relating to Iran’s nuclear capability was made in April 2015, although it remains a possibility that a final, comprehensive agreement will not be concluded.",0
+newzealand_2014_DefenceAssessment,1334,"If negotiations fail and Iran were to declare a nuclear weapons capability, other states in the region could seek to develop or acquire such a capability themselves.",0
+newzealand_2014_DefenceAssessment,1335,If this were to occur it would have severely negative repercussions for global security.,0
+newzealand_2014_DefenceAssessment,1336,DEFENCE ASSESSMENT 2014 58,0
+newzealand_2014_DefenceAssessment,1337,2.10.6.,0
+newzealand_2014_DefenceAssessment,1338,MIDDLE EAST AND NORTH AFRICA ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,1339,New Zealand interests,0
+newzealand_2014_DefenceAssessment,1340,Continued conflict,0
+newzealand_2014_DefenceAssessment,1341,Outside of the Gulf Cooperation Council,0
+newzealand_2014_DefenceAssessment,1342,"countries, New Zealand’s economic interests in the region are slim.",0
+newzealand_2014_DefenceAssessment,1343,Nevertheless New Zealand has a strong strategic interest given the disproportionate effect events in the region have on international security and the global economy.,0
+newzealand_2014_DefenceAssessment,1344,"The region has undergone significant political change in the last five years, with limited political reform in Morocco; changes in regime in Tunisia, Libya, Yemen, and Egypt (twice); and civil war in Syria and Iraq.",0
+newzealand_2014_DefenceAssessment,1345,"There are a number of factors driving political change in the region, including high population growth and unemployment, falling real incomes, corruption, scarcity of food, water and energy, cultural, ethnic and religious discrimination, and state borders that ignore traditional tribal",0
+newzealand_2014_DefenceAssessment,1346,boundaries.,0
+newzealand_2014_DefenceAssessment,1347,"With the underlying causes of instability and conflict in the region remaining largely unaddressed, it is highly likely that the region will face further conflict and turmoil over the assessment period.",0
+newzealand_2014_DefenceAssessment,1348,More territory for terrorist groups,0
+newzealand_2014_DefenceAssessment,1349,There is now more freedom for the training and planning of terrorist attacks on Western targets.,0
+newzealand_2014_DefenceAssessment,1350,"The radicalisation of foreign fighters, is increasing the risk of extremism and terrorism in their countries of origin upon their return, including New Zealand.",0
+newzealand_2014_DefenceAssessment,1351,Receding prospects for the Middle East Peace Process,0
+newzealand_2014_DefenceAssessment,1352,"Regime change and conflict across the region has increased Israel’s threat perceptions,",0
+newzealand_2014_DefenceAssessment,1353,lessening the chance of any progress between Israel and the Palestinian Authority on moving towards a permanent two-state solution.,0
+newzealand_2014_DefenceAssessment,1354,Implications for New Zealand peace support operations,0
+newzealand_2014_DefenceAssessment,1355,The risk to Defence Force personnel in both the United Nations Truce Supervision Organisation and the Multinational Force and Observers mission has increased over the past five years.,0
+newzealand_2014_DefenceAssessment,1356,It is likely that the security situation will remain highly unstable over the assessment period.,0
+newzealand_2014_DefenceAssessment,1357,DEFENCE ASSESSMENT 2014 59,0
+newzealand_2014_DefenceAssessment,1358,2.12.,0
+newzealand_2014_DefenceAssessment,1359,SUB-SAHARAN AFRICA,0
+newzealand_2014_DefenceAssessment,1360,Small but rising New Zealand interest,0
+newzealand_2014_DefenceAssessment,1361,171.,0
+newzealand_2014_DefenceAssessment,1362,"Sub-Saharan Africa spans desert,",0
+newzealand_2014_DefenceAssessment,1363,"savannah, jungle and temperate climates, with a total population of 936 million people spread across 49 countries.",0
+newzealand_2014_DefenceAssessment,1364,"New Zealand’s relations with most African nations are sparse, based on Commonwealth and sporting ties and our",0
+newzealand_2014_DefenceAssessment,1365,"longstanding development, humanitarian and",0
+newzealand_2014_DefenceAssessment,1366,peace support assistance.,0
+newzealand_2014_DefenceAssessment,1367,"Although our trade with the region remains modest, exports have",0
+newzealand_2014_DefenceAssessment,1368,increased steadily over the past 15 years and are expected to continue to do so.,0
+newzealand_2014_DefenceAssessment,1369,This is likely to increase the importance to New Zealand of the Indian Ocean trade routes.,0
+newzealand_2014_DefenceAssessment,1370,New Zealand can expect continued requests for niche contributions to existing and new peace support operations in the region.,0
+newzealand_2014_DefenceAssessment,1371,2.12.1.,0
+newzealand_2014_DefenceAssessment,1372,"DECREASING INTER-STATE CONFLICT, CONTINUED INTRA-STATE",0
+newzealand_2014_DefenceAssessment,1373,CONFLICT,0
+newzealand_2014_DefenceAssessment,1374,172.,0
+newzealand_2014_DefenceAssessment,1375,Approximately 80% of all currently deployed United Nations personnel operate in Sub-Saharan Africa and 60% of all current United Nations missions are located there.,0
+newzealand_2014_DefenceAssessment,1376,There has been a steady decline in inter-state conflict in the region over the last few decades.,0
+newzealand_2014_DefenceAssessment,1377,"This is expected to continue out to 2040, although some areas are likely to remain contested, such as between Sudan and South Sudan and between Ethiopia and Eritrea.",0
+newzealand_2014_DefenceAssessment,1378,173.,0
+newzealand_2014_DefenceAssessment,1379,"Despite this, intra-state conflict, complicated by the involvement of external actors, is expected to continue to be the primary type of conflict generating instability across the region.",0
+newzealand_2014_DefenceAssessment,1380,The majority of new United Nations operations over the assessment period are expected to be in Sub-Saharan Africa.,0
+newzealand_2014_DefenceAssessment,1381,2.12.2.,0
+newzealand_2014_DefenceAssessment,1382,POSITIVE AND NEGATIVE INDICATORS,0
+newzealand_2014_DefenceAssessment,1383,174.,0
+newzealand_2014_DefenceAssessment,1384,The Sub-Saharan region is undergoing rapid change.,0
+newzealand_2014_DefenceAssessment,1385,"With some of the highest population growth rates in the world, its population is likely to double between now and 2045, exceeding China’s working age population in 2030 and India’s in 2035.",0
+newzealand_2014_DefenceAssessment,1386,"Much of this population growth will occur in urban areas, with most cities struggling to provide basic services.",0
+newzealand_2014_DefenceAssessment,1387,Economic growth has been uneven; strong in some countries (such as Angola) but weak or non-existent in others.,0
+newzealand_2014_DefenceAssessment,1388,175.,0
+newzealand_2014_DefenceAssessment,1389,Overall the region presents a mixed picture.,0
+newzealand_2014_DefenceAssessment,1390,"Governance is improving in many countries, with an overall shift towards representative government, while others backslide.",0
+newzealand_2014_DefenceAssessment,1391,"Corruption and poor governance remain serious problems, though the number of coup d’état per decade decreased from 20 between 1960 and 2000 to six between 2000 and 2010.",0
+newzealand_2014_DefenceAssessment,1392,"The region is expected to continue to make progress due to improved health and education, higher incomes, stronger civil societies, better access to information via growth in information and communication access, and the growing empowerment of women.",0
+newzealand_2014_DefenceAssessment,1393,DEFENCE ASSESSMENT 2014 60,0
+newzealand_2014_DefenceAssessment,1394,"Regional organisations, particularly the African Union, have also increased their capacity to address security challenges.",0
+newzealand_2014_DefenceAssessment,1395,176.,0
+newzealand_2014_DefenceAssessment,1396,The region remains highly vulnerable.,0
+newzealand_2014_DefenceAssessment,1397,It includes 14 of the world’s most fragile states (out of the top 20).[14],0
+newzealand_2014_DefenceAssessment,1398,"Many countries already face energy, water and food shortages.",0
+newzealand_2014_DefenceAssessment,1399,"These are likely to become more pronounced in some areas due to high population growth, lowering water tables, higher temperatures, increasingly intense droughts and floods, declining agricultural productivity, and changing rainfall patterns.",0
+newzealand_2014_DefenceAssessment,1400,"Friction over resources, for example, accounted for 35% of all conflict in the region during 2010-2011.",0
+newzealand_2014_DefenceAssessment,1401,"Instability and conflict may increase in some areas for these reasons as well as unemployment, unfulfilled expectations, rising inequality and the influence radicalising ideologies and groups.",0
+newzealand_2014_DefenceAssessment,1402,The risk of terrorism may also increase for these reasons.,0
+newzealand_2014_DefenceAssessment,1403,2.12.3. PIRACY OFF THE AFRICAN COASTLINE,0
+newzealand_2014_DefenceAssessment,1404,177.,0
+newzealand_2014_DefenceAssessment,1405,"Since their peak in 2011, attacks by Somali-based pirates have declined markedly.",0
+newzealand_2014_DefenceAssessment,1406,"This downward trend is attributable to the combined deterrent effect of the presence of multilateral counter-piracy operations – such as the United States-led Combined Maritime Force and the North Atlantic Treaty Organisation’s Operation Ocean Shield, which the Defence Force has contributed to – and the increasing prevalence of armed security teams aboard seagoing vessels.",0
+newzealand_2014_DefenceAssessment,1407,"As a result, the overall cost of Somali piracy is down by almost 50% (from US$5.7 billion in 2012 to $3 billion in 2013).",0
+newzealand_2014_DefenceAssessment,1408,178.,0
+newzealand_2014_DefenceAssessment,1409,"If efforts to combat piracy decline, or the capability of Somali pirates significantly increases, this trend could reverse.",0
+newzealand_2014_DefenceAssessment,1410,"The underlying causes of piracy – fisheries depletion, poverty, weak governance and the absence of rule of law – are not expected to be addressed substantively over the assessment period, despite the gradual emergence of capacity building efforts ashore.",0
+newzealand_2014_DefenceAssessment,1411,179.,0
+newzealand_2014_DefenceAssessment,1412,"Piracy off the Western coast of Africa, primarily around the Gulf of Guinea, is increasing.",0
+newzealand_2014_DefenceAssessment,1413,"For the past two years there have been more attacks in this region than in East Africa, including 42 hostage-taking attacks and 58 attempts at robbery.",0
+newzealand_2014_DefenceAssessment,1414,Although the region does not have the same strategic importance as East Africa (with its crucial trade route through the Suez Canal and on to Asia) 30% of oil destined for the United States and 40% for Europe passes through the region.,0
+newzealand_2014_DefenceAssessment,1415,180.,0
+newzealand_2014_DefenceAssessment,1416,"If the piracy problem escalates and supplies are substantially disrupted, it is possible that international attention could intensify and multilateral counter-piracy operations be considered.",0
+newzealand_2014_DefenceAssessment,1417,"14 These are, in descending order: South Sudan, Somalia, Central African Republic, Democratic Republic of Congo, Sudan, Chad, Zimbabwe, Guinea, Cote D’Ivoire, Guinea Bissau, Nigeria, Kenya, Ethiopia, and Niger.",0
+newzealand_2014_DefenceAssessment,1418,DEFENCE ASSESSMENT 2014 61,0
+newzealand_2014_DefenceAssessment,1419,2.12.4 SUB-SAHARAN AFRICA ASSESSMENT CONCLUSIONS,0
+newzealand_2014_DefenceAssessment,1420,Small but rising New Zealand interest,0
+newzealand_2014_DefenceAssessment,1421,"New Zealand’s relations with most African nations are sparse, based on Commonwealth and sporting ties and our longstanding",0
+newzealand_2014_DefenceAssessment,1422,"development, humanitarian and peace support assistance.",0
+newzealand_2014_DefenceAssessment,1423,New Zealand can expect continued requests for niche contributions to existing and new peace support operations.,0
+newzealand_2014_DefenceAssessment,1424,"Decreasing inter-state conflict, continued intra-state conflict",0
+newzealand_2014_DefenceAssessment,1425,There has been a steady decline in inter-state conflict in the region over the last few decades.,0
+newzealand_2014_DefenceAssessment,1426,This is expected to continue out to 2040.,0
+newzealand_2014_DefenceAssessment,1427,"Intrastate conflict, complicated by the involvement of external actors, is expected to continue to be the primary type of conflict generating instability across the region.",0
+newzealand_2014_DefenceAssessment,1428,The majority of new,0
+newzealand_2014_DefenceAssessment,1429,United Nations operations are expected to be in Sub-Saharan Africa over the assessment period.,0
+newzealand_2014_DefenceAssessment,1430,Positive and negative indicators,0
+newzealand_2014_DefenceAssessment,1431,Overall the region presents a mixed picture.,0
+newzealand_2014_DefenceAssessment,1432,"Governance is improving in many countries, with an overall shift towards representative",0
+newzealand_2014_DefenceAssessment,1433,"government, while others backslide.",0
+newzealand_2014_DefenceAssessment,1434,Corruption and poor governance remain serious problems.,0
+newzealand_2014_DefenceAssessment,1435,"Much of the region remains highly vulnerable, particularly in areas facing energy, water and food shortages.",0
+newzealand_2014_DefenceAssessment,1436,Piracy off the African coastline,0
+newzealand_2014_DefenceAssessment,1437,Attacks by Somali-based pirates are declining due to presence of multilateral counter-piracy operations and the increasing prevalence of armed security teams aboard seagoing vessels.,0
+newzealand_2014_DefenceAssessment,1438,"If efforts to combat piracy decline, or the capability of Somali pirates significantly increases, the downward trend could reverse as the underlying causes of piracy are not being substantively addressed.",0
+newzealand_2014_DefenceAssessment,1439,"Piracy off the Western coast of Africa, primarily around the Gulf of Guinea, is increasing.",0
+newzealand_2014_DefenceAssessment,1440,DEFENCE ASSESSMENT 2014 62,0
+newzealand_2014_DefenceAssessment,1441,DEFENCE ASSESSMENT 2014 63,0

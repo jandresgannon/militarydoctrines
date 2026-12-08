@@ -1,0 +1,980 @@
+doc_name,sentence_number,sentence,translated
+canada_2005_InternationalPolicyStatementDefence,1,"On behalf of the Government of Canada, I am pleased to introduce the defence section of Canada’s International Policy Statement.",0
+canada_2005_InternationalPolicyStatementDefence,2,This document represents significant change.,0
+canada_2005_InternationalPolicyStatementDefence,3,"It is the first review of Canada’s defence policy in more than 10 years and it defines a new policy that is firmly grounded in the realities of the post-Cold War, post-September 11th world.",0
+canada_2005_InternationalPolicyStatementDefence,4,"It is also informed by the rich operational experience of the Canadian Forces, both in Canada and in locations ranging from Afghanistan to the Balkans to Haiti.",0
+canada_2005_InternationalPolicyStatementDefence,5,"The tragedy of September 11, 2001 proved to Canadians that we are vulnerable to the threat of terrorism and the spillover effects from failed and failing states.",0
+canada_2005_InternationalPolicyStatementDefence,6,"This policy, therefore, establishes the defence of Canada as our first priority.",0
+canada_2005_InternationalPolicyStatementDefence,7,The Canadian Forces will be reorganized and retooled to tighten their focus on this primary mandate.,0
+canada_2005_InternationalPolicyStatementDefence,8,The effective defence of Canada and North America has always required working collaboratively with the United States.,0
+canada_2005_InternationalPolicyStatementDefence,9,"We will build on the successful bilateral defence arrangements currently in place, such as NORAD.",0
+canada_2005_InternationalPolicyStatementDefence,10,"And we will seek to develop new, innovative approaches to defence cooperation with the United States, to better meet the threats to both countries.",0
+canada_2005_InternationalPolicyStatementDefence,11,"The Government recognizes that the Canadian Forces are a vital instrument of Canada’s foreign policy, especially in today’s unstable world.",0
+canada_2005_InternationalPolicyStatementDefence,12,Our new defence policy will give the Canadian Forces the guidance they need to help Canada convey its distinct values and particular approach to conflict resolution around the world.,0
+canada_2005_InternationalPolicyStatementDefence,13,I look forward to the discussions this document will engender both in Parliament and across Canada.,0
+canada_2005_InternationalPolicyStatementDefence,14,"I believe they will assure the best way forward for the Canadian Forces, one of Canada’s vital national institutions.",0
+canada_2005_InternationalPolicyStatementDefence,15,It is a privilege to be Minister of National Defence at this exciting time.,0
+canada_2005_InternationalPolicyStatementDefence,16,The relevance and centrality of the Canadian Forces to the broad agenda of the Government are ascendant.,0
+canada_2005_InternationalPolicyStatementDefence,17,"We have vibrant, new military leadership with innovative ideas rooted in recent operational experience.",0
+canada_2005_InternationalPolicyStatementDefence,18,"We have some of the world’s most dedicated, professional, skilful soldiers, sailors and air personnel.",0
+canada_2005_InternationalPolicyStatementDefence,19,The Government has made a solid financial commitment to the Canadian Forces that is unparalleled in the past two decades.,0
+canada_2005_InternationalPolicyStatementDefence,20,"And now, with this new defence policy statement, we have the intellectual framework required to guide and shape the Canadian Forces to face the defence and security challenges of the 21st century.",0
+canada_2005_InternationalPolicyStatementDefence,21,The Honourable Bill Graham Minister of National Defence,0
+canada_2005_InternationalPolicyStatementDefence,22,CANADA’S INTERNATIONAL POLICY STATEMENT,0
+canada_2005_InternationalPolicyStatementDefence,23,A Role of Pride and Influence in the World DEFENCE,0
+canada_2005_InternationalPolicyStatementDefence,24,Canada’s International Policy Statement is available on-line at www.international.gc.ca and www.forces.gc.ca,0
+canada_2005_InternationalPolicyStatementDefence,25,General Inquiries ADM(PA),0
+canada_2005_InternationalPolicyStatementDefence,26,Department of National Defence 101 Colonel By Drive Ottawa ON K1A 0K2,0
+canada_2005_InternationalPolicyStatementDefence,27,Telephone: (613) 996-0255 Fax: (613) 992-4739 TTY: 1-800-467-9877 E-mail: information@forces.gc.ca,0
+canada_2005_InternationalPolicyStatementDefence,28,ISBN 0-662-68940-2 Catalogue No. D2-168/2005 NDID A-JS-005-000/AG-001 ADM (PA) DMCS CS05-0023,0
+canada_2005_InternationalPolicyStatementDefence,29,"© Her Majesty the Queen in Right of Canada, 2005",0
+canada_2005_InternationalPolicyStatementDefence,30,INTRODUCTION 1,0
+canada_2005_InternationalPolicyStatementDefence,31,THE CANADIAN FORCES IN AN UNPREDICTABLE WORLD: PROVIDING SECURITY AT HOME AND ABROAD . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,32,.1 FORCE EXPANSION . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,33,.3,0
+canada_2005_InternationalPolicyStatementDefence,34,TRANSFORMATION . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,35,.3,0
+canada_2005_InternationalPolicyStatementDefence,36,LOOKING AHEAD .,0
+canada_2005_InternationalPolicyStatementDefence,37,. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,38,. .,0
+canada_2005_InternationalPolicyStatementDefence,39,.4,0
+canada_2005_InternationalPolicyStatementDefence,40,THE INTERNATIONAL SECURITY ENVIRONMENT AT THE BEGINNING OF THE 21ST CENTURY 5,0
+canada_2005_InternationalPolicyStatementDefence,41,FAILED AND FAILING STATES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,42,.5,0
+canada_2005_InternationalPolicyStatementDefence,43,TERRORISM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,44,.5,0
+canada_2005_InternationalPolicyStatementDefence,45,WEAPONS OF MASS DESTRUCTION . .,0
+canada_2005_InternationalPolicyStatementDefence,46,. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,47,.6 REGIONAL FLASHPOINTS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,48,.6 CONCLUSION . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,49,.6 A NEW VISION FOR THE CANADIAN FORCES 7,0
+canada_2005_InternationalPolicyStatementDefence,50,OPERATIONAL TEMPO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,51,.7 INTERNATIONAL OPERATIONS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,52,.8 RECENT DOMESTIC OPERATIONS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,53,.10 LOOKING TO THE FUTURE:,0
+canada_2005_InternationalPolicyStatementDefence,54,A NEW VISION FOR THE CANADIAN FORCES . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,55,.10 IMPLEMENTING THE VISION: CANADIAN FORCES TRANSFORMATION .,0
+canada_2005_InternationalPolicyStatementDefence,56,. . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,57,.,0
+canada_2005_InternationalPolicyStatementDefence,58,.11,0
+canada_2005_InternationalPolicyStatementDefence,59,Transforming the Canadian Forces: A Focus on Integrated Operations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,60,.12 Transformation Initiatives . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,61,.13,0
+canada_2005_InternationalPolicyStatementDefence,62,PROTECTING CANADA AND CANADIANS 16,0
+canada_2005_InternationalPolicyStatementDefence,63,A NEW DOMESTIC CONTEXT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,64,.16,0
+canada_2005_InternationalPolicyStatementDefence,65,THE CANADIAN FORCES AND PROTECTING CANADA: A NEW APPROACH . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,66,.17 FUTURE TASKS OF THE CANADIAN FORCES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,67,.18,0
+canada_2005_InternationalPolicyStatementDefence,68,THE CANADA-U.S. DEFENCE RELATIONSHIP IN A CHANGING WORLD 21,0
+canada_2005_InternationalPolicyStatementDefence,69,A NEW NORTH AMERICAN DEFENCE AND SECURITY CONTEXT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,70,.21,0
+canada_2005_InternationalPolicyStatementDefence,71,THE CANADIAN FORCES AND NORTH AMERICAN DEFENCE:,0
+canada_2005_InternationalPolicyStatementDefence,72,A NEW APPROACH . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,73,.21 Enhanced North American Defence Cooperation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,74,.22,0
+canada_2005_InternationalPolicyStatementDefence,75,The Permanent Joint Board on Defence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,76,.23 FUTURE TASKS OF THE CANADIAN FORCES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,77,.23,0
+canada_2005_InternationalPolicyStatementDefence,78,CONTRIBUTING TO A SAFER AND MORE SECURE WORLD 24,0
+canada_2005_InternationalPolicyStatementDefence,79,A NEW INTERNATIONAL SECURITY CONTEXT . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,80,.24 International Organizations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,81,.24,0
+canada_2005_InternationalPolicyStatementDefence,82,The United Nations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,83,.24,0
+canada_2005_InternationalPolicyStatementDefence,84,The North Atlantic Treaty Organization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,85,.25,0
+canada_2005_InternationalPolicyStatementDefence,86,The European Union . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,87,.26,0
+canada_2005_InternationalPolicyStatementDefence,88,THE CANADIAN FORCES AND INTERNATIONAL SECURITY IN THE 21ST CENTURY: A NEW APPROACH . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,89,.26,0
+canada_2005_InternationalPolicyStatementDefence,90,Roles of the Canadian Forces . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,91,.26 Failed states and the challenge of restoring stability . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,92,.26 Military training assistance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,93,.27 Defence diplomacy and forward presence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,94,.28 Arms control . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,95,.29 FUTURE TASKS OF THE CANADIAN FORCES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .,0
+canada_2005_InternationalPolicyStatementDefence,96,.29 CONCLUSION 32,0
+canada_2005_InternationalPolicyStatementDefence,97,"t the dawn of the 21st century, Canada faces a complex array of security challenges.",0
+canada_2005_InternationalPolicyStatementDefence,98,The world remains an unpredictable and A,0
+canada_2005_InternationalPolicyStatementDefence,99,"perilous place, where threats to our well-being, our interests and our values persist.",0
+canada_2005_InternationalPolicyStatementDefence,100,"Failed and failing states dot the international landscape, creating despair and regional instability and providing a haven for those who would attack us directly.",0
+canada_2005_InternationalPolicyStatementDefence,101,"Global terrorism has become a deadly adversary, and Canadians are now, in some ways, more individually threatened than at any time during the Cold War.",0
+canada_2005_InternationalPolicyStatementDefence,102,"The proliferation of weapons of mass destruction, whether to state or non-state actors, raises the horrible prospect of massive civilian and military casualties.",0
+canada_2005_InternationalPolicyStatementDefence,103,And intra- and inter-state conflict continues throughout the world.,0
+canada_2005_InternationalPolicyStatementDefence,104,These developments affect Canadians as never before.,0
+canada_2005_InternationalPolicyStatementDefence,105,"In this dangerous environment, Canadians look to their government for reassurance and protection.",0
+canada_2005_InternationalPolicyStatementDefence,106,Off Baffin Island—Plotting the course aboard HMCS Montréal.,0
+canada_2005_InternationalPolicyStatementDefence,107,The Government has responded.,0
+canada_2005_InternationalPolicyStatementDefence,108,"In the immediate wake of September 11, 2001, it announced nearly threats and other emergencies both at home and abroad.",0
+canada_2005_InternationalPolicyStatementDefence,109,$8 billion in measures aimed at enhancing the security Canada’s military is no stranger to this role.,0
+canada_2005_InternationalPolicyStatementDefence,110,The of Canadians.,0
+canada_2005_InternationalPolicyStatementDefence,111,"In April 2004, the Government released Canadian Forces have performed remarkable service on its first National Security Policy, which sets out a broad behalf of all Canadians through the decades, but have range of new initiatives in areas such as intelligence, never been so busy as during the post-Cold War period.",0
+canada_2005_InternationalPolicyStatementDefence,112,"emergency planning and management, public health",0
+canada_2005_InternationalPolicyStatementDefence,113,"In recent years, they have deployed to the four corners crises, and transportation and border security, to of the world, participating in complex and risky counter the major threats to Canadians.",0
+canada_2005_InternationalPolicyStatementDefence,114,"In Budget 2005, missions that have tested their skill, training and the Government made the largest reinvestment in equipment.",0
+canada_2005_InternationalPolicyStatementDefence,115,"At home, the situation has been no less Canada’s military in over 20 years, totaling demanding.",0
+canada_2005_InternationalPolicyStatementDefence,116,"In serving their country, some of our approximately $13 billion.",0
+canada_2005_InternationalPolicyStatementDefence,117,This sum includes new military personnel have made the ultimate sacrifice and baseline funding and significant additional resources for many more have been seriously injured.,0
+canada_2005_InternationalPolicyStatementDefence,118,capital programs.,0
+canada_2005_InternationalPolicyStatementDefence,119,"Now, the Government has released",0
+canada_2005_InternationalPolicyStatementDefence,120,Despite the pressures associated with increased,0
+canada_2005_InternationalPolicyStatementDefence,121,the International Policy Statement that establishes the,0
+canada_2005_InternationalPolicyStatementDefence,122,"deployments, the Canadian Forces remain an effective",0
+canada_2005_InternationalPolicyStatementDefence,123,priorities and principles governing Canada’s relations,0
+canada_2005_InternationalPolicyStatementDefence,124,and capable military.,0
+canada_2005_InternationalPolicyStatementDefence,125,Recognized by their fellow,0
+canada_2005_InternationalPolicyStatementDefence,126,"abroad, and leaves no doubt that defence and security",0
+canada_2005_InternationalPolicyStatementDefence,127,"citizens, as well as by friends and allies, for their",0
+canada_2005_InternationalPolicyStatementDefence,128,are an integral part of our international strategy.,0
+canada_2005_InternationalPolicyStatementDefence,129,"expertise and professionalism, our men and women in uniform help make a difference in the lives of THE CANADIAN FORCES IN AN Canadians and others less fortunate around the globe.",0
+canada_2005_InternationalPolicyStatementDefence,130,UNPREDICTABLE WORLD:,0
+canada_2005_InternationalPolicyStatementDefence,131,The role of the Canadian Forces in protecting PROVIDING SECURITY AT HOME,0
+canada_2005_InternationalPolicyStatementDefence,132,Canadians and their interests and values will remain AND ABROAD essential in the future.,0
+canada_2005_InternationalPolicyStatementDefence,133,The heavy demands on our,0
+canada_2005_InternationalPolicyStatementDefence,134,"military, both domestically and internationally,",0
+canada_2005_InternationalPolicyStatementDefence,135,will not,0
+canada_2005_InternationalPolicyStatementDefence,136,Both the National Security Policy and the Overview of,0
+canada_2005_InternationalPolicyStatementDefence,137,diminish—they may well increase.,0
+canada_2005_InternationalPolicyStatementDefence,138,Canada must possess,0
+canada_2005_InternationalPolicyStatementDefence,139,the International Policy Statement single out the,0
+canada_2005_InternationalPolicyStatementDefence,140,a military that is well adapted to the evolving security,0
+canada_2005_InternationalPolicyStatementDefence,141,Canadian Forces as a critical element in responding to,0
+canada_2005_InternationalPolicyStatementDefence,142,environment and ready to respond to the country’s,0
+canada_2005_InternationalPolicyStatementDefence,143,future needs.,0
+canada_2005_InternationalPolicyStatementDefence,144,"The Canadian Forces have already begun a long-term transformation process that leads in this direction, and recent investments will allow them to make significant progress toward reaching their goals.",0
+canada_2005_InternationalPolicyStatementDefence,145,"The purpose of this document is to guide the Canadian Forces in their operations, and assist the Department of National Defence in the development of a sustainable long-term program.",0
+canada_2005_InternationalPolicyStatementDefence,146,The policy rests upon the principles and priorities identified in the National Security Policy and the Overview of the International Policy Statement.,0
+canada_2005_InternationalPolicyStatementDefence,147,"The Canadian Forces will continue to perform three broad roles: protecting Canadians, defending North America in cooperation with the United States, and contributing to international peace and security.",0
+canada_2005_InternationalPolicyStatementDefence,148,"To do so, our military must be effective, relevant and responsive, and remain capable of carrying out a range of operations, including combat.",0
+canada_2005_InternationalPolicyStatementDefence,149,"Above all, this policy is about change, and providing our military with a bold new vision to deal with an increasingly uncertain world.",0
+canada_2005_InternationalPolicyStatementDefence,150,The first challenge is to,0
+canada_2005_InternationalPolicyStatementDefence,151,strike the right balance between the Canadian Forces’ domestic and international roles.,0
+canada_2005_InternationalPolicyStatementDefence,152,"In the current security environment, where the lines between these roles are less distinct than ever, the military must continue to carry out operations at home and overseas.",0
+canada_2005_InternationalPolicyStatementDefence,153,"The Government believes, however, that a greater emphasis must be placed on the defence of Canada and North America than in the past.",0
+canada_2005_InternationalPolicyStatementDefence,154,This must be the Canadian Forces’ first priority.,0
+canada_2005_InternationalPolicyStatementDefence,155,"Current threats demand that we pay increased attention to the safety and security of our citizens at home, the most fundamental responsibility of any government.",0
+canada_2005_InternationalPolicyStatementDefence,156,"In addition to strengthening the capacity and capability of the Canadian Forces to carry out their domestic roles in cooperation with other government departments and agencies, we will continue to explore new and innovative ways to enhance relations with the United States to defend the continent.",0
+canada_2005_InternationalPolicyStatementDefence,157,A strong Canada-U.S. defence partnership remains essential to our security.,0
+canada_2005_InternationalPolicyStatementDefence,158,"The Government also recognizes the importance of meeting threats to our security as far away from our borders as possible, wherever they may arise.",0
+canada_2005_InternationalPolicyStatementDefence,159,Security in Canada ultimately begins with stability abroad.,0
+canada_2005_InternationalPolicyStatementDefence,160,"While we need to be selective and strategic when deploying military personnel overseas, focusing on where our interests are at stake and where we can make a meaningful contribution, the Canadian Forces must retain a spectrum of capabilities to operate with our allies on international missions.",0
+canada_2005_InternationalPolicyStatementDefence,161,This is especially the case in failed and failing states.,0
+canada_2005_InternationalPolicyStatementDefence,162,"Canadians are proud of the role their military has played in protecting people who cannot protect themselves, in delivering humanitarian assistance to those in desperate need, and in rebuilding shattered communities and societies.",0
+canada_2005_InternationalPolicyStatementDefence,163,"The Canadian Forces will focus their expeditionary capabilities on operations in these states, including in a leadership",0
+canada_2005_InternationalPolicyStatementDefence,164,"Kabul, Afghanistan—A member of a Canadian anti-tank platoon pauses on an outcrop while on patrol.",0
+canada_2005_InternationalPolicyStatementDefence,165,role when it is in Canada’s interest and ability to do so.,0
+canada_2005_InternationalPolicyStatementDefence,166,"In these demanding and complex environments, where civilians mix with friendly, neutral and opposing forces, often in urban areas, our military must be prepared to perform different missions—humanitarian assistance, stabilization operations, combat—all at the same time.",0
+canada_2005_InternationalPolicyStatementDefence,167,"The Canadian Forces, with their modern capabilities and highly developed skills in dealing with people on the ground, can make a difference in this respect.",0
+canada_2005_InternationalPolicyStatementDefence,168,"The Government is committed to ensuring that the Forces are further strengthened in this area, as part of an integrated strategy of using diplomatic, defence and development assets to help rebuild states.",0
+canada_2005_InternationalPolicyStatementDefence,169,"By participating in these and other overseas operations—and by increasing our emphasis on foreign military training—the Canadian Forces will enhance Canada’s status as a responsible and contributing member of the international community, including in key institutions such as the United Nations and the North Atlantic Treaty Organization (NATO).",0
+canada_2005_InternationalPolicyStatementDefence,170,Investing in a strong military is essential to achieving our foreign policy goals and advancing our place in the world.,0
+canada_2005_InternationalPolicyStatementDefence,171,"With Budget 2005, the Government has done just that.",0
+canada_2005_InternationalPolicyStatementDefence,172,FORCE EXPANSION,0
+canada_2005_InternationalPolicyStatementDefence,173,"To improve their ability to carry out the domestic, continental and international roles described above, the Canadian Forces will be increased by 5,000 Regular and 3,000 Reserve personnel.",0
+canada_2005_InternationalPolicyStatementDefence,174,"This is a major undertaking, and demonstrates the Government’s commitment to an effective military writ large, and to the individual personnel who put their lives at risk on behalf of all Canadians.",0
+canada_2005_InternationalPolicyStatementDefence,175,People remain the greatest strength of Canada’s military.,0
+canada_2005_InternationalPolicyStatementDefence,176,We must ensure that they and their families enjoy the quality of life they deserve.,0
+canada_2005_InternationalPolicyStatementDefence,177,"Naval Air Station Sigonella, Italy—A pilot of a CP-140 Aurora flown by 405 Maritime Patrol Squadron from 14 Wing Greenwood, N.S.",0
+canada_2005_InternationalPolicyStatementDefence,178,"With this expansion, the Canadian Forces will have greater capacity to participate in challenging international operations anywhere in the world, especially in failed and failing states.",0
+canada_2005_InternationalPolicyStatementDefence,179,"The land forces, for example, which will receive the vast majority of this increase, will effectively double their capacity to",0
+canada_2005_InternationalPolicyStatementDefence,180,undertake operations overseas.,0
+canada_2005_InternationalPolicyStatementDefence,181,"Once this expansion is completed, the Canadian Forces will be able to continuously sustain up to 5,000 personnel on international operations.",0
+canada_2005_InternationalPolicyStatementDefence,182,"These new Regular and Reserve personnel will also help the Canadian Forces better respond to domestic crises, such as natural disasters and terrorist attacks.",0
+canada_2005_InternationalPolicyStatementDefence,183,TRANSFORMATION,0
+canada_2005_InternationalPolicyStatementDefence,184,"At the same time, the Canadian Forces will pursue their transformation efforts with renewed vigour and focus.",0
+canada_2005_InternationalPolicyStatementDefence,185,"As part of this process, the military will acquire new technologies and equipment in order to operate effectively in today’s challenging security environment alongside our allies and other government and nongovernmental agencies.",0
+canada_2005_InternationalPolicyStatementDefence,186,"The Government has provided significant new resources that will, among other things, improve the Canadian Forces’ deployability, their surveillance and weapons systems, and their ability to lead and sustain operations.",0
+canada_2005_InternationalPolicyStatementDefence,187,"Transformation, however, is not just about technology and equipment modernization.",0
+canada_2005_InternationalPolicyStatementDefence,188,It will require a fundamental change to the culture of our military to ensure a fully integrated and unified approach to operations.,0
+canada_2005_InternationalPolicyStatementDefence,189,"This will require new command and operational structures, including the creation of a national operational command headquarters (Canada Command), and fresh thinking surrounding concepts and doctrine.",0
+canada_2005_InternationalPolicyStatementDefence,190,"It will mean introducing new capabilities, while using existing ones in different and innovative ways.",0
+canada_2005_InternationalPolicyStatementDefence,191,"Above all, it will put a premium on having in place the right people with the right skills to get the job done.",0
+canada_2005_InternationalPolicyStatementDefence,192,They will provide both the ideas and the leadership to help propel the Canadian Forces into the future.,0
+canada_2005_InternationalPolicyStatementDefence,193,LOOKING AHEAD,0
+canada_2005_InternationalPolicyStatementDefence,194,The Government has put in place a sustainable defence program to implement this policy.,0
+canada_2005_InternationalPolicyStatementDefence,195,New investments will support the expansion of the Canadian Forces and enhance operational sustainability through,0
+canada_2005_InternationalPolicyStatementDefence,196,"improvements in such areas as training, health care, infrastructure, and spare parts and maintenance.",0
+canada_2005_InternationalPolicyStatementDefence,197,They will also lay the foundation for further transformation and modernization efforts.,0
+canada_2005_InternationalPolicyStatementDefence,198,National Defence will publish a paper in the coming months detailing the capabilities and force structure required to implement the strategy described in this document.,0
+canada_2005_InternationalPolicyStatementDefence,199,This policy is the right one for Canadians.,0
+canada_2005_InternationalPolicyStatementDefence,200,"In the face of unmistakable threats to our security, it identifies clear priorities for our men and women in uniform and their civilian counterparts, and sets a new course for a more effective and more relevant military in the coming years.",0
+canada_2005_InternationalPolicyStatementDefence,201,"The Canadian Forces will protect Canadians at home, work closely with the United States in the defence of the continent, and deploy around the world with our friends and allies as part of a multilateral approach to international problems.",0
+canada_2005_InternationalPolicyStatementDefence,202,The Government has listened to Canadians in the development of this policy.,0
+canada_2005_InternationalPolicyStatementDefence,203,"The statement builds on previous public consultations, including those carried out during the 2002-03 Defence Update, and takes account of the opinions expressed by stakeholders and parliamentary committees in numerous reports over the last several years.",0
+canada_2005_InternationalPolicyStatementDefence,204,The Minister of National Defence has also met with key defence experts.,0
+canada_2005_InternationalPolicyStatementDefence,205,"The Government now looks forward to hearing the views of the House of Commons and Senate defence committees and, of course, the Canadian people, on the initiatives set out in the following pages.",0
+canada_2005_InternationalPolicyStatementDefence,206,AT THE BEGINNING OF THE 21ST CENTURY,0
+canada_2005_InternationalPolicyStatementDefence,207,t has been just over 15 years since the collapse of the Berlin Wall.,0
+canada_2005_InternationalPolicyStatementDefence,208,The prospect of a global conflict involving the major I,0
+canada_2005_InternationalPolicyStatementDefence,209,"powers is still remote, and there remains no Soviet-type military threat to Canadian territory.",0
+canada_2005_InternationalPolicyStatementDefence,210,"These concerns disappeared from view during the 1990s, only to be replaced by new and more complex threats that have proved difficult to address.",0
+canada_2005_InternationalPolicyStatementDefence,211,"Failed and failing states have resulted in civil wars, humanitarian catastrophes and regional instability.",0
+canada_2005_InternationalPolicyStatementDefence,212,Terrorism has emerged as a global threat.,0
+canada_2005_InternationalPolicyStatementDefence,213,"The international community has struggled to respond to immediate crises and to develop workable strategies for long-term security problems, including the spread of weapons of mass destruction.",0
+canada_2005_InternationalPolicyStatementDefence,214,"Long-standing tensions remain in the Middle East, Africa and Asia, with many conflicts seemingly immune to permanent negotiated settlements.",0
+canada_2005_InternationalPolicyStatementDefence,215,"Kabul, Afghanistan—An infantry private on guard while desks and supplies are delivered to a school.",0
+canada_2005_InternationalPolicyStatementDefence,216,The 2001 attacks on New York and Washington reset the international security agenda.,0
+canada_2005_InternationalPolicyStatementDefence,217,"They have also raised the profile of domestic security, and the defence of the continent that we share with the United States.",0
+canada_2005_InternationalPolicyStatementDefence,218,"An increasingly interdependent world has tightened the links between international and domestic security, and developments abroad can affect the safety of Canadians in unprecedented ways.",0
+canada_2005_InternationalPolicyStatementDefence,219,Today’s front lines stretch from the streets of Kabul to the rail lines of Madrid to our own Canadian cities.,0
+canada_2005_InternationalPolicyStatementDefence,220,The Government has made a commitment to respond to potential threats to Canadian security before they reach our shores.,0
+canada_2005_InternationalPolicyStatementDefence,221,The fluid nature of the international security environment makes it difficult to predict the precise threats that we might face even five years from now.,0
+canada_2005_InternationalPolicyStatementDefence,222,"Nevertheless, in order to concentrate our efforts in areas where Canada can make a difference, the Government has decided to focus on failed and failing states.",0
+canada_2005_InternationalPolicyStatementDefence,223,FAILED AND FAILING STATES,0
+canada_2005_InternationalPolicyStatementDefence,224,"Whether in Somalia, Afghanistan, Haiti or Sudan, the past 15 years have confronted us with the concept and consequences of failed and failing states.",0
+canada_2005_InternationalPolicyStatementDefence,225,The inability,0
+canada_2005_InternationalPolicyStatementDefence,226,"of governments in these countries, and others like them, to maintain political authority, to provide security and other basic services, and to protect essential human rights has trapped millions of vulnerable civilians in a cycle of misery, poverty and violence.",0
+canada_2005_InternationalPolicyStatementDefence,227,"With environmental pressures, resource scarcity, pandemic disease and urbanization added to the mix, this problem will remain with us well into the future.",0
+canada_2005_InternationalPolicyStatementDefence,228,Failed and failing states pose a dual challenge for Canada.,0
+canada_2005_InternationalPolicyStatementDefence,229,"In the first instance, the suffering that these situations create is an affront to Canadian values.",0
+canada_2005_InternationalPolicyStatementDefence,230,"Beyond this, they also plant the seeds of threats to regional and global security.",0
+canada_2005_InternationalPolicyStatementDefence,231,"They generate refugee flows that threaten the stability of their neighbours, and create new political problems for their regions.",0
+canada_2005_InternationalPolicyStatementDefence,232,"More ominously, the impotence of their governing structures makes them potential breeding grounds or safe havens for terrorism and organized crime.",0
+canada_2005_InternationalPolicyStatementDefence,233,TERRORISM,0
+canada_2005_InternationalPolicyStatementDefence,234,"The attacks of September 11, 2001, ushered in a global campaign against terrorists and those who support their actions.",0
+canada_2005_InternationalPolicyStatementDefence,235,This campaign is an international effort that draws on contributions from many countries.,0
+canada_2005_InternationalPolicyStatementDefence,236,It is also,0
+canada_2005_InternationalPolicyStatementDefence,237,AT THE BEGINNING OF THE 21ST CENTURY,0
+canada_2005_InternationalPolicyStatementDefence,238,"multi-faceted, with political, military and economic dimensions that engage the armed forces, as well as the law-enforcement, intelligence and financial communities.",0
+canada_2005_InternationalPolicyStatementDefence,239,The focus of the current campaign is on al-Qaeda and like-minded groups.,0
+canada_2005_InternationalPolicyStatementDefence,240,We have witnessed the willingness and ability of this network and its affiliates to inflict mass civilian casualties.,0
+canada_2005_InternationalPolicyStatementDefence,241,"The attacks since September 11—in Madrid, Istanbul, Bali, Mombasa and elsewhere—have shown that all states and societies, including Canada, are a potential target.",0
+canada_2005_InternationalPolicyStatementDefence,242,"The international campaign has weakened al-Qaeda, damaged its organizational structure, and eliminated some of its key personnel.",0
+canada_2005_InternationalPolicyStatementDefence,243,"Coalition and NATO operations in Afghanistan have deprived the network of its most effective base, including training and laboratory facilities.",0
+canada_2005_InternationalPolicyStatementDefence,244,The Afghan example may serve as a warning to other countries to think twice before sheltering terrorists.,0
+canada_2005_InternationalPolicyStatementDefence,245,But we have not seen the end of terrorism as a threat to international peace and security.,0
+canada_2005_InternationalPolicyStatementDefence,246,"The disruption of al-Qaeda’s leadership has not led to the elimination of all of its prominent figures, its global links, or its support of local insurgents and other sympathetic groups.",0
+canada_2005_InternationalPolicyStatementDefence,247,"Moreover, related terrorist networks, which retain effective ways to transmit their message, continue to attract new recruits.",0
+canada_2005_InternationalPolicyStatementDefence,248,"Evidence persists that major attacks against Western countries and interests are likely, and the scenarios being discussed include the use of weapons of mass destruction.",0
+canada_2005_InternationalPolicyStatementDefence,249,WEAPONS OF MASS DESTRUCTION,0
+canada_2005_InternationalPolicyStatementDefence,250,"Chemical, biological, radiological and nuclear weapons, and their means of delivery, continue to spread.",0
+canada_2005_InternationalPolicyStatementDefence,251,"A number of states have, or are seeking, these capabilities in an effort to gain international prestige, deter adversaries or strengthen their relative positions in regional disputes.",0
+canada_2005_InternationalPolicyStatementDefence,252,Dangerous states and terrorist groups have sought these weapons in an attempt to offset the conventional military superiority of developed countries or intimidate civilian populations.,0
+canada_2005_InternationalPolicyStatementDefence,253,"In their quest to acquire such weapons, they have been aided by states that exploit treaties intended to promote the peaceful use of technology, and by illicit commercial networks with access to materials and know-how.",0
+canada_2005_InternationalPolicyStatementDefence,254,"There has been some progress in arms control, including landmark agreements such as the 2002 Strategic Offensive Reductions Treaty that will dramatically shrink U.S. and Russian operational nuclear forces.",0
+canada_2005_InternationalPolicyStatementDefence,255,"The bulk of the international community supports the existing non-proliferation regime, anchored in traditional instruments such as the Nuclear Non-Proliferation Treaty of 1968.",0
+canada_2005_InternationalPolicyStatementDefence,256,"There have also been new initiatives such as the G8 Global Partnership Program, which aims to prevent the spread of materials and expertise related to weapons of mass destruction from the former Soviet Union, and the Proliferation Security Initiative, which seeks to interdict the traffic in similar materials and their means of delivery.",0
+canada_2005_InternationalPolicyStatementDefence,257,"That said, the international arms control framework remains under pressure.",0
+canada_2005_InternationalPolicyStatementDefence,258,"Not all nations are supportive, and a number of agreements have no legally binding or enforcement mechanisms.",0
+canada_2005_InternationalPolicyStatementDefence,259,REGIONAL FLASHPOINTS,0
+canada_2005_InternationalPolicyStatementDefence,260,A number of long-standing “hot spots” persist around the globe.,0
+canada_2005_InternationalPolicyStatementDefence,261,"Although they are unlikely to erupt into major regional wars in the near future, the possibility cannot be discounted.",0
+canada_2005_InternationalPolicyStatementDefence,262,North Korea’s nuclear brinkmanship and ongoing tensions between Taiwan and China remain serious concerns in the region.,0
+canada_2005_InternationalPolicyStatementDefence,263,"Despite recent positive developments, the confrontation between India and Pakistan has not yet been resolved.",0
+canada_2005_InternationalPolicyStatementDefence,264,"The situation in the Middle East, whether in the form of the Israeli-Palestinian dispute, instability in Iraq, or Iran’s nuclear ambitions, continues to have a significant impact on international security.",0
+canada_2005_InternationalPolicyStatementDefence,265,CONCLUSION,0
+canada_2005_InternationalPolicyStatementDefence,266,"Today’s international security environment poses complex challenges, whether in the form of failed and failing states, global terrorism, the spread of weapons of mass destruction or ongoing regional tensions.",0
+canada_2005_InternationalPolicyStatementDefence,267,"Canada, working in close partnership with friends and allies, must do its part to confront them.",0
+canada_2005_InternationalPolicyStatementDefence,268,"To this end, the Government will pursue an integrated strategy that draws on Canada’s diplomatic, development and defence resources.",0
+canada_2005_InternationalPolicyStatementDefence,269,This includes a central role for the Canadian Forces.,0
+canada_2005_InternationalPolicyStatementDefence,270,"o operate effectively in the evolving security environment, the Canadian Forces require a clear vision for the future.",0
+canada_2005_InternationalPolicyStatementDefence,271,With this policy T,0
+canada_2005_InternationalPolicyStatementDefence,272,"statement, and the investments included in Budget 2005, the Government is setting a course that will guide the military in its transformation over the long term.",0
+canada_2005_InternationalPolicyStatementDefence,273,"In devising this strategy, the Government has carefully examined the Canadian Forces’ recent experience, both at home and overseas.",0
+canada_2005_InternationalPolicyStatementDefence,274,Identifying the key operational,0
+canada_2005_InternationalPolicyStatementDefence,275,trends that are likely to continue in the future is critical to determining the kind of military forces Canada will require to meet the security challenges of a new century.,0
+canada_2005_InternationalPolicyStatementDefence,276,OPERATIONAL TEMPO,0
+canada_2005_InternationalPolicyStatementDefence,277,The operational tempo of the Canadian Forces over the last decade has been demanding for our men and women in uniform.,0
+canada_2005_InternationalPolicyStatementDefence,278,"Since 1990, the number of OPERATIONAL TEMPO",0
+canada_2005_InternationalPolicyStatementDefence,279,This term refers to the number and size of missions undertaken by a military force relative to its strength.,0
+canada_2005_InternationalPolicyStatementDefence,280,It also takes into account the complexity and length of these operations.,0
+canada_2005_InternationalPolicyStatementDefence,281,"A high operational tempo, therefore, indicates a significant number of sizeable, ongoing deployments to multiple theatres.",0
+canada_2005_InternationalPolicyStatementDefence,282,The graph below shows the increasing operational tempo of the Canadian Forces since 1990.,0
+canada_2005_InternationalPolicyStatementDefence,283,"As recently as May 2004, Canada ranked second among NATO nations in the percentage of personnel deployed on multinational operations and sixth in terms of total numbers.",0
+canada_2005_InternationalPolicyStatementDefence,284,"100,000",0
+canada_2005_InternationalPolicyStatementDefence,285,"90,000",0
+canada_2005_InternationalPolicyStatementDefence,286,"20,000",0
+canada_2005_InternationalPolicyStatementDefence,287,"18,000",0
+canada_2005_InternationalPolicyStatementDefence,288,"80,000",0
+canada_2005_InternationalPolicyStatementDefence,289,"70,000",0
+canada_2005_InternationalPolicyStatementDefence,290,"16,000",0
+canada_2005_InternationalPolicyStatementDefence,291,"14,000",0
+canada_2005_InternationalPolicyStatementDefence,292,"60,000",0
+canada_2005_InternationalPolicyStatementDefence,293,"50,000",0
+canada_2005_InternationalPolicyStatementDefence,294,"12,000",0
+canada_2005_InternationalPolicyStatementDefence,295,"10,000",0
+canada_2005_InternationalPolicyStatementDefence,296,"40,000",0
+canada_2005_InternationalPolicyStatementDefence,297,"30,000",0
+canada_2005_InternationalPolicyStatementDefence,298,"8,000",0
+canada_2005_InternationalPolicyStatementDefence,299,"6,000",0
+canada_2005_InternationalPolicyStatementDefence,300,"20,000",0
+canada_2005_InternationalPolicyStatementDefence,301,"10,000",0
+canada_2005_InternationalPolicyStatementDefence,302,"4,000",0
+canada_2005_InternationalPolicyStatementDefence,303,"2,000",0
+canada_2005_InternationalPolicyStatementDefence,304,0,0
+canada_2005_InternationalPolicyStatementDefence,305,Personnel Operational Tempo to Overall Strength 1980-2004 Increasing Demand vs Falling Capacity,0
+canada_2005_InternationalPolicyStatementDefence,306,Cold War Post-Cold War,0
+canada_2005_InternationalPolicyStatementDefence,307,Fall of the Berlin Wall,0
+canada_2005_InternationalPolicyStatementDefence,308,Fiscal Year,0
+canada_2005_InternationalPolicyStatementDefence,309,0,0
+canada_2005_InternationalPolicyStatementDefence,310,Cold War Post-Cold War,0
+canada_2005_InternationalPolicyStatementDefence,311,Fall of the Berlin Wall,0
+canada_2005_InternationalPolicyStatementDefence,312,operations in which our military has participated has tripled compared to the period between 1945 and 1989.,0
+canada_2005_InternationalPolicyStatementDefence,313,"The number of personnel deployed on foreign operations has frequently exceeded the sustainable ceiling of 4,000 set in the 1994 Defence White Paper.",0
+canada_2005_InternationalPolicyStatementDefence,314,"At the same time, it was not anticipated that the Canadian Forces would so often deploy simultaneously and for lengthy periods to so many theatres around the globe.",0
+canada_2005_InternationalPolicyStatementDefence,315,"All this led to an over-stretch of our armed forces, particularly for many smaller, specialized occupations such as engineers and doctors.",0
+canada_2005_InternationalPolicyStatementDefence,316,"This, in turn, affected the military’s ability to sustain operations and the quality of life of our men and women in uniform and their families.",0
+canada_2005_InternationalPolicyStatementDefence,317,"Indeed, the strain of our military’s operational tempo has created a new generation of Canadian Forces veterans—those who have served in the many complex peace support operations of recent years.",0
+canada_2005_InternationalPolicyStatementDefence,318,Recognition of the problems facing these new veterans—such as Post-Traumatic Stress Disorder— has led the Department and the Forces to work closely with Veterans Affairs Canada toward developing a modern version of the Veterans’ Charter.,0
+canada_2005_InternationalPolicyStatementDefence,319,The challenges of adapting to the demands of the postCold War operational environment have not been unique to the Canadian Forces—other Western militaries experienced similar problems.,0
+canada_2005_InternationalPolicyStatementDefence,320,"The Government, with the recent budget, has recognized that the level of funding provided to the Canadian Forces during the past decade can no longer support the level of operational activity that we have come to expect, while also paving the way for transformation.",0
+canada_2005_InternationalPolicyStatementDefence,321,INTERNATIONAL OPERATIONS,0
+canada_2005_InternationalPolicyStatementDefence,322,The range of Canadian Forces’ international missions in recent years has been striking.,0
+canada_2005_InternationalPolicyStatementDefence,323,It has included highprofile operations such as the campaign against terrorism and the deployment of the Disaster Assistance Response Team (DART) to countries such as Sri Lanka that have been devastated by natural disasters.,0
+canada_2005_InternationalPolicyStatementDefence,324,"It has also covered operations that did not command the same public attention but were nonetheless important, from enforcing sanctions to carrying out conventional arms control inspections.",0
+canada_2005_InternationalPolicyStatementDefence,325,"Joint Task Force 2, the Canadian Forces special operations and counterterrorism unit.",0
+canada_2005_InternationalPolicyStatementDefence,326,Certain operational trends have emerged during this period.,0
+canada_2005_InternationalPolicyStatementDefence,327,"With a few exceptions, most of the Canadian Forces’ major operations have borne no resemblance to the traditional peacekeeping model of lightly armed observers supervising a negotiated ceasefire.",0
+canada_2005_InternationalPolicyStatementDefence,328,"Missions are now far more complex and dangerous, with our troops frequently deployed to failed and failing states such as Haiti and Afghanistan where there is little if any peace to keep.",0
+canada_2005_InternationalPolicyStatementDefence,329,"As part of these operations, they have been confronted with new dangers, from rare diseases, to civil disorder, to clashes with irregular forces in urban areas.",0
+canada_2005_InternationalPolicyStatementDefence,330,Military experts have compared today’s complex and chaotic operational environment to a “three-block war.”,0
+canada_2005_InternationalPolicyStatementDefence,331,"This term speaks to the increasing overlap in the missions armed forces are being asked to carry out at any one time, and the resulting need for integrated operations.",0
+canada_2005_InternationalPolicyStatementDefence,332,"Our land forces could be engaged in combat operations against well-armed militia forces in one city block, stabilization operations in the next block, and humanitarian relief and reconstruction two blocks over.",0
+canada_2005_InternationalPolicyStatementDefence,333,"Transition from one type of operation to another often happens in the blink of an eye, with little time to react.",0
+canada_2005_InternationalPolicyStatementDefence,334,"At the same time, our naval forces in adjacent coastal areas might be supporting troops ashore while enforcing a maritime exclusion zone, and our air forces could be flying in supplies and humanitarian aid, while standing by to directly engage a determined opponent.",0
+canada_2005_InternationalPolicyStatementDefence,335,"The Balkans and Afghanistan provided an initial glimpse of this environment, and the skills of highly professional forces have been required to carry out what have become increasingly integrated operations.",0
+canada_2005_InternationalPolicyStatementDefence,336,"The Canadian Forces have gained a well-deserved reputation in these types of missions, bringing to bear the full range of their military expertise.",0
+canada_2005_InternationalPolicyStatementDefence,337,"While these complex peace support operations have become more common, so too have full-scale combat missions.",0
+canada_2005_InternationalPolicyStatementDefence,338,"For example, Canadian CF-18 aircraft played a significant role in the 1999 air campaign against the Federal Republic of Yugoslavia.",0
+canada_2005_InternationalPolicyStatementDefence,339,"And, during the deployment to Kandahar in 2002, our land and special operations forces were involved in numerous combat operations alongside allied forces, hunting down members of the Taliban and al-Qaeda in the Afghan mountains.",0
+canada_2005_InternationalPolicyStatementDefence,340,"As part of the same campaign against terrorism, Canadian ships deployed to the Persian Gulf region, protecting and supporting other allied navies and hailing and boarding vessels of interest to prevent al-Qaeda and Taliban members from escaping the region by sea.",0
+canada_2005_InternationalPolicyStatementDefence,341,"Sea King helicopters, Airbus and Hercules transports, and Aurora long-range patrol aircraft also provided critical support to Canadian and coalition forces.",0
+canada_2005_InternationalPolicyStatementDefence,342,"As this operational environment has evolved, the Canadian Forces have had to work more closely with their allied counterparts.",0
+canada_2005_InternationalPolicyStatementDefence,343,They have made enormous strides in this direction.,0
+canada_2005_InternationalPolicyStatementDefence,344,"Today, our ships integrate seamlessly with U.S. Navy formations.",0
+canada_2005_InternationalPolicyStatementDefence,345,"As part of the air campaign in Kosovo, our aircrews worked hand-in-glove with those of other NATO forces.",0
+canada_2005_InternationalPolicyStatementDefence,346,"And in Afghanistan, our land and special operations forces proved their mettle with the best in the world.",0
+canada_2005_InternationalPolicyStatementDefence,347,Interoperability—the ability of armed forces to work together effectively on operations—will remain an essential ingredient in future multinational operations.,0
+canada_2005_InternationalPolicyStatementDefence,348,"The flexibility, competence and professionalism of the Canadian Forces have not been lost on",0
+canada_2005_InternationalPolicyStatementDefence,349,"Ampara region, Sri Lanka—A member of the Disaster Assistance Response Team clears rubble at a school damaged by the tsunami of December 26, 2004.",0
+canada_2005_InternationalPolicyStatementDefence,350,Canada’s allies.,0
+canada_2005_InternationalPolicyStatementDefence,351,"This explains why our military continues to be one of the first to be called upon to participate in international missions, and why Canadians are often asked to fill the most demanding command and staff positions.",0
+canada_2005_InternationalPolicyStatementDefence,352,The Canadian Forces’ ability to work in both of our official languages has also enhanced their reputation abroad.,0
+canada_2005_InternationalPolicyStatementDefence,353,"Their bilingual expertise enables them to operate equally effectively in countries of la Francophonie, such as Haiti, or in Commonwealth states such as Sierra Leone.",0
+canada_2005_InternationalPolicyStatementDefence,354,The challenges involved in rebuilding countries devastated by war or internal strife are enormous and cannot be handled by military forces alone.,0
+canada_2005_InternationalPolicyStatementDefence,355,"Instead, they demand the involvement of other government departments and non-governmental organizations.",0
+canada_2005_InternationalPolicyStatementDefence,356,"Canada’s recent experience in Afghanistan points to the ongoing need for close collaboration between National Defence, Foreign Affairs and the Canadian International Development Agency in pursuit of common objectives.",0
+canada_2005_InternationalPolicyStatementDefence,357,For peace and reconstruction,0
+canada_2005_InternationalPolicyStatementDefence,358,"Kananaskis County, Alta.—A gunner on guard at an Air Defence Anti-Tank System (ADATS) emplacement during the G8 summit of 2002.",0
+canada_2005_InternationalPolicyStatementDefence,359,"efforts to take root, effective cooperation with local governments is also essential.",0
+canada_2005_InternationalPolicyStatementDefence,360,RECENT DOMESTIC OPERATIONS,0
+canada_2005_InternationalPolicyStatementDefence,361,"While dealing with a high operational tempo overseas, the Canadian Forces have also had to contend with demands at home that have been heavier than at any time since the end of the Second World War.",0
+canada_2005_InternationalPolicyStatementDefence,362,"They have responded in impressive fashion, and reassured Canadians that they are ready to answer the call for help at a moment’s notice.",0
+canada_2005_InternationalPolicyStatementDefence,363,"During the past 10 years, the Canadian Forces have conducted thousands of sovereignty and search and rescue missions.",0
+canada_2005_InternationalPolicyStatementDefence,364,"They have assisted other government departments in deterring illegal fishing, countering drug smuggling, intercepting ships carrying illegal migrants and protecting our environment.",0
+canada_2005_InternationalPolicyStatementDefence,365,"In addition, the Forces have helped civilian authorities respond to",0
+canada_2005_InternationalPolicyStatementDefence,366,"natural disasters and other incidents, including floods, ice storms, forest fires, hurricanes, plane crashes and the Year 2000 transition.",0
+canada_2005_InternationalPolicyStatementDefence,367,"They also deployed more than 5,000 personnel, as well as air defence weapons, CF-18 fighters, Hercules transport aircraft and helicopters, in support of the 2002 G8 Summit in Kananaskis.",0
+canada_2005_InternationalPolicyStatementDefence,368,"Finally, as part of their North American Aerospace Defence Command (NORAD) commitment, Canadian Forces fighter aircraft have increased their patrols to ensure the safety of our skies following the attacks of September 11.",0
+canada_2005_InternationalPolicyStatementDefence,369,The Canadian Forces have played an important role in asserting Canadian sovereignty in the North.,0
+canada_2005_InternationalPolicyStatementDefence,370,"Today, their activities include the work of Northern Area Headquarters in Yellowknife, the operation of the signals facility at Alert, overflights by our long-range patrol and Twin Otter aircraft, and periodic exercises.",0
+canada_2005_InternationalPolicyStatementDefence,371,"The Canadian Rangers, part-time Reservists who provide a military presence in remote, isolated and coastal communities in the North, report unusual activities or sightings, and conduct surveillance or sovereignty patrols as required.",0
+canada_2005_InternationalPolicyStatementDefence,372,LOOKING TO THE FUTURE: A NEW VISION FOR THE CANADIAN FORCES,0
+canada_2005_InternationalPolicyStatementDefence,373,There will be no decline in the demand for the Canadian Forces overseas.,0
+canada_2005_InternationalPolicyStatementDefence,374,"The UN and NATO value well-trained and experienced armed forces, and Western nations, including Canada, have been frequently called upon to provide the modern, robust forces required for the kinds of operations that have taken place in Kosovo, Haiti and Afghanistan.",0
+canada_2005_InternationalPolicyStatementDefence,375,Nor can we expect that the demands on the Canadian Forces at home will decrease.,0
+canada_2005_InternationalPolicyStatementDefence,376,"Indeed, given the changed context of domestic and continental security, the military may be asked to increase its support to other government departments and agencies to enhance the protection of Canadians, our territory, and our air and maritime approaches.",0
+canada_2005_InternationalPolicyStatementDefence,377,"In this environment, Canada will continue to maintain modern, combat-capable maritime, land, air and special operations forces.",0
+canada_2005_InternationalPolicyStatementDefence,378,"Given their nationwide presence and specific skills, the Reserves will remain an essential part of our overall national military posture.",0
+canada_2005_InternationalPolicyStatementDefence,379,The ability to respond to the challenge of failed and failing states will serve as a benchmark for the Canadian Forces.,0
+canada_2005_InternationalPolicyStatementDefence,380,"While this focus will not see the Forces replicate every function of the world’s premier militaries, the task of restoring order to war zones will require Canada to maintain armed forces with substantial capabilities.",0
+canada_2005_InternationalPolicyStatementDefence,381,"These same capabilities will also enable the Canadian Forces to respond to other international contingencies, providing insurance against unexpected developments in an ever-changing world.",0
+canada_2005_InternationalPolicyStatementDefence,382,Making a difference means being able to work with others.,0
+canada_2005_InternationalPolicyStatementDefence,383,"The Canadian Forces will further improve their ability to operate effectively with the armed forces Kandahar, Afghanistan—Canadian soldiers take over a patrol area from Americans.",0
+canada_2005_InternationalPolicyStatementDefence,384,of our allies.,0
+canada_2005_InternationalPolicyStatementDefence,385,Maintaining this high level of interoperability will strengthen the confidence,0
+canada_2005_InternationalPolicyStatementDefence,386,"The key to this more effective, relevant and responsive",0
+canada_2005_InternationalPolicyStatementDefence,387,"that other countries have in us as a reliable partner,",0
+canada_2005_InternationalPolicyStatementDefence,388,force is the transformation process on which the,0
+canada_2005_InternationalPolicyStatementDefence,389,and enhance our credibility on the world stage.,0
+canada_2005_InternationalPolicyStatementDefence,390,The,0
+canada_2005_InternationalPolicyStatementDefence,391,Canadian Forces are now embarked.,0
+canada_2005_InternationalPolicyStatementDefence,392,"Forces will also enhance their ability to work with government and non-governmental organizations at all levels, at home and abroad.",0
+canada_2005_InternationalPolicyStatementDefence,393,IMPLEMENTING THE VISION: CANADIAN FORCES,0
+canada_2005_InternationalPolicyStatementDefence,394,"Our military will become more effective, relevant and responsive, and its profile and ability to provide TRANSFORMATION leadership at home and abroad will be increased.",0
+canada_2005_InternationalPolicyStatementDefence,395,Transformation will require the Canadian Forces to:,0
+canada_2005_InternationalPolicyStatementDefence,396,- The Forces will become more effective by better,0
+canada_2005_InternationalPolicyStatementDefence,397,- adopt a fully integrated and unified approach to,0
+canada_2005_InternationalPolicyStatementDefence,398,"integrating maritime, land, air and special",0
+canada_2005_InternationalPolicyStatementDefence,399,"operations, by:",0
+canada_2005_InternationalPolicyStatementDefence,400,operations forces.,0
+canada_2005_InternationalPolicyStatementDefence,401,The overall goal will be “focused effects”: the ability to deploy the right mix of forces,0
+canada_2005_InternationalPolicyStatementDefence,402,"- transforming their command structure, which will",0
+canada_2005_InternationalPolicyStatementDefence,403,"to the right place, at the right time, producing the",0
+canada_2005_InternationalPolicyStatementDefence,404,include changing how they organize,0
+canada_2005_InternationalPolicyStatementDefence,405,right result.,0
+canada_2005_InternationalPolicyStatementDefence,406,"themselves for operations, thereby enhancing their ability to deploy at home and abroad.",0
+canada_2005_InternationalPolicyStatementDefence,407,"- The Forces will become more relevant, both at",0
+canada_2005_InternationalPolicyStatementDefence,408,Modifications to domestic command and,0
+canada_2005_InternationalPolicyStatementDefence,409,home and abroad.,0
+canada_2005_InternationalPolicyStatementDefence,410,They will adapt their capabilities,0
+canada_2005_InternationalPolicyStatementDefence,411,control will be especially significant.,0
+canada_2005_InternationalPolicyStatementDefence,412,As the,0
+canada_2005_InternationalPolicyStatementDefence,413,"and force structure to deal, in particular, with",0
+canada_2005_InternationalPolicyStatementDefence,414,Forces begin to treat Canada as an integrated,0
+canada_2005_InternationalPolicyStatementDefence,415,threats that arise from the kind of instability that,0
+canada_2005_InternationalPolicyStatementDefence,416,"theatre of operations, they will establish Canada",0
+canada_2005_InternationalPolicyStatementDefence,417,"we have seen abroad, especially in failed states.",0
+canada_2005_InternationalPolicyStatementDefence,418,"Command, a single operational command",0
+canada_2005_InternationalPolicyStatementDefence,419,"- The Forces will become more responsive by headquarters that will enable them to more enhancing their ability to act quickly in the event of effectively meet their fundamental responsibility crises, whether in Canada or around the world.",0
+canada_2005_InternationalPolicyStatementDefence,420,"to protect Canadians at home; and They will arrive on the scene faster, make a rapid - establishing fully integrated units capable of a transition to operations once there, move more timely, focused and effective response to foreign effectively within theatre, and sustain deployments, or domestic threats to Canadian security.",0
+canada_2005_InternationalPolicyStatementDefence,421,"in some cases, for extended periods.",0
+canada_2005_InternationalPolicyStatementDefence,422,"Maritime, land, air and special operations forces",0
+canada_2005_InternationalPolicyStatementDefence,423,will emphasize cooperation and teamwork at all levels to achieve a total effect greater than the sum of the individual parts;,0
+canada_2005_InternationalPolicyStatementDefence,424,- evaluate their force structure on an ongoing basis to ensure that capabilities remain relevant.,0
+canada_2005_InternationalPolicyStatementDefence,425,The status quo is not an option.,0
+canada_2005_InternationalPolicyStatementDefence,426,"The Forces will maintain or modernize those capabilities that remain valid, acquire new ones and eliminate those no longer needed.",0
+canada_2005_InternationalPolicyStatementDefence,427,This process will require clear priorities and the reallocation of budgets;,0
+canada_2005_InternationalPolicyStatementDefence,428,"- improve coordination with other government departments and interoperability with allied forces, particularly the United States, through smart investments in evolving technology and doctrinal concepts, training opportunities, and exchange and liaison programs.",0
+canada_2005_InternationalPolicyStatementDefence,429,"The Forces will also build on strong relationships with their counterparts in other agencies and countries, their professional reputation and accumulated experience in multinational operations;",0
+canada_2005_InternationalPolicyStatementDefence,430,"- update their command, control, communications, computers, intelligence, surveillance, and reconnaissance capabilities (C4ISR).",0
+canada_2005_InternationalPolicyStatementDefence,431,The rapid acquisition and sharing of information will be critical to future operations.,0
+canada_2005_InternationalPolicyStatementDefence,432,Commanders and subordinates at every level need to know what is happening before they can respond to incidents.,0
+canada_2005_InternationalPolicyStatementDefence,433,The Forces will increase the quality and quantity of information and intelligence so that they can make the timely decisions essential for success;,0
+canada_2005_InternationalPolicyStatementDefence,434,- place greater emphasis on experimentation to develop doctrine and concepts to identify which capabilities are most suitable to implement the vision.,0
+canada_2005_InternationalPolicyStatementDefence,435,"The Forces will use this process, for example, to refine the development of their unmanned aerial vehicle capability; and",0
+canada_2005_InternationalPolicyStatementDefence,436,operations and technologies are changing at breakneck speed.,0
+canada_2005_InternationalPolicyStatementDefence,437,"Professional and highly competent people, available when required and in sufficient numbers, are the Forces’ most valued resource.",0
+canada_2005_InternationalPolicyStatementDefence,438,"To this end, recruitment and retention will remain one of the Forces’ top priorities.",0
+canada_2005_InternationalPolicyStatementDefence,439,Transforming the Canadian Forces: A Focus on Integrated Operations,0
+canada_2005_InternationalPolicyStatementDefence,440,These goals demand that the Canadian Forces move beyond traditional thinking.,0
+canada_2005_InternationalPolicyStatementDefence,441,"Consequently, the operational transformation of the Canadian Forces will focus on the establishment of new joint organizations and combat structures that can meet the Government’s expectations for effectiveness, relevance and responsiveness.",0
+canada_2005_InternationalPolicyStatementDefence,442,"Specifically, the Canadian Forces will have the ability to deploy three kinds of joint formations.",0
+canada_2005_InternationalPolicyStatementDefence,443,- A Special Operations Group will be established to respond to terrorism and threats to Canadians and Canadian interests around the world.,0
+canada_2005_InternationalPolicyStatementDefence,444,"This group will include Joint Task Force 2, our special operations and counterterrorism unit; a special operations aviation capability centred on helicopters; and supporting land and maritime forces.",0
+canada_2005_InternationalPolicyStatementDefence,445,The Special Operations Group will be capable of operating as an independent unit or contributing to other joint force structures.,0
+canada_2005_InternationalPolicyStatementDefence,446,"Integrating our special operations forces in this manner will increase their impact in operations, as well as the range of options available to government",0
+canada_2005_InternationalPolicyStatementDefence,447,in the deployment of the Canadian Forces.,0
+canada_2005_InternationalPolicyStatementDefence,448,- A Standing Contingency Task Force will be established to respond rapidly to emerging crises.,0
+canada_2005_InternationalPolicyStatementDefence,449,"This high-readiness task force will be made up of existing, designated maritime, land, air and special operations elements, organized under a single integrated combat command structure.",0
+canada_2005_InternationalPolicyStatementDefence,450,"It will be ready to deploy with 10 days’ notice, and provide an initial Canadian Forces presence to work with security partners to stabilize the situation or facilitate the deployment of larger, follow-on forces should circumstances warrant.",0
+canada_2005_InternationalPolicyStatementDefence,451,- Other Mission-Specific Task Forces will be deployed as required.,0
+canada_2005_InternationalPolicyStatementDefence,452,"These task forces, which will be drawn from forces maintained at different states of readiness A member of the Joint Nuclear Biological and Chemical Defence and structured for longer deployments, Company on exercise.",0
+canada_2005_InternationalPolicyStatementDefence,453,will carry out combat and peace support operations.,0
+canada_2005_InternationalPolicyStatementDefence,454,"They will be made up of - includes a common information and maritime, land, air and special operations elements, intelligence network, along with common and could be deployed as follow-on forces to the standards and procedures; Special Operations Group, the Standing",0
+canada_2005_InternationalPolicyStatementDefence,455,- expand and enhance their information and,0
+canada_2005_InternationalPolicyStatementDefence,456,"Contingency Task Force, or as stand-alone",0
+canada_2005_InternationalPolicyStatementDefence,457,intelligence fusion capability to better assess large,0
+canada_2005_InternationalPolicyStatementDefence,458,contributions to other operations.,0
+canada_2005_InternationalPolicyStatementDefence,459,amounts of intelligence in support of military and government decision making; and Transformation Initiatives,0
+canada_2005_InternationalPolicyStatementDefence,460,"- establish a unified concepts, doctrine and",0
+canada_2005_InternationalPolicyStatementDefence,461,"The Canadian Forces—including their national assets experimentation unit that will rely on advanced (such as headquarters, surveillance, and command and simulation to develop new capabilities for the control), as well as maritime, air, land and special evolving operational environment.",0
+canada_2005_InternationalPolicyStatementDefence,462,operations forces—will proceed with specific measures to support the transformation concepts described above.,0
+canada_2005_InternationalPolicyStatementDefence,463,"With respect to special operations capabilities, the",0
+canada_2005_InternationalPolicyStatementDefence,464,Canadian Forces will:,0
+canada_2005_InternationalPolicyStatementDefence,465,"With respect to national assets, the Canadian Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,466,- enlarge Joint Task Force 2 to enhance its ability,0
+canada_2005_InternationalPolicyStatementDefence,467,to,0
+canada_2005_InternationalPolicyStatementDefence,468,"- form a unified Canadian Forces national command carry out missions at home and abroad, either alone structure and system that: or as part of the Special Operations Group;",0
+canada_2005_InternationalPolicyStatementDefence,469,"- commands and directs integrated Canadian - expand the Joint Nuclear, Biological and Chemical Forces operations at all levels, both Defence Company to better protect Canadians at domestically and internationally, home as well as Canadian Forces units deployed on",0
+canada_2005_InternationalPolicyStatementDefence,470,"- generates the required combination of domestic and international operations; and maritime, air, land, and special operations forces to respond to domestic and international - improve special operations training capabilities.",0
+canada_2005_InternationalPolicyStatementDefence,471,"contingencies, and",0
+canada_2005_InternationalPolicyStatementDefence,472,"Kabul, Afghanistan—A Sperwer unmanned aerial vehicle in flight.",0
+canada_2005_InternationalPolicyStatementDefence,473,"With respect to maritime capabilities, the Canadian Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,474,"- enhance the ability of their ships to support the Special Operations Group, and carry out littoral operations as part of the Standing Contingency Task Force and Mission-Specific Task Forces;",0
+canada_2005_InternationalPolicyStatementDefence,475,- proceed with the acquisition of ships that will be able to:,0
+canada_2005_InternationalPolicyStatementDefence,476,"- pre-position or deploy the Standing Contingency Task Force,",0
+canada_2005_InternationalPolicyStatementDefence,477,"- support land operations,",0
+canada_2005_InternationalPolicyStatementDefence,478,"- provide a sea-based national or multinational command capability,",0
+canada_2005_InternationalPolicyStatementDefence,479,"- deploy tactical unmanned aerial vehicles, and",0
+canada_2005_InternationalPolicyStatementDefence,480,- sustain naval task group operations worldwide;,0
+canada_2005_InternationalPolicyStatementDefence,481,"- complete, in the near term, the process of bringing the Victoria-class submarines into service.",0
+canada_2005_InternationalPolicyStatementDefence,482,This will provide the Canadian Forces with a flexible and highly capable platform to conduct a wide range of operations in our waters and overseas;,0
+canada_2005_InternationalPolicyStatementDefence,483,- modernize the combat systems and electronics of the Halifax-class frigates to maintain their ability to participate in Alliance and coalition operations;,0
+canada_2005_InternationalPolicyStatementDefence,484,- acquire weapon systems for surface ships to enable them to support and protect forces operating ashore; and,0
+canada_2005_InternationalPolicyStatementDefence,485,- begin to define the requirements for a new class of,0
+canada_2005_InternationalPolicyStatementDefence,486,surface ship to replace the current destroyers and frigates over the longer term.,0
+canada_2005_InternationalPolicyStatementDefence,487,"With respect to aerospace capabilities, the Canadian Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,488,- complete the modernization of the CF-18 through,0
+canada_2005_InternationalPolicyStatementDefence,489,"the acquisition of a satellite-guided air-to-ground weapons capability to reflect the increased focus on close support to ground forces, while retaining its air-to-air capability at existing levels;",0
+canada_2005_InternationalPolicyStatementDefence,490,- complete the acquisition of new maritime,0
+canada_2005_InternationalPolicyStatementDefence,491,helicopters;,0
+canada_2005_InternationalPolicyStatementDefence,492,"- acquire medium- to heavy-lift helicopters, as",0
+canada_2005_InternationalPolicyStatementDefence,493,"announced in Budget 2005, to support land and special operations missions, including transporting large numbers of personnel and heavy equipment from forward deployed bases or from a maritime platform;",0
+canada_2005_InternationalPolicyStatementDefence,494,- replace the Buffalo and Hercules aircraft used for fixed-wing search and rescue;,0
+canada_2005_InternationalPolicyStatementDefence,495,"- acquire, or ensure access to, the right mix of capabilities to meet the increasing requirements for domestic, global and in-theatre airlift;",0
+canada_2005_InternationalPolicyStatementDefence,496,- complete the modernization of the Aurora maritime patrol aircraft;,0
+canada_2005_InternationalPolicyStatementDefence,497,- complete the conversion of two Airbus aircraft into air-to-air refuellers;,0
+canada_2005_InternationalPolicyStatementDefence,498,- acquire unmanned aerial vehicles to support domestic and international operations; and,0
+canada_2005_InternationalPolicyStatementDefence,499,- pursue the use of satellites to support domestic and international operations.,0
+canada_2005_InternationalPolicyStatementDefence,500,"With respect to land capabilities, the Canadian Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,501,"- increase the size of their Regular units as part of the expansion of the Forces by 5,000 people.",0
+canada_2005_InternationalPolicyStatementDefence,502,"By increasing the “tooth-to-tail ratio”—the number of people capable of being deployed on operations compared to those in administrative overhead—the land forces will be able to more effectively support the Special Operations Group, the Standing",0
+canada_2005_InternationalPolicyStatementDefence,503,"the Special Operations Group, the Standing",0
+canada_2005_InternationalPolicyStatementDefence,504,"Contingency Task Force, and MissionSpecific Task Forces;",0
+canada_2005_InternationalPolicyStatementDefence,505,"- improve the communications, mobility, firepower and support capabilities of the light forces so they can better integrate with the Special Operations Group and more effectively contribute to the Standing Contingency Task Force and Mission-Specific Task Forces;",0
+canada_2005_InternationalPolicyStatementDefence,506,"- increase the Reserves by 3,000 people.",0
+canada_2005_InternationalPolicyStatementDefence,507,This will include:,0
+canada_2005_InternationalPolicyStatementDefence,508,"- completing Phase II of the Land Force Reserve Restructure Program (including the Medical and Communications Reserves), raising the authorized end-state to 18,500 Mobile Gun System.",0
+canada_2005_InternationalPolicyStatementDefence,509,Photo: General Dynamics Land Systems – Canada personnel.,0
+canada_2005_InternationalPolicyStatementDefence,510,This will improve the Canadian Forces’ ability to respond to domestic contingencies and address specific capabilities required for overseas deployments;,0
+canada_2005_InternationalPolicyStatementDefence,511,"- complete the acquisition and development of intelligence, surveillance and reconnaissance systems, and integrate these into other Canadian Forces and allied sensor systems; and",0
+canada_2005_InternationalPolicyStatementDefence,512,"- continue to transform into a modern, combatcapable medium-weight force, based primarily on wheeled Light Armoured Vehicles, including the Mobile Gun System and the Multi-Mission Effects Vehicle (to replace the direct-fire role of the Leopard tank), a new platform to deliver indirect fire, and a new fleet of medium transport trucks.",0
+canada_2005_InternationalPolicyStatementDefence,513,"With respect to disaster relief, the Canadian Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,514,- enhance the capabilities of the Disaster Assistance Response Team.,0
+canada_2005_InternationalPolicyStatementDefence,515,"Building on lessons learned over the past several years (including the most recent deployment to Sri Lanka), the Forces will examine ways to make the team more deployable, including by making it lighter and more modular, that is, capable of being deployed in different combinations of its component parts.",0
+canada_2005_InternationalPolicyStatementDefence,516,AND CANADIANS,0
+canada_2005_InternationalPolicyStatementDefence,517,"n the unambiguous words of the 2004 National Security Policy, “there can be no greater role, no more important obligation for a government, than I",0
+canada_2005_InternationalPolicyStatementDefence,518,the protection and safety of its citizens.”,0
+canada_2005_InternationalPolicyStatementDefence,519,"In a country as large, sparsely populated and geographically diverse as Canada, surrounded by three oceans, this has never been an easy task.",0
+canada_2005_InternationalPolicyStatementDefence,520,"Although new technologies have made monitoring and protecting our homeland easier, carrying out this fundamental responsibility remains a formidable challenge.",0
+canada_2005_InternationalPolicyStatementDefence,521,The previous section highlighted the many ways in which the Canadian Forces assisted the Government in protecting Canadians at home in the last decade—from conducting surveillance to assisting their fellow citizens in times of crisis.,0
+canada_2005_InternationalPolicyStatementDefence,522,"Beyond that, the Canadian Forces have stood ready to assist provinces and territories in maintaining or restoring law and order when it is beyond the power of civil authorities to do so.",0
+canada_2005_InternationalPolicyStatementDefence,523,"Although operations in Aid of the Civil Power have been infrequent (only four times in the past 35 years), the role of the military has been critical in every case.",0
+canada_2005_InternationalPolicyStatementDefence,524,A NEW DOMESTIC CONTEXT,0
+canada_2005_InternationalPolicyStatementDefence,525,"In the new century, however, the Canadian Forces must also be prepared to support civil authorities in dealing with terrorism, a threat that is likely to persist well into the future.",0
+canada_2005_InternationalPolicyStatementDefence,526,The Government’s response to the attacks on the World Trade Center and the Pentagon has been unequivocal and determined.,0
+canada_2005_InternationalPolicyStatementDefence,527,A series of measures set out in the 2001 Budget bolstered Canada’s national security by $7.7 billion over five years.,0
+canada_2005_InternationalPolicyStatementDefence,528,"Some of these measures were directly related to National Defence,",0
+canada_2005_InternationalPolicyStatementDefence,529,which received $1.2 billion in additional funding.,0
+canada_2005_InternationalPolicyStatementDefence,530,"For example, the Government:",0
+canada_2005_InternationalPolicyStatementDefence,531,- committed more resources to expand Joint Task Force 2;,0
+canada_2005_InternationalPolicyStatementDefence,532,"- established the Joint Nuclear, Biological and Chemical Defence Company; and",0
+canada_2005_InternationalPolicyStatementDefence,533,- improved the Communications Security Establishment’s ability to gather intelligence on possible threats to our security.,0
+canada_2005_InternationalPolicyStatementDefence,534,"More recently, the Government has taken further steps to improve domestic security, including the creation of Public Safety and Emergency Preparedness Canada and by appointing a National Security Advisor to the Prime Minister.",0
+canada_2005_InternationalPolicyStatementDefence,535,It has also developed a comprehensive and integrated strategy for addressing current and future threats to Canada under the National Security Policy.,0
+canada_2005_InternationalPolicyStatementDefence,536,"This policy identifies specific threats to Canadians, articulates our national security interests and provides a blueprint for action in numerous areas, including marine security and intelligence.",0
+canada_2005_InternationalPolicyStatementDefence,537,"Notwithstanding these measures, we cannot—and will not—relax our efforts to combat terrorism.",0
+canada_2005_InternationalPolicyStatementDefence,538,The public expects the Government to remain vigilant in protecting Canadians and defending our sovereignty and territory.,0
+canada_2005_InternationalPolicyStatementDefence,539,It will be a challenge.,0
+canada_2005_InternationalPolicyStatementDefence,540,"New threats are wide ranging and complex, and it is impossible to predict with certainty the precise forms they will take.",0
+canada_2005_InternationalPolicyStatementDefence,541,"One of the most critical security issues now facing the Government is its ability to conduct surveillance of our vast territory, airspace and maritime approaches, and to THE NATIONAL SECURITY POLICY AND DEFENCE",0
+canada_2005_InternationalPolicyStatementDefence,542,"The interdepartmental Marine Security Operations Centres being established in Halifax and Esquimalt will bring together civilian and military resources to detect, assess and respond to marine security threats.",0
+canada_2005_InternationalPolicyStatementDefence,543,"The maritime forces will also increase on-water patrols and aerial surveillance, and work even more closely with the United States in protecting and defending our coasts and territorial waters.",0
+canada_2005_InternationalPolicyStatementDefence,544,Canada’s intelligence capacity is being enhanced through the creation of an Integrated Threat Assessment Centre at the Canadian Security Intelligence Service.,0
+canada_2005_InternationalPolicyStatementDefence,545,"The Centre, which will include National Defence personnel, will more efficiently gather, assess and disseminate intelligence.",0
+canada_2005_InternationalPolicyStatementDefence,546,"The Government is also expanding the intelligence-collection, threat assessment and crisis-response capabilities of the Communications Security Establishment, and is working with the United States to establish a North American cyber-threat early warning system.",0
+canada_2005_InternationalPolicyStatementDefence,547,respond to asymmetric threats.,0
+canada_2005_InternationalPolicyStatementDefence,548,"For instance, an attack using weapons of mass destruction on one of Canada’s many ports of entry would not only threaten the safety of those who work or live in the vicinity, but also reverberate throughout North America.",0
+canada_2005_InternationalPolicyStatementDefence,549,"Similarly, although we no longer face the threat of Soviet bombers in Canadian airspace, terrorist groups may be seeking to acquire the means to strike using not only hijacked airliners, but also, possibly, crop dusters, drones, and even cruise missiles fired from container ships or other platforms off our coasts.",0
+canada_2005_InternationalPolicyStatementDefence,550,"The Government must improve how it gathers, tracks, analyzes, uses and shares information, particularly as it relates to the huge volume of air, land and sea activity within our areas of jurisdiction, and be better prepared to respond quickly and effectively to incidents.",0
+canada_2005_InternationalPolicyStatementDefence,551,National Defence will play a critical role in these efforts.,0
+canada_2005_InternationalPolicyStatementDefence,552,The demands of sovereignty and security for the Government could become even more pressing as activity in the North continues to rise.,0
+canada_2005_InternationalPolicyStatementDefence,553,"The mining of diamonds, for example, is expanding the region’s economy and spurring population growth.",0
+canada_2005_InternationalPolicyStatementDefence,554,"Air traffic over the high Arctic is increasing, and climate change could lead to more commercial vessel traffic in our northern waters.",0
+canada_2005_InternationalPolicyStatementDefence,555,"These developments will not result in the type of military threat to the North that we saw during the Cold War, but they could have long-term security implications.",0
+canada_2005_InternationalPolicyStatementDefence,556,"Although the primary responsibility for dealing with issues such as sovereignty and environmental protection, organized crime, and people and drug smuggling rests with other departments, the Canadian Forces will be affected in a number of ways.",0
+canada_2005_InternationalPolicyStatementDefence,557,"There will, for example, be a greater requirement for surveillance and control, as well as for search and rescue.",0
+canada_2005_InternationalPolicyStatementDefence,558,Adversaries could be tempted to take advantage of new opportunities unless we are prepared to deal with asymmetric threats that are staged through the North.,0
+canada_2005_InternationalPolicyStatementDefence,559,"Pangnirtung Fjord, Nunavut—The frigate HMCS Montréal during Exercise NARWHAL.",0
+canada_2005_InternationalPolicyStatementDefence,560,AND CANADIANS THE CANADIAN FORCES AND PROTECTING CANADA:,0
+canada_2005_InternationalPolicyStatementDefence,561,A NEW APPROACH,0
+canada_2005_InternationalPolicyStatementDefence,562,"In the face of these challenges, the first priority of our military will be the defence of Canada.",0
+canada_2005_InternationalPolicyStatementDefence,563,"While the Canadian Forces will continue to serve Canadians in familiar roles, including search and rescue, disaster relief and support to other government departments such as Fisheries and Oceans and Environment Canada, they will also contribute to the Government’s overall strategy to protect Canadians against the threat of terrorism.",0
+canada_2005_InternationalPolicyStatementDefence,564,"As part of this strategy, the Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,565,"- work more closely with civil authorities (at the federal, provincial and local levels) to prevent serious threats to Canada from materializing, countering these threats if prevention fails, and helping mitigate the consequences of an attack should one occur;",0
+canada_2005_InternationalPolicyStatementDefence,566,"- increase their efforts to ensure the sovereignty and security of our territory, airspace and maritime approaches, including in the Arctic;",0
+canada_2005_InternationalPolicyStatementDefence,567,"- improve the gathering, analyzing, integrating and use of information gained from a combination of maritime, land, air and space surveillance systems;",0
+canada_2005_InternationalPolicyStatementDefence,568,"- dedicate specific resources—people, training and equipment—to enhance their ability to carry out domestic roles; and",0
+canada_2005_InternationalPolicyStatementDefence,569,AND CANADIANS,0
+canada_2005_InternationalPolicyStatementDefence,570,- expand their presence across the country while improving their ability to move people and equipment more rapidly to where they are needed.,0
+canada_2005_InternationalPolicyStatementDefence,571,"To carry out these activities, the Canadian Forces will re-examine their entire approach to domestic operations.",0
+canada_2005_InternationalPolicyStatementDefence,572,"In the past, Canada has structured its military primarily for international operations, while the domestic role has been treated as a secondary consideration.",0
+canada_2005_InternationalPolicyStatementDefence,573,"At home, the military’s response has been to assemble a temporary force drawn from existing structures designed for other purposes, using the resources immediately available to the local commander.",0
+canada_2005_InternationalPolicyStatementDefence,574,"Clearly, this approach will no longer suffice.",0
+canada_2005_InternationalPolicyStatementDefence,575,"In improving their ability to respond to domestic requirements, the Forces will view Canada as a single operational area.",0
+canada_2005_InternationalPolicyStatementDefence,576,"In place of the current command structure, which is focused primarily on managing training and administration, the Canadian Forces will establish a single integrated structure that will be able to bring the best available military resources from across Canada to bear on a contingency, wherever it occurs, nationwide.",0
+canada_2005_InternationalPolicyStatementDefence,577,The new structure will be linked to a smaller number of integrated regional headquarters.,0
+canada_2005_InternationalPolicyStatementDefence,578,"This approach will take advantage of the presence that the Forces maintain across Canada, as well as the general and specialized operational competence of our personnel, both Regular and Reserve.",0
+canada_2005_InternationalPolicyStatementDefence,579,"The effects of this new approach—a new command structure, with the emphasis on being able to bring an integrated military response to a given area to maximum effect—will also be seen in the North.",0
+canada_2005_InternationalPolicyStatementDefence,580,"Through a combination of enhanced surveillance (from satellites, unmanned aerial vehicles and radars), a more visible military presence and other improved capabilities (including airlift and communications), the Canadian Forces will be better able to respond to northern contingencies, and the Government will be able to more strongly assert Canada’s interest in this vital region of the country.",0
+canada_2005_InternationalPolicyStatementDefence,581,"Pangnirtung Fjord, Nunavut, Canada—Members of HMCS Montréal’s naval boarding party during an exercise.",0
+canada_2005_InternationalPolicyStatementDefence,582,FUTURE TASKS OF THE CANADIAN FORCES,0
+canada_2005_InternationalPolicyStatementDefence,583,"To support more effectively the Government’s essential role in providing for the safety and security of Canadians, and in keeping with a fully integrated and unified approach to operations, the Canadian Forces will focus their efforts in the following areas.",0
+canada_2005_InternationalPolicyStatementDefence,584,"With respect to national assets, the Canadian Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,585,- establish a single national command structure (Canada Command) to respond to national contingencies; and,0
+canada_2005_InternationalPolicyStatementDefence,586,- enhance their relationships with civil authorities.,0
+canada_2005_InternationalPolicyStatementDefence,587,"This will include sharing information as well as developing and exercising plans, so that, in the event of a crisis, the Forces can make a timely, effective contribution to the Government’s overriding objective to protect Canadians.",0
+canada_2005_InternationalPolicyStatementDefence,588,"With respect to special operations forces, the Canadian Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,589,- enhance the national counterterrorism response force (Joint Task Force 2) to deal with emergencies in different parts of the country;,0
+canada_2005_InternationalPolicyStatementDefence,590,"- enhance the Joint Nuclear, Biological and Chemical Defence Company to support civilian first responders in reacting quickly to a major incident in Canada; and",0
+canada_2005_InternationalPolicyStatementDefence,591,AND CANADIANS,0
+canada_2005_InternationalPolicyStatementDefence,592,"Vancouver, B.C.—A CH-149 Cormorant helicopter hoists a Canadian Forces search and rescue technician from the deck of a Canadian Coast Guard ship.",0
+canada_2005_InternationalPolicyStatementDefence,593,protect the sovereignty and security of our oceans and maritime areas of jurisdiction:,0
+canada_2005_InternationalPolicyStatementDefence,594,"- provide special operations expertise to the Special Operations Group, the Standing Contingency Task Force or other MissionSpecific Task Forces in domestic emergencies.",0
+canada_2005_InternationalPolicyStatementDefence,595,The Maritime Forces (Regular and Reserve) will:,0
+canada_2005_InternationalPolicyStatementDefence,596,- place much greater emphasis on protecting Canada;,0
+canada_2005_InternationalPolicyStatementDefence,597,- implement specific National Security Policy commitments by:,0
+canada_2005_InternationalPolicyStatementDefence,598,"- leading the coordination of the onwater response to a maritime threat or a developing crisis in our Exclusive Economic Zone and along our coasts,",0
+canada_2005_InternationalPolicyStatementDefence,599,"- helping develop a common maritime picture, including by expanding the number of High Frequency Surface Wave Radars on each coast,",0
+canada_2005_InternationalPolicyStatementDefence,600,"- leading the development of fully integrated interagency Marine Security Operations Centres,",0
+canada_2005_InternationalPolicyStatementDefence,601,"- cooperating closely with other government fleets and agencies involved in the surveillance of our ocean areas,",0
+canada_2005_InternationalPolicyStatementDefence,602,"- exploring cooperation with other government agencies in monitoring our internal waters, such as the St. Lawrence Seaway and the Great Lakes, and",0
+canada_2005_InternationalPolicyStatementDefence,603,- strengthening their links with Canadian stakeholders and the appropriate U.S. departments and agencies to facilitate better maritime security cooperation;,0
+canada_2005_InternationalPolicyStatementDefence,604,"- increase their support to other government departments in protecting endangered fish stocks, monitoring illegal drug and immigration activity, conducting environmental surveillance, and carrying out search and rescue operations;",0
+canada_2005_InternationalPolicyStatementDefence,605,"- provide, when required, submarines in direct support of the Special Operations Group for operations within Canada’s ocean regions;",0
+canada_2005_InternationalPolicyStatementDefence,606,"- provide a naval task group of up to four combatant vessels on each coast, with embarked maritime helicopters and a national command component, to",0
+canada_2005_InternationalPolicyStatementDefence,607,"- one task group designated for operations as the maritime contribution to the Standing Contingency Task Force, and the other available to deploy as part of a Mission-Specific Task Force;",0
+canada_2005_InternationalPolicyStatementDefence,608,"- enhance their surveillance of and presence in Canadian areas of maritime jurisdiction, including the near-ice and ice-free waters of the Arctic; and",0
+canada_2005_InternationalPolicyStatementDefence,609,"- sustain indefinitely, on each coast, a ready-duty ship, capable of responding to national contingency or search and rescue operations in our waters and maritime approaches.",0
+canada_2005_InternationalPolicyStatementDefence,610,The Air Forces (Regular and Reserve) will:,0
+canada_2005_InternationalPolicyStatementDefence,611,- place much greater emphasis on protecting Canada.,0
+canada_2005_InternationalPolicyStatementDefence,612,"As a result, the CF-18’s primary mission will be the defence of Canada and North America.",0
+canada_2005_InternationalPolicyStatementDefence,613,This will include maintaining CF-18 readiness in accordance with NORAD requirements;,0
+canada_2005_InternationalPolicyStatementDefence,614,- examine the acquisition of additional radars to provide better coverage of population centres and vital points;,0
+canada_2005_InternationalPolicyStatementDefence,615,- increase the surveillance and control of Canadian waters and the Arctic with modernized Aurora,0
+canada_2005_InternationalPolicyStatementDefence,616,AND CANADIANS,0
+canada_2005_InternationalPolicyStatementDefence,617,"long-range maritime patrol aircraft, unmanned aerial vehicles and satellites;",0
+canada_2005_InternationalPolicyStatementDefence,618,- enhance capabilities in the North by:,0
+canada_2005_InternationalPolicyStatementDefence,619,"- replacing the Twin Otter fleet with a more modern aircraft, and",0
+canada_2005_InternationalPolicyStatementDefence,620,- considering the utility of basing search and rescue aircraft in the region;,0
+canada_2005_InternationalPolicyStatementDefence,621,"- conduct search and rescue operations with the new Cormorant helicopter, as well as new fixed wing search and rescue aircraft;",0
+canada_2005_InternationalPolicyStatementDefence,622,"- provide airlift anywhere in Canada for the deployment of the land and command elements of the Special Operations Group, the Standing Contingency Task Force, or one of the Mission-Specific Task Forces;",0
+canada_2005_InternationalPolicyStatementDefence,623,- provide a special operations aviation capability to the Special Operations Group for operations anywhere in Canada; and,0
+canada_2005_InternationalPolicyStatementDefence,624,"Pangnirtung, Nunavut—Canadian Rangers guide infantry soldiers on patrol.",0
+canada_2005_InternationalPolicyStatementDefence,625,- provide maritime and transport helicopters as the air contribution to the Standing Contingency Task Force or the Mission-Specific Task Forces.,0
+canada_2005_InternationalPolicyStatementDefence,626,The Land Forces (Regular and Reserve) will:,0
+canada_2005_InternationalPolicyStatementDefence,627,"- build on the mix of military and non-military skills resident in the Reserves (e.g., chemical, biological, radiological and nuclear response, information operations and civil-military cooperation), as well as their presence nationwide, to support civilian authorities in responding to domestic emergencies in Canada;",0
+canada_2005_InternationalPolicyStatementDefence,628,- support the Government’s sovereignty and security objectives in the North by:,0
+canada_2005_InternationalPolicyStatementDefence,629,"- improving the ability of the Canadian Rangers to communicate with other components of the Canadian Forces and government agencies, and",0
+canada_2005_InternationalPolicyStatementDefence,630,- increasing Regular Force sovereignty patrols in the region;,0
+canada_2005_InternationalPolicyStatementDefence,631,- provide forces to the Special Operations Group for domestic operations;,0
+canada_2005_InternationalPolicyStatementDefence,632,- provide forces to the Standing Contingency Task Force to respond to domestic emergencies; and,0
+canada_2005_InternationalPolicyStatementDefence,633,- provide immediate-response units to MissionSpecific Task Forces to respond to domestic crises.,0
+canada_2005_InternationalPolicyStatementDefence,634,"In the area of disaster relief, the Canadian Forces will:",0
+canada_2005_InternationalPolicyStatementDefence,635,"- provide an enhanced Disaster Assistance Response Team, or its component parts, for humanitarian assistance missions at home.",0
+canada_2005_InternationalPolicyStatementDefence,636,he United States remains Canada’s most important ally.,0
+canada_2005_InternationalPolicyStatementDefence,637,"The friendship between our two countries is unique, based on shared experiences T",0
+canada_2005_InternationalPolicyStatementDefence,638,and values and underpinned by a close economic interdependence.,0
+canada_2005_InternationalPolicyStatementDefence,639,"Our defence and security relationship is long-standing, well entrenched and as extensive as any in the world.",0
+canada_2005_InternationalPolicyStatementDefence,640,"Both Canada and the United States share the understanding, growing out of the 1940 Ogdensburg Declaration, that North America’s security is indivisible.",0
+canada_2005_InternationalPolicyStatementDefence,641,Canada has benefited immensely from its defence partnership with the United States over the years.,0
+canada_2005_InternationalPolicyStatementDefence,642,Our bilateral cooperation continues to provide us with a degree of security that we could never achieve on our own.,0
+canada_2005_InternationalPolicyStatementDefence,643,A NEW NORTH AMERICAN DEFENCE AND SECURITY CONTEXT,0
+canada_2005_InternationalPolicyStatementDefence,644,"For more than 60 years, our defence relationship has evolved to meet new and emerging threats.",0
+canada_2005_InternationalPolicyStatementDefence,645,"It may now be entering a period of change like no other, as the security of North America has taken on a new dimension in the wake of the terrorist attacks.",0
+canada_2005_InternationalPolicyStatementDefence,646,"For Canada, the United States’ more assertive role on the world stage and growing sense of vulnerability at home have implications across the socio-economic, political, diplomatic and defence spectrum.",0
+canada_2005_InternationalPolicyStatementDefence,647,"Whether within a continental or global context, developments within the U.S. will profoundly affect Canada for years to come.",0
+canada_2005_InternationalPolicyStatementDefence,648,"Indeed, Canada’s security has become more closely linked than ever to that of its southern neighbour—and vice versa.",0
+canada_2005_InternationalPolicyStatementDefence,649,"Canada’s geography is, from an American viewpoint, destined to regain the importance it lost after the end of",0
+canada_2005_InternationalPolicyStatementDefence,650,Indian Ocean—Canadian Frigate HMCS Toronto (foreground) and the United States’ warship USS Bulkeley (background) IN A CHANGING WORLD,0
+canada_2005_InternationalPolicyStatementDefence,651,the Cold War.,0
+canada_2005_InternationalPolicyStatementDefence,652,"Given our shared border and infrastructure and extensive bilateral trade, most of the new dangers to the United States are no less risks to Canada.",0
+canada_2005_InternationalPolicyStatementDefence,653,"For example, a serious terrorist incident occurring close to the Canada-U.S. border would undoubtedly threaten the physical safety of Canadians and Americans, not to mention the free flow of goods and people between our two countries on which our economy so greatly depends.",0
+canada_2005_InternationalPolicyStatementDefence,654,"The United States, with its increased focus on homeland security, has already demonstrated that it is prepared to expend considerable energy and resources to protect its people and territory, and to defend its interests.",0
+canada_2005_InternationalPolicyStatementDefence,655,"This stands out clearly, for example, with the establishment of the Department of Homeland Security and Northern Command.",0
+canada_2005_InternationalPolicyStatementDefence,656,"The latter is specifically dedicated to the defence of U.S. territory and its approaches, and the coordination of military assistance to American civil authorities.",0
+canada_2005_InternationalPolicyStatementDefence,657,THE CANADIAN FORCES AND NORTH AMERICAN DEFENCE:,0
+canada_2005_InternationalPolicyStatementDefence,658,A NEW APPROACH,0
+canada_2005_InternationalPolicyStatementDefence,659,It is clearly in our sovereign interest to continue doing our part in defending the continent with the United States.,0
+canada_2005_InternationalPolicyStatementDefence,660,Our intent to do so was clearly reflected in the security and defence measures announced in recent,0
+canada_2005_InternationalPolicyStatementDefence,661,IN A CHANGING WORLD,0
+canada_2005_InternationalPolicyStatementDefence,662,"budgets, the signing of the Smart Border Declaration in 2001, the establishment of the Bi-National Planning Group in 2002, the publication of the National Security Policy (which calls for closer cooperation with the United States in protecting and defending our coasts and territorial waters) and the 2004 Joint Statement on Common Security, Common Prosperity: A New Partnership in North America.",0
+canada_2005_InternationalPolicyStatementDefence,663,"These initiatives, while significant, are not enough.",0
+canada_2005_InternationalPolicyStatementDefence,664,"As part of our new, more sophisticated approach to our relationship with the United States, we will renew our commitment to continental defence, including through enhancing our domestic capabilities and establishing a single national command structure.",0
+canada_2005_InternationalPolicyStatementDefence,665,The Government will also pursue further practical ways of strengthening our continental defence architecture and bilateral consultative mechanisms.,0
+canada_2005_InternationalPolicyStatementDefence,666,Enhanced North American Defence Cooperation,0
+canada_2005_InternationalPolicyStatementDefence,667,The centerpiece of our defence relationship with the United States remains the North American Aerospace Defence Command.,0
+canada_2005_InternationalPolicyStatementDefence,668,"Its importance was underscored on September 11, when it helped restore control of continental airspace within hours of the terrorist attacks.",0
+canada_2005_InternationalPolicyStatementDefence,669,"Since then, NORAD has confirmed its relevance by continuing to adapt to the new threat environment.",0
+canada_2005_InternationalPolicyStatementDefence,670,It has increased its operational readiness and tempo and is now responding to threats from both inside and outside North America’s airspace.,0
+canada_2005_InternationalPolicyStatementDefence,671,"Canada confirmed its commitment to the bi-national command in August 2004 by amending the NORAD Agreement so that its missile warning capabilities, which have been in place for 30 years, would be made available to U.S. commands responsible for missile defence.",0
+canada_2005_InternationalPolicyStatementDefence,672,NORAD’s mandate is to respond to aerospace threats.,0
+canada_2005_InternationalPolicyStatementDefence,673,It does not have the authority to counter maritime threats (such as a ship carrying a dirty bomb into New York or Halifax harbour) or to deal with the aftermath of a terrorist attack on North American soil.,0
+canada_2005_InternationalPolicyStatementDefence,674,"Our countries have made significant progress in enhancing defence cooperation to address these challenges, including through the Bi-National Planning Group.",0
+canada_2005_InternationalPolicyStatementDefence,675,More needs to be done.,0
+canada_2005_InternationalPolicyStatementDefence,676,"Canada will examine with the United States a number of security and defence areas in which our two countries could work more closely together, including:",0
+canada_2005_InternationalPolicyStatementDefence,677,- preventing or mitigating the impact of potential maritime attacks by:,0
+canada_2005_InternationalPolicyStatementDefence,678,"- increasing bi-national maritime surveillance activities, and",0
+canada_2005_InternationalPolicyStatementDefence,679,"- enhancing the sharing of maritime intelligence, information and assessments to better advise and warn both governments;",0
+canada_2005_InternationalPolicyStatementDefence,680,"- improving our ability to respond to maritime crises, on a case-by-case basis, with the formal approval of both governments; and",0
+canada_2005_InternationalPolicyStatementDefence,681,- developing military-to-military arrangements for the support of civilian authorities during crises and emergencies.,0
+canada_2005_InternationalPolicyStatementDefence,682,"The Government will begin substantive discussions with the United States in all of these areas in the coming months, including as part of the upcoming negotiations to renew the NORAD Agreement, which is set to expire in 2006.",0
+canada_2005_InternationalPolicyStatementDefence,683,"Moving ahead on these issues is important, particularly in light of the January 2005 U.S. Presidential Directive calling for the development of a national strategy for maritime security.",0
+canada_2005_InternationalPolicyStatementDefence,684,This will undoubtedly have implications for Canada.,0
+canada_2005_InternationalPolicyStatementDefence,685,THE BI-NATIONAL PLANNING GROUP,0
+canada_2005_InternationalPolicyStatementDefence,686,"Following the tragic events of September 11, American and Canadian officials began discussing ways of cooperating more closely to ensure the safety and security of their citizens.",0
+canada_2005_InternationalPolicyStatementDefence,687,These discussions led to the establishment of the BiNational Planning Group (BPG) in December 2002.,0
+canada_2005_InternationalPolicyStatementDefence,688,"The BPG is co-located with NORAD in Colorado Springs and headed by a Canadian Lieutenant-General, who is also Deputy Commander of NORAD.",0
+canada_2005_InternationalPolicyStatementDefence,689,"Close to 60 military personnel work at the BPG, including about 30 Canadians.",0
+canada_2005_InternationalPolicyStatementDefence,690,"Its responsibilities include sharing information, developing contingency plans, supporting civilian agencies, and improving cooperation with respect to maritime threats as well as land incidents such as terrorist attacks or natural disasters.",0
+canada_2005_InternationalPolicyStatementDefence,691,The BPG’s initial two-year mandate has been extended until 2006.,0
+canada_2005_InternationalPolicyStatementDefence,692,IN A CHANGING WORLD NORTH AMERICAN AEROSPACE DEFENCE COMMAND,0
+canada_2005_InternationalPolicyStatementDefence,693,NORAD is a bi-national military organization established in 1958 by Canada and the United States to monitor and defend North American aerospace.,0
+canada_2005_InternationalPolicyStatementDefence,694,Its headquarters are located in Colorado Springs.,0
+canada_2005_InternationalPolicyStatementDefence,695,"The Commander of NORAD is appointed by, and responsible to, both the Prime Minister of Canada and the President of the United States.",0
+canada_2005_InternationalPolicyStatementDefence,696,"By tradition, the Commander is an American and the Deputy Commander a Canadian.",0
+canada_2005_InternationalPolicyStatementDefence,697,"NORAD operates a network of ground-based radars, sensors and fighter jets to detect, intercept and, if necessary, engage aerospace threats to the continent.",0
+canada_2005_InternationalPolicyStatementDefence,698,"On September 11, NORAD played a vital part in helping ground civilian air traffic in North America and has since increased its role in protecting North American cities and critical infrastructure.",0
+canada_2005_InternationalPolicyStatementDefence,699,"Over 700 Canadian Forces personnel are assigned to NORAD, including in North Bay, Ontario.",0
+canada_2005_InternationalPolicyStatementDefence,700,"As part of this new approach to continental defence, Canada will also examine greater cooperation with Mexico on security issues.",0
+canada_2005_InternationalPolicyStatementDefence,701,The Permanent Joint Board on Defence,0
+canada_2005_InternationalPolicyStatementDefence,702,The Permanent Joint Board on Defence was created in 1940 and constitutes the senior bilateral advisory body on continental security.,0
+canada_2005_InternationalPolicyStatementDefence,703,The board meets semi-annually and is composed of national sections made up of diplomatic and military representatives.,0
+canada_2005_InternationalPolicyStatementDefence,704,It has served both Canada and the United States well for over 60 years and continues to be relevant.,0
+canada_2005_InternationalPolicyStatementDefence,705,"The board’s ability to provide useful policy advice to governments has been strengthened by reducing the size of its permanent membership, adding participants from key security partner agencies and focusing agendas on specific policy issues that can be discussed in depth.",0
+canada_2005_InternationalPolicyStatementDefence,706,"Canada will encourage the board to consider North American defence in the context of the new security environment, particularly the relationship between homeland defence, continental defence and international security, and to explore further ways of improving the body’s effectiveness.",0
+canada_2005_InternationalPolicyStatementDefence,707,FUTURE TASKS OF THE CANADIAN FORCES,0
+canada_2005_InternationalPolicyStatementDefence,708,The Canadian Forces will enhance their role in defending the North American continent by:,0
+canada_2005_InternationalPolicyStatementDefence,709,"- strengthening their ability to counter threats in Canada, especially in terms of monitoring and controlling activity in the air and maritime approaches to our territory;",0
+canada_2005_InternationalPolicyStatementDefence,710,- continuing to contribute Canadian aircraft and other assets to the NORAD mission;,0
+canada_2005_InternationalPolicyStatementDefence,711,"- ensuring that maritime forces, both regular and reserve, cooperate even more closely with the U.S. Navy and Coast Guard;",0
+canada_2005_InternationalPolicyStatementDefence,712,"- improving their ability to operate alongside American forces, including through more frequent combined training and exercises;",0
+canada_2005_InternationalPolicyStatementDefence,713,"- exploring with the United States ways to enhance our bi-national defence cooperation, especially in the areas of maritime security and military support to civilian authorities; and",0
+canada_2005_InternationalPolicyStatementDefence,714,- continuing to participate in international operations overseas to address threats at their source.,0
+canada_2005_InternationalPolicyStatementDefence,715,AND MORE SECURE WORLD,0
+canada_2005_InternationalPolicyStatementDefence,716,anada’s military has a long and proud tradition of service overseas.,0
+canada_2005_InternationalPolicyStatementDefence,717,"Vimy, the Battles of Britain and the Atlantic, Ortona, Normandy, Kap’yong, C",0
+canada_2005_InternationalPolicyStatementDefence,718,"Cyprus, the Persian Gulf, the Balkans, Afghanistan— the names have become synonymous with Canadian sacrifice and valour.",0
+canada_2005_InternationalPolicyStatementDefence,719,"Canadian soldiers, sailors and air personnel have deployed overseas to ensure that their fellow citizens at home remain safe and their way of life preserved.",0
+canada_2005_InternationalPolicyStatementDefence,720,"They have helped Canada make a difference internationally, and changed for the good the lives of countless people around the globe.",0
+canada_2005_InternationalPolicyStatementDefence,721,A NEW INTERNATIONAL SECURITY CONTEXT,0
+canada_2005_InternationalPolicyStatementDefence,722,"These statements still ring true today, whether in Southwest Asia, Africa or the Middle East.",0
+canada_2005_InternationalPolicyStatementDefence,723,The Government believes that our military has an important role to play internationally.,0
+canada_2005_InternationalPolicyStatementDefence,724,The security of Canadians will continue to depend on our ability to address threats both in Canada and at their source overseas.,0
+canada_2005_InternationalPolicyStatementDefence,725,This is especially true with respect to failed and failing states.,0
+canada_2005_InternationalPolicyStatementDefence,726,"By helping stabilize these countries, we prevent threats from spreading further and deny terrorist cells the haven and support that sustain them.",0
+canada_2005_InternationalPolicyStatementDefence,727,"In turn, this helps reduce the prospect that terrorists will reach our shores and threaten Canadians directly.",0
+canada_2005_InternationalPolicyStatementDefence,728,"At the same time, Canadians are a compassionate people, and even when our own interests may not be directly at stake, we believe in helping those less fortunate than ourselves.",0
+canada_2005_InternationalPolicyStatementDefence,729,This concern for others is one of the fundamental values that helps define our country.,0
+canada_2005_InternationalPolicyStatementDefence,730,"Robust, combat-capable military forces are indispensable if Canada wishes to fulfill these roles.",0
+canada_2005_InternationalPolicyStatementDefence,731,"While diplomacy remains the preferred tool in the pursuit of international peace and security, our country must possess the hard military assets necessary to achieve our foreign policy goals.",0
+canada_2005_InternationalPolicyStatementDefence,732,This includes using lethal force when necessary.,0
+canada_2005_InternationalPolicyStatementDefence,733,"In fact, as the Afghan experience has shown, military power, diplomacy and development are intimately linked and complement one another.",0
+canada_2005_InternationalPolicyStatementDefence,734,International Organizations,0
+canada_2005_InternationalPolicyStatementDefence,735,Multilateral cooperation is the foundation for a stable and peaceful international system.,0
+canada_2005_InternationalPolicyStatementDefence,736,Our country has,0
+canada_2005_InternationalPolicyStatementDefence,737,"stood by this principle for more than five decades, and we have been at the forefront of efforts to establish and strengthen multinational institutions.",0
+canada_2005_InternationalPolicyStatementDefence,738,"Today, there is a compelling need for greater international security cooperation.",0
+canada_2005_InternationalPolicyStatementDefence,739,"The nature and complexity of the threats facing us, from failed states to terrorism, require a coordinated approach and a level of resources that could never be achieved by governments acting on their own.",0
+canada_2005_InternationalPolicyStatementDefence,740,"The Canadian Forces will, therefore, maintain their contributions to international institutions such as the United Nations and the North Atlantic Treaty Organization.",0
+canada_2005_InternationalPolicyStatementDefence,741,Membership in both of these organizations continues to serve Canadian interests and reflect our values.,0
+canada_2005_InternationalPolicyStatementDefence,742,"At the same time, consistent with international legal norms, when the will of the international community is clear, we will also consider participating in less formal coalitions of like-minded states, as we have seen in the international campaign against terrorism.",0
+canada_2005_InternationalPolicyStatementDefence,743,The United Nations,0
+canada_2005_InternationalPolicyStatementDefence,744,"The Government believes that the UN continues to have an important role to play in peace support operations, particularly for the legitimacy that it confers on these missions.",0
+canada_2005_InternationalPolicyStatementDefence,745,"In recent years, the UN has taken several steps to improve its ability to undertake peace support operations quickly and effectively.",0
+canada_2005_InternationalPolicyStatementDefence,746,"The 2000 Brahimi Report on UN Peace Operations recommended that the world body put greater emphasis on rapid deployment, conflict prevention, peacebuilding strategies, and the role of civilians and police.",0
+canada_2005_InternationalPolicyStatementDefence,747,Solid progress has been made in carrying out the Report’s recommendations; Canada will continue to call for their full implementation.,0
+canada_2005_InternationalPolicyStatementDefence,748,"Similarly, the Government has made clear that it intends to engage members of the United Nations in moving forward with the “Responsibility to Protect” initiative, as endorsed by the December 2004 UN Secretary-General High Level Panel Report.",0
+canada_2005_InternationalPolicyStatementDefence,749,The objective will be to develop new rules to enable the international community to protect civilians from extreme harm when their own government is unwilling or unable to do so.,0
+canada_2005_InternationalPolicyStatementDefence,750,National Defence will support the Government’s efforts in this area.,0
+canada_2005_InternationalPolicyStatementDefence,751,"The Government will continue to strongly support other aspects of the UN reform agenda, including the",0
+canada_2005_InternationalPolicyStatementDefence,752,proposals put forward by Secretary-General Kofi Annan in his March 2005 Report entitled In Larger Freedom:,0
+canada_2005_InternationalPolicyStatementDefence,753,"Towards Development, Security and Human Rights for All.",0
+canada_2005_InternationalPolicyStatementDefence,754,"Finally, Canada will take a lead role in the Multinational Standby High Readiness Brigade for United Nations Operations (SHIRBRIG).",0
+canada_2005_InternationalPolicyStatementDefence,755,"The brigade, deployed for the first time in Ethiopia and Eritrea in 2000, will remain critical to the United Nations’ ability to undertake peace support operations in the coming years.",0
+canada_2005_InternationalPolicyStatementDefence,756,"Canada held the SHIRBRIG presidency in 2003, and has command of the brigade until mid-2006.",0
+canada_2005_InternationalPolicyStatementDefence,757,The North Atlantic Treaty Organization AND MORE SECURE WORLD,0
+canada_2005_InternationalPolicyStatementDefence,758,"Kabul, Afghanistan—A doctor at the Chardehi Poly Medical Clinic with a Canadian Forces sergeant.",0
+canada_2005_InternationalPolicyStatementDefence,759,NATO is an essential collective defence structure and embodies the transatlantic link that continues to be critical to the security of our country.,0
+canada_2005_InternationalPolicyStatementDefence,760,It remains a strong political institution where allies with shared values and interests can address issues that threaten regional and international stability.,0
+canada_2005_InternationalPolicyStatementDefence,761,"Over the past decade, the Alliance has moved steadily away from its Cold War roots to stay relevant in the emerging security environment.",0
+canada_2005_InternationalPolicyStatementDefence,762,"It has welcomed 10 new members from eastern and central Europe since 1999, and has also reached out to other partner countries in eastern Europe, central Asia and the Mediterranean.",0
+canada_2005_InternationalPolicyStatementDefence,763,It has shown that it is a key regional organization with the will and capabilities to contribute in a concrete fashion to international security.,0
+canada_2005_InternationalPolicyStatementDefence,764,NATO has played a leadership role in stabilization operations in the Balkans and undertook the first offensive operations in its history to halt ethnic cleansing in that region.,0
+canada_2005_InternationalPolicyStatementDefence,765,The Alliance is also front and centre in the fight against terrorism.,0
+canada_2005_InternationalPolicyStatementDefence,766,"In the immediate aftermath of September 11, NATO invoked the collective defence article of the Washington Treaty and dispatched airborne earlywarning aircraft to help monitor U.S. airspace.",0
+canada_2005_InternationalPolicyStatementDefence,767,"Since then, at the urging of Germany and Canada, it has conducted operations outside of its traditional area of responsibility by taking command of the International Security Assistance Force in Afghanistan.",0
+canada_2005_InternationalPolicyStatementDefence,768,We will continue to encourage NATO to make similar contributions to global security.,0
+canada_2005_InternationalPolicyStatementDefence,769,NATO is currently in the midst of an ambitious transformation process to ensure that it possesses the modern forces needed to operate in the future security environment.,0
+canada_2005_InternationalPolicyStatementDefence,770,"The Prague Capabilities Commitment is a key part of this process, and Alliance countries have pledged to improve their collective capabilities to defend against attacks involving weapons of mass destruction, maintain effective command and control structures, remain interoperable and combat-effective, and rapidly deploy and sustain forces.",0
+canada_2005_InternationalPolicyStatementDefence,771,"We fully support this initiative, and will meet our national commitments under it, which include helping to develop multinational solutions for strategic sea and air lift.",0
+canada_2005_InternationalPolicyStatementDefence,772,"Another key aspect of Alliance transformation is the creation of the NATO Response Force, the goal of which is to provide the organization with a global power projection capability to manage crises and respond to threats.",0
+canada_2005_InternationalPolicyStatementDefence,773,"An initial force of approximately 8,000 troops was formed in 2003, which will serve as the prototype for the complete force of approximately 20,000 personnel, made up of sea, land and air components.",0
+canada_2005_InternationalPolicyStatementDefence,774,The Government believes that the NATO Response Force is critical to the continued relevance of the Alliance.,0
+canada_2005_InternationalPolicyStatementDefence,775,"We are negotiating our specific commitments, which we anticipate will include a combination of sea, land and air elements, as well as specialized training facilities.",0
+canada_2005_InternationalPolicyStatementDefence,776,"In the interim, Canada will maintain other specific commitments to the Alliance, including personnel serving in the Airborne Early Warning Force and",0
+canada_2005_InternationalPolicyStatementDefence,777,AND MORE SECURE WORLD,0
+canada_2005_InternationalPolicyStatementDefence,778,various allied headquarters.,0
+canada_2005_InternationalPolicyStatementDefence,779,"In addition, we will continue to encourage Alliance members and other countries to conduct training in Canada, including in Goose Bay and as part of the NATO Flying Training in Canada program.",0
+canada_2005_InternationalPolicyStatementDefence,780,The European Union,0
+canada_2005_InternationalPolicyStatementDefence,781,"Over the past 10 years, the European Union (EU) has made great strides in developing its own security and defence identity.",0
+canada_2005_InternationalPolicyStatementDefence,782,Canada believes that the European Union can play an important role in enhancing international peace and security.,0
+canada_2005_InternationalPolicyStatementDefence,783,The EU has already shown,0
+canada_2005_InternationalPolicyStatementDefence,784,"Geilenkirchen, Germany—A member of the Logistics Wing of the Canadian contingent",0
+canada_2005_InternationalPolicyStatementDefence,785,its willingness to assume new,0
+canada_2005_InternationalPolicyStatementDefence,786,and an E-3A AWACS aircraft.,0
+canada_2005_InternationalPolicyStatementDefence,787,responsibilities by taking over the stabilization operations in Bosnia from,0
+canada_2005_InternationalPolicyStatementDefence,788,"and the Canadian International Development Agency,",0
+canada_2005_InternationalPolicyStatementDefence,789,NATO.,0
+canada_2005_InternationalPolicyStatementDefence,790,Canada has contributed military personnel to,0
+canada_2005_InternationalPolicyStatementDefence,791,to further develop the integrated “3D” approach,0
+canada_2005_InternationalPolicyStatementDefence,792,this important mission.,0
+canada_2005_InternationalPolicyStatementDefence,793,"(defence, diplomacy and development)",0
+canada_2005_InternationalPolicyStatementDefence,794,to complex conflict and post-conflict situations.,0
+canada_2005_InternationalPolicyStatementDefence,795,This will include,0
+canada_2005_InternationalPolicyStatementDefence,796,We strongly support the further development of the,0
+canada_2005_InternationalPolicyStatementDefence,797,consulting and sharing information as required with,0
+canada_2005_InternationalPolicyStatementDefence,798,European Security and Defence Policy as a means of,0
+canada_2005_InternationalPolicyStatementDefence,799,the Stability and Reconstruction Task Force being,0
+canada_2005_InternationalPolicyStatementDefence,800,building defence capabilities that complement—not,0
+canada_2005_InternationalPolicyStatementDefence,801,established in Foreign Affairs.,0
+canada_2005_InternationalPolicyStatementDefence,802,duplicate—those of NATO.,0
+canada_2005_InternationalPolicyStatementDefence,803,We will continue to work with the European Union to ensure Canada can further participate in its missions where NATO is not involved.,0
+canada_2005_InternationalPolicyStatementDefence,804,"Roles of the Canadian Forces THE CANADIAN FORCES AND Failed states and the challenge INTERNATIONAL SECURITY IN of restoring stability THE 21ST CENTURY: The Canadian Forces will continue to participate across A NEW APPROACH the spectrum of international operations, with a focus",0
+canada_2005_InternationalPolicyStatementDefence,805,on the complex and dangerous task of restoring order,0
+canada_2005_InternationalPolicyStatementDefence,806,The Government is committed to enhancing Canada’s,0
+canada_2005_InternationalPolicyStatementDefence,807,to failed and failing states.,0
+canada_2005_InternationalPolicyStatementDefence,808,The ability of our military to,0
+canada_2005_InternationalPolicyStatementDefence,809,ability to contribute to international peace and security,0
+canada_2005_InternationalPolicyStatementDefence,810,carry out three-block war operations will be critical to,0
+canada_2005_InternationalPolicyStatementDefence,811,"and, in particular, restore stability in failed and failing",0
+canada_2005_InternationalPolicyStatementDefence,812,the success of Canada’s efforts to address the problems,0
+canada_2005_InternationalPolicyStatementDefence,813,states.,0
+canada_2005_InternationalPolicyStatementDefence,814,Achieving this objective in today’s complex,0
+canada_2005_InternationalPolicyStatementDefence,815,of these states.,0
+canada_2005_InternationalPolicyStatementDefence,816,Our experience in the past has shown,0
+canada_2005_InternationalPolicyStatementDefence,817,"security environment will require, more than ever, a",0
+canada_2005_InternationalPolicyStatementDefence,818,that democracy and economic development cannot take,0
+canada_2005_InternationalPolicyStatementDefence,819,“whole of government” approach to international,0
+canada_2005_InternationalPolicyStatementDefence,820,hold in these societies without the security and stability,0
+canada_2005_InternationalPolicyStatementDefence,821,"missions, bringing together military and civilian",0
+canada_2005_InternationalPolicyStatementDefence,822,that only military forces can provide.,0
+canada_2005_InternationalPolicyStatementDefence,823,resources in a focused and coherent fashion.,0
+canada_2005_InternationalPolicyStatementDefence,824,"As the concept of the three-block war suggests, these",0
+canada_2005_InternationalPolicyStatementDefence,825,"As part of this strategy, and building on recent",0
+canada_2005_InternationalPolicyStatementDefence,826,operations have become more challenging.,0
+canada_2005_InternationalPolicyStatementDefence,827,"Our soldiers,",0
+canada_2005_InternationalPolicyStatementDefence,828,"experience gained in Afghanistan and elsewhere, the",0
+canada_2005_InternationalPolicyStatementDefence,829,sailors and air personnel must increasingly operate in,0
+canada_2005_InternationalPolicyStatementDefence,830,Department of National Defence and the Canadian,0
+canada_2005_InternationalPolicyStatementDefence,831,environments where the lines between war and peace,0
+canada_2005_InternationalPolicyStatementDefence,832,Forces will work more closely with other government,0
+canada_2005_InternationalPolicyStatementDefence,833,have blurred.,0
+canada_2005_InternationalPolicyStatementDefence,834,"These situations are volatile, and a",0
+canada_2005_InternationalPolicyStatementDefence,835,"departments and agencies, including Foreign Affairs",0
+canada_2005_InternationalPolicyStatementDefence,836,humanitarian mission can swiftly turn into a combat,0
+canada_2005_InternationalPolicyStatementDefence,837,"operation, particularly when warlords, criminal gangs and other irregular combatants remain part of the equation.",0
+canada_2005_InternationalPolicyStatementDefence,838,"They call for a wide variety of tools, from negotiation, compromise and cultural sensitivity to precision weapons.",0
+canada_2005_InternationalPolicyStatementDefence,839,"The aim is always to produce focused effects that put a premium, even in conflict situations, on the sanctity of human life.",0
+canada_2005_InternationalPolicyStatementDefence,840,"Consequently, the Canadian Forces will seek to maintain the right mix of military capability to ensure that they can carry out all potential aspects of a three-block war.",0
+canada_2005_InternationalPolicyStatementDefence,841,"They will remain, above all, combat-capable in order to deter aggression, defend themselves and civilian populations against conventional and asymmetric attacks, and fight and defeat opposing forces with the ultimate goal of restoring peace and stability.",0
+canada_2005_InternationalPolicyStatementDefence,842,"The Canadian Forces have shown themselves to excel in this area, which is one of the reasons why they are in such high demand overseas.",0
+canada_2005_InternationalPolicyStatementDefence,843,They will improve even further.,0
+canada_2005_InternationalPolicyStatementDefence,844,Sending our men and women in uniform into these dangerous situations is one of the most difficult decisions of government.,0
+canada_2005_InternationalPolicyStatementDefence,845,"While demand for our military to participate in international operations will undoubtedly remain high, the Government will be selective and strategic when considering such deployments.",0
+canada_2005_InternationalPolicyStatementDefence,846,"As in the past, we will need to look at a variety of factors before reaching a final decision, including whether:",0
+canada_2005_InternationalPolicyStatementDefence,847,- the mission supports Canada’s foreign policy objectives;,0
+canada_2005_InternationalPolicyStatementDefence,848,"- the mandate is realistic, clear and enforceable;",0
+canada_2005_InternationalPolicyStatementDefence,849,- international political and financial support as well as other resources are sufficient to achieve the desired end;,0
+canada_2005_InternationalPolicyStatementDefence,850,- the proposed forces are adequate and appropriate for the mandate;,0
+canada_2005_InternationalPolicyStatementDefence,851,- an effective process of consultation between mission partners is in place;,0
+canada_2005_InternationalPolicyStatementDefence,852,- there is a clear exit strategy or desired end-state;,0
+canada_2005_InternationalPolicyStatementDefence,853,"Ampara region, Sri Lanka—An officer of the DART engineer section talking with a district official.",0
+canada_2005_InternationalPolicyStatementDefence,854,AND MORE SECURE WORLD,0
+canada_2005_InternationalPolicyStatementDefence,855,"- there is a defined concept of operations, an effective command and control structure and clear rules of engagement; and",0
+canada_2005_InternationalPolicyStatementDefence,856,- the mission does not jeopardize other Canadian Forces commitments.,0
+canada_2005_InternationalPolicyStatementDefence,857,Military training assistance,0
+canada_2005_InternationalPolicyStatementDefence,858,"In addition to making direct operational contributions overseas, the Canadian Forces will play a more active role in providing military training to foreign armed forces.",0
+canada_2005_InternationalPolicyStatementDefence,859,"Fostering the development of democratic and accountable militaries in nations emerging from conflict promotes stability, helps prevent new crises, and facilitates the withdrawal of international forces from areas of conflict.",0
+canada_2005_InternationalPolicyStatementDefence,860,"By “training the trainers,” the Canadian Forces can also assist other countries in building their capacity to undertake peace support operations.",0
+canada_2005_InternationalPolicyStatementDefence,861,"This, in turn, increases the quantity and quality of troops available to the United Nations and other organizations, and lessens the operational burden on countries like Canada.",0
+canada_2005_InternationalPolicyStatementDefence,862,"Our military’s expertise in this area is widely recognized and sought after, as its role in helping train the Sierra Leonean and Afghan armed forces demonstrated.",0
+canada_2005_InternationalPolicyStatementDefence,863,We will build on this success.,0
+canada_2005_InternationalPolicyStatementDefence,864,"For example, the Department of National Defence will provide more resources to its Military Training Assistance Program to carry out a wide range of activities around the world, with emphasis on Africa and the G8’s Action Plan for Expanding Global Capability for Peace Support",0
+canada_2005_InternationalPolicyStatementDefence,865,AND MORE SECURE WORLD,0
+canada_2005_InternationalPolicyStatementDefence,866,Operations.,0
+canada_2005_InternationalPolicyStatementDefence,867,The Canadian Forces will focus their efforts on developing basic staff skills to help midlevel officers conduct peace support operations.,0
+canada_2005_InternationalPolicyStatementDefence,868,"Canada will also use the Canadian Forces’ bilingual expertise to help Anglophone African militaries operate in French-speaking regions of the continent, and Francophone militaries to do the same in Englishspeaking regions.",0
+canada_2005_InternationalPolicyStatementDefence,869,"Finally, National Defence will promote security sector reform to encourage democratic values within armed forces.",0
+canada_2005_InternationalPolicyStatementDefence,870,"These training activities will be broadened to include maritime, air, land and special operations forces.",0
+canada_2005_InternationalPolicyStatementDefence,871,Maritime forces will offer their expertise in off-shore patrolling and interdiction operations.,0
+canada_2005_InternationalPolicyStatementDefence,872,Land forces will provide peace support training.,0
+canada_2005_InternationalPolicyStatementDefence,873,Our air forces will help foreign militaries develop better air support to their naval and land forces and improve air interdiction and transport operations.,0
+canada_2005_InternationalPolicyStatementDefence,874,"Finally, our special operations forces will provide training in counterterrorism operations.",0
+canada_2005_InternationalPolicyStatementDefence,875,"As the Canadian Forces carry out these activities, they will seek to gain access to special training environments, such as jungles or deserts in Latin America and Africa.",0
+canada_2005_InternationalPolicyStatementDefence,876,They will also identify opportunities for potential staging bases in support of future missions.,0
+canada_2005_InternationalPolicyStatementDefence,877,Defence diplomacy and forward presence,0
+canada_2005_InternationalPolicyStatementDefence,878,Defence diplomacy will remain an important part of National Defence’s efforts to contribute to international stability.,0
+canada_2005_InternationalPolicyStatementDefence,879,"Bilateral and multilateral contacts, including staff talks, ship and aircraft visits, and participation in exercises are important elements of Canada’s foreign policy.",0
+canada_2005_InternationalPolicyStatementDefence,880,They help Canada understand the security issues at stake in regions throughout the world while enhancing democracy and civilian control and accountability within other armed forces.,0
+canada_2005_InternationalPolicyStatementDefence,881,"The Canadian Forces will continue these activities, in cooperation with Foreign Affairs, in such regions as Africa, Latin America, the Caribbean and Asia Pacific.",0
+canada_2005_InternationalPolicyStatementDefence,882,Defence diplomacy can also assist in the conduct of Canadian Forces operations overseas.,0
+canada_2005_InternationalPolicyStatementDefence,883,"For example, the relationships Canada forged with some Middle Eastern countries after 2001 continue to help us in supporting our efforts in Afghanistan.",0
+canada_2005_InternationalPolicyStatementDefence,884,"Canada will develop this strategy further with selected countries, particularly in Asia.",0
+canada_2005_InternationalPolicyStatementDefence,885,"The Canadian Forces will also consider expanding their international “footprint”—for example, through the placement of additional military personnel in allied headquarters.",0
+canada_2005_InternationalPolicyStatementDefence,886,THE CANADIAN FORCES AND INTERNATIONAL OPERATIONS,0
+canada_2005_InternationalPolicyStatementDefence,887,"The Canadian Forces must remain capable of participating in a wide range of operations overseas, particularly when dealing with the complex, fluid and dangerous environment of failed and failing states.",0
+canada_2005_InternationalPolicyStatementDefence,888,These will include:,0
+canada_2005_InternationalPolicyStatementDefence,889,"- combat operations, such as those conducted during the Kosovo air campaign and with the United States in Afghanistan;",0
+canada_2005_InternationalPolicyStatementDefence,890,"- complex peace support and stabilization missions, such as those carried out with NATO in Bosnia and with the International Security Assistance Force in Afghanistan;",0
+canada_2005_InternationalPolicyStatementDefence,891,"- maritime interdiction operations, such as those conducted in the Persian Gulf after the first Gulf War, and as part of the campaign against terrorism;",0
+canada_2005_InternationalPolicyStatementDefence,892,"- traditional peacekeeping and observer operations, such as those carried out by the UN in the Middle East for many years, and, more recently in Ethiopia/Eritrea;",0
+canada_2005_InternationalPolicyStatementDefence,893,"- humanitarian assistance missions, such as those conducted by the Disaster Assistance Response Team in Honduras, Turkey and, more recently, Sri Lanka; and",0
+canada_2005_InternationalPolicyStatementDefence,894,"- evacuation operations to assist Canadians in countries threatened by imminent conflict and turmoil, as we have done in Haiti.",0
+canada_2005_InternationalPolicyStatementDefence,895,"In the new security environment, the Canadian Forces could find themselves in situations where they are conducting several of these operations simultaneously in one theatre.",0
+canada_2005_InternationalPolicyStatementDefence,896,Arms control,0
+canada_2005_InternationalPolicyStatementDefence,897,"The Canadian Forces will participate in the Government’s efforts to prevent the proliferation of weapons of mass destruction, including through the Proliferation Security Initiative.",0
+canada_2005_InternationalPolicyStatementDefence,898,"This global effort, initiated by the United States in 2003, is aimed at stopping shipments of weapons of mass destruction, as well as their delivery systems and related materials, between state and non-state actors of concern.",0
+canada_2005_InternationalPolicyStatementDefence,899,"It employs a variety of instruments, including intelligence sharing and maritime interdiction operations.",0
+canada_2005_InternationalPolicyStatementDefence,900,Canada became a full-fledged member in 2004.,0
+canada_2005_InternationalPolicyStatementDefence,901,The Canadian Forces will explore specific ways in which they can contribute to international operations conducted as part of this initiative.,0
+canada_2005_InternationalPolicyStatementDefence,902,They will also continue to carry out conventional weapons inspections and verification measures.,0
+canada_2005_InternationalPolicyStatementDefence,903,FUTURE TASKS OF THE CANADIAN FORCES,0
+canada_2005_InternationalPolicyStatementDefence,904,"To support Canada’s role in contributing to international peace and stability, the Canadian Forces, with the addition of 5,000 Regular and 3,000 Reserve personnel, will be able to sustain the continuous deployment of up to 5,000 personnel around the globe.",0
+canada_2005_InternationalPolicyStatementDefence,905,AND MORE SECURE WORLD,0
+canada_2005_InternationalPolicyStatementDefence,906,"Kabul, Afghanistan—A Canadian military police master corporal teaches Afghan police trainees how to apply handcuffs safely.",0
+canada_2005_InternationalPolicyStatementDefence,907,"In terms of specific contributions to international operations, the Canadian Forces will be capable of performing the following tasks.",0
+canada_2005_InternationalPolicyStatementDefence,908,"With respect to national assets, the Canadian Forces will be able to:",0
+canada_2005_InternationalPolicyStatementDefence,909,"- sustain for up to six months the command element of the Standing Contingency Task Force, either land- or sea-based, capable of multinational leadnation status in peace support operations; and",0
+canada_2005_InternationalPolicyStatementDefence,910,- sustain indefinitely the national command element of a Mission-Specific Task Force overseas.,0
+canada_2005_InternationalPolicyStatementDefence,911,It will also be capable of multinational lead-nation status in peace support operations for more limited periods.,0
+canada_2005_InternationalPolicyStatementDefence,912,"With respect to special operations forces, the Canadian Forces will be able to:",0
+canada_2005_InternationalPolicyStatementDefence,913,- sustain for up to six months the deployment overseas of the Special Operations Group;,0
+canada_2005_InternationalPolicyStatementDefence,914,- provide special operations elements to support the Standing Contingency Task Force or another Mission-Specific Task Force in order to enhance their covert surveillance and other capabilities;,0
+canada_2005_InternationalPolicyStatementDefence,915,- provide an enhanced Joint Task Force 2 to conduct operations such as the evacuation of Canadians and other non-combatants from areas of conflict; and,0
+canada_2005_InternationalPolicyStatementDefence,916,"- provide an enhanced Joint Nuclear, Biological and Chemical Defence Company for overseas operations, including as part of NATO missions.",0
+canada_2005_InternationalPolicyStatementDefence,917,AND MORE SECURE WORLD,0
+canada_2005_InternationalPolicyStatementDefence,918,The Maritime Forces will be able to:,0
+canada_2005_InternationalPolicyStatementDefence,919,"- sustain indefinitely the deployment overseas of two ships (one from each coast) with embarked maritime helicopters, or a submarine and a ship, for operations in direct support of the Special Operations Group or as forward elements of the Standing Contingency Task Force anywhere in the world;",0
+canada_2005_InternationalPolicyStatementDefence,920,- sustain for up to six months a task group of up to four combatant vessels with the capability for a national or multinational command component for operations abroad.,0
+canada_2005_InternationalPolicyStatementDefence,921,This task group will be capable of precision fire and support to forces ashore and will be used as an integral element of the Standing Contingency Task Force or in support of other national objectives; and,0
+canada_2005_InternationalPolicyStatementDefence,922,"- deploy a second task group for up to six months, either as a follow-on force to the Standing Contingency Task Force or as part of a separate Mission-Specific Task Force.",0
+canada_2005_InternationalPolicyStatementDefence,923,The Air Forces will be able to:,0
+canada_2005_InternationalPolicyStatementDefence,924,- provide assured airlift to support international operations;,0
+canada_2005_InternationalPolicyStatementDefence,925,- provide a globally deployable special operations aviation capability to the Special Operations Group;,0
+canada_2005_InternationalPolicyStatementDefence,926,"Halifax, Nova Scotia—Civilian employees prepare cargo to be loaded onto HMCS Preserver.",0
+canada_2005_InternationalPolicyStatementDefence,927,- up to six medium-to heavy-lift helicopters to support land operations;,0
+canada_2005_InternationalPolicyStatementDefence,928,- sustain indefinitely the deployment overseas of two embarked maritime patrol helicopters (one on each coast) and one Aurora maritime patrol aircraft as the forward element of the Standing Contingency Task Force anywhere in the world;,0
+canada_2005_InternationalPolicyStatementDefence,929,- provide for up to six months an Air Expeditionary Unit as an integral element of the Standing Contingency Task Force.,0
+canada_2005_InternationalPolicyStatementDefence,930,This unit would be comprised of:,0
+canada_2005_InternationalPolicyStatementDefence,931,"- up to two Aurora maritime patrol aircraft to support land- and sea-based elements,",0
+canada_2005_InternationalPolicyStatementDefence,932,"- up to six maritime helicopters for deployment with the naval task group, and",0
+canada_2005_InternationalPolicyStatementDefence,933,- sustain indefinitely overseas an Air Expeditionary Unit as an integral element of a deployed MissionSpecific Task Force.,0
+canada_2005_InternationalPolicyStatementDefence,934,This would consist of:,0
+canada_2005_InternationalPolicyStatementDefence,935,- up to six medium-to heavy-lift helicopters to support land operations;,0
+canada_2005_InternationalPolicyStatementDefence,936,- deploy for up to six months to a prepared base in a secure location an Air Expeditionary Unit as an integral element of a Mission-Specific Task Force.,0
+canada_2005_InternationalPolicyStatementDefence,937,This would consist of:,0
+canada_2005_InternationalPolicyStatementDefence,938,"- one Airbus configured for air-to-air refueling, and",0
+canada_2005_InternationalPolicyStatementDefence,939,- six CF-18 aircraft for air-to-ground missions.,0
+canada_2005_InternationalPolicyStatementDefence,940,The Land Forces will be able to:,0
+canada_2005_InternationalPolicyStatementDefence,941,"- provide light forces to support the Special Operations Group, capable of integrating with Joint Task Force 2 elements;",0
+canada_2005_InternationalPolicyStatementDefence,942,"- provide the land component of the Standing Contingency Task Force, capable of embarking and operating from a maritime platform;",0
+canada_2005_InternationalPolicyStatementDefence,943,"- sustain overseas for an indefinite period two land task forces, potentially in different theatres of operations, to form the land component of Mission-Specific Task Forces.",0
+canada_2005_InternationalPolicyStatementDefence,944,"While currently limited to approximately 700 personnel, these land task forces will increase to approximately 1,200 personnel.",0
+canada_2005_InternationalPolicyStatementDefence,945,"In addition, the land forces will be able to provide a smaller, third task force of approximately 1,000 personnel for a sixmonth period, either to reinforce a current operation or to mount a new short-term mission.",0
+canada_2005_InternationalPolicyStatementDefence,946,"Overall, the land forces will effectively double their capacity to undertake and sustain operations; and",0
+canada_2005_InternationalPolicyStatementDefence,947,"- provide a brigade headquarters, capable of commanding a multinational formation for a year, as part of a larger Canadian international effort.",0
+canada_2005_InternationalPolicyStatementDefence,948,"In the area of humanitarian support and disaster relief, the Canadian Forces will, among other things:",0
+canada_2005_InternationalPolicyStatementDefence,949,"- provide an enhanced Disaster Assistance Response Team, or its component parts, for humanitarian assistance missions overseas.",0
+canada_2005_InternationalPolicyStatementDefence,950,AND MORE SECURE WORLD,0
+canada_2005_InternationalPolicyStatementDefence,951,"Kandahar, Afghanistan—Canadian soldiers practising unarmed combat techniques.",0
+canada_2005_InternationalPolicyStatementDefence,952,he Canadian Forces are a vital national institution.,0
+canada_2005_InternationalPolicyStatementDefence,953,"Throughout Canada’s history, in both war and peace, our men and women in T",0
+canada_2005_InternationalPolicyStatementDefence,954,"uniform have made a difference—protecting our people and territory, defending our interests and values, and assisting others in need around the world.",0
+canada_2005_InternationalPolicyStatementDefence,955,They have performed these missions while accepting without hesitation the principle of “unlimited liability” and all that entails.,0
+canada_2005_InternationalPolicyStatementDefence,956,"They have formed an important part of our national character, helping make us who we are as a people.",0
+canada_2005_InternationalPolicyStatementDefence,957,"Our identity, prestige and influence internationally have always been linked to the strength and viability of our military.",0
+canada_2005_InternationalPolicyStatementDefence,958,"In today’s security environment, where unpredictability has become the dominant theme, the Canadian Forces have a critical role to play, along with other government departments and agencies, in protecting Canadians.",0
+canada_2005_InternationalPolicyStatementDefence,959,"To fulfill this role, they must be effective, relevant and responsive, with the ability to address threats both at home and overseas—whether in the remote regions of our North or in failed states half a world away.",0
+canada_2005_InternationalPolicyStatementDefence,960,This document has set out a new vision for the Canadian Forces in the 21st century.,0
+canada_2005_InternationalPolicyStatementDefence,961,"It calls for a transformed military, with the right capabilities, the right equipment and technologies, and the right command and operational structures and leadership to perform effectively in demanding operations.",0
+canada_2005_InternationalPolicyStatementDefence,962,"It will be a fully integrated force, capable of bringing to bear all its resources to produce focused and precise results.",0
+canada_2005_InternationalPolicyStatementDefence,963,"The success of Canada’s military will ultimately depend, as it has in the past, on its people—their professionalism, their skill and their training.",0
+canada_2005_InternationalPolicyStatementDefence,964,"At home, they will need to be more vigilant and more innovative than ever in defending our citizens and territory against new and emerging threats, while continuing to perform such essential missions as search and rescue and disaster relief.",0
+canada_2005_InternationalPolicyStatementDefence,965,They will rise to this challenge.,0
+canada_2005_InternationalPolicyStatementDefence,966,"Overseas, recent experience in such places as Afghanistan, Bosnia and Haiti has taught us that our military personnel will be called upon to perform wide-ranging tasks, from delivering humanitarian assistance, to separating warring factions, to establishing the conditions—even in the midst of conflict—for the rule of law, democracy and prosperity to take root.",0
+canada_2005_InternationalPolicyStatementDefence,967,To operate in these dangerous,0
+canada_2005_InternationalPolicyStatementDefence,968,"missions, the Forces must first be combat-capable.",0
+canada_2005_InternationalPolicyStatementDefence,969,"Only then will they be able to call on their other skills, including the ability to work with local populations.",0
+canada_2005_InternationalPolicyStatementDefence,970,"This ability, which inspires and encourages locals to take a direct stake in establishing their own security and stability, makes the Canadian Forces a valuable and much-in-demand commodity overseas.",0
+canada_2005_InternationalPolicyStatementDefence,971,"In performing such roles, Canada’s military will be defending our interests and promoting our values.",0
+canada_2005_InternationalPolicyStatementDefence,972,"It will also be reflecting and helping build our national character, just as it did in previous conflicts of a different nature.",0
+canada_2005_InternationalPolicyStatementDefence,973,"And just as our military did in the past, the Canadian Forces will strengthen our reputation as a country that is committed to finding enduring solutions to global problems.",0
+canada_2005_InternationalPolicyStatementDefence,974,"This defence policy is designed for Canada, for Canadians, and for the men and women of National Defence, both military and civilian.",0
+canada_2005_InternationalPolicyStatementDefence,975,"The Government has made major investments in the Canadian Forces, both in terms of people and equipment, to ensure that this policy can be implemented and that the institution can meet the threats of the coming century.",0
+canada_2005_InternationalPolicyStatementDefence,976,"By doing so, Canada will also enhance its credibility in the eyes of friends and allies who share the same principles and objectives in pursuit of a better world.",0
+canada_2005_InternationalPolicyStatementDefence,977,Our military has a long and proud tradition of excellence.,0
+canada_2005_InternationalPolicyStatementDefence,978,This policy will allow the Canadian Forces to continue that tradition.,0
+canada_2005_InternationalPolicyStatementDefence,979,"Canadians, and their armed forces, deserve nothing less.",0

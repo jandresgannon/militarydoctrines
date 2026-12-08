@@ -1,0 +1,679 @@
+doc_name,sentence_number,sentence,translated
+saintkittsandnevis_2021_NationalSecurityStrategy,1,MINISTRY OF NATIONAL SECURITY NATIONAL SECURITY STRATEGY January 2021 TABLE OF CONTENTS,0
+saintkittsandnevis_2021_NationalSecurityStrategy,2,Page,0
+saintkittsandnevis_2021_NationalSecurityStrategy,3,FOREWORD …<br>Dr. the Hon.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,4,"Timothy Harris, Prime Minister and<br>Minister of National Security Overview …………………………………………………………….… 1 Vision Statement ……………………………………………………… 4 Objective ……………………………………………………………….",0
+saintkittsandnevis_2021_NationalSecurityStrategy,5,4,0
+saintkittsandnevis_2021_NationalSecurityStrategy,6,"The Threat Assessment<br>Strategic Goals and Imperatives The Approach …………………………………………………………<br>Addressing Capability Gaps<br>Activation of the Approach 13 Implementation of the Approach …………………………………….<br>The International Tier Rating System for Threats<br>Allocation of Responsibilities to the MDA’s by the Government<br>Threats, Directions and Actions Required:<br>Tier1, Tier 2, Tier3 and Tier 4 14 Addressing Tangential Issues ……………………………………….",0
+saintkittsandnevis_2021_NationalSecurityStrategy,7,30 Government’s Responsibility ………………………………………… 32 Closing Statements …………………………………………………….,0
+saintkittsandnevis_2021_NationalSecurityStrategy,8,32,0
+saintkittsandnevis_2021_NationalSecurityStrategy,9,F O R E W O R D,0
+saintkittsandnevis_2021_NationalSecurityStrategy,10,"Since becoming an Independent Nation on September 19, 1983, the Federation of St Kitts and Nevis has never had a framework providing a comprehensive plan on how it intends to ensure the safety, security and stability of its citizens, residents and visitors.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,11,"The Cabinet on August 24, 2020 approved the National Security Strategy which is now presented.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,12,"This represents a positive step in the Government’s efforts to create an effective National Security Architecture, capable of addressing all threats, known and projected to impact the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,13,The National Security Strategy reflects the outcome of a comprehensive exercise undertaken by the National Security Strategy Formulation Committee (NSSFC) which sat on numerous occasions over a period of some eighteen months.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,14,"They had audience with Ministries, Departments and Agencies of the Government, the Private Sector, Non-Government and Religious Organizations, and our citizens across the Nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,15,From these interactions they determined the threats to the Nation and made their recommendations on how they should be addressed.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,16,"The Government, in turn, examined their Report, sought further clarifications and after doing its due diligence, approved the Strategy and now gives the required directions and guidance for its implementation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,17,"In so doing it is recognized that this has been a lengthy yet extremely worthwhile and critical study of our threat realities and I wish to record my thanks to the Members of the NSSFC, the National Security Advisor, the Permanent Secretary in the Ministry of National Security, and all the other stakeholders who gave of their time, knowledge and experiences, to bring us to this important stage in the nation’s development.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,18,"This Strategy demands that our Ministries, Departments and Agencies undergo a review of their organizations to be able to carry out responsibilities attributed to them.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,19,This is to be done to make the overarching Strategy provisions effective and instructions have been given for it to commence immediately.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,20,It is important that the public takes time to read and understand the provisions of the National Security Strategy and the part that they are expected to play in realizing and maintaining safer communities.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,21,This is an all of society approach approved by your Government to help ensure our desired future.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,22,The Nation is reminded that these threats are ever evolving occurrences and as time goes by the Strategy must also evolve to be able to remain relevant.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,23,"The National Security Strategy is therefore not something “set in stone” as it too will evolve to reflect currency, applicability, resilience, and deterrence in its approach to countering the threats.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,24,"In this regard the Nation can expect that it will be reviewed every three to five years, depending on the prevailing circumstances.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,25,"The need for peace, safety, security and stability to create an environment for continued economic growth and prosperity is the principal and an enduring vision that has led the Government to constantly find ways and means to protect and safeguard our values and aspirations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,26,"This document provides insight into how your Government will act in your interest while continuing to honour its other national, regional and international obligations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,27,Timothy Harris Dr the Hon Timothy Harris Prime Minister and Minister of National Security NATIONAL SECURITY STRATEGY,0
+saintkittsandnevis_2021_NationalSecurityStrategy,28,OVERVIEW …………………………………,0
+saintkittsandnevis_2021_NationalSecurityStrategy,29,"Mr. Osmond Petty, M.B.E., Permanent Secretary & Secretary, National Defence Council",0
+saintkittsandnevis_2021_NationalSecurityStrategy,30,In providing an Overview of the National Security Strategy it is necessary to first provide the background information that led to the development of the final document that has now emerged.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,31,"In 2015, at the start of the first term of Office of the Team Unity Government, the Federation of St Kitts and Nevis had been plagued with escalating crime trends.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,32,"In response, this lead to the development, government approval and subsequent implementation of a Strategic Six (6) Point Plan initiated by the Royal St Christopher and Nevis Police Force (RSCNPF).",0
+saintkittsandnevis_2021_NationalSecurityStrategy,33,This initiative was launched in 2015 and was intended to be reviewed in 2019.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,34,"The Plan had some measure of success in reducing homicides, shootings (though not to tolerable levels), the recovery of illegal weapons and ammunition.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,35,"However, incidents of larceny, break-ins, burglary, illegal use of and trading in drugs, crimes of abuse, and gang activities to include the deliberate recruitment of juveniles, continued to be on the rise.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,36,"Whereas the positives of the Six (6) Point Plan Strategy had been noted, it was not representative of a comprehensive Policy to address the security challenges confronting the nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,37,"There was therefore need to provide a more holistic approach to confronting these challenges, as was (and continues to be) the accepted practice, regionally and internationally.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,38,"This resulted in the development of a Proposed National Security Architecture Framework, prepared by the National Security Advisor, Major General (ret.)",0
+saintkittsandnevis_2021_NationalSecurityStrategy,39,Stewart Saunders.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,40,"This was presented to the Permanent Secretary, National Security, Mr. Osmond Petty, M.B.E., and a Cabinet Submission was made in the latter part of 2017, and which was approved by Cabinet in January 2018.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,41,The proposed National Security Architecture Framework spoke to the following:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,42,1.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,43,The Development and Approval of a National Security Strategy.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,44,2.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,45,"The Strategic Review of, Ministries of Government, the RSCNPF, SKNDF, HMP, CUSTOMS and EXCISE, SKNFRS etc.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,46,3. The Coordination of the National Intelligence Infrastructure,0
+saintkittsandnevis_2021_NationalSecurityStrategy,47,4.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,48,The Development and Management of Social Intervention Methodologies/Initiatives.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,49,5.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,50,The Integration of Private Security Guard Companies in the Framework of the National Security Architecture.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,51,6.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,52,A Review of the Judicial System.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,53,7.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,54,The Development of a Public Education Policy/Programme.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,55,8.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,56,Executive Management Training.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,57,9.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,58,"Change Management, Employee and Organizational Transformation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,59,10.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,60,"Additional Training, Education and Development opportunities for Law Enforcement Officers and Key Ministry Officials impacting the security of the nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,61,11.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,62,The Engagement of the Private Sector.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,63,12.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,64,Recommendations for the Funding of the Security Forces and Social Interventions.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,65,The initial step in the process therefore required the development and approval of a National Security Strategy which would provide the overarching policy direction and guidelines on how the Federation would go about confronting the security challenges that it faces.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,66,A National Security Strategy Formulation Committee (NSSFC) was therefore established.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,67,The final composition of the NSSFC (at the completion of the assignment) included the following persons:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,68,"Mr. Dwyer Astaphan (Lawyer, Chairman) Mr. Timothy Antoine (Governor of the ECCB) Pastor Lincoln Hazel (representing the Clergy) Mrs. Michele de la Coudray-Blake (Director, Counseling Department, Ministry of Social Development et al)",0
+saintkittsandnevis_2021_NationalSecurityStrategy,69,Mr. Donald Cable (Retired Comptroller of Customs) Mr. Joseph Liburd (Retired Assistant Commissioner of Police),0
+saintkittsandnevis_2021_NationalSecurityStrategy,70,"Mr. Newrish Nital (Social Commentator, and Drug Prevention Officer, National Drug Council)",0
+saintkittsandnevis_2021_NationalSecurityStrategy,71,Mr. Pierre Liburd (Ag.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,72,"Director, Youth Empowerment Department) Co-opted:",0
+saintkittsandnevis_2021_NationalSecurityStrategy,73,Mr. Austin Williams (Retired Commissioner of Police),0
+saintkittsandnevis_2021_NationalSecurityStrategy,74,"Mr. Chris Ghita (nominated by the Chamber of Industry and Commerce) Mrs. Rita Cable (English Language Consultant) Mrs. Chessy Allen (MNS Secretariat, Recording Secretary)",0
+saintkittsandnevis_2021_NationalSecurityStrategy,75,The Objectives and Terms of Reference given to the National Security Strategy Formulation Committee (NSSFC) were as follows:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,76,- (i) To clearly identify the threats that are impacting or could impact St Kitts and Nevis.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,77,"- (ii) To analyze and prioritize Current and Future Threats, using acceptable international rating standards, in consultation with the relevant stakeholders.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,78,- (iii) Clearly table the threat realities.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,79,"- (iv) Determine the capacities and capabilities needed to counter threats, in consultation with the relevant stakeholders.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,80,"- (v) Determine and clearly indicate, gaps in resources and make the relevant recommendations for addressing such issues.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,81,"- (vi) Determine lead, secondary, tertiary level responsibilities for dealing with each threat and the capabilities required.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,82,"- (vii) Finalize and submit to the Permanent Secretary, Ministry of National Security, the Proposed National Security Strategy for the consideration and approval of the Cabinet.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,83,"In their deliberations, the NSSFC engaged the Principals in the Civil Service, the Heads of the Security Forces and Agencies impacting national security plus other organizations, bodies or individuals that were deemed relevant to the safety, security and stability of the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,84,"These interactions took the form of meetings, focus- group discussions, as well as Town Hall meetings, in Basseterre, Cayon, and Sandy Point.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,85,All the meetings in Nevis did not materialize as anticipated.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,86,"The NSSFC was mindful of the fact that the security challenges to the nation exist in a dynamic environment and there are processes constantly in motion based upon current Government Policies, to address pressing issues.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,87,"In this regard there would have been Programmes already implemented or being implemented that were geared to improve the current status of our National Security Architecture, the status of which should be addressed by the Committee at the appropriate time during their deliberations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,88,There were some logistical and other delays.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,89,"However, the final report was submitted to the Permanent Secretary in May 2019.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,90,The National Security Advisor then rearranged the Report into a format for presentation to Cabinet and the approval to proceed was approved in principle by the Cabinet.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,91,Further consultations were made with selected agencies by the National Security Advisor and the Permanent Secretary to further clarify and get buy-in from stakeholder agencies.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,92,The result of the consultations and the revisions have been incorporated into the final document that is now ready for implementation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,93,"The National Security Strategy is a broad-based document that of necessity covers wide subject areas but is confined to the Strategic Level with considerations that cover, inter alia: (1) Defence Matters",0
+saintkittsandnevis_2021_NationalSecurityStrategy,94,- (2) Foreign Relations,0
+saintkittsandnevis_2021_NationalSecurityStrategy,95,- (3) The Maintenance of Law and Order,0
+saintkittsandnevis_2021_NationalSecurityStrategy,96,- (4) Social Intervention Requirements/Provisions,0
+saintkittsandnevis_2021_NationalSecurityStrategy,97,- (5) Protection of Key Infrastructure,0
+saintkittsandnevis_2021_NationalSecurityStrategy,98,- (6) Protection of Sensitive Information,0
+saintkittsandnevis_2021_NationalSecurityStrategy,99,"- (7) Protection of the Environment and National Resources, amongst other areas.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,100,"The National Security Strategy represents an ‘all of government’ approach to national security, where all government Agencies, Ministries and Departments are expected to review their structure",0
+saintkittsandnevis_2021_NationalSecurityStrategy,101,and operations to ensure that the security of the nation receives priority attention as required.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,102,"The Permanent Secretary in the Ministry of National Security and the National Security Advisor are immediate facilitators and will advise on a framework to monitor the implementation of required reforms and other related actions in the process and will be available to provide any direction and guidance required, throughout.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,103,VISION STATEMENT,0
+saintkittsandnevis_2021_NationalSecurityStrategy,104,"<mark>St Kitts and Nevis is a nation that puts God and Country Above Self, where all exist in a peaceful, safe, secure and stable environment; a place where citizens, residents and visitors can live, study, work, and do business; a Federation that values its people, system of governance and consistently seeks improvements for all, by providing opportunities that cater for individual and collective wellbeing through economic growth, prosperity, good health and the respect for law and order; a small island state in which all sectors of the nation, government agencies and private sector, at individual and organizational levels, work together to ensure all threats to its security are minimized or totally removed.</mark> OBJECTIVE AND APPROACH OBJECTIVE",0
+saintkittsandnevis_2021_NationalSecurityStrategy,105,1.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,106,"The objective of the National Security Strategy is to clearly determine those threats that impact or could impact the Federation of Saint Kitts and Nevis, inform the citizenry, provide for and take those actions that are necessary to ensure the safety, security and stability of the nation and its interests.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,107,2.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,108,"This document represents the results of a detailed and extensive study undertaken by the Government of Saint Kitts and Nevis, together with consultations with all the relevant stakeholders, to include a very wide cross-section of the public.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,109,"The Government now presents the Strategy for dealing with our threat realities and outlines the Threat Assessment, Approach, Tier Rating System, Responsibilities and their Allocations, Tangential or Crosscutting Issues and Closing Statements.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,110,THE THREAT ASSESSMENT,0
+saintkittsandnevis_2021_NationalSecurityStrategy,111,1.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,112,"The current threats to the Federation of St Kitts and Nevis (and to an extent, the wider Caribbean) are:",0
+saintkittsandnevis_2021_NationalSecurityStrategy,113,- a. Illegal Arms and Ammunition Trafficking.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,114,- b.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,115,The illegal Drug Trade.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,116,- c. Organized Crime.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,117,- d. Transnational Organized Crime.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,118,- e. Corruption.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,119,"- f. Financial Crimes – Money Laundering, etc.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,120,"- g. Cybercrime – Identity Theft, Fraud, Lottery Scamming, etc.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,121,- h. Human Trafficking – to include Human Smuggling.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,122,- i. Illegal Migration.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,123,"- j. Terrorism – to include Chemical, Biological, Radiological, Nuclear and Explosives, (CBRNE) acts of extreme violence.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,124,"- k. Health Security – the impact of Endemics and Pandemics, in particular.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,125,- l. Human Security – human capital deficiency concerns.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,126,- m. Food and Water Security.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,127,- n. Natural and Manmade Disasters.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,128,- o. Climate Change.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,129,Strategic Goals Imperatives,0
+saintkittsandnevis_2021_NationalSecurityStrategy,130,2.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,131,"In executing this task, the Government has taken the steps outlined in this Document to provide a National Security Architecture for the protection of the entire nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,132,It is designed to:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,133,- a. Take the Profit out of crime.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,134,- b. Eradicate Corruption in the Public and Private Sectors.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,135,- c. Properly equip Law Enforcement Agencies and provide the necessary Legislation for them to conduct their tasks.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,136,- d. Incorporate the Private Security Guard Companies in the National Security Architecture.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,137,"- e. Improve Border Security by Land, Air, and Sea.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,138,- f. Develop and Maintain an Effective National Intelligence Infrastructure.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,139,- g. Develop Counter Terrorism Resilience.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,140,- h. Strengthen the Criminal Justice System.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,141,- i. Fully utilize Community Policing and Social Intervention Tools and Mechanisms in dealing with crime.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,142,- j. Eradicate Human Trafficking and Smuggling.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,143,- k. Develop and Maintain Natural and Manmade Disaster Resilience.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,144,- l. Improve Health Security,0
+saintkittsandnevis_2021_NationalSecurityStrategy,145,- m. Take actions to negate the impact of Climate Change and Develop alternative Energy Sources.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,146,- n. Improve Food and Water Security.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,147,- o. Continuously engage Regional and International Partners in the fight against crime.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,148,- p. Make plans for the continuous improvement of the nations Human Capital.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,149,"- q. Modernize facilities for the Incarceration of individuals in the care of the State and provide proper Rehabilitation, Reorientation and Reintegration Opportunities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,150,"- r. Continue commitments to the Regional Security System of the Organization of the Eastern Caribbean States (OECS) and other Regional/International Treaties, Protocols, Agreements and Memorandum of Understanding.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,151,- s. Support the requirements of the CARICOM Crime and Security Strategy (2013).,0
+saintkittsandnevis_2021_NationalSecurityStrategy,152,THE APPROACH,0
+saintkittsandnevis_2021_NationalSecurityStrategy,153,3. Taking the Profit out of Crime :,0
+saintkittsandnevis_2021_NationalSecurityStrategy,154,"- a. At the heart of most, if not all criminal enterprise is the desire to achieve illegal profits.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,155,"This theme transcends all aspects of national, regional and international crime activities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,156,The Federation of St Kitts and Nevis is adversely impacted by this disease.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,157,"The Government is committed to finding and implementing lasting solutions for the safety, security and stability of the nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,158,"This will be a holistic approach that will seek the involvement of the whole of Government as well as the Business, Religious and other Civil Organizations and all Citizens of the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,159,"In doing so it will also engage At Risk Youths, the Marginalized and Disenfranchised.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,160,"It will also seek to address the Victims traumatized by violence, while providing opportunities for positive social development and ensuring adherence to the rule of law.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,161,- b. Inherent in this approach is the tackling of all national and transnational threats such as: Financial Crimes; Cybercrimes; Illegal Arms and Ammunition Trafficking; Drug Trafficking; Lottery Scamming; Extortion; and the other areas shown below.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,162,4.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,163,Corruption :,0
+saintkittsandnevis_2021_NationalSecurityStrategy,164,- a.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,165,This is one of the more dangerous threats to the Federation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,166,"Political, Judicial and Organizational Corruption undermine the basis for good governance, economic development and prosperity of a nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,167,The Government acknowledges this reality and will be moving swiftly to eradicate it.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,168,"Our financial investigatory capacities, methodologies for awarding contracts, processes for making and accepting political and organizational contributions, security vetting procedures and their applicability, the nexus of crime (gangs) and politics, and investigatory capacities, are a few of the areas that will be addressed immediately.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,169,We will continue to improve upon those areas where systems and procedures are already in place.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,170,"Where there is need for additional legislation or the enhancement of current legislation, those areas will now be prioritized.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,171,5.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,172,Terrorism :,0
+saintkittsandnevis_2021_NationalSecurityStrategy,173,- a.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,174,This threat has the potential to totally devastate economies.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,175,"The Government is mindful of terrorist attacks that have occurred in Egypt, the Mediterranean, Iraq, Syria, Palestine, Lebanon, Afghanistan, France, New Zealand, United Kingdom, Canada and the United States in the last two decades.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,176,"It is also mindful of the fact that Caribbean States have themselves been subject to terrorist activities of one type or another as has occurred in Barbados and Jamaica in 1976, Jamaica and Trinidad and Tobago in recent times.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,177,It is,0
+saintkittsandnevis_2021_NationalSecurityStrategy,178,also mindful of the threat posed by supporters of Islamic fundamentalism in our Region and some States in Latin America.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,179,- b.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,180,"The Federation presents itself with numerous “soft targets” because of its reliance on tourism, and international political alignments, in particular.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,181,"As a nation, we are subjected to the possibility of inappropriate, or, radicalized indoctrination and subsequent actions of terrorists or their sympathizers, through a variety of means to include the free internet.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,182,"We are therefore mindful of the Freedom Fighter Phenomenon that exists in Trinidad and Tobago, the conduct of known Islamic Radicals throughout the rest of the Region, the means through which terrorists are funded, our proximity to known terrorist cells and organizations in the Western Hemisphere, and the free movement of individuals across borders in CARICOM.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,183,- c.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,184,These realities demand a proactive approach in dealing with threats of this nature and this National Security Strategy outlines how this threat will be dealt with.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,185,"We will continue to build the required Intelligence capacities, strengthen our Border Security Mechanisms (Immigration, Police, Military, Customs and Excise, Sea and Airports Authorities, National Emergency Management Authority), develop and implement Security Audits and periodic Risk Assessments, (some of which have already started), and commit to providing Public Education Programmes to deter this serious threat which has catastrophic possibilities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,186,- d.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,187,"The transiting of Chemical, Biological, Radiological, Nuclear and other Explosive (CBRNE) material through the Caribbean Sea is of concern also and will be addressed in conjunction with the wider Region.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,188,6.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,189,The National Intelligence Infrastructure :,0
+saintkittsandnevis_2021_NationalSecurityStrategy,190,- a.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,191,The process of strengthening the National Intelligence Infrastructure has already commenced and will be continued.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,192,Intelligence gathering and d issemination are critical tools in the fight against crime.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,193,They impact all areas of the threat regime to which a nation can be subjected.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,194,This is an area currently receiving priority attention.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,195,"We will therefore continue to build capacities, locally, regionally and internationally.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,196,- b.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,197,The Government is mindful of the challenges currently surrounding Information Sharing Protocols in the Region and commits to making representations for the improvement of the current system in order to be more informed and proactive in this regard.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,198,The safety of the nation is dependent upon this.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,199,7.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,200,Strengthening Human Trafficking / illegal Immigration Resilience :,0
+saintkittsandnevis_2021_NationalSecurityStrategy,201,- a.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,202,The Government is aware of the problems posed to the society by Human Trafficking/Smuggling and illegal Migration.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,203,They create an enormous strain on the public purse and deny legitimate citizens services to which they are entitled.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,204,"They are also detrimental to the Federation’s international ratings, as these activities are normally conducted in circumstances that violate Human Rights Laws.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,205,This can negatively impact the nation’s ability to do business internationally.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,206,Specific attention will be paid to eradicating Human Trafficking and its attendant activities in the Federation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,207,- b.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,208,"As a country which is a signatory to the relevant UN Treaties, Resolutions and Protocols governing the prosecution of these activities, the Government is obliged to ensure that this threat does not take root in the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,209,"We are mindful of past experiences regarding Haitian Refugees and the current social climates in Haiti and Venezuela, plus other experiences involving deportations to the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,210,"Our Border Security Agencies (Police, Immigration, Customs and Excise, Military, Sea and Airport Authorities, National Emergency Management Authority) will take the necessary actions to enforce the law and make representations where there is need to further enhance current provisions.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,211,8.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,212,Strengthening the Criminal Justice System:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,213,- a.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,214,"The Criminal Justice System in democracies consists of, the Courts, Judges, Department of Public Prosecution, Defence Attorneys-at-Law, the Police Force, the Military, Prisons/Department of Correctional Services, Justices of the Peace, and any other entity authorized to enforce the Law.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,215,- b.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,216,"The current system has many challenges, perhaps the most serious of which is a backlog of cases and an inability to dispense with them speedily.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,217,"The perception of justice being dispensed swiftly, effectively, impartially and economically, is not real and does not provide a deterrent to crime.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,218,- c.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,219,The Government is mindful of hemispheric experiences in addressing this problem.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,220,"Colombia in South America, for example, started a Justice Reform Programme in 2002 at a time when it was faced with heightened cocaine trafficking and attendant lawlessness.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,221,"By 2008, it was able to reduce the time spent processing cases by 80% and increased its conviction rate to 60%.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,222,Crime fell dramatically in that country because the prospects of being caught and put before the Courts had increased tremendously.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,223,"It has not returned to the pre – 2002 status, although new challenges are now emerging.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,224,- d.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,225,We are also mindful of inadequacies in law enforcement methodologies that currently play themselves out by way of human rights infractions and abuses upon citizenry that seem to be a growing and disturbing trend in police forces in Europe and the Americas.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,226,"Recent cases in the USA, resulting in the deaths of Breonna Taylor (13 March 2020), George Floyd (25 May 2020), O’Shae Terry (01 September 2018), Walter Scott (04 April 2015), Laquan McDonald (20 October 2014), and others, still resonate throughout the Caribbean.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,227,"In many cases, there have been instances of the abuse of authority on the part of our Law Enforcement Agencies in the Caribbean, that parallel their American and European counterparts.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,228,"Government’s responsibility is to provide the necessary training, education, development and oversight requirements to ensure that the Security Forces police by consent using internationally accepted and approved practices in keeping with Human Rights Laws and the Laws of the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,229,- e.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,230,The process of improving the Criminal Justice System is ongoing and it is our focus to create a vastly improved system by 2025.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,231,"- f. There will be a concerted effort to address the Legislative needs of the Services recognizing that; the provisions to deal with crime, corruption, terrorism, health issues,",0
+saintkittsandnevis_2021_NationalSecurityStrategy,232,"illegal migration, food and water security, energy security, climate change, disasters, (mandatory evacuations, construction of buildings in dangerous areas, closure of businesses in times of imminent danger, observation of building codes, etc.) are in instances, in need of urgent review.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,233,- g. Improving the Justice System involves but is not limited to legislation and other administrative requirements.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,234,"The Government recognizes the need for properly structured, approved and applied Social Intervention Programmes to address the needs of Marginalized at Risk Youth with displays of deviant behaviours and those that could be influenced accordingly.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,235,"In this respect, there is a holistic approach being devised that involves all Ministries but more specifically those with responsibility for National Security, Justice, Youth, Development, Health, Education and Labour.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,236,Using this framework the Government will:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,237,- (i) Develop a National Social Intervention Management Mechanism that will manage the activities required to address the needs of the population.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,238,"This mechanism will be required to identify all interventions, current and needed, categorize, and provide resources needed, conduct studies, measurements and evaluations, to ensure validity and the achievement of the nation’s goals and objectives.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,239,- (ii) Ensure the continued development and implementation of pertinent Social Intervention Programmes to address the At Risk Youth population.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,240,- (iii) Be mindful of and take steps to address the human capital deficiencies that are impacting the desired development of the economy.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,241,- (iv) Continue to provide assistance and opportunities for the social up-liftment of youths in the Federation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,242,"- (v) Be mindful of the increasing incidents of malicious damage, poor interpersonal relationships resulting in abuse, the inability of persons to resolve differences without resorting to violence, the breakdown in family units, etc., and take the necessary actions to provide the mechanisms and legislations required to appropriately address these issues.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,243,"- (vi) Improve the investigative, detection and forensic capacities of the police in fighting crime.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,244,- (vii),0
+saintkittsandnevis_2021_NationalSecurityStrategy,245,"Provide training, education and development opportunities for law enforcement officials to ensure improved performances.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,246,"- (viii) Take the necessary steps, in consultation with the Judiciary and other stakeholders, to improve the time taken to dispose of matters before the Courts.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,247,"- (ix) In consultation with the Judiciary, develop and implement an Alternative Sentencing Regime.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,248,"- (x) Provide meaningful rehabilitation, reorientation and reintegration programmes/services for the incarcerated population.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,249,- (xi) Provide proper facilities for the accommodation of the incarcerated in keeping with international human rights standards.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,250,"- (xii) Introduce pertinent legislation such as Plea Bargaining, Ticketing for Minor Offences (to reduce appearances before the Courts), Conflict/Dispute Resolution Training/Sessions, Restorative Justice Procedures, Case Management Systems, etc. to improve the policing of the Federation in keeping with acceptable world standards.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,251,"- (xiii) Protect the well-being of the Officers of the Criminal Justice System by the provision of harsher penalties for the killing of Officers of the Court, Policemen, Soldiers, Customs Officers, Correctional Services Officers, etc., and increased penalties for attempts to corrupt, or, offering threats to, persons employed to the Private and Public Sectors.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,252,- h.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,253,The gains to be had from having an adequate “law enforcement” presence throughout the Federation is something that proved to be immensely significant under the RSCNPF’s “Operation Enduring Safety” in 2018.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,254,"It is the intent of the Government to involve the Private Security Industry in the National Security Architecture thereby improving the “eyes, ears and general reach” of policing throughout the nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,255,9. Health Security :,0
+saintkittsandnevis_2021_NationalSecurityStrategy,256,- a.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,257,"The nation’s health determines levels of growth, productivity and survival.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,258,"The Government is very aware of epidemics and pandemics that have inflicted nations internationally and regionally, particularly in the last decade, such as Ebola, Dengue, Malaria, Measles, Chikungunya, ZikV, Swine Flu, Mad Cow Disease, Bird Flu, Tuberculosis, to name a few.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,259,Of recent note and still impacting the world is the Coronavirus or COVID-19 pandemic.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,260,- b.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,261,The COVID-19 Pandemic has caused the world to re-examine the way in which life is conducted in every way imaginable.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,262,"It has brought to the fore the value of human capital, the need for economies to diversify, the need for the development of a capacity for the recognition of Health Security as a critical component and dependent of National Security and the need to improve our ability to communicate effectively.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,263,"- c. We also take note of current knowledge of the impact of COVID-19 upon the elderly, young children and persons affected by life style diseases such as diabetes, hypertension, lung, or, heart disease, amongst others.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,264,- d.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,265,"We note also the rise in Sexually Transmitted Diseases, Spousal and Child Abuses, Sexual Abuses, and Drug Abuse that impact elements of our population.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,266,"- e. In going forward, we must learn from our experiences and that of the wider world.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,267,"The ability to detect, contain and treat with outbreaks (epidemic/pandemic) speaks to the need to develop capacities and capabilities that will offer the nation the best possible Health Care System affordable.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,268,"The Government is committed to realizing this standard and maintaining the widest possible contacts at the regional and international levels and will ensure that the relevant Ministries are provided with the resources needed in order to implement, maintain and sustain the protective safeguards needed for a healthy nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,269,"At the same time, it has been observed globally, that there have been increases in",0
+saintkittsandnevis_2021_NationalSecurityStrategy,270,"transnational crimes, particularly the illegal drug trade, as criminal elements take advantage of the efforts of the Security Forces to police the nation in times of health crises.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,271,"Greater cooperation and communication, education and training, amongst stakeholders, are now necessary to protect our citizenry when confronted with such challenges.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,272,"This must be a serious consideration of the Strategic Reviews of the Ministries of Health and National Security, in particular.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,273,10.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,274,Food and Water Security:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,275,- a. The Federation of St Kitts and Nevis continues to be highly dependent upon imported foods and increased demands are placed upon water resources each day.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,276,"- b. With 80% of foodstuff imported, the country not only expends much on importations but is also at the mercy of politically induced international trade wars that will negatively impact current consumption patterns.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,277,The present trade war between the USA and China is one such example.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,278,"Another example speaks to the current COVID-19 Pandemic and the reduction of Global Trading activities which have reduced productivity levels and restricted movements and therefore the ability to supply many types of goods and services, across borders.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,279,"- c. Water sources, as reported by our Research Analysts in the Ministry of National Security, are in need of better harnessing methodologies, protection from human and animal contamination and also from harmful pesticides used in the Agricultural Sector.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,280,- d.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,281,"The Government in conjunction with the Ministry of Agriculture and other Ministries, will be looking carefully at how best we can deal with these issues to include the boosting of local agricultural produce.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,282,The systems and procedures to be implemented will conform to the highest international standards.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,283,Water catchment and purification facilities must be properly protected from the actions of humans and animals.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,284,Farmers will need to be educated in the care of the environment through the use of acceptable pesticides and other practices.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,285,- e. The Government has noted the need for a better and more effective distribution of Fire Hydrants across the Federation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,286,This has become necessary as our population evolves.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,287,This matter will be addressed based upon the submissions made by the relevant Ministry and Service.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,288,"- f. Again, the requirement for addressing these threats points to a new way of thinking, one that emphasizes a combined approach involving Ministries, Multi-Agencies, the Private Sector and Non-Government Organizations (NGO’s) and our Citizens, in constant consultations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,289,"This indicates the need for greater collaboration, planning and implementing of the policies and strategies required to deal with challenges.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,290,11.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,291,"Natural, Manmade Disasters and Climate Change :",0
+saintkittsandnevis_2021_NationalSecurityStrategy,292,"- a. It is a well-established fact that climatic conditions have changed for the worse largely because of the actions of humans, resulting in global warming.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,293,"Hurricanes, a well-known phenomenon in the Region have taken on additional significance as their intensity has increased in the last five years or more.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,294,Category 4 Hurricanes might be a thing of the,0
+saintkittsandnevis_2021_NationalSecurityStrategy,295,"past as scientists are now mulling the idea of Category 5 being more the norm than the exception, based upon recent observations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,296,"Note is taken of the fact that predictions of hurricane activities, in successive years, seem to be greater than preceding years.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,297,- b.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,298,The damage to be incurred from such weather conditions is well known.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,299,"Hurricanes Irma and Maria, Category 4’s of recent times (2017), attest to the magnitude of destruction and dislocation that occurs.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,300,"2020, by way of scientific predictions, promises to be one of the most active years since hurricanes have been recorded.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,301,"The Government has a responsibility to protect its citizens, communicate, provide shelters, protect the sick, aged, infirmed and indigent, ensure adequate supplies of food, oils and lubricants, medication, plus the general protection of infrastructure.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,302,"This is an approach that involves all Ministries, Departments and Agencies with the lead Agency being the National Emergency Management Authority (NEMA).",0
+saintkittsandnevis_2021_NationalSecurityStrategy,303,- c. In recent times note has been taken of the increased seismic activities in the Caribbean and the possibility of damage resulting from such activity or the tsunami that could develop as a result.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,304,The government will be taking steps to improve upon the current tsunami warning system and also to improve our building codes to develop more buildings that can sustain earthquakes.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,305,We continue to be mindful also of the fact that most Caribbean Islands evolved from some form of volcanic activity.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,306,"Though this might have been many years or centuries ago, we see the need to plan for possible re-emerging or reactivation of dormant sites.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,307,We will closely follow the advice of our scientists and keep the public informed at all times.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,308,- d.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,309,The world is moving away from its use of fossil fuels.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,310,We are very much dependent at this moment on such products for our energy supply.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,311,"We believe that the time is now right for us to be looking at alternative energy production and supplies and this will become the focus of the Ministries of Finance, Sustainable Development, International Trade, Industry and Commerce, Public Infrastructure, Urban Development and Transport.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,312,We intend to develop a Policy Paper that will map the development and future use of energy efficient and safer fuels.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,313,12.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,314,Regional and International Obligations :,0
+saintkittsandnevis_2021_NationalSecurityStrategy,315,"- a. In outlining the approach to tackling the threats impacting the Federation of St Kitts and Nevis, the Government has been mindful of, and taken into account, its obligations to all International Treaties, Conventions, Protocols, Agreements, and Memoranda of Understanding to which it is a signatory.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,316,The provisions of the CARICOM Crime and Security Strategy (2013) have also been factored into the development of this National Security Strategy.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,317,"- b. We fully realize that as a sovereign nation, we do not possess all the resources needed to safeguard our citizens, residents and visitors and so it is important that a willingness to engage our partners, be demonstrated, as well as a willingness to continue helping those in distress when the need arises, to the best of our capacities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,318,Contributing to the strengthening of the Regions Security Architecture is therefore a matter of priority for us,0
+saintkittsandnevis_2021_NationalSecurityStrategy,319,"as a Small Island Developing State (SIDS), a member of the Organization of Eastern Caribbean States (OECS) and the wider Caribbean.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,320,ADDRESSING CAPABILITY GAPS,0
+saintkittsandnevis_2021_NationalSecurityStrategy,321,13.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,322,"Based upon the work done by the National Security Strategy Formulation Committee (NSSFC), the Government is aware of the fact that Ministries, Agencies and Departments will require funding and other forms of assistance in order to achieve the capacities and capabilities needed to deter the threats facing the Federation of St Kitts and Nevis, and also to meet its regional and international commitments.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,323,It is also mindful of the fact that threat regimes are not specific to nations but in most cases they are a global problem.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,324,"Taking this and our realities into consideration, the Ministries, Departments and Agencies are required to conduct their Reviews, using the National Security Strategy as their authority, in order to build-out an effective National Security Architecture.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,325,"These Reviews should identify the resources held and those needed to fulfil the requirements of the directions of the National Security Strategy, as they apply to each entity.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,326,"The capability gaps that result, will inform the Government of the resources not held and therefore the actual additional requirements for financing and other forms of assistance that may be needed to meet their obligations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,327,14.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,328,"Having determined the financial and other outlays, it is the Governments duty to consult with the stakeholders and create an implementation plan to satisfy these needs, whether immediately or on a phased basis.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,329,15.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,330,"In addition, the Government will continue to seek the assistance of donor countries, organizations and expertise to build the resilience required to make the Federation a safe, secure and stable environment.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,331,ACTIVATION OF THE APPROACH,0
+saintkittsandnevis_2021_NationalSecurityStrategy,332,16.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,333,The identification of a threat or the possibility of one emerging requires that the National Defence Council (NDC) be immediately convened and the relevant information put before that body for its consideration and action.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,334,"This process allows the highest security body in the nation to be fully aware of the existing or projected situation and provides the directions needed to address the phenomenon in keeping with the provisions of the Constitution, National Security Strategy and attendant Government Policies.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,335,The NDC is comprised of the following persons:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,336,- a.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,337,The Prime Minister – Chairman,0
+saintkittsandnevis_2021_NationalSecurityStrategy,338,- b. Minister of National Security,0
+saintkittsandnevis_2021_NationalSecurityStrategy,339,- c. Minister of Finance,0
+saintkittsandnevis_2021_NationalSecurityStrategy,340,- d. Minister of Justice and Legal Affairs,0
+saintkittsandnevis_2021_NationalSecurityStrategy,341,- e.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,342,The Minister of Foreign Affairs and Civil Aviation,0
+saintkittsandnevis_2021_NationalSecurityStrategy,343,- f.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,344,Any Other Minister as required by the Prime Minister from time to time.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,345,- g.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,346,The Cabinet Secretary,0
+saintkittsandnevis_2021_NationalSecurityStrategy,347,- h.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,348,The National Security Advisor,0
+saintkittsandnevis_2021_NationalSecurityStrategy,349,- i. The Commissioner of Police,0
+saintkittsandnevis_2021_NationalSecurityStrategy,350,- j. The Commander SKNDF,0
+saintkittsandnevis_2021_NationalSecurityStrategy,351,- k.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,352,Any Other Person summoned by the Prime Minister from time to time.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,353,"- l. The Permanent Secretary, Ministry of National Security - Secretary IMPLEMENTATION OF THE APPROACH",0
+saintkittsandnevis_2021_NationalSecurityStrategy,354,17.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,355,"The International Tier Rating System is adopted and incorporated in the Allocation of Responsibilities for Ministries, Departments and Agencies (MDA’s) to provide a clear understanding of the Multi-faceted Approach the Government has approved to deal with existing and future threats to the nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,356,"Where applicable, timelines are provided for the implementation of directives.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,357,18.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,358,"Neither the threat realities that obtain today, those perceived for the future, nor the methods for dealing with them are “set in stone.”",0
+saintkittsandnevis_2021_NationalSecurityStrategy,359,"The threats to a nation are very much dynamic events or possible occurrences requiring traditional, innovative, as well as aggressive treatment regimens and so the Government is committed to keeping itself abreast of such challenges and revising the National Security Strategy every five years or less, as necessary.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,360,THE INTERNATIONAL TIER RATING SYSTEM FOR THREATS,0
+saintkittsandnevis_2021_NationalSecurityStrategy,361,19.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,362,The International Tier Rating System used is explained as follows:,0
+saintkittsandnevis_2021_NationalSecurityStrategy,363,- a. Tier 1 Threats: these require immediate attention.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,364,They are clear and present dangers that must receive the priority indicated.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,365,These are High Probability and High Impact Threats.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,366,- b. Tier 2 Threats: these threats have major potential for disaster.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,367,"They are imminent, might not be seen immediately to represent the adverse capacities they possess but they have catastrophic potential.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,368,"They are Low Probability, High Impact events, which can be upgraded to Tier 1 Threats in the “blink of an eye.”",0
+saintkittsandnevis_2021_NationalSecurityStrategy,369,"- c. Tier 3 Threats: these represent situations that the Federation is familiar with in everyday life, some of which are taken for granted, or, have become accepted over time as the norm.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,370,They are an integral part of our social make-up.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,371,"They do however, have the potential to “spring into life” or take on an “adverse persona,” or, be upgraded to a higher threat level, as a result of being “sparked” by a single occurrence.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,372,"A riot in HMP, for example, could cause the renewal of gang violence amongst gangs in the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,373,"The perceived unfair dismissal of an employee, by the employer, could spark severe industrial actions in the Public/Private Sectors and peaceful political supporters becoming violent as tensions rise in a General Election scenario.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,374,They are therefore of medium,0
+saintkittsandnevis_2021_NationalSecurityStrategy,375,priority but require regular monitoring and reviews.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,376,"These are High Probability, Low Impact Threats.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,377,"- d. Tier 4 Threats: although less probable than the other Threat Scenarios, they are potential risks to the security of the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,378,"Their potential to cause harm is not immediate, however, to negate their impact in the medium to long term they will need constant monitoring and the development of plans to negate their development.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,379,"The lack of basic utilities for some citizens/communities and the frustrations built up over time, fall in this category.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,380,"These are Low Probability, Low Impact Threats.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,381,20.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,382,"The Probability Impact Tier Rating Matrix showing the threats to the Federation of St Kitts and Nevis and their potential impact, is tabled below:",0
+saintkittsandnevis_2021_NationalSecurityStrategy,383,HIGH IMPACT LOW IMPACT,0
+saintkittsandnevis_2021_NationalSecurityStrategy,384,High<br>Probability TIER 1: Clear and Present Dangers<br>(Immediate Priorities) TIER 3: Persistent Problems (Medium<br>Priority Requiring Regular Reviews) 1.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,385,"Transnational Organized Crime (trafficking in<br>arms, ammunition, illegal drugs, and people,<br>money laundering, cybercrime (to include<br>identity theft, fraud, lottery scamming), white<br>collar and other financial crimes.<br>2.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,386,Domestic Crimes and Gangs.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,387,"(narcotics<br>trafficking, illegal arms and ammunitions,<br>intimidation,<br>gang<br>induced<br>violence,<br>homicides, and the recruitment of youths into<br>gang culture, extortion, money laundering,<br>contract killings, and bribery).<br>3.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,388,"Corruption of Public / Private Sector Officials.<br>(Nexus of crime and politics, conflicts of<br>interest<br>in<br>employment<br>relationships,<br>employment of unsuitable persons, corruption<br>in the Services).",0
+saintkittsandnevis_2021_NationalSecurityStrategy,389,"1. Increases to the unemployed At Risk<br>Youth<br>Population:<br>the<br>lack<br>of<br>opportunities for education, vocational<br>training, lack of opportunities for<br>rehabilitation and reintegration of the<br>incarcerated, lack of job opportunities –<br>creating high risk of social unrest /<br>upheavals.<br>2.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,390,Using Social Intervention Programmes<br>as political tools.<br>3.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,391,"Inappropriate Labour Practices in the<br>workforce<br>creating<br>possibilities<br>for<br>Industrial<br>actions,<br>sabotage,<br>with<br>adverse international impacts.<br>4.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,392,Poverty and unemployment realities.<br>5.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,393,"Inappropriate Media Programmes aired, 4.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,394,Weaknesses in the Justice System resulting in<br>a loss of public confidence in the justice<br>process.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,395,fueling deviant behaviours amongst at<br>risk youth in particular.<br>6.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,396,Possible loss of International Support 5.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,397,High incidence of Domestic / Sexual / Physical<br>Abuse because of the limited capacities existing<br>to harness the human capital needed to 6.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,398,"Inadequate<br>Parenting,<br>fueling<br>Deviant<br>Behaviours.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,399,advance<br>social<br>international<br>programmes.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,400,7. Natural and Manmade Disasters<br>8.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,401,Deportees and the transfer of First World<br>Criminal Knowledge and Practices.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,402,This has 7.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,403,Increases in the Incidence of recidivism.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,404,the potential to increase transnational<br>organized crime activities.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,405,"Low<br>Probability TIER 2: Major Potential Threats (to be carefully<br>monitored, they can be rapidly upgraded to Tier<br>1, and have the potential to be catastrophic) TIER 4: Potential Risks (Requires<br>constant monitoring and plans to negate<br>in case conditions change)",0
+saintkittsandnevis_2021_NationalSecurityStrategy,406,1.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,407,"Terrorism (particular emphasis on the Tourism<br>Industry, activities of radicalized persons of<br>religious inclination or otherwise in the region,<br>copy-cats, the influence of known terrorist<br>organization in the Caribbean and South<br>America)<br>2.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,408,"Potential of terrorist infiltration from global<br>areas of conflict, for example, Syria, Lebanon,<br>Iraq, Iran, Afghanistan, Venezuela, other Latin<br>American and Caribbean affiliated States.<br>3.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,409,"The potential for terrorist funding activities and<br>Chemical, Biological, Radiological and Nuclear<br>Terrorism type activities in the Caribbean.<br>4.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,410,Political Interference in the Police Force.<br>5.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,411,Absence of National Security Vetting Policy for<br>the Services and the Public Service.<br>6.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,412,The practice of Secondary Employment in the<br>RSCNPF.<br>7.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,413,The difficulties experienced in staffing the<br>Security Forces.<br>8.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,414,"Health<br>Security.<br>(potential<br>of<br>epidemics/pandemics and the spread of<br>diseases requiring controls on movements<br>locally, regionally and internationally)<br>9.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,415,Loss of Credibility with Regional and<br>International Partners on Security Issues.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,416,1. Food Security.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,417,Most food items are<br>imported.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,418,The local Agricultural Sector is<br>unable<br>to<br>meet<br>current<br>national<br>demands.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,419,"Federation is subjected to<br>international power plays, as a result of<br>trade-wars, by developed nations, or,<br>global health pandemics as is evident in<br>the impact of COVID-19.<br>2.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,420,"Water Security, protection of catchment<br>areas and purification processes.<br>3. Continued degradation of public / private<br>properties creating habours for criminally<br>minded persons (overgrown lots, derelict<br>buildings, abandoned buildings, and<br>abandoned vehicles).<br>4.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,421,Inadequately trained persons employed<br>in high positions dealing with At Risk<br>Youth.<br>5.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,422,"Energy Security, lack of sufficient<br>diversification, potential for industrial<br>actions, or, acts of sabotage at power<br>generation plants, for example.<br>6.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,423,Climate Change.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,424,(Table 1.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,425,Probability / Impact Threat Tier Rating Matrix) ALLOCATION OF RESPONSIBILITIES TO THE MDA’s BY THE GOVERNMENT 21.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,426,"TIER 1: THREATS, DIRECTIONS AND ACTIONS REQUIRED",0
+saintkittsandnevis_2021_NationalSecurityStrategy,427,THREATS MDA’s RESPONSIBILITIES ACTION REQUIREMENT /<br>TIME ALLOCATIONS,0
+saintkittsandnevis_2021_NationalSecurityStrategy,428,1) Transnational<br>Organized<br>Crime (TOC)<br>a),0
+saintkittsandnevis_2021_NationalSecurityStrategy,429,"Arms<br>and<br>Ammunition<br>Trafficking A Multi-disciplinary Task Force is to be<br>constituted, comprising representatives<br>from the Ministry of National Security<br>(RSCNPF), Ministry of Finance (Customs<br>and Excise/Financial Investigations Unit).<br>The Ministry of National Security is the<br>lead Ministry with Agencies allocated as<br>follows: the RSCNPF, as the primary Law<br>Enforcement Agency will lead the Task<br>Force and be assisted by the SKNDF,<br>Immigration Department, Customs and<br>Excise<br>Department<br>and<br>HMP,<br>in<br>particular.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,430,"Present the Organizational<br>Structure of Task Force with<br>detailed<br>Objectives<br>and<br>Resource Requirements to the<br>Ministry of National Security for<br>priority action, within three<br>months of the promulgation of<br>the National Security Strategy.<br>RSCNPF<br>to<br>devise<br>and<br>operationalize Plans for the<br>deployment of the Task Force<br>to<br>deal<br>with<br>its<br>threat<br>responsibilities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,431,"The aim of<br>tackling<br>transnational<br>organized crime must be to<br>remove the ability to profit,<br>bring<br>the<br>perpetrators<br>to<br>justice, thereby providing an<br>ample deterrent.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,432,Implicit in all<br>TOC matters is the requirement<br>to ensure Border Security.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,433,"b) Drug Trafficking The RSCNPF has lead responsibility.<br>The SKNDF, Immigration Department,<br>HMP, and Customs and Excise have<br>supporting roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,434,An improved capacity to deal<br>with<br>this<br>threat<br>at<br>the<br>international level is required.<br>More<br>information<br>sharing<br>capacities are to be developed<br>with Regional and Global<br>Intelligence partners to deal<br>effectively with this problem.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,435,c) Human<br>Trafficking<br>/<br>Smuggling The Ministry of National Security<br>(RSCNPF)<br>,0
+saintkittsandnevis_2021_NationalSecurityStrategy,436,"has<br>lead<br>responsibility,<br>Immigration Department, the Ministry of The continued rapid growth of<br>this threat is of serious<br>concern, particularly in light of",0
+saintkittsandnevis_2021_NationalSecurityStrategy,437,"Health, and Ministry of Finance (Customs<br>and Excise), SKNDF, HMP, SKNFRS,<br>are in supporting roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,438,"crises impacting some States,<br>regionally.<br>Lead<br>and<br>supporting<br>entities<br>must<br>urgently build the capacities<br>needed<br>to<br>protect<br>the<br>Federation and ensure its<br>acceptable international status.<br>In doing so the matter of<br>undocumented migrants must<br>also receive urgent attention.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,439,"d) Money Laundering Ministry of National Security has lead<br>responsibility (RSCNPF), the Ministry of<br>Finance<br>(Financial<br>Investigations<br>Unit/Customs and Excise), and HMP<br>have supporting roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,440,"Our capacities here are limited.<br>Lead and supporting entities<br>are to combine efforts to<br>ensure that the human and<br>other resources needed are put<br>in place to deal effectively and<br>efficiently with this crime and<br>also that the Federation is in<br>compliance with its regional<br>and international obligations,<br>especially the provisions of the<br>CARICOM Financial Action<br>Task Force (CFATF).",0
+saintkittsandnevis_2021_NationalSecurityStrategy,441,"e) <br>f Cybercrime (identity theft,<br>raud, scamming)",0
+saintkittsandnevis_2021_NationalSecurityStrategy,442,"The Ministry of National Security has lead<br>responsibility (RSCNPF), Ministries of<br>Justice and Legal Affairs, Finance, the<br>SKNDF and Immigration Department<br>have secondary roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,443,"The Ministries of National<br>Security and Finance must<br>build the necessary resilience,<br>through<br>the<br>appropriate<br>Services/Departments to deter<br>these activities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,444,Submissions to<br>this effect are to be made in the<br>respective<br>Organizational<br>Strategic Reviews.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,445,"2) <br>(a) Domestic Crimes<br>Illegal<br>arms<br>ammunition narcotics<br>trafficking,<br>human<br>trafficking/smuggling,<br>inter / intra gang<br>induced<br>violence, Ministry of National Security is the lead<br>Ministry and the RSCNPF the lead<br>Agency respectively.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,446,"The Ministry of<br>Social Development, and Gender Affairs,<br>Ministry of Finance (Customs and<br>Excise), Ministry of Health, Ministries of<br>Labour, Social Security and Ecclesiastic Providing<br>the<br>necessary<br>deterrents to crime in all areas<br>is the ultimate aim.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,447,It will<br>involve<br>new<br>legislative<br>provisions and improvements<br>to those in place.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,448,"Ministries<br>must treat these as priorities,",0
+saintkittsandnevis_2021_NationalSecurityStrategy,449,"gang<br>recruitment,<br>extortion,<br>money<br>laundering, contract<br>killings, bribery, etc. Affairs, and the SKNDF, Immigration<br>Department, SKNFRS, and HMP have<br>supporting roles.<br>The Ministry of National Security is to<br>develop a National Social Intervention<br>Strategy for addressing the needs of At<br>Risk Groups throughout the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,450,"over the next two years so the<br>Judiciary<br>can<br>be<br>better<br>empowered with Alternative<br>Sentencing provisions, and the<br>citizens<br>offered<br>better<br>protections.<br>The<br>Social<br>Intervention<br>Provisions for At Risk Groups<br>will be used to continue<br>providing new and meaningful<br>opportunities for these persons<br>in order to make them more<br>legitimately productive citizens.<br>A National Gang Reduction<br>Strategy<br>is<br>therefore<br>paramount.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,451,"b) Corruption<br>of<br>Public/Private<br>Sector<br>Officials<br>and<br>Institutions/Organizations <br>Government will establish an Oversight<br>Mechanism for the Security Services,<br>empowered by legislation, to reduce<br>incidence of the abuse of authority and<br>also<br>ensure<br>proper<br>policing<br>methodologies.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,452,"This will involve a review<br>of the Police Complaints Bill, the Prison<br>Act, Fire Act, the Defence Act, and<br>attendant Regulations, amongst other<br>issues.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,453,The Integrity in Public Life<br>Commission has lead responsibility on<br>the measures that need to be put in place.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,454,Anti-corruption legislation and<br>Oversight<br>Mechanisms<br>for<br>Public Service entities to be put<br>in place by mid-2021.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,455,"3) Weaknesses in the Justice<br>System The Ministry of Justice and Legal Affairs<br>has lead responsibility with the RSCNPF,<br>HMP and the Immigration Department<br>(Ministry<br>of<br>National<br>Security)<br>in<br>supporting roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,456,There is urgent need for<br>the review of legislation to make them<br>more effective in protecting citizens and<br>the nation’s interests.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,457,"In this area, crimes<br>regarded as being prevalent must be<br>addressed with urgency.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,458,"Additionally, the<br>matter of Alternative Sentencing for<br>youths who are first offenders (pre/post Restoring faith in the Justice<br>System as a deterrent to crime<br>and the avenue through which<br>justice is served, is the ultimate<br>aim.<br>Lead<br>Ministry<br>in<br>conjunction with the other<br>stakeholders must put in place<br>the steps needed to improve<br>the<br>investigative<br>and<br>prosecutorial capacities of the<br>RSCNPF and the Office of the",0
+saintkittsandnevis_2021_NationalSecurityStrategy,459,charge provisions) are to be addressed.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,460,"Director of Public Prosecutions Furthermore, the need to enact (DPP).",0
+saintkittsandnevis_2021_NationalSecurityStrategy,461,The aim here is to legislation to empower Immigration ensure that offences are put Officers in the execution of their jobs in before the Courts at a both the land and maritime environments maximum of six months from is recognized and will be addressed.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,462,"the date of the crime committed, with an overall conviction rate of 90%.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,463,"It is also important that our youth be kept out of prisons, where possible.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,464,The need to increase the law enforcement capability within national resource constraints is recognized.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,465,"In partial fulfillment of the National Security Architecture requirements, the Government has sought to involve the Private Security Guard Industry, working in conjunction with the RSCNPF, through the Ministry of National Security.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,466,"Particular attention is to be paid to the administration of the Incarcerated Population, specifically the calculation, review and use of alternative sentencing and the implementation of meaningful Rehabilitation Programmes for the reduction of recidivism.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,467,Legislation is also needed to improve the development and enforcement of Fire Codes/Disaster Preparedness across the Federation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,468,"The work here is to continue, with submissions made to the Ministry of National Security by the Private Security Guard Industry, for amendments to the Private Investigators and Security Guard Act (2009) and attendant Regulations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,469,Under this arrangement it is intended to widen the reach of the RSCNPF by increasing the scope of their “eyes and ears.”,0
+saintkittsandnevis_2021_NationalSecurityStrategy,470,"- 4) Deviant Behaviours, Ministry of National Security has lead Inadequate Parenting, responsibility.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,471,"The National Social A comprehensive National Poor Socialization Intervention Strategy is to be developed Social Intervention Policy providing for, the management, Framework is needed to coordination, measurement and effectively and efficiently cater evaluation, and accountability in the for the treatments required to systems/processes.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,472,"The Ministries of address crime and attendant Social Development and Gender Affairs, issues in the society.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,473,"This is Ministry of Education, Ministry of Health, critical to maintaining the Ministry of Finance (Customs and positive gains made in current <u>Excise), RSCNPF, SKNDF, NEMA, Social Intervention</u>",0
+saintkittsandnevis_2021_NationalSecurityStrategy,474,"Immigration Department, HMP, SKNFRS, all have supporting roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,475,5) Natural and Manmade,0
+saintkittsandnevis_2021_NationalSecurityStrategy,476,"The National Disaster Management Disasters Mitigation Council, in conjunction with NEMA, has lead responsibility.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,477,"The Ministry of Health, Ministry of Finance (Customs and Excise), Ministry of Foreign Affairs and Civil Aviation (SCASPA), the RSCNPF, SKNDF, Immigration Department, HMP, SKNFRS, are in support roles for this effort.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,478,"Programmes and bring about the proper management, coordination, measurement, evaluation and accountability of both local and overseas stakeholders activities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,479,"Devise a National Scaling/Capacity for the holding of Emergency Stores, Humanitarian Supplies, Medical Supplies, Food Supplies, Petrol/Oils/Lubricants, Potable Water Storage capacities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,480,"Develop and constantly revise and rehearse Plans to ensure the ability of the nation to have the best chance of surviving a catastrophe brought on by nature or otherwise, and recovering thereafter.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,481,In this regard the capacity to do Damage Assessment Surveys immediately after an impact is critical.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,482,Prioritize the acquisition of resources over a five-year period so the necessary Budgetary Planning can be effected.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,483,Build enough resilience to safeguard nation by 2025.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,484,Ensure the development of Contingency Plans to deal with eventualities and the compulsory housing and care of the vulnerable in society.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,485,Devise mechanism to ensure compliance to relevant Instructions in the Public and Private Sectors and the general <u>citizenry.</u> 22.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,486,TIER 2: THREATS AND ACTIONS REQUIRED,0
+saintkittsandnevis_2021_NationalSecurityStrategy,487,THREATS MDA’s RESPONSIBILITIES ACTION REQUIREMENT / TIME<br>ALLOCATIONS,0
+saintkittsandnevis_2021_NationalSecurityStrategy,488,6),0
+saintkittsandnevis_2021_NationalSecurityStrategy,489,Terrorism The Multi-disciplinary Task Force under<br>the lead of the Ministry of National<br>Security (RSCNPF) is at the helm of<br>combatting this threat.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,490,"The Ministries of<br>Justice and Legal Affairs, Tourism,<br>Health, Finance (Customs and Excise),<br>Agencies and Departments such as,<br>SKNDF, Immigration, SKNFRS, HMP<br>and NEMA have supporting roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,491,Government will enact any additional<br>legislation needed by 2022.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,492,"Lead and<br>Secondary Agencies must have the<br>capacity to deter this threat, as best as<br>possible within resources, by early 2022.<br>Of particular note is the need for a<br>maritime capacity to address fire or other<br>rescue incidents aboard Cruise Ships and<br>other vessels in our territorial waters.<br>In light of current regional and global<br>threats the Government will continue its<br>programme of Security Audits of critical<br>infrastructure, conduct a programme of<br>education for the public in general and<br>see to the institution of a Security<br>Compliance Unit in the Ministry of<br>National Security with the explicit remit to<br>ensure that Government Policies are<br>being<br>implemented/observed.<br>The<br>Government therefore remains mindful of<br>the catastrophic potential this threat has<br>to countries and particularly small<br>economies.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,493,"7) Health Security The Ministry of Health will have lead<br>responsibility for executing the direction<br>of the Government’s policy, through the<br>National Disaster Management Mitigation<br>Council, where applicable, in dealing with<br>these situations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,494,"The Ministries of<br>National Security, Finance, Sustainable<br>Development, Foreign Affairs and Civil<br>Aviation, Justice and Legal Affairs, and<br>Tourism, all have secondary/supporting<br>roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,495,"Critical Agencies/Departments in<br>supporting roles to combat this threat are,<br>NEMA (National Emergency Operations",0
+saintkittsandnevis_2021_NationalSecurityStrategy,496,"A scale for the holding of medical supplies<br>and attendant resources, in the event of<br>epidemics/pandemics, is to be devised<br>and submitted to the Cabinet for<br>consideration.<br>Facilities to be identified/earmarked for<br>State Isolation Requirements in worse<br>case scenarios, going forward.<br>Contingency Planning to be developed to<br>meet worse case scenarios and practiced,<br>routinely,<br>amongst<br>the<br>Ministries,<br>Department and Agencies involved.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,497,"Centre), RSCNPF, SKNDF, SKNFRS,<br>HMP, Immigration Department, Customs<br>and Excise, and SCASPA.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,498,"Medically qualified persons, in retirement,<br>should be listed and the means of<br>obtaining their services, in time of national<br>need, devised by way of legislation or<br>otherwise.<br>Where there is a need to strengthen Laws<br>and or Regulations for the safety of<br>persons, these must be recommended<br>immediately.<br>The means of obtaining support from the<br>Private Sector, in times of a national crisis,<br>must be considered and be part of the<br>national<br>Contingency<br>Planning<br>recommendations to Cabinet.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,499,"8) Political<br>Interference in<br>the Services Impacted Ministries, Departments and<br>Agencies are to make submissions to the<br>Government in their Organizational<br>Reviews for all Staffing and attendant<br>issues to be addressed.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,500,"The Government<br>intends to put the necessary structures in<br>place to ensure fairness, transparency,<br>accountability and clear guidelines to be<br>followed<br>in<br>an<br>employment/promotion/advancement<br>system based upon fairness and<br>meritocracy.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,501,Oversight Mechanisms for the Security<br>Forces will be put in place by the middle<br>of 2021.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,502,"They will have the required<br>powers and authorities to deal effectively<br>with improper or corrupt practices.<br>All Ministries, Agencies and Departments<br>are to have proper Policies in place<br>governing,<br>Recruitment,<br>Hiring,<br>Promotion/Advancement/Appointment,<br>Remuneration and a Code of Discipline in<br>place by mid-2021.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,503,9),0
+saintkittsandnevis_2021_NationalSecurityStrategy,504,"Absence of a<br>National<br>Security Vetting<br>Policy The Ministry of National Security is<br>responsible for the development and<br>submission of a National Security Vetting<br>Policy that will require all Civil Servants to<br>be subjected to the processes involved.<br>This is a necessary requirement based<br>upon the nature of threats to which the<br>nation is currently subjected, our reliance<br>on information sharing across borders,<br>and the need to observe the protocols<br>related<br>to<br>the<br>handling<br>of<br>restricted/sensitive material, nationally,<br>regionally and globally.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,505,Consideration<br>must also be given to a National The National Security Vetting Policy takes<br>its lead from the CARICOM Security<br>Vetting Policy which is currently being<br>formulated.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,506,"It should be implemented by<br>mid-2021, across Government, at the<br>latest.<br>The Ministry is to submit proposals to<br>Cabinet for the development and<br>implementation of a National Identification<br>System by mid-2021.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,507,Identification System which will allow for the greater accountability of our citizenry.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,508,10),0
+saintkittsandnevis_2021_NationalSecurityStrategy,509,Inadequacy<br>of<br> <br>,0
+saintkittsandnevis_2021_NationalSecurityStrategy,510,local<br>Human<br> <br>,0
+saintkittsandnevis_2021_NationalSecurityStrategy,511,The Government will Commission a study<br> Capital<br>for<br> to determine causal factors and take<br>,0
+saintkittsandnevis_2021_NationalSecurityStrategy,512,Recruiting in the appropriate actions to correct this Services<br>and<br> problem which has a deleterious effect<br> general upon the ability to properly safeguard the<br> employment nation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,513,The Ministry of National Security requirements.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,514,"will have lead responsibility with all other<br>Ministries, together with the RSCNPF, <br>SKNDF, HMP, Immigration Department, SKNFRS, NEMA, and Customs and Excise, and other uniformed services, in<br>supporting roles in this critical effort.<br> Steps must be taken to build human capital resilience in order to safeguard<br> the growth of the economy.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,515,"The Ministries of Labour, Social Security and<br>Ecclesiastic Affairs must develop a Plan<br>to cater for the training, education and acquisition needs of the Federation in order to satisfy its developmental needs<br> and self-sufficiency goals, for the workforce, in the medium to long term.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,516,The Government seeks to ensure that its civil servants and service personnel are of the highest standards in service to the nation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,517,This Study should be completed by January 2021.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,518,"Ministries, Departments and Agencies are to examine Recruiting Strategies with a view to ensuring that appropriate persons are hired and persons are not victimized because of previously expunged records, for example.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,519,The Review of all MDA’s will commence immediately upon the promulgation of the National Security Strategy.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,520,From these Reviews representations are to be made to the Government for the improved administrative and operational requirements of the entities.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,521,The Reviews of MDA’s is not expected to last more than six (6) months.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,522,11),0
+saintkittsandnevis_2021_NationalSecurityStrategy,523,"The<br>lack<br>of Ministries, Departments and Agencies are",0
+saintkittsandnevis_2021_NationalSecurityStrategy,524,"effective<br>disciplinary<br>authority in the<br>RSCNPF,<br>and<br>SKNDF,<br>and<br>Human Capital<br>Management<br>/Integration The Government through the Ministries of<br>National Security, Finance, Justice and<br>Legal Affairs, will take the lead to ensure<br>the<br>implementation<br>of<br>Oversight<br>Mechanisms to see to the proper<br>administration<br>of<br>the<br>various<br>organizations and their efficient delivery<br>of services to the public.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,525,"The Police to take steps to develop meaningful,<br>effective and just disciplinary procedures<br>to improve the administration of their<br>personnel/organizations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,526,"The Services, in<br>particular, must be reflected as highly<br>disciplined and efficient bodies, attracting<br>the youth of the population to serve their<br>country.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,527,"throughout Services Commission is to be reviewed, The Police Services Commission will be MDA’s.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,528,"the Powers of the Commissioners and reviewed, a more active body is required other<br>Heads<br>of<br>Agencies<br>and for the proper administration of the Departments will be re-examined in order RSCNPF.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,529,to create greater efficiencies and The<br>powers/authority<br>of<br>the accountabilities.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,530,"HMP is to receive urgent Commissioners and other Heads of<br>Agencies/Departments,<br>are<br>to<br>be",0
+saintkittsandnevis_2021_NationalSecurityStrategy,531,12),0
+saintkittsandnevis_2021_NationalSecurityStrategy,532,Secondary<br>Employment in<br>the RSCNPF attention to bring its capacities in line with<br>international standards.<br>The Government is cognizant of the<br>current practice that has been in place for<br>decades and the detrimental impact it is<br>having on the Force.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,533,"The Ministry of<br>National Security is to consult with the<br>RSCNPF and any other Agency that is<br>impacted, and submit a proposal for<br>consideration by the Cabinet to rectify<br>this problem.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,534,"Such a Proposal should<br>consider, a revision of categories of work<br>admissible, the powers of authorization<br>invested in the Commissioner of Police,<br>applicable penalties for failure to comply<br>with the relevant regulations, and options<br>to the present system.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,535,"exam<br>effici<br>disp<br>disci<br>The<br>mak<br>the<br>instit<br>recei<br>Step<br>Reg<br>appl<br>Mini<br>cons<br>to p<br>outli<br>subm<br>nega<br>the<br>Emp ined in order to achieve greater<br>encies<br>in<br>administration,<br>the<br>ensation of justice and improve the<br>pline in these organizations.<br>Ministry of National Security is to<br>e recommendations to the Cabinet for<br>revision of the Prison Act and the<br>ution of an Oversight Body.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,536,This is to<br>ve priority attention.<br>s must be taken to enforce the<br>ulations in the Police Act as they<br>y to Secondary Employment.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,537,"The<br>stry<br>of<br>National<br>Security,<br>in<br>ultations with the affected parties, is<br>resent a submission to Cabinet<br>ning the way forward.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,538,Such a<br>ission<br>must<br>seek<br>to<br>te/eradicate the deleterious impact<br>current practice of Secondary<br>loyment is having on the RSCNPF.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,539,23.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,540,TIER 3: TH<br>THREATS REATS AND ACTIONS REQUIRED<br>MDA’s RESPONSIBILITIES ACTION REQUIREMENT /<br>TIME ALLOCATIONS 13),0
+saintkittsandnevis_2021_NationalSecurityStrategy,541,"The Potential fo<br>amongst the At<br>Youth and Adult<br>Populations, to i<br>Drug / Sexual A<br>and other Physi<br>Mental Abuses.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,542,"r Crime<br>- Risk<br> <br>nclude<br>buse,<br>cal and<br>Ministry of National Security has<br>lead role in addressing this threa<br>other Ministries of Government<br>have supporting roles, as do Agen<br>such as the RSCNPF, SKNDF, H<br>SKNFRS, Customs and Excise<br>the Immigration Department.<br>effort will require the provision the<br>t; all<br>will<br>cies<br>MP,<br>and<br>The<br>of a The National Social Intervention<br>Policy, should seek to manage the<br>social intervention efforts in the<br>Federation,<br>providing<br>for<br>accountability, the capacity to<br>coordinate, measure and evaluate<br>programmes, ensuring that they<br>are being conducted in the best",0
+saintkittsandnevis_2021_NationalSecurityStrategy,543,properly formulated and implemented interest of the recipients and the National Social Intervention objectives of the nation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,544,"This Strategy/Mechanism, incorporating Policy/Mechanism is to be fully the assistance to be had from Nonoperational by mid-2021.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,545,"Government Organizations (NGO’s/Religious Fraternities/the Private Sector, other systems in place, etc.), and Foreign Donor Countries/Agencies.) 14)",0
+saintkittsandnevis_2021_NationalSecurityStrategy,546,"Inappropriate Labour Ministries of Labour, Social Security The Ministries are to institute all the Practices in the Work and Ecclesiastic Affairs are the lead mechanisms needed to ensure Environment Ministries in this area.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,547,All other proper employer/employee Ministries will have supporting roles.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,548,relations in the Federation by The effort should focus on providing a March 2021.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,549,"Of particular note is just and equitable environment for the the matter of both National and workforce of the nation, ensuring at all International Labour Laws, the times that both the national and issuance of Work Permits and international labour requirements are Visas, locally.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,550,These processes are observed.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,551,"to be thoroughly reviewed, in Ministries will need to identify training, conjunction with the Ministry of education, development and other National Security and submissions needs and make submissions to made to the Cabinet for action.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,552,The Cabinet for consideration.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,553,Government also recognizes the plight of the incarcerated population that provides a critical service to the wider society and should receive compensation for their efforts and be better able to support their families and reintegrate when released.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,554,This should be addressed in the organizational review of the HMP.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,555,15),0
+saintkittsandnevis_2021_NationalSecurityStrategy,556,Inappropriate Government will ensure current The Government is committed to Transmissions Aired by legislation is enforced.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,557,"New ridding the airwaves and visual Media legislation will be enacted after media of all inappropriate consultations with Media Houses, if broadcasts and will commence necessary.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,558,"The Ministries of National discussions with the Media Houses Security, Justice and Legal Affairs, to this effect at the earliest Education, Youth Sports and Culture, convenience.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,559,"<u>and Health, will need to examine</u>",0
+saintkittsandnevis_2021_NationalSecurityStrategy,560,"<mark>carefully the material to which the Ministries, Departments and</mark> public is exposed and determine Agencies must develop and suitability for airplay or viewing.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,561,Where implement their own Media Policies there is need for new legislation of in keeping with the Governments other appropriate measures to be overall Strategy.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,562,"implemented, recommendations are to be made for the consideration of the Cabinet.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,563,16),0
+saintkittsandnevis_2021_NationalSecurityStrategy,564,Human Capital,0
+saintkittsandnevis_2021_NationalSecurityStrategy,565,"The effort to stem the increases in Deficiencies and crime requires the institution of The Survey of Required Expertise Threats to Loss of multiple programmes, running needed in our Human Capital International Support simultaneously in many instances.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,566,should be a joint exercise to be The lack of adequately qualified undertaken by all Ministries.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,567,human capital hinders progress.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,568,"A Ministries are to be mindful of the Survey is to be done to ascertain the diverse human capital extent of Governments Training requirements of the workforce Needs, so appropriate actions can be today and table their submissions taken.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,569,The Ministry of National to reflect same.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,570,"Security is to be mindful of the The inability of the Services to Government’s intention to build a new attract the right persons, locally, is facility for the incarcerated population of concern and solutions to rectify and plan for appropriate training of this will be critical to their structures Staff in advance.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,571,in the future.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,572,24.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,573,TIER 4: THREATS AND ACTIONS REQUIRED THREATS MDA’s RESPONSIBILITIES ACTION REQUIREMENT / TIME ALLOCATIONS,0
+saintkittsandnevis_2021_NationalSecurityStrategy,574,"17) Food Security The Ministry of Agriculture,<br>Fisheries<br>and<br>Marine<br>Resources,<br>has<br>lead<br>responsibility<br>with<br>the<br>Ministries<br>of<br>International<br>Trade,<br>Industry<br>and<br>Commerce, Consumer Affairs,<br>Health, and National Security,<br>having secondary roles, to<br>include the RSCNPF, SKNDF,<br>SKNFRS,<br>Customs<br>and<br>Excise, HMP and NEMA.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,575,Lead Ministry is to develop Policy<br>Framework<br>for<br>improving<br>current<br>practices and achieving internationally<br>accepted standards.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,576,"A Report is to be<br>submitted to the Cabinet within two (2)<br>months of the National Security<br>Strategy being issued.<br>Wild/Deliberate fires are a serious<br>threat to lives, property, agriculture and<br>productivity.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,577,"Solutions must be found to<br>positively address these issues.<br>Existing<br>Agricultural<br>Farming<br>Enterprises, such as the Prison Farms,<br>should be considered for assistance to<br>improve production in the interest of the<br>nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,578,"18) Water and Energy Security Ministry<br>of<br>Public<br>Infrastructure, Utilities, Posts,<br>and Urban Development, the<br>Ministry of Tourism, Transport<br>and Ports, and Ministry of<br>Agriculture,<br>Fisheries<br>and<br>Marine Resources, will have<br>lead responsibilities, together<br>with<br>the<br>Ministry<br>of<br>International Trade, Industry<br>and Commerce.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,579,"The following<br>Agencies, RSCNPF, Customs<br>and Excise, SKNFRS, and<br>NEMA, have supporting roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,580,Steps are to be taken immediately to<br>ensure the safety and security of our<br>Water and Energy Supplies.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,581,"A Report is<br>to be submitted to the Cabinet within<br>three (3) months of the National<br>Security Strategy being promulgated.<br>Consideration should be given to and<br>recommendations made on, a Policy for<br>future building constructions mandated<br>to harvest rainfall for domestic use,<br>improving water storage capacities,<br>improving water efficiency in agriculture<br>and renewable energy solutions.<br>Lead Ministries to develop Policy for<br>Cabinet’s consideration by April 2021.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,582,19),0
+saintkittsandnevis_2021_NationalSecurityStrategy,583,Climate Change A Government Policy will be<br>developed and initiated to treat<br>with this problem as it impacts<br>life in general.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,584,"Such a Policy<br>will involve, Public education<br>programmes, an educational<br>package introduced at the Lead Ministry in conjunction with<br>supporting Ministries and their relevant<br>Agencies and Departments, are to<br>develop a Plan to effectively deal with<br>this threat.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,585,The Plan should be<br>submitted for Cabinets consideration by<br>mid-June 2021.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,586,"Lead Ministry in conjunction with supporting Ministries and their relevant Agencies and Departments, are to develop a Plan to effectively deal with this threat.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,587,The Plan should be submitted for Cabinets consideration by <u>mid-June 2021.</u>,0
+saintkittsandnevis_2021_NationalSecurityStrategy,588,Primary through to Tertiary levels.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,589,"The Ministry of Education, Youth, Sports and Culture will be the lead Ministry, with support from, the Ministries of National Security, Finance, Sustainable Development, Justice and Legal Affairs, Environment and Cooperatives, Agriculture, Fisheries and Marine Resources, and Human Settlement, National Health, Insurance, Social Security, Ecclesiastic Affairs.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,590,20) Property Degradation,0
+saintkittsandnevis_2021_NationalSecurityStrategy,591,The Government will develop Harbouring Criminals and implement a Policy for proper housing solutions while ensuring the upkeep of existing structures and lands in public or private ownership.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,592,The safety and security of citizens are of paramount importance in this area.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,593,"The Ministry of National Security has lead responsibility with support from, the Ministries of Agriculture, Human Settlement, Environment and Cooperatives, Public Infrastructure, Utilities, Posts, and Urban Development, Tourism, Transport and Ports, Justice and Legal Affairs and is charged to develop and present a submission to the Cabinet.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,594,"The RSCNPF, SKNDF, Immigration Dept., , NEMA, and SKNFRS are Key Agencies with supporting roles.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,595,The Government recognizes that this threat area has provided significant coverage for the conduct of illegal activities.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,596,"In addressing this problem it is therefore important that the means be put in place to ensure that properties are kept in good condition and together with derelict buildings and abandoned vehicles, do not pose threats to communities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,597,"Consultations amongst the lead, supporting Ministries and Agencies are therefore to take place and a submission made to the Cabinet on how to negate this threat and maintain safer environments going forward.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,598,ADDRESSING TANGENTIAL ISSUES,0
+saintkittsandnevis_2021_NationalSecurityStrategy,599,25.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,600,Conditions of Service in the Agencies and Departments of the Ministry of National Security .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,601,"The work of the National Security Strategy Formulation Committee has indicated that the housing, equipping and remuneration of the Law Enforcement Services are severely inadequate, do not inspire loyalty, reduce confidence and morale and further serve to encourage personnel to seek Secondary Employment.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,602,"These conditions, the Report indicates, do not make the Services attractive options for desired employment.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,603,The Government has taken note of these observations and is committed to addressing them.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,604,In this regard it will await the submissions of the various entities on completion of their Strategic Reviews.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,605,26.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,606,Incentives .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,607,"There is a recommendation for members of the Services, with over five (5) years’ service, to be allowed concessions on vehicles, land, housing and building material as an incentive to keep those desired and attract better qualified persons.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,608,These matters should form part of the individual entities Strategic Review submissions.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,609,27.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,610,VIP Protection .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,611,"In recent years, VIP Protection Duties have created a strain on the resources of the RSCNPF.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,612,"This has come about as a result of a requirement to observe increasing international protocols for the treatment of dignitaries visiting our shores and the threat status, locally.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,613,"The Government is fully aware of these demands on the RSCNPF, in particular, and requests that appropriate solutions be provided by the organization concerned, in its Strategic Review, to have the matter addressed.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,614,28.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,615,Community Police Training .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,616,Community Policing Initiatives have been positively impacting the Federation over the past three years.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,617,The Government notes that this is representative of the new and acceptable method of creating and maintaining Law and Order in Communities and often times provides better results than hard policing techniques.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,618,The Government is of the view that law enforcement is a priority and persons involved in this endeavor must be properly trained for the tasks they have to perform in service to the needs of the Federation.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,619,We are therefore committed to providing personnel with the training required to improve Community Policing Deliverables across the RSCNPF.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,620,"Bearing this in mind, the RSCNPF is to make the necessary submissions in its Strategic Review so that this can become a reality throughout its rank structure.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,621,29.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,622,Crime Fighting Capacities .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,623,"The capacity of the RSCNPF to investigate matters and bring them before the Courts, resulting in successful prosecutions, is not at the standard required.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,624,"This does not allow the public, in general, to have the confidence it ought to have in the organization.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,625,It also creates a burden on the Court System and weakens the State’s overall ability to deter crime.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,626,"The current situation requires that greater emphasis is placed on the training, education and development of law enforcement personnel in order that we can effectively and efficiently deal with the threats impacting the nation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,627,We must seek to avail,0
+saintkittsandnevis_2021_NationalSecurityStrategy,628,"ourselves of the opportunities that are available regionally and globally, so that we can be more aligned with, and aware of, the latest developments in crime and how they are dealt with, improve current capabilities and meet the demands of our citizens for protection.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,629,"The RSCNPF is to take this matter seriously as it conducts its Strategic Review which must clearly show how it intends to meet the demands being placed upon the Force for the security, safety and stability of the Federation of St Kitts and Nevis.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,630,30.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,631,Enhancing Law Enforcement Coverage .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,632,"The Government is mindful of the manpower and workload challenges affecting the RSCNPF, in particular.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,633,We are also aware of the work already being done to make the Private Security Industry a part of the National Security Architecture.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,634,"Submissions from the Industry, through the Ministry of National Security, are awaited in this regard.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,635,31.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,636,Secondary Employment .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,637,"Although included above, the matter of the conflict of interest created by secondary employment by members of the RSCNPF is taking on renewed vigour, internally and externally.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,638,The feeling is that too many Officers are involved in non-policing jobs that are in conflict with their primary purpose and this negatively impacts their performance as Police Officers.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,639,"The Government re-emphasizes the need for the Ministry of National Security, in conjunction with the relevant stakeholders, to re-examine this practice and provide solutions for resolution as a matter of priority.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,640,32.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,641,Resources of the SKNDF .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,642,"The tasks required of the SKNDF, particularly in support of the RSCNPF, far outweigh its size and capacities.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,643,"The Strategic Review must take this matter into consideration and provide appropriate recommendations for the Governments consideration, to include the realization of any new Roles that might arise as a result of the directions of this National Security Strategy.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,644,"The Government, for example, is aware of the inadequacy of Infantry Kit and Equipment and the Coast Guard Fleet, for the purposes of the conduct of land-based operations and the protection of our maritime and air space.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,645,These matters must be addressed with urgency.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,646,33.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,647,National Crime Victimization Study .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,648,The conduct of a National Crime Victimization Study will be done.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,649,"The objective of this study is to ensure that we understand the crime phenomenon that confronts our nation and are able to use the scientific evidence that will be obtained to further inform the many and varied actions outlined in this National Security Strategy, going forward.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,650,"Consideration should be given to establishing the impact of Deportees and the levels and types of abuse in the Federation, at this time, as there is very little scientific knowledge of this at the moment.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,651,"The Government has a keen interest is these events as it will specifically assist it in the development and implementation of programmes pertinent to our Social Intervention Initiatives, such as, At Risk Groups, Explorers Youth Clubs, Police Cadets, Army Cadet Corps, other Youth and Adult Development Endeavours, Rehabilitation/Reorientation/Reintegration of the Incarcerated Population, while facilitating accountability, transparency, the ability to measure, monitor and evaluate.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,652,In this regard it is critical that the Ministry of National Security commences and completes this study as soon as possible.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,653,34.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,654,Obligations .,0
+saintkittsandnevis_2021_NationalSecurityStrategy,655,The Government of St Kitts and Nevis will continue to honour its obligations to the Regional Security System (RSS) of the Organization of Eastern Caribbean States (OECS) and the provisions of the CARICOM Crime and Security Strategy (2013).,0
+saintkittsandnevis_2021_NationalSecurityStrategy,656,"Note is to be taken of these obligations in the Strategic Review considerations of Ministries, Agencies and Departments.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,657,GOVERNMENT’S RESPONSIBILITY,0
+saintkittsandnevis_2021_NationalSecurityStrategy,658,35.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,659,"The Government of St Kitts and Nevis is fully aware of its responsibility to create a safe, secure and stable environment for the citizens of the Federation.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,660,"The itemizing of the Threats and Allocation of Responsibilities to MDA’s, complete with, Requirements /Action Timelines, is necessary and indicative of the absolute seriousness with which our current situation is viewed and how we will to provide for the protection of our nation and its interests.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,661,"We are further aware that these threats and our ability to deal with them are impacted by certain cognitive, traditional and human centric resource issues which must all be addressed in tandem.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,662,We are committed to doing everything in our power to ensure that the capabilities needed are achieved.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,663,CLOSING STATEMENTS,0
+saintkittsandnevis_2021_NationalSecurityStrategy,664,36.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,665,"The National Security Strategy represents the culmination of a highly consultative process that had inputs from a wide cross-section of the society, inclusive of the Government, other organizations, institutions and the general public, in the Federation of St Kitts and Nevis.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,666,"It represents the considered views of the threats confronting the nation now and those expected to have an impact in the future, and proposes a deliberate Plan of Action to deal effectively with them, incorporating the assistance of our Regional and International Partners, where applicable, while ensuring that we are able to honour all other Subregional, Regional and International Obligations.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,667,37.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,668,"This Strategy now represents the guiding philosophy to be applied by all Ministries, Departments and Agencies of Government in the conduct of their Organizational Reviews.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,669,This exercise allows them to take the necessary steps to ensure that they have the capacities and capabilities to carry out their responsibilities as mandated by the Cabinet.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,670,"It also provides critical information to the public, clearly indicating how the safety, security and stability of the Federation will be guaranteed and the responsibilities of every citizen in the National Security Architecture Framework.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,671,"The Reviews to be conducted and the Public Education Programmes will culminate the realization of a whole of Government in partnership with citizen’s approach, for the safety, security and stability of the Federation of St Kitts and Nevis.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,672,38.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,673,"It is acknowledged, from the work done, that crime continues to be a very dynamic, and evolving health phenomenon.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,674,The Government of St Kitts and Nevis remains committed to,0
+saintkittsandnevis_2021_NationalSecurityStrategy,675,"creating a better environment for its citizens, one that is free from crime and offers multiple positive opportunities for individual and collective development and protections from the other threats.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,676,"We are therefore cognizant of global realities, the need to provide deterrents and the relevant services to the nation, while forging strong regional and international relations for the mutual benefits of peaceful co-existence.",0
+saintkittsandnevis_2021_NationalSecurityStrategy,677,39.,0
+saintkittsandnevis_2021_NationalSecurityStrategy,678,"Finally, as these threats evolve, so too will there be need to revisit our Strategies, periodically, to ensure that adequate deterrents, protections and plans are in place, for the protection of the populace, at all times.",0

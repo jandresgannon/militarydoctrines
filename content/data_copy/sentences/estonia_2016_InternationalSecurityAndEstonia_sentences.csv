@@ -1,0 +1,808 @@
+doc_name,sentence_number,sentence,translated
+estonia_2016_InternationalSecurityAndEstonia,1,International Security and Estonia,0
+estonia_2016_InternationalSecurityAndEstonia,2,2016,0
+estonia_2016_InternationalSecurityAndEstonia,3,Layout: Kalle Müller,0
+estonia_2016_InternationalSecurityAndEstonia,4,Foreword by the Director General 5 Overview 9 Russia 11,0
+estonia_2016_InternationalSecurityAndEstonia,5,Foreign policy 11,0
+estonia_2016_InternationalSecurityAndEstonia,6,The Western Military District and Russia’s armed,0
+estonia_2016_InternationalSecurityAndEstonia,7,forces 13,0
+estonia_2016_InternationalSecurityAndEstonia,8,Russia’s military planning towards Estonia 16,0
+estonia_2016_InternationalSecurityAndEstonia,9,Russia’s aggression in Ukraine 19,0
+estonia_2016_InternationalSecurityAndEstonia,10,Domestic policy 22,0
+estonia_2016_InternationalSecurityAndEstonia,11,Economy 25,0
+estonia_2016_InternationalSecurityAndEstonia,12,Energy security 27,0
+estonia_2016_InternationalSecurityAndEstonia,13,Other threats 30,0
+estonia_2016_InternationalSecurityAndEstonia,14,Terrorism 30,0
+estonia_2016_InternationalSecurityAndEstonia,15,Emergence of the so-called Islamic State (Daesh) 30,0
+estonia_2016_InternationalSecurityAndEstonia,16,How does declaration of a caliphate affect,0
+estonia_2016_InternationalSecurityAndEstonia,17,global jihadism?,0
+estonia_2016_InternationalSecurityAndEstonia,18,33,0
+estonia_2016_InternationalSecurityAndEstonia,19,The threat of terrorism in Europe and Estonia 33,0
+estonia_2016_InternationalSecurityAndEstonia,20,Conflict in Syria 37,0
+estonia_2016_InternationalSecurityAndEstonia,21,Libya 41,0
+estonia_2016_InternationalSecurityAndEstonia,22,Migration crisis 43,0
+estonia_2016_InternationalSecurityAndEstonia,23,C b th t 45,0
+estonia_2016_InternationalSecurityAndEstonia,24,Foreword by the Director General of the Estonian Information Board,0
+estonia_2016_InternationalSecurityAndEstonia,25,"Dear reader,",0
+estonia_2016_InternationalSecurityAndEstonia,26,"Until today, overviews, digests and reports compiled by the EIB – Estonia’s foreign intelligence service dating back more than two decades – have been available only to a restricted group of politicians and officials.",0
+estonia_2016_InternationalSecurityAndEstonia,27,"Naturally, this will remain the case for classified documents.",0
+estonia_2016_InternationalSecurityAndEstonia,28,"‘International Security and Estonia in 2016’ is, however the Estonian Information Board’s (EIB) first publication intended for the public.",0
+estonia_2016_InternationalSecurityAndEstonia,29,"The idea for preparing a document describing international security environment which surrounds Estonia, and is orientated to the Estonian and foreign public, first occurred as a response to Russia’s aggression in Ukraine.",0
+estonia_2016_InternationalSecurityAndEstonia,30,Not a day went by in the wake of annexation of Crimea and conflict escalation in eastern Ukraine without Estonian or foreign press asking: ‘Is Narva next?’.,0
+estonia_2016_InternationalSecurityAndEstonia,31,Not to mention the numerous attempts to analyse the Kremlin’s hidden agenda with regard to the Baltics.,0
+estonia_2016_InternationalSecurityAndEstonia,32,Yet public officials remained laconic or altogether silent in their statements resulting in burying the few competent messages that existed under an avalanche of inadequate information.,0
+estonia_2016_InternationalSecurityAndEstonia,33,"This, in return, led to the public space being filled by doomsday scenarios, half-truths, and with a hunger for sensation.",0
+estonia_2016_InternationalSecurityAndEstonia,34,"Without a doubt, such developments have a negative effect on a nation’s psychological defence.",0
+estonia_2016_InternationalSecurityAndEstonia,35,"At the same time, Estonia has its foreign intelligence service whose main task is to ensure that those with the ‘need to know’ have the best possible threat assessments at their disposal.",0
+estonia_2016_InternationalSecurityAndEstonia,36,"With this publication, we are sharing these assessments with the wider public.",0
+estonia_2016_InternationalSecurityAndEstonia,37,I would like to point out some of the key aspects.,0
+estonia_2016_InternationalSecurityAndEstonia,38,"Firstly, this public threat assessment contains information collected and analysed by the EIB.",0
+estonia_2016_InternationalSecurityAndEstonia,39,"As such, the assessments therein may not coincide with those of our partner services in all respects.",0
+estonia_2016_InternationalSecurityAndEstonia,40,The main task for the EIB is to provide best possible threat assessments to our clients.,0
+estonia_2016_InternationalSecurityAndEstonia,41,That does not mean that our assessments dramatically differ from those of our closest partners.,0
+estonia_2016_InternationalSecurityAndEstonia,42,"Secondly, this paper does not cover every major topic – issues, such as Russian foreign influence activity, for example, will be left for another time.",0
+estonia_2016_InternationalSecurityAndEstonia,43,"Thirdly, although EIB’s assessments tend to be marked with a seal of state secret, this publication does not contain declassified material and is not a disclosure of any state secrets.",0
+estonia_2016_InternationalSecurityAndEstonia,44,"Moreover, the current paper is not a publicly disclosed version of a recent classified threat assessment but is, rather, an entirely new product, specifically created for the wider public.",0
+estonia_2016_InternationalSecurityAndEstonia,45,"Fourthly, to pre-empt potential criticism from experts – this document does not claim a monopoly of truth.",0
+estonia_2016_InternationalSecurityAndEstonia,46,"The security environment surrounding Estonia has, in the recent years, become increasingly dynamic and complex.",0
+estonia_2016_InternationalSecurityAndEstonia,47,Analysis based on open sources may result in assessments and findings that differ from the ones compiled by the EIB.,0
+estonia_2016_InternationalSecurityAndEstonia,48,"Also, as preparing this document took some time, new pivotal events may have occurred resulting in some of EIB’s assessments being potentially outdated by the time of its publication.",0
+estonia_2016_InternationalSecurityAndEstonia,49,This document should not be used for making assessments on the world order in 2026 or 2050 as it focuses on the most critical events in 2015–2016.,0
+estonia_2016_InternationalSecurityAndEstonia,50,"Finally, I would like to emphasize that the EIB is not a policy maker and does not decide which foreign, defence or other policy steps should the relevant authorities take based on our assessments.",0
+estonia_2016_InternationalSecurityAndEstonia,51,The main focus of this publication is Russia.,0
+estonia_2016_InternationalSecurityAndEstonia,52,This does not mean that Estonia’s security is solely influenced by its eastern neighbour or that EIB’s analysis would only focus on matters concerning Russia.,0
+estonia_2016_InternationalSecurityAndEstonia,53,Estonia is organisationally closely integrated with other nations and naturally shares its partners’ concerns.,0
+estonia_2016_InternationalSecurityAndEstonia,54,"Rapidly globalising, increasingly IT based world has – amongst others – made the definition of security more ambiguous.",0
+estonia_2016_InternationalSecurityAndEstonia,55,Countries are increasingly using non-state measures and vice versa – non-state actors are trying to act as states.,0
+estonia_2016_InternationalSecurityAndEstonia,56,"Events at geographically remote locations, which often go unnoticed, have a strategic effect on Estonia’s security context.",0
+estonia_2016_InternationalSecurityAndEstonia,57,"Still, we opted for such focus since the current policies practiced by the incumbent Russian government are likely to remain the sole external power threatening the constitutional order of the Republic of Estonia in the nearest future.",0
+estonia_2016_InternationalSecurityAndEstonia,58,Of course the previous does not mean that such threats will necessarily materialise.,0
+estonia_2016_InternationalSecurityAndEstonia,59,I kindly ask everyone to read this text,0
+estonia_2016_InternationalSecurityAndEstonia,60,"in its entirety, without taking certain sentences or paragraphs out of context.",0
+estonia_2016_InternationalSecurityAndEstonia,61,Bonne lecture!,0
+estonia_2016_InternationalSecurityAndEstonia,62,Mikk Marran Director General Estonian Information Board,0
+estonia_2016_InternationalSecurityAndEstonia,63,Overview,0
+estonia_2016_InternationalSecurityAndEstonia,64,- The policies adopted by the current Russian government will remain the greatest factor threatening the military security of the Baltic Sea region in the near future.,0
+estonia_2016_InternationalSecurityAndEstonia,65,"Russia’s disagreements with the West, growing voluntary isolation, and unpredictable and aggressive actions in executing its plans have a profoundly negative effect on the region’s security.",0
+estonia_2016_InternationalSecurityAndEstonia,66,"- The Russian ruling elite is convinced that, in communication with the West, Moscow can only defend its interests from a position of strength, which includes a constant demonstration of military threats.",0
+estonia_2016_InternationalSecurityAndEstonia,67,"The Russian leadership considers NATO’s security reinforcement measures and the growing number of NATO members as an existential threat, and views the European Union’s integration policy as damaging to its interests.",0
+estonia_2016_InternationalSecurityAndEstonia,68,"This threat assessment was the basis for the aggression against Georgia and Ukraine: an attempt to obstruct any Western integration of countries within the sphere of Russia’s perceived privileged interests, without any hesitation, and using any means necessary.",0
+estonia_2016_InternationalSecurityAndEstonia,69,"- Despite Russia’s colossal investment in its military structures over the last decade, its military capability remains unbalanced.",0
+estonia_2016_InternationalSecurityAndEstonia,70,"Russia’s capacity to fight using only conventional means is limited, and the economic crisis it is facing does not make the situation any easier.",0
+estonia_2016_InternationalSecurityAndEstonia,71,"Although unlikely, the use of military power against the Baltic States cannot be entirely ruled out since conflicts that occur farther away may spill over to the Baltics.",0
+estonia_2016_InternationalSecurityAndEstonia,72,"However, deterrence and defence measures taken by NATO are decreasing the risk of direct military threats to Estonia, and most of the factors that made Ukraine susceptible to Russian aggression are not present in Estonia.",0
+estonia_2016_InternationalSecurityAndEstonia,73,- Putin’s regime lacks the ideas and willingness to modernise,0
+estonia_2016_InternationalSecurityAndEstonia,74,"creating an image of a foreign enemy, and seeking to restore the country’s Soviet-era might.",0
+estonia_2016_InternationalSecurityAndEstonia,75,"The Kremlin estimates that Russia’s grave economic situation can be overcome in a few years, instilling a belief in the population that the hardships are temporary and have been caused by outside forces in order to weaken Russia.",0
+estonia_2016_InternationalSecurityAndEstonia,76,"However, merely the lifting of sanctions and a higher oil price will not help Russia emerge from the crisis; economic revival requires extensive economic reform.",0
+estonia_2016_InternationalSecurityAndEstonia,77,The present wave of Islamist terrorism is the most extensive and dangerous the world has encountered.,0
+estonia_2016_InternationalSecurityAndEstonia,78,"International terrorism is currently not a significant threat to Estonia, but it is a risk for Estonian citizens abroad.",0
+estonia_2016_InternationalSecurityAndEstonia,79,"The greatest threat to Estonia in terms of Islamist terrorism arises from radicalised Muslim communities in neighbouring countries and from returning, radicalised EU citizens who have participated in jihad in Syria and Iraq.",0
+estonia_2016_InternationalSecurityAndEstonia,80,"Since the security situation in the Middle Eastern countries remains difficult, something which has added significantly to the ongoing migration crisis, the high level of movement towards the EU is expected to continue.",0
+estonia_2016_InternationalSecurityAndEstonia,81,"In the context of the migration crisis, several European Union Member States have witnessed a surge in the popularity of farright movements and political parties displaying hostility towards the EU.",0
+estonia_2016_InternationalSecurityAndEstonia,82,This spread of extremist views and increase in tensions is used skilfully by Russia in order to achieve its foreign policy aims.,0
+estonia_2016_InternationalSecurityAndEstonia,83,Cyber-attack harming the equipment relying on IT or crashing critical information infrastructure offers a relatively cheap and effective way to destabilise a country’s political and economic environment.,0
+estonia_2016_InternationalSecurityAndEstonia,84,"The lines between cyber activists, criminals, and state-paid hackers are becoming increasingly blurred, and Estonia continues to be a constant target of cyber-attacks although the intensity of attacks is now quite low.",0
+estonia_2016_InternationalSecurityAndEstonia,85,10,0
+estonia_2016_InternationalSecurityAndEstonia,86,Russia,0
+estonia_2016_InternationalSecurityAndEstonia,87,Foreign policy,0
+estonia_2016_InternationalSecurityAndEstonia,88,Relations between Russia and the West are at their worst since the end of the Cold War.,0
+estonia_2016_InternationalSecurityAndEstonia,89,Russia’s eagerness to use military force in order to achieve its foreign and security policy goals has had a serious effect on European security.,0
+estonia_2016_InternationalSecurityAndEstonia,90,Moscow’s disputes with the West and its aggressive implementation of its plans provoke conflicts that pose a security threat to Europe.,0
+estonia_2016_InternationalSecurityAndEstonia,91,Russia has challenged European security principles and aspires to revise the fundamentals of the global security system.,0
+estonia_2016_InternationalSecurityAndEstonia,92,Lack of trust between Russia and the West results in increased unpredictability in international relations and escalates the risk of unexpected conflicts.,0
+estonia_2016_InternationalSecurityAndEstonia,93,"Since Russian leaders and society share a conservative and nationalistic mind-set, Russia’s foreign policy will remain hostile towards the West, even though developing healthy trade and economic relations would be mutually beneficial.",0
+estonia_2016_InternationalSecurityAndEstonia,94,Russia is trying to portray itself as a civilisational centre with the right to evolve according to its own values and goals.,0
+estonia_2016_InternationalSecurityAndEstonia,95,"Any attempts to criticise Russia’s actions are met with accusations of Russophobia, which is a frequent justification for uniting Russians against a common foreign enemy, as well as a tool for stigmatising Russia’s adversaries.",0
+estonia_2016_InternationalSecurityAndEstonia,96,"The Kremlin is convinced that the West (including the Baltic countries), and especially the US, is secretly working towards toppling the current leadership of Russia.",0
+estonia_2016_InternationalSecurityAndEstonia,97,This approach has led Russia to interpret many steps taken by the West as interference in Russia’s domestic affairs or its security interests.,0
+estonia_2016_InternationalSecurityAndEstonia,98,Such misinterpretations may cause disproportionately harsh reactions (including military measures) in response to modern civil processes within Russia and its neighbouring countries.,0
+estonia_2016_InternationalSecurityAndEstonia,99,This conviction has led the Kremlin to believe that whilst communicating with the West Russia can only defend its interests from a position of,0
+estonia_2016_InternationalSecurityAndEstonia,100,11,0
+estonia_2016_InternationalSecurityAndEstonia,101,Relations between Russia and the West are at their worst since the end of the Cold War.,0
+estonia_2016_InternationalSecurityAndEstonia,102,Lack of trust between both parties increases unpredictability in international relations and escalates the risk of unexpected conflicts.,0
+estonia_2016_InternationalSecurityAndEstonia,103,12,0
+estonia_2016_InternationalSecurityAndEstonia,104,Barack Obama and Vladimir Putin at G8 summit in Northern Ireland in June 2013,0
+estonia_2016_InternationalSecurityAndEstonia,105,Reuters,0
+estonia_2016_InternationalSecurityAndEstonia,106,"There is a widespread belief among the Russian leadership that the West (including the Baltics), and especially the US, is secretly working towards toppling the current leadership in Russia.",0
+estonia_2016_InternationalSecurityAndEstonia,107,"Despite Vladimir Putin’s declaration that the collapse of the Soviet Union was the biggest geopolitical catastrophe of the 20th century, the Kremlin’s goal is not restoration of the Soviet Union.",0
+estonia_2016_InternationalSecurityAndEstonia,108,"Using modern political, economic and military instruments for restoring its sphere of influence is considered a much loftier purpose.",0
+estonia_2016_InternationalSecurityAndEstonia,109,Russia’s ambition is to strengthen its influence in the CIS area and ensure Russian-controlled integration therein via the Eurasian Union.,0
+estonia_2016_InternationalSecurityAndEstonia,110,"While considering the Baltic States as within its area of its vital interests, the Kremlin does not regard them as it does the CIS countries.",0
+estonia_2016_InternationalSecurityAndEstonia,111,"Rather, the Baltics are viewed as an insignificant part of the Western community, and Russia’s countermeasures towards these countries are often careless and imprudent compared to its relations with other Western nations.",0
+estonia_2016_InternationalSecurityAndEstonia,112,"Since Russia fails to impress as a worthy leader in terms of socalled soft power, it uses aggressive and unpredictable means of pressure to achieve its foreign policy goals, especially within its illusory sphere of influence.",0
+estonia_2016_InternationalSecurityAndEstonia,113,"In order to ensure wider international influence, Russia is seeking support from allies who have expressed criticism towards the West.",0
+estonia_2016_InternationalSecurityAndEstonia,114,"Although Russia is losing its international weight, the main target of its antagonism is the United States.",0
+estonia_2016_InternationalSecurityAndEstonia,115,"Russia’s ultimate aim is to get the US to recognise Russia’s regional authority; however, it lacks any real power to ‘defeat’ the US in global politics.",0
+estonia_2016_InternationalSecurityAndEstonia,116,"Russia seeks to control the US by looking for weaknesses in the latter’s global position, and using these to achieve its geopolitical aims.",0
+estonia_2016_InternationalSecurityAndEstonia,117,"For example, Russia skilfully used granting asylum to Edward Snowden for the purposes of its foreign policy goals.",0
+estonia_2016_InternationalSecurityAndEstonia,118,By offering,0
+estonia_2016_InternationalSecurityAndEstonia,119,"the US does not care for the values it proclaims (freedom of expression, human rights, etc.) but rather blatantly violates them.",0
+estonia_2016_InternationalSecurityAndEstonia,120,"In addition to testing and influencing the US, Russia is using a multitude of methods in attempts to split cohesion within the EU and between the EU and the US.",0
+estonia_2016_InternationalSecurityAndEstonia,121,Moscow often uses economic difficulties in EU member states and dependency on Russia’s energy to incite disagreements within the EU.,0
+estonia_2016_InternationalSecurityAndEstonia,122,"It also influences politicians and the public of EU Member States, taking advantage of their personal interests or lack of awareness of Russia’s true aims.",0
+estonia_2016_InternationalSecurityAndEstonia,123,"Russia’s ruling elite views NATO’s security reinforcement measures and its growing number of members as an existential threat, and this threat is magnified by EU’s integration policy – another aspect said to be hindering Russia’s interests.",0
+estonia_2016_InternationalSecurityAndEstonia,124,"Prompted by this threat assessment, Russia without hesitation launched aggression against both Georgia and Ukraine, seeking to obstruct any Western integration of countries within its sphere of interest, and using any means necessary.",0
+estonia_2016_InternationalSecurityAndEstonia,125,Russia wants to replace the NATO-based transatlantic security system with one where Moscow would have a veto.,0
+estonia_2016_InternationalSecurityAndEstonia,126,Russia considers expansion of NATO’s infrastructure (including its missile shield) to Eastern Europe and to the Baltics as hostile activity.,0
+estonia_2016_InternationalSecurityAndEstonia,127,The Kremlin sees the entire Baltic area as a foothold from which NATO (led by the US) can potentially threaten Russia.,0
+estonia_2016_InternationalSecurityAndEstonia,128,"Hence, Russia will remain disturbed by the fact that NATO’s borders now meet those of Russia, with no ‘buffer countries’ between them.",0
+estonia_2016_InternationalSecurityAndEstonia,129,The Western Military District and Russia’s armed forces,0
+estonia_2016_InternationalSecurityAndEstonia,130,"Despite Russia’s colossal investments over the last decade, its military capability remains unbalanced.",0
+estonia_2016_InternationalSecurityAndEstonia,131,"Russia has a limited military capacity in terms of using conventional means in long scale conflicts; yet it is this capacity that is especially important for Russia, considering the country’s geography.",0
+estonia_2016_InternationalSecurityAndEstonia,132,"Not all conflicts can simply be solved using nuclear weapons, Special Forces, airborne and information operations, or the Russkiy Mir Foundation.",0
+estonia_2016_InternationalSecurityAndEstonia,133,One of the key constraints of Russian conventional armed forces is the lack of qualified personnel; particularly trained contractual servicemen and junior specialists.,0
+estonia_2016_InternationalSecurityAndEstonia,134,Manoeuvre brigades of ground forces are typically capable of assembling only one battalion tactil b i d,0
+estonia_2016_InternationalSecurityAndEstonia,135,ith l t l b t ti ll d,0
+estonia_2016_InternationalSecurityAndEstonia,136,13,0
+estonia_2016_InternationalSecurityAndEstonia,137,Russia has limited capability to operate on more than one operational direction for a significant period of time.,0
+estonia_2016_InternationalSecurityAndEstonia,138,are also capable of assembling only a single tactical group.,0
+estonia_2016_InternationalSecurityAndEstonia,139,Only airborne forces and Special Forces are better equipped; around a third of contractual servicemen there are serving their first contract term (i.e. they have served in the armed forces for 2–3 years).,0
+estonia_2016_InternationalSecurityAndEstonia,140,"The manoeuvre units of the Western Military District’s ground forces are capable of fielding 13–15 battalion tactical groups, equivalent to five manoeuvre brigades, fully or mostly staffed with contractual servicemen who are sufficiently trained to execute combat tasks.",0
+estonia_2016_InternationalSecurityAndEstonia,141,Airborne forces are capable of assembling up to 15 and the naval infantry 2–3 battalion tactical groups.[1],0
+estonia_2016_InternationalSecurityAndEstonia,142,The Russian reserve units are mostly made up of conscripts operating poorly maintained equipment; hence their employability outside Russia is questionable.,0
+estonia_2016_InternationalSecurityAndEstonia,143,"The third battalions of brigades and regiments serve as training centres and recruitment basis of contractual servicemen, and are unlikely to be used in combat.",0
+estonia_2016_InternationalSecurityAndEstonia,144,"Many such units conduct combatant-level training throughout the year, which means that they are not prepared to function integrally as subunits.",0
+estonia_2016_InternationalSecurityAndEstonia,145,"Thus, the Western Military District is capable of fielding using around 30 battalion tactical groups.",0
+estonia_2016_InternationalSecurityAndEstonia,146,"Considering the size of the area for which the district is responsible, ranging from Murmansk oblast in the north to Voronezh oblast in the south, that number is not high.",0
+estonia_2016_InternationalSecurityAndEstonia,147,"The Western strategic direction is divided into six operational ‘directions’, each consisting of several tactical ‘directions’.",0
+estonia_2016_InternationalSecurityAndEstonia,148,"A simple calculation shows that Russia has a limited capability to operate in more than one operational direction for a significant period, considering that units need to be rotated.",0
+estonia_2016_InternationalSecurityAndEstonia,149,The Russian army’s personnel problems were clearly visible in the Ukrainian conflict.,0
+estonia_2016_InternationalSecurityAndEstonia,150,"Units that were deployed to the Ukrainian border during the first major staging of forces were randomly composed, and had limited combat capability.",0
+estonia_2016_InternationalSecurityAndEstonia,151,"During the winter/spring season of 2014, Russia focused on speed, deterrence,",0
+estonia_2016_InternationalSecurityAndEstonia,152,1 The Russian armed forces are divided into (in descending order) military dis tricts; combined armies; and brigades or divisions.,0
+estonia_2016_InternationalSecurityAndEstonia,153,The two latter elements are,0
+estonia_2016_InternationalSecurityAndEstonia,154,"further divided into battalions and regiments, respectively.",0
+estonia_2016_InternationalSecurityAndEstonia,155,A battalion tactical,0
+estonia_2016_InternationalSecurityAndEstonia,156,group (BTG) is a military unit capable of independently carrying out combat,0
+estonia_2016_InternationalSecurityAndEstonia,157,operations The core of BTGs – battalions – are supplemented by supporting,0
+estonia_2016_InternationalSecurityAndEstonia,158,14,0
+estonia_2016_InternationalSecurityAndEstonia,159,Russia’s capacity to fight using only conventional means is limited.,0
+estonia_2016_InternationalSecurityAndEstonia,160,"It is simply not possible to solve all conflicts using nuclear weapons, Special Forces, airborne and information operations, or the Russkiy Mir Foundation.",0
+estonia_2016_InternationalSecurityAndEstonia,161,15,0
+estonia_2016_InternationalSecurityAndEstonia,162,RIA Novosti Russia s regional military commands,0
+estonia_2016_InternationalSecurityAndEstonia,163,"By December 1, 2010, the number of military districts in Russia will be cut from six to four.",0
+estonia_2016_InternationalSecurityAndEstonia,164,Unifed strategic commands will be set up on their basis,0
+estonia_2016_InternationalSecurityAndEstonia,165,The Kaliningrad The Western Military District The Central Military District special region (West Strategic Command) (Central Strategic Command),0
+estonia_2016_InternationalSecurityAndEstonia,166,The Baltic Fleet with headquarters in St. Petersburg with headquarters in Yekaterinburg,0
+estonia_2016_InternationalSecurityAndEstonia,167,The Moscow and Leningrad military districts The Volga-Urals Military District and,0
+estonia_2016_InternationalSecurityAndEstonia,168,the western part of the Siberian Military District,0
+estonia_2016_InternationalSecurityAndEstonia,169,St. СанктПетербургPetersburg,0
+estonia_2016_InternationalSecurityAndEstonia,170,Rostov-Ростов- YekaterinburgЕкатеринбург on-Donна-Дону,0
+estonia_2016_InternationalSecurityAndEstonia,171,The South Military District Khabarovsk Хабаровск (South Strategic Command) with headquarters in Rostov-on-Don The North Caucasus Military District,0
+estonia_2016_InternationalSecurityAndEstonia,172,The East Military District,0
+estonia_2016_InternationalSecurityAndEstonia,173,(East Strategic Command),0
+estonia_2016_InternationalSecurityAndEstonia,174,The reduction of the number of military districts will not lead to cuts in the military with headquarters in Khabarovsk personnel.,0
+estonia_2016_InternationalSecurityAndEstonia,175,"The 150,000 ofcers currently serving in the Army will continue to The Far East Military District and the eastern perform their duties, but ofcers may be moved to serve at new locations part of the Siberian Military District",0
+estonia_2016_InternationalSecurityAndEstonia,176,and bluffing.,0
+estonia_2016_InternationalSecurityAndEstonia,177,The units fielded during the summer were better organised.,0
+estonia_2016_InternationalSecurityAndEstonia,178,"However, the Ukrainian armed forces had, by then, survived the most difficult period, and Russia lacked the strength to launch a large-scale ground operation against Ukraine.",0
+estonia_2016_InternationalSecurityAndEstonia,179,"In 2014, Russia’s operations against Ukraine were conducted at the limit of its military capacity since a majority of its combat-capable manoeuvre units were tied down with this campaign.",0
+estonia_2016_InternationalSecurityAndEstonia,180,"In addition to contractual servicemen, Russia also lacks junior specialists: tank and armoured vehicle commanders, drivers, gunners, etc.",0
+estonia_2016_InternationalSecurityAndEstonia,181,This problem is especially acute in artillery forces.,0
+estonia_2016_InternationalSecurityAndEstonia,182,"Moreover, a large number of junior specialists are conscripts who have had just a few months of practice at best.",0
+estonia_2016_InternationalSecurityAndEstonia,183,The lack of qualified personnel has a substantial effect on Russia’s combat capacity and this may be one of the reasons why Russia decided not to move further into Ukraine.,0
+estonia_2016_InternationalSecurityAndEstonia,184,"The changed security environment and the economic and financial crisis are forcing Russia to make adjustments to its federal defence procurement programmes, which means that Russia will fail to meet its 2020 rearmament target, as a number of programmes have been frozen or postponed.",0
+estonia_2016_InternationalSecurityAndEstonia,185,The influence of sanctions is also increasingly apparent in several specific areas of the defence industry.,0
+estonia_2016_InternationalSecurityAndEstonia,186,The last time the Western Military District managed to fulfil the,0
+estonia_2016_InternationalSecurityAndEstonia,187,equipment.,0
+estonia_2016_InternationalSecurityAndEstonia,188,Obstacles appeared in 2014 when the first new batches of equipment were to be delivered to the military district.,0
+estonia_2016_InternationalSecurityAndEstonia,189,"The Armata, Kurganets and Bumerang-type armoured vehicles (as well as Taifuns) that were extensively publicised in the Russian media are still at the testing stage and have not yet been officially included in the order of battle.",0
+estonia_2016_InternationalSecurityAndEstonia,190,The reasons for Russia’s increasing efforts to conduct special operations using asymmetric means and attacks against critical targets lie at least partly in the weakness of its conventional forces.,0
+estonia_2016_InternationalSecurityAndEstonia,191,Tactical nuclear weapons have served a similar function in Russian military doctrine in the last decade.,0
+estonia_2016_InternationalSecurityAndEstonia,192,The Russian armed forces are best prepared for a local conflict against a small country without any allies where there is little or no threat of conflict escalation.,0
+estonia_2016_InternationalSecurityAndEstonia,193,"Thus, wars similar to the one conducted in Georgia in 2008 are most suitable for the Russian armed forces.",0
+estonia_2016_InternationalSecurityAndEstonia,194,Russia’s military planning towards Estonia,0
+estonia_2016_InternationalSecurityAndEstonia,195,Russia’s aim for the Western strategic direction is creating a blocfree security zone throughout continental Europe and curbing the US military presence until its complete withdrawal of forces from Europe.,0
+estonia_2016_InternationalSecurityAndEstonia,196,Estonia is not a priority for Russia’s military planning.,0
+estonia_2016_InternationalSecurityAndEstonia,197,"Instead, its priority areas include Kaliningrad, the Kola operational direction (the Arctic) and, since 2014, Ukraine.",0
+estonia_2016_InternationalSecurityAndEstonia,198,The biggest threat of a military conflict in the Baltic countries arises from the Kremlin’s misconceptions which may be based on its distorted perception of threats from the Western strategic direction (including the Baltics).,0
+estonia_2016_InternationalSecurityAndEstonia,199,"Also, Russia views Europe as a single entity and takes it into consideration in relation to developments in other regions.",0
+estonia_2016_InternationalSecurityAndEstonia,200,"Thus, conflicts in Ukraine or the Arctic may spill over to the Baltic States as well.",0
+estonia_2016_InternationalSecurityAndEstonia,201,"Although Estonia is not a military priority for Russia, use of military force here cannot be ruled out.",0
+estonia_2016_InternationalSecurityAndEstonia,202,"For instance, Russia may use military force when its armed forces fail to respond adequately to a NATO-Russia conflict in another region.",0
+estonia_2016_InternationalSecurityAndEstonia,203,"By creating a conflict in the Baltics, Russia would attempt to gain a stronger position for talks following the armed conflict.",0
+estonia_2016_InternationalSecurityAndEstonia,204,"In a situation of conflict Russia will consider the Baltic Sea region as a single entity, and Moscow will not respect any country’s neutrality should war erupt.",0
+estonia_2016_InternationalSecurityAndEstonia,205,"The Kremlin takes into account that NATO may also use infrastructure in Finland and Sweden, and therefore is prepared to attack targets i th t",0
+estonia_2016_InternationalSecurityAndEstonia,206,i d,0
+estonia_2016_InternationalSecurityAndEstonia,207,it,0
+estonia_2016_InternationalSecurityAndEstonia,208,th i NATO t t,0
+estonia_2016_InternationalSecurityAndEstonia,209,16,0
+estonia_2016_InternationalSecurityAndEstonia,210,The Russian armed forces are best prepared for a local conflict against a small country without any allies where there is little or no threat of conflict escalation.,0
+estonia_2016_InternationalSecurityAndEstonia,211,"the most difficult to protect, and as a source of constant threat to Russia’s security.",0
+estonia_2016_InternationalSecurityAndEstonia,212,Russia estimates that NATO may deploy 1–2 corps in the region should a war break out.,0
+estonia_2016_InternationalSecurityAndEstonia,213,"Thus, Moscow has only two positive scenarios: the Baltic nations leaving NATO, or NATO ceasing to exist.",0
+estonia_2016_InternationalSecurityAndEstonia,214,All other solutions would be inconclusive for Russia.,0
+estonia_2016_InternationalSecurityAndEstonia,215,"Russia’s military planning in the Baltic operational direction is based on the assumption that when staging forces, it has a temporal advantage over NATO.",0
+estonia_2016_InternationalSecurityAndEstonia,216,Moscow believes that it is capable of conducting a limited military operation before any effective response by NATO could be mounted.,0
+estonia_2016_InternationalSecurityAndEstonia,217,"The goal of such operations would not be to seize the entire territory of Estonia or Latvia, but rather to impose control over some towns or areas close to the border.",0
+estonia_2016_InternationalSecurityAndEstonia,218,"This operation would be conducted by units permanently stationed close to the Estonian and Latvian borders, reinforced by units of the 1st Tank Army and the Central Military District, and by tactical nuclear weapons as deterrence.",0
+estonia_2016_InternationalSecurityAndEstonia,219,RUSSIAN BALTIC FLEET,0
+estonia_2016_InternationalSecurityAndEstonia,220,What is it?,0
+estonia_2016_InternationalSecurityAndEstonia,221,The Russian Baltic Fleet is divided into two areas: the Bal-,0
+estonia_2016_InternationalSecurityAndEstonia,222,tiysk naval base (Kaliningrad oblast) and the Leningrad naval base (St,0
+estonia_2016_InternationalSecurityAndEstonia,223,Petersburg and Kronstadt).,0
+estonia_2016_InternationalSecurityAndEstonia,224,The main resources of the Baltic Fleet are,0
+estonia_2016_InternationalSecurityAndEstonia,225,located in the Baltiysk naval base.,0
+estonia_2016_InternationalSecurityAndEstonia,226,The Leningrad naval base has lost its,0
+estonia_2016_InternationalSecurityAndEstonia,227,"military significance, mainly performing tasks concerning logistics, sus-",0
+estonia_2016_InternationalSecurityAndEstonia,228,"tainment, and administration.",0
+estonia_2016_InternationalSecurityAndEstonia,229,The presence of the fleet there has remai-,0
+estonia_2016_InternationalSecurityAndEstonia,230,ned mostly symbolic.,0
+estonia_2016_InternationalSecurityAndEstonia,231,Why is it important?,0
+estonia_2016_InternationalSecurityAndEstonia,232,The Russian Baltic Fleet is relevant for Estonia’s,0
+estonia_2016_InternationalSecurityAndEstonia,233,security mainly due to its location.,0
+estonia_2016_InternationalSecurityAndEstonia,234,"Should political tensions escalate,",0
+estonia_2016_InternationalSecurityAndEstonia,235,Russia might use the Baltic Fleet to disrupting maritime traffic and hold,0
+estonia_2016_InternationalSecurityAndEstonia,236,demonstrations of force off the Estonian coast.,0
+estonia_2016_InternationalSecurityAndEstonia,237,Even though this is an,0
+estonia_2016_InternationalSecurityAndEstonia,238,"unlikely scenario, Russia may attempt to use the Baltic Fleet to block",0
+estonia_2016_InternationalSecurityAndEstonia,239,traffic to and from Estonia’s ports and cut off NATO convoys.,0
+estonia_2016_InternationalSecurityAndEstonia,240,According,0
+estonia_2016_InternationalSecurityAndEstonia,241,"to theoretical worst-case scenarios, the Baltic Fleet may be used in at-",0
+estonia_2016_InternationalSecurityAndEstonia,242,"tempts to seize Estonian ports, and conduct fire missions and limited",0
+estonia_2016_InternationalSecurityAndEstonia,243,amphibious operations against Estonia.,0
+estonia_2016_InternationalSecurityAndEstonia,244,"Although the Russian Baltic Fleet is a military force to be reckoned with,",0
+estonia_2016_InternationalSecurityAndEstonia,245,"it has a limited military capacity in terms of size, technology and geo-",0
+estonia_2016_InternationalSecurityAndEstonia,246,"graphy, and is not comparable to the forces of NATO and Scandinavian",0
+estonia_2016_InternationalSecurityAndEstonia,247,countries located in the region.,0
+estonia_2016_InternationalSecurityAndEstonia,248,17,0
+estonia_2016_InternationalSecurityAndEstonia,249,Military planning in the Baltic operational direction is based on the assumption that it has a temporal advantage over NATO when staging forces.,0
+estonia_2016_InternationalSecurityAndEstonia,250,operational direction.,0
+estonia_2016_InternationalSecurityAndEstonia,251,Seemingly insignificant steps are part of a larger plan which is being implemented over time.,0
+estonia_2016_InternationalSecurityAndEstonia,252,The nature of Russia’s actions becomes clearer when events are seen from a long-term perspective.,0
+estonia_2016_InternationalSecurityAndEstonia,253,"Judging from the sequence of events, Russia has substantially strengthened its military contingent on the Baltic operational direction (Estonia, Latvia), and has increased the volume and complexity of its exercises in the region.",0
+estonia_2016_InternationalSecurityAndEstonia,254,Among the most significant changes are the formation of the 15th army aviation brigade in Ostrov (Pskov oblast) and placement of SS-26 ‘Iskander’ tactical missiles (NATO reporting name – Stone) to Luga.,0
+estonia_2016_InternationalSecurityAndEstonia,255,"Several units of the 6th Army have been relocated to the Narva tactical direction, and the Sertolovo training centre to the north of St Petersburg is to be transformed into a training centre for armoured forces.",0
+estonia_2016_InternationalSecurityAndEstonia,256,An army aviation brigade and a reconnaissance or Special Forces brigade may also be formed in the Baltic operational direction in the coming years.,0
+estonia_2016_InternationalSecurityAndEstonia,257,"In addition to the increase in the number of troops in the Baltic operational direction, new weapon systems placed in Kaliningrad and near the Estonian-Latvian border also pose a threat to Estonia.",0
+estonia_2016_InternationalSecurityAndEstonia,258,"With these weapons (Iskander, sea or air-based cruise missiles, etc.)",0
+estonia_2016_InternationalSecurityAndEstonia,259,Russia will be able to isolate Estonia from its allies and attack critical targets preventing NATO support from being able to reach Estonia.,0
+estonia_2016_InternationalSecurityAndEstonia,260,Russian military planning is paying increasing attention to attacks against critical targets.,0
+estonia_2016_InternationalSecurityAndEstonia,261,"In the Baltic countries, such targets may include infrastructure that is linked to the reception or servicing of NATO reinforcement.",0
+estonia_2016_InternationalSecurityAndEstonia,262,"However, the use of tactical nuclear weapons against Estonian targets or NATO units located here is highly unlikely.",0
+estonia_2016_InternationalSecurityAndEstonia,263,18,0
+estonia_2016_InternationalSecurityAndEstonia,264,"Testing of a Russian main battle tank T-90 on defence industry forum “Army – 2015” in Kubinka, Moscow oblast",0
+estonia_2016_InternationalSecurityAndEstonia,265,AFP,0
+estonia_2016_InternationalSecurityAndEstonia,266,factors from the perspective of Estonia’s security.,0
+estonia_2016_InternationalSecurityAndEstonia,267,Close military cooperation between Russia and Belarus – recently demonstrated by the joint exercise ‘Union Shield-2015’ in the Pskov and Leningrad oblasts – has a direct effect on Estonia’s security.,0
+estonia_2016_InternationalSecurityAndEstonia,268,The activity of the Baltic Fleet should also be closely observed as Russia may use it to create long-term military deterrence to the EU and NATO if political tensions escalate.,0
+estonia_2016_InternationalSecurityAndEstonia,269,"It is possible that, should the international situation deteriorate, additional temporary troops will be placed in Kaliningrad.",0
+estonia_2016_InternationalSecurityAndEstonia,270,"However, despite Russia’s official rhetoric, the Baltic Fleet is not a priority to the Russian Navy due to the stable security situation in the region.",0
+estonia_2016_InternationalSecurityAndEstonia,271,Russia’s aggression in Ukraine,0
+estonia_2016_InternationalSecurityAndEstonia,272,"The Kremlin’s narrative of Russia as a global (or at least regional) superpower is a bizarre combination of Soviet nostalgia, yearning for revenge, and historical mysticism based on Byzantine and Orthodox heritage.",0
+estonia_2016_InternationalSecurityAndEstonia,273,If Russia did not control Ukraine – the heartland of Orthodox East Slavs – this concept would have no consistency or historical justification.,0
+estonia_2016_InternationalSecurityAndEstonia,274,"Completely outdated in the 21st century, such justification serves as the basis for Russia’s aggression against Ukraine and its annexation of Crimea.",0
+estonia_2016_InternationalSecurityAndEstonia,275,Russian aggression poses a particular threat to the countries over which Russia is trying to prevail in order to restore its position as a global authority.,0
+estonia_2016_InternationalSecurityAndEstonia,276,Russia’s foreign policy is based on the notion that all parts of the former Soviet Union (e.g. the CIS) belong to its sphere of influence.,0
+estonia_2016_InternationalSecurityAndEstonia,277,"Thus, Russia considers itself a political and military guarantor that is responsible for stability",0
+estonia_2016_InternationalSecurityAndEstonia,278,19,0
+estonia_2016_InternationalSecurityAndEstonia,279,A separatist fighting in Donetsk,0
+estonia_2016_InternationalSecurityAndEstonia,280,AFP,0
+estonia_2016_InternationalSecurityAndEstonia,281,any country from leaving this sphere.,0
+estonia_2016_InternationalSecurityAndEstonia,282,"Since Russia is acutely aware of its weakness compared to the West, Moscow interprets Western integration as interference in its sphere of influence, and uses political, economic and military means to obstruct that.",0
+estonia_2016_InternationalSecurityAndEstonia,283,"To this effect, Russia has cultivated ‘frozen conflicts’ and supported separatist regions in countries within its sphere of interest, including Transnistria in Moldova, Nagorno-Karabakh in Azerbaijan, and Abkhazia and South Ossetia in Georgia).",0
+estonia_2016_InternationalSecurityAndEstonia,284,"Russia uses frozen conflicts as an instrument to prevent Western integration of countries in its ‘near abroad’, allowing Russia to portray itself as a peacemaker.",0
+estonia_2016_InternationalSecurityAndEstonia,285,"As Russia could not remain a convincing regional force without having control over Ukraine, Ukraine’s turn to the West after the toppling of Viktor Yanukovych was crossing a red line as Moscow saw it.",0
+estonia_2016_InternationalSecurityAndEstonia,286,The aggression in Ukraine began with a special operation in Crimea.,0
+estonia_2016_InternationalSecurityAndEstonia,287,Units of Russia’s Black Sea Fleet stationed in Crimea supported the seizure of Crimean infrastructure and military installations by unmarked Russian Special Forces.,0
+estonia_2016_InternationalSecurityAndEstonia,288,"The annexation of Crimea was carried out smoothly because the operation was prepared, rehearsed, and executed according to well-laid plans.",0
+estonia_2016_InternationalSecurityAndEstonia,289,"Russian Special Forces were also involved at the launch of the Donbass operation, but there Moscow decided to rely on the assumed prevailing pro-Russian support among the population of eastern Ukraine.",0
+estonia_2016_InternationalSecurityAndEstonia,290,"Resulting from Russia’s miscalculation of local pro-Russian activism and support, and Ukraine’s delayed but steadily increasing response, the military conflict was confined to a small section in the oblasts of Donetsk and Luhansk.",0
+estonia_2016_InternationalSecurityAndEstonia,291,Weak local support created a need for a much greater contribution from Russia to keep the conflict going.,0
+estonia_2016_InternationalSecurityAndEstonia,292,"This included equipping separatists with arms, ammunition, equipment and most of all, troops.",0
+estonia_2016_InternationalSecurityAndEstonia,293,Russia intervened in the conflict using both cross-border indirect fire as well as deploying units of Russian regular armed forces in the territory of Ukraine.,0
+estonia_2016_InternationalSecurityAndEstonia,294,"Russia declared the need for a peaceful resolution of the conflict, but meanwhile Moscow contributed to the continuation of the conflict by supplying the separatists with hundreds of tanks, armoured personnel carriers, combat vehicles, artillery systems, and thousands of tonnes of ammunition, as well as training thousands of volunteers and regular troops and deploying them to the conflict zone.",0
+estonia_2016_InternationalSecurityAndEstonia,295,Russia has also applied political and economic pressure on Ukraine th h t th fli t,0
+estonia_2016_InternationalSecurityAndEstonia,296,20,0
+estonia_2016_InternationalSecurityAndEstonia,297,"Russia interprets Western integration as interference in its sphere of influence, and uses political, economic and military means to obstruct that.",0
+estonia_2016_InternationalSecurityAndEstonia,298,aggression could have been avoided or reduced.,0
+estonia_2016_InternationalSecurityAndEstonia,299,"Not expecting such aggression from Russia and not having a plan to contain it, Ukraine was paralysed when the conflict erupted.",0
+estonia_2016_InternationalSecurityAndEstonia,300,"The planning and execution of defence measures, including the involvement of volunteers, was obstructed by bureaucracy, and there was a lack of political will to react decisively as the Ukrainians were hoping for a peaceful resolution to the conflict.",0
+estonia_2016_InternationalSecurityAndEstonia,301,The uncontrollable corruption prevailing in the country worsened the situation even further.,0
+estonia_2016_InternationalSecurityAndEstonia,302,"As in Russia, political power was used to gain economic benefits for particular interest groups.",0
+estonia_2016_InternationalSecurityAndEstonia,303,"This, in turn, further increased concentration into clans and deepened Ukraine’s economic dependence on Russia.",0
+estonia_2016_InternationalSecurityAndEstonia,304,Other negative factors in terms of Ukraine’s military planning and armed forces included a chronic lack of funding and questionable reforms introduced during Yanukovych’s rule.,0
+estonia_2016_InternationalSecurityAndEstonia,305,"The intelligence services also had unrestricted and uncontrollable cooperation with the Russian services, allowing the latter almost limitless infiltration into the Ukrainian establishment, including recruitment of collaborators.",0
+estonia_2016_InternationalSecurityAndEstonia,306,"For Russia, the situation was facilitated due to the lack of efficient border guards and control at the Russian-Ukrainian border, and existence of Russian military bases in Crimea.",0
+estonia_2016_InternationalSecurityAndEstonia,307,"It should also be noted that Ukraine is divided according to language into Ukrainian and Russian-speaking segments, resulting in the population falling into different information spaces.",0
+estonia_2016_InternationalSecurityAndEstonia,308,"Similarly, the attitudes and language of troops depended on the location of units.",0
+estonia_2016_InternationalSecurityAndEstonia,309,"Ukraine’s position remains vulnerable, politically, economically and militarily.",0
+estonia_2016_InternationalSecurityAndEstonia,310,"In 2016, Russia will continue to destabilise Ukraine, using the unresolved conflict in Donbass to further this aim.",0
+estonia_2016_InternationalSecurityAndEstonia,311,"Russia’s goals in Ukraine will remain the same: to impede Ukraine’s integration to the West, and to apply pressure for introducing legal mechanisms that would allow Russia to manipulate Ukraine’s decision-making process via regions that have special rights.",0
+estonia_2016_InternationalSecurityAndEstonia,312,"Since no participants want a military resolution to the situation, it will remain a frozen conflict.",0
+estonia_2016_InternationalSecurityAndEstonia,313,"Although Russia’s military actions in Ukraine have a significant effect on Estonia, NATO’s deterrence and defence measures are reducing the direct military threat to the country, and most of the factors that made Ukraine susceptible to Russia’s aggression are not present in Estonia.",0
+estonia_2016_InternationalSecurityAndEstonia,314,The central aspects of preventing such th t d t d f ti d di ll,0
+estonia_2016_InternationalSecurityAndEstonia,315,21,0
+estonia_2016_InternationalSecurityAndEstonia,316,Most of the factors that made Ukraine susceptible to Russia’s aggression are not present in Estonia.,0
+estonia_2016_InternationalSecurityAndEstonia,317,"The central aspects of preventing such threats are deterrence, defence cooperation, and readiness.",0
+estonia_2016_InternationalSecurityAndEstonia,318,"A well- functioning, open, and democratic society, and the rule of law are equally important.",0
+estonia_2016_InternationalSecurityAndEstonia,319,and democratic society and rule of law are equally important.,0
+estonia_2016_InternationalSecurityAndEstonia,320,"For that reason, Russia is not able to threaten Estonia as a member of NATO and the EU as it threatens Ukraine.",0
+estonia_2016_InternationalSecurityAndEstonia,321,Domestic policy,0
+estonia_2016_InternationalSecurityAndEstonia,322,Putin’s regime lacks the ideas and willingness to modernise Russia: there is no long-term development strategy and the predominant attitude among the ruling elite is ‘let’s rule until we die’.,0
+estonia_2016_InternationalSecurityAndEstonia,323,"Visionaries and influential ideologists have mostly been replaced by obedient and corrupt followers in Putin’s bureaucracy apparatus, including the Presidential Administration and the government.",0
+estonia_2016_InternationalSecurityAndEstonia,324,People at lower levels of the hierarchy are afraid of reporting problems or passing on information and assessments that are in conflict with the leader’s vision.,0
+estonia_2016_InternationalSecurityAndEstonia,325,This has created a situation where the leadership is making decisions (also in the fields of foreign and security policy) based on incorrect assumptions.,0
+estonia_2016_InternationalSecurityAndEstonia,326,Such a pattern of behaviour is characteristic of all levels of Russia’s state apparatus.,0
+estonia_2016_InternationalSecurityAndEstonia,327,"Corruption has become the norm among Russian leaders, and both the administration and businessmen associated with the Kremlin see the state mostly as an instrument for gaining personal wealth.",0
+estonia_2016_InternationalSecurityAndEstonia,328,"For instance, it was propably thanks to his closeness with President Putin that the well-known Russian businessman Arkadi Rotenberg was appointed in charge of an electronic system for taxation of heavy-duty vehicles; running it will earn him roughly €70–80 million per year.",0
+estonia_2016_InternationalSecurityAndEstonia,329,22,0
+estonia_2016_InternationalSecurityAndEstonia,330,One of Putin’s closest trustees Gennadi Timchenko (left) and Arkadi Rotenberg in Kremlin in June 2015.,0
+estonia_2016_InternationalSecurityAndEstonia,331,Both of them have been added to the US sanctions list,0
+estonia_2016_InternationalSecurityAndEstonia,332,ITAR-TASS,0
+estonia_2016_InternationalSecurityAndEstonia,333,ident Putin is trying to convince the people that the difficulties they are experiencing are temporary and should simply be endured.,0
+estonia_2016_InternationalSecurityAndEstonia,334,"The leadership wishes to consolidate society behind antagonism towards the West, a desire to restore the country’s Soviet-era might, and the creation of an image of a foreign enemy.",0
+estonia_2016_InternationalSecurityAndEstonia,335,"Thus, the Kremlin is seeking support for its world view from the Soviet-era state system, implementing that era’s principles both in terms of party policy and ethnic policy.",0
+estonia_2016_InternationalSecurityAndEstonia,336,"Symbols from the Soviet era are used, particularly with the aim of influencing the youth.",0
+estonia_2016_InternationalSecurityAndEstonia,337,Consolidation of the population by way of antagonism to the West – of having a joint foreign enemy and being surrounded by threats – is essential for the authorities in ensuring their success in the 2016 parliamentary elections.,0
+estonia_2016_InternationalSecurityAndEstonia,338,The ongoing economic depression and the upcoming parliamentary elections have made the Russian leadership conclude that 2016 will be difficult.,0
+estonia_2016_InternationalSecurityAndEstonia,339,"An improvement in the situation is expected in about two years, provided that Western sanctions are lifted at least partially, and that oil prices start to increase.",0
+estonia_2016_InternationalSecurityAndEstonia,340,"In light of the 2018 presidential elections, the Kremlin’s intention is to get complete control over the media, including the most prominent writers in social media.",0
+estonia_2016_InternationalSecurityAndEstonia,341,There is no free press in Russia.,0
+estonia_2016_InternationalSecurityAndEstonia,342,"Media outlets are controlled by businessmen loyal to the Kremlin, and TV is completely controlled by the authorities.",0
+estonia_2016_InternationalSecurityAndEstonia,343,"The Presidential Administration provides editors-in-chief with instructions weekly, detailing topics and key phrases that must be covered during the week.",0
+estonia_2016_InternationalSecurityAndEstonia,344,Most of the radio and print media is controlled by the authorities.,0
+estonia_2016_InternationalSecurityAndEstonia,345,"The internet is the least controlled, but the Kremlin is taking gradual steps to influence that as well.",0
+estonia_2016_InternationalSecurityAndEstonia,346,"For a long time, the Kremlin ignored the internet (Runet) and developments therein, but major changes were introduced in 2015 when two legislative amendments began regulating business activity on the internet and granting the authorities more ways to influence the activities of internet companies.",0
+estonia_2016_InternationalSecurityAndEstonia,347,"The law allows websites that distribute pirated software to be closed down, and forces internet companies to keep users’ personal data.",0
+estonia_2016_InternationalSecurityAndEstonia,348,"For several years, the Kremlin has been using paid commentators (trolls) for influencing social media.",0
+estonia_2016_InternationalSecurityAndEstonia,349,"In 2014, the State Duma approved a law demanding bloggers whose websites have more than 3,000 viewers to register themselves, thus equating popular bloggers with media outlets and thus making them subject to all the accompanying requirements and liabilities.",0
+estonia_2016_InternationalSecurityAndEstonia,350,This allows the authorities to gain control over potentially popular emergent opinion formers who share,0
+estonia_2016_InternationalSecurityAndEstonia,351,23,0
+estonia_2016_InternationalSecurityAndEstonia,352,The Kremlin attempts to consolidate society by antagonism towards the West and by creating an image of a foreign enemy.,0
+estonia_2016_InternationalSecurityAndEstonia,353,People are reassured that the difficulties are temporary and should simply be endured.,0
+estonia_2016_InternationalSecurityAndEstonia,354,"frontation at the grassroots level, to prevent any possibility of a ‘Maidan’ in Russia.",0
+estonia_2016_InternationalSecurityAndEstonia,355,"The Ukrainian coup magnified the Kremlin’s fears that if developments in society cannot be directed and controlled, then Kiev’s fate will be repeated in Moscow.",0
+estonia_2016_InternationalSecurityAndEstonia,356,"A fear of social unrest that can result in a coup is a definitive factor in the behaviour of Putin and his administration, and this fear is magnified by the Russian leader’s paranoid conviction that the US is doing everything it can to overthrow him.",0
+estonia_2016_InternationalSecurityAndEstonia,357,"Excluding the pseudo opposition created by the Kremlin (including the Liberal Democratic Party led by Vladimir Zhirinovsky, and the ‘A Just Russia’ party, both of which have helped the Kremlin channel people’s dissatisfaction), there is no organised opposition in Russia.",0
+estonia_2016_InternationalSecurityAndEstonia,358,"The absence of free media and any freedom of expression along with controlled domestic politics have led people to express their opinions covertly on the internet, not on the streets.",0
+estonia_2016_InternationalSecurityAndEstonia,359,"For that reason, it is difficult for a functioning opposition to gain ground.",0
+estonia_2016_InternationalSecurityAndEstonia,360,"Russia does have a multitude of political parties and movements, but each has its own goals.",0
+estonia_2016_InternationalSecurityAndEstonia,361,Divides in the opposition were further escalated by the society’s extensive support to the annexation of Crimea.,0
+estonia_2016_InternationalSecurityAndEstonia,362,"Although the leadership takes substantial steps to quell opposition and prevent unrest, Putin’s circle has not managed to find solutions to the problems concerning Chechnya and the North Caucasus.",0
+estonia_2016_InternationalSecurityAndEstonia,363,"Moscow is attempting to alleviate the simmering social tensions in those regions by funding the ruling elites (clans) of the North Caucasus republics, and deploying internal troops who commit acts of violence which is mostly focused on Dagestan.",0
+estonia_2016_InternationalSecurityAndEstonia,364,"In Chechnya, the Kremlin saw a solution in Ramzan Kadyrov, who was expected to take complete control of the region.",0
+estonia_2016_InternationalSecurityAndEstonia,365,"Failing to achieve this task, Kadyrov has irritated the Russian security authorities with his behaviour; he apparently felt that the North Caucasus had become too narrow for him, and is aiming to become a politician with pan-Russian reach.",0
+estonia_2016_InternationalSecurityAndEstonia,366,"Fearing unrest and lacking a better alternative, Moscow has not removed him from power yet.",0
+estonia_2016_InternationalSecurityAndEstonia,367,Economy,0
+estonia_2016_InternationalSecurityAndEstonia,368,"Russia is witnessing an economic crisis, the main reasons for which are dependence on exports of raw materials, endemic and thriving corruption, and slow progression of economic reforms.",0
+estonia_2016_InternationalSecurityAndEstonia,369,24,0
+estonia_2016_InternationalSecurityAndEstonia,370,control it.,0
+estonia_2016_InternationalSecurityAndEstonia,371,This has resulted in a massive outflow of capital and a drop in investment in the economy.,0
+estonia_2016_InternationalSecurityAndEstonia,372,"However, merely lifting sanctions and a higher oil price will not help Russia emerge from the crisis; economic revival requires extensive economic reform, but Moscow lacks the political will to carry out these reforms and thus mitigate the risks of a mono-product economy.",0
+estonia_2016_InternationalSecurityAndEstonia,373,Economic reforms could also be accompanied by a rise in domestic discontent which would be in direct contradiction of the image that Putin is trying to portray: Russia as an economically powerful and independent country.,0
+estonia_2016_InternationalSecurityAndEstonia,374,Economic recession and the loss of oil and gas revenue has put Russia’s federal and regional budgets[2] under great pressure.,0
+estonia_2016_InternationalSecurityAndEstonia,375,"Since Western financial markets are closed to Russia, Moscow has started using reserves gathered during the period of high oil prices to cover the federal budget deficit.",0
+estonia_2016_InternationalSecurityAndEstonia,376,"However, calculations by the Russian Ministry of Finance show that, should the current budget policy and oil price levels persist, the government reserve fund will be depleted in two years.",0
+estonia_2016_InternationalSecurityAndEstonia,377,"From 2018, the budget deficit will mostly be covered by the domestic bonds market.",0
+estonia_2016_InternationalSecurityAndEstonia,378,"The rapid drop of the rouble has resulted in higher inflation, having a negative effect on real incomes and domestic demand.",0
+estonia_2016_InternationalSecurityAndEstonia,379,"Russia’s projected economic recession was 4% in 2015, and there is no sign of growth in 2016, because restoration of investment capacity and an increase in real incomes is not expected.",0
+estonia_2016_InternationalSecurityAndEstonia,380,"After the monetary crisis in early 2015, the Russian central bank managed to stabilise the situation on the Russian money market by massive interventions and loans from leading commercial banks.",0
+estonia_2016_InternationalSecurityAndEstonia,381,"Even though the floating rate policy has helped the central bank to avoid currency reserves falling below the minimum levels, and the Russian financial environment has mostly adjusted to the situation, this has not brought an increase in exports.",0
+estonia_2016_InternationalSecurityAndEstonia,382,The rouble’s exchange rate against leading currencies is greatly influenced by the price of oil and remains subject to heavy fluctuations.,0
+estonia_2016_InternationalSecurityAndEstonia,383,"This, in turn, keeps the inflation rate high and restricts investor activity.",0
+estonia_2016_InternationalSecurityAndEstonia,384,The central bank’s foreign currency reserves have dropped from,0
+estonia_2016_InternationalSecurityAndEstonia,385,"2 The Russian Federation is divided into 83 federal subjects (Russia itself con siders Crimea and Sevastopol its 84th and 85th federal subjects): oblasts, krais,",0
+estonia_2016_InternationalSecurityAndEstonia,386,"republics, autonomous oblasts, autonomous okrugs, and the so-called feder al cities having the status of federal subjects (Moscow, St Petersburg and, in",0
+estonia_2016_InternationalSecurityAndEstonia,387,"Russia’s view, Sevastopol).",0
+estonia_2016_InternationalSecurityAndEstonia,388,The term ‘region’ is used as a synonym for ‘federal,0
+estonia_2016_InternationalSecurityAndEstonia,389,25,0
+estonia_2016_InternationalSecurityAndEstonia,390,Merely the lifting of sanctions and a higher oil price will not help Russia emerge from the crisis – this requires extensive economic reforms.,0
+estonia_2016_InternationalSecurityAndEstonia,391,26,0
+estonia_2016_InternationalSecurityAndEstonia,392,Comparison of Brent Crude oil to Russia’s GDP growth rate,0
+estonia_2016_InternationalSecurityAndEstonia,393,Trading Economics,0
+estonia_2016_InternationalSecurityAndEstonia,394,"$386 billion to $364 billion during 2015, although this is enough for it to respond to larger market fluctuations.",0
+estonia_2016_InternationalSecurityAndEstonia,395,"The declining revenue from the export of oil, natural gas and other natural resources will put increasing pressure on the Russian economy in the long term.",0
+estonia_2016_InternationalSecurityAndEstonia,396,This will sharply increase the need for reforms aimed at enhancing Russia’s economic competitiveness.,0
+estonia_2016_InternationalSecurityAndEstonia,397,"Also, the deteriorating demographic situation creates a necessity for rapid reforms in the social system, which is becoming the main source of the chronic budget deficit.",0
+estonia_2016_InternationalSecurityAndEstonia,398,The main demographic trends – a decrease in the working-age population and increase in the number and proportion of senior citizens – are expected to continue over the next decade.,0
+estonia_2016_InternationalSecurityAndEstonia,399,"While people aged 20–59 made up 60% of the Russian population in 2015, this figure is expected to drop to 52% by 2025.",0
+estonia_2016_InternationalSecurityAndEstonia,400,The share of people aged 60 and older is expected to grow over the same period from 20% to 24%.[3],0
+estonia_2016_InternationalSecurityAndEstonia,401,"The total population of Russia is projected to decrease by more than two million, but in the working-age segment (20-59 years)",0
+estonia_2016_InternationalSecurityAndEstonia,402,the decline will be more dramatic: roughly 12-13 million people.,0
+estonia_2016_InternationalSecurityAndEstonia,403,This trend is problematic since the decrease in the working-age population facilitates immigration.,0
+estonia_2016_InternationalSecurityAndEstonia,404,"Already, both legal and illegal immigrants make up a substantial share of the labour market, and Central Asian countries are likely to remain a source of immigration for Russia, which will bring about an increase in the proportion of people with Muslim origins in the population.",0
+estonia_2016_InternationalSecurityAndEstonia,405,"3 Source and calculation basis: UN Population Division, World Population Pros",0
+estonia_2016_InternationalSecurityAndEstonia,406,contribute to its geopolitical ambitions by increasing the country’s military spending.,0
+estonia_2016_InternationalSecurityAndEstonia,407,"Although from a long-term economic perspective, Russia should be increasing spending on education, innovation and healthcare, the 2016 federal budget demonstrates an entirely opposite trend; allocations to healthcare will drop by 10.7% and to education by 8%.",0
+estonia_2016_InternationalSecurityAndEstonia,408,"Instead of economic development and raising the population’s standard of living, Russia has chosen the path of increasing its military might.",0
+estonia_2016_InternationalSecurityAndEstonia,409,"By contrast, Russia’s defence spending in 2015 was at least 4.2% of the GDP.",0
+estonia_2016_InternationalSecurityAndEstonia,410,The recent years have witnessed escalation of budget deficits of regions along with the accompanying debt.,0
+estonia_2016_InternationalSecurityAndEstonia,411,"A larger increase started in 2013 when the revenue of most regions dropped, but expenditure remained largely the same.",0
+estonia_2016_InternationalSecurityAndEstonia,412,"In many respects, this situation has been caused by the central government’s policy, forcing regions to increase spending despite shrinking revenues.",0
+estonia_2016_InternationalSecurityAndEstonia,413,"At the beginning of Putin’s latest presidential term, he approved a set of decrees that promised a pay rise in the public sector and an increase in social spending.",0
+estonia_2016_InternationalSecurityAndEstonia,414,These decrees caused a significant rise in the regions’ expenditure while at the same time federal funding to regions started to decline from 2012.,0
+estonia_2016_InternationalSecurityAndEstonia,415,"By the beginning of 2015, Russia’s regions had a total debt of 2.09 trillion, and the combined debt of regions and local governments was 2.4 trillion[4];",0
+estonia_2016_InternationalSecurityAndEstonia,416,1.1 trillion of the debt amounts to banks.,0
+estonia_2016_InternationalSecurityAndEstonia,417,Energy security,0
+estonia_2016_InternationalSecurityAndEstonia,418,"Russia is using traditional economic instruments to achieve its foreign policy objectives, trying to increase its leverage in the CIS area and use EU member states to serve its federal interests.",0
+estonia_2016_InternationalSecurityAndEstonia,419,"Moscow continued to actively follow this policy line after the onset of the crisis in Ukraine, hoping EU sanctions would be lifted; but the ‘reorientation of economic cooperation to the East’ that was enthusiastically announced by the Kremlin has not taken effect.",0
+estonia_2016_InternationalSecurityAndEstonia,420,"The EU continues to be the main target market for Russia’s raw materials, and thus Moscow continues its efforts to execute Gazprom’s projects with a view to increasing natural gas exports to Europe.",0
+estonia_2016_InternationalSecurityAndEstonia,421,"Based on political considerations and the benefits of a few interest groups, the freshly launched pipeline project Nord",0
+estonia_2016_InternationalSecurityAndEstonia,422,27,0
+estonia_2016_InternationalSecurityAndEstonia,423,"Instead of economic development and raising the population’s standard of living, Russia has chosen the path of increasing its military might.",0
+estonia_2016_InternationalSecurityAndEstonia,424,28,0
+estonia_2016_InternationalSecurityAndEstonia,425,Matthias Warnig (left) and Gerhard Schröder (right) greeting Vladimir Putin on his arrival at Schröder’s birthday party in St Petersburg in 2014,0
+estonia_2016_InternationalSecurityAndEstonia,426,AFP,0
+estonia_2016_InternationalSecurityAndEstonia,427,Moscow continues its efforts to execute Gazprom’s projects in a hope to increasing its influence in Europe.,0
+estonia_2016_InternationalSecurityAndEstonia,428,Stream-2 is yet another example of Russia’s manipulations of Europe’s energy needs.,0
+estonia_2016_InternationalSecurityAndEstonia,429,"Using Nord Stream-2, Moscow is also trying to fuel conflict within the EU and reduce the volume of natural gas passing through Ukraine.",0
+estonia_2016_InternationalSecurityAndEstonia,430,"Hence, it is no coincidence that the deadline of the pipeline coincides with the expiry of the Ukraine-Russia gas deals in 2019.",0
+estonia_2016_InternationalSecurityAndEstonia,431,"A realignment of the gas transit route will make Central and Eastern Europe more susceptible to Russia’s manipulations concerning energy, as the new gas route will reduce the amount of gas reaching those areas.",0
+estonia_2016_InternationalSecurityAndEstonia,432,"However, it is not very likely that Russia will use Nord Stream-2 to cut Ukraine off from natural gas transit altogether; Russia needs that route for supplying gas to Transnistria at the very least.",0
+estonia_2016_InternationalSecurityAndEstonia,433,"However, a continuous decline in the volume of natural gas passing through Ukraine, accompanied by the loss of revenue from gas transit,",0
+estonia_2016_InternationalSecurityAndEstonia,434,"from his closest circle in the development of this project, too.",0
+estonia_2016_InternationalSecurityAndEstonia,435,"For instance, the executive director of both Nord Stream-1 and Nord Stream-2 is Matthias Warnig, Putin’s longstanding friend and confidant.",0
+estonia_2016_InternationalSecurityAndEstonia,436,Their friendship began in Germany in 1980 when the former worked for the Stasi and the latter for the KGB.,0
+estonia_2016_InternationalSecurityAndEstonia,437,"Their friendship strengthened in 1993 when Warnig arranged medical care in Germany for Putin’s wife Lyudmila, who had suffered a serious accident.",0
+estonia_2016_InternationalSecurityAndEstonia,438,"Putin is said to have not forgotten the favour, and has repaid Warning generously.",0
+estonia_2016_InternationalSecurityAndEstonia,439,"Warnig’s career took off during Putin’s first term, and he has become a member of the board of directors of several strategic Russian companies including Rusal, Rosneft, Transneft, and VTB Bank.",0
+estonia_2016_InternationalSecurityAndEstonia,440,Russia’s state nuclear energy company Rosatom’s cooperation projects abroad also play a key role in achieving Russia’s foreign policy objectives.,0
+estonia_2016_InternationalSecurityAndEstonia,441,"The Kremlin knows that there is little chance of sanctions being imposed in the nuclear energy sector as several EU member states and other Western nations have close ties with the Russian nuclear energy sector, including operation of nuclear power plants, supplies of nuclear fuel, and the Uranium trade.",0
+estonia_2016_InternationalSecurityAndEstonia,442,"Thus, nuclear energy provides Moscow with an alternative to achieving its foreign policy goals.",0
+estonia_2016_InternationalSecurityAndEstonia,443,"For instance, commissioning a nuclear power plant will tie the contracting entity to Rosatom for nearly 80 years.",0
+estonia_2016_InternationalSecurityAndEstonia,444,Rosatom has announced a goal of operating 30 international nuclear power plants by 2030.,0
+estonia_2016_InternationalSecurityAndEstonia,445,29,0
+estonia_2016_InternationalSecurityAndEstonia,446,Other threats,0
+estonia_2016_InternationalSecurityAndEstonia,447,Terrorism,0
+estonia_2016_InternationalSecurityAndEstonia,448,Emergence of the so-called Islamic State (Daesh),0
+estonia_2016_InternationalSecurityAndEstonia,449,30,0
+estonia_2016_InternationalSecurityAndEstonia,450,The current wave of Islamist terrorism is the most extensive and dangerous the world has ever seen.,0
+estonia_2016_InternationalSecurityAndEstonia,451,It is linked to religious radicalisation and the spread of the accompanying conflicts including Sunni–Shia confrontations around the world.[5],0
+estonia_2016_InternationalSecurityAndEstonia,452,"The current In addition to a threat arising from al-Qaeda and its affiliates, wave of Islamic the terror group Daesh with its Western-oriented influence, terrorism is the propaganda, and recruitment activity has forcefully emerged in most extensive 2014–2015.",0
+estonia_2016_InternationalSecurityAndEstonia,453,"Unlike its predecessor al-Qaeda in Iraq (AQI), Daesh is and dangerous not a paramilitary or terrorist organisation in the classical sense, the world has but more a hybrid between a terrorist organisation and an NGO.",0
+estonia_2016_InternationalSecurityAndEstonia,454,encountered thus Its main goal is to establish a caliphate and thus achieve global far.,0
+estonia_2016_InternationalSecurityAndEstonia,455,dominance in the Islamic community.,0
+estonia_2016_InternationalSecurityAndEstonia,456,"The caliphate would ini tially encompass the territory of Syria and Iraq, but Daesh aims to extend this area though constant warfare, involving both conventional military operations as well as paramilitary activity, inWishing to cluding organising terrorist attacks.",0
+estonia_2016_InternationalSecurityAndEstonia,457,"establish a caliphate, Daesh is not a terrorist 5 The Sunni-Shia schism dates back to the beginning of Islam when after the organisation death of Prophet Muhammad the question of his successor as caliph arose in the classical in the 7th century.",0
+estonia_2016_InternationalSecurityAndEstonia,458,"There have been ups and downs in the more than 1,300 sense, but rather years of Sunni-Shia relations, but a definite reconciliation between these a hybrid between religious denominations has never been achieved.",0
+estonia_2016_InternationalSecurityAndEstonia,459,"On the contrary, the a terrorist Sunni-Shia conflict has become especially acute in the last decades, from organisation and the end of the 20th century.",0
+estonia_2016_InternationalSecurityAndEstonia,460,The reason for increased tensions between an NGO.,0
+estonia_2016_InternationalSecurityAndEstonia,461,the Sunni and Shia communities and countries has been the emergence,0
+estonia_2016_InternationalSecurityAndEstonia,462,of radical scholars and religious movements in both denominations.,0
+estonia_2016_InternationalSecurityAndEstonia,463,A,0
+estonia_2016_InternationalSecurityAndEstonia,464,defining moment in this conflict was the Iranian Shia Islamist revolution in,0
+estonia_2016_InternationalSecurityAndEstonia,465,"Bakr al-Baghdadi on 8 April 2013 when he published a 21-minute audio message announcing a merger between AQI and Jabhat alNusra (JaN), and the formation of a new group, ISIL.",0
+estonia_2016_InternationalSecurityAndEstonia,466,"However, JaN’s leader Abu Muhammad al-Julani (also known as al-Golani) announced a few days later in an audio message posted on radical Islamist websites that JaN had pledged allegiance to alQaeda’s leader Ayman al-Zawahiri, instead.",0
+estonia_2016_InternationalSecurityAndEstonia,467,Al-Julani also denied any allegations that JaN had joined AQI.,0
+estonia_2016_InternationalSecurityAndEstonia,468,"JaN was established by AQI, but with Syria’s rise to be the main jihadist battleground, the group’s importance and self-image had also expanded.",0
+estonia_2016_InternationalSecurityAndEstonia,469,"The organisation gained much attention from al-Qaeda, including the arrival of al-Qaeda leaders in Syria.",0
+estonia_2016_InternationalSecurityAndEstonia,470,"Therefore, Al-Baghdadi made the announcement of two organisations merging in order to avoid JaN being ‘hijacked’ by al-Qaeda.",0
+estonia_2016_InternationalSecurityAndEstonia,471,"However, the idea of being directly affiliated with alQaeda was more appealing to JaN’s leaders.",0
+estonia_2016_InternationalSecurityAndEstonia,472,"Al-Qaeda’s leader al-Zawahiri also made a statement concerning the status of JaN in 2013, claiming that JaN is not a member of Daesh and is a sister organisation of al-Qaeda.",0
+estonia_2016_InternationalSecurityAndEstonia,473,"Al-Zawahiri ordered ISIL to disband and return to Iraq; in other words, to return to being AQI.",0
+estonia_2016_InternationalSecurityAndEstonia,474,ISIL rejected this order and announced that it would not compromise and surrender.,0
+estonia_2016_InternationalSecurityAndEstonia,475,"Despite disagreements at the top level, combatants of JaN and Daesh continued cooperation in Syria at the local level.",0
+estonia_2016_InternationalSecurityAndEstonia,476,"At the same time, other Islamist groupings fighting Bashar al-Assad’s regime claimed that Daesh was more interested in establishing a caliphate in northern Syria than fighting against al-Assad’s regime.",0
+estonia_2016_InternationalSecurityAndEstonia,477,"In the second half of 2013, Daesh began enforcing Sharia law in Raqqa and Azaz, cities it controlled at that time.",0
+estonia_2016_InternationalSecurityAndEstonia,478,"By November 2013, tensions between Daesh and other groups fighting al-Assad’s regime had evolved into open hostilities.",0
+estonia_2016_InternationalSecurityAndEstonia,479,"In June 2014, Daesh, in cooperation with local Sunni tribes and former officers of Saddam Hussein’s army, launched an offensive in Iraq, gaining control of significant parts of",0
+estonia_2016_InternationalSecurityAndEstonia,480,6 Daesh’s original name was the ‘Islamic State of Iraq and the Levant (ISIL)’,0
+estonia_2016_InternationalSecurityAndEstonia,481,but at,0
+estonia_2016_InternationalSecurityAndEstonia,482,"the height of success, ISIL proclaimed a caliphate on 29 June 2014 and changed",0
+estonia_2016_InternationalSecurityAndEstonia,483,its name to Islamic State or Daesh.,0
+estonia_2016_InternationalSecurityAndEstonia,484,"From then onwards, al-Baghdadi has called",0
+estonia_2016_InternationalSecurityAndEstonia,485,31,0
+estonia_2016_InternationalSecurityAndEstonia,486,production infrastructure.,0
+estonia_2016_InternationalSecurityAndEstonia,487,"Daesh also obtained large sums of money, military equipment, and arms.",0
+estonia_2016_InternationalSecurityAndEstonia,488,"In order to establish a caliphate and maintain control over its territory, Daesh will have to increase its human resources.",0
+estonia_2016_InternationalSecurityAndEstonia,489,Foreign recruitment plays an essential role in this regard.,0
+estonia_2016_InternationalSecurityAndEstonia,490,Having,0
+estonia_2016_InternationalSecurityAndEstonia,491,WHO IS CALIPH IBRAHIM OR ABU BAKR AL-BAGHDADI?,0
+estonia_2016_InternationalSecurityAndEstonia,492,Name: Ibrahim Awwadty Ibrahim Ali al-Badri al-Samarrai ()ميهاربإ داوع ميهاربإ يلع يردبلا يئارماسلا,0
+estonia_2016_InternationalSecurityAndEstonia,493,Born: 1971,0
+estonia_2016_InternationalSecurityAndEstonia,494,"Aliases: Abu Du’a, Abu Bakr al-Baghdad, ‘Awwad Ibrahim ‘Ali al-Badri",0
+estonia_2016_InternationalSecurityAndEstonia,495,"al-Samarrai’, Ibrahim ‘Awad Ibrahim al-Badri al Samarrai, Abu Duaa’,",0
+estonia_2016_InternationalSecurityAndEstonia,496,Dr. Ibrahim,0
+estonia_2016_InternationalSecurityAndEstonia,497,"Prior to the US-led invasion of Iraq in 2003, Abu Bakr al-Baghdadi, the",0
+estonia_2016_InternationalSecurityAndEstonia,498,"current leader of Daesh, studied Islamist theology in Baghdad, focusing",0
+estonia_2016_InternationalSecurityAndEstonia,499,"on Islamist culture, history, and Sharia law, obtaining a doctorate.",0
+estonia_2016_InternationalSecurityAndEstonia,500,In,0
+estonia_2016_InternationalSecurityAndEstonia,501,"2003, he and his comrades established a resistance group called Jaish",0
+estonia_2016_InternationalSecurityAndEstonia,502,"al-Sunna, which joined al-Qaeda in Iraq (AQI) in 2006.",0
+estonia_2016_InternationalSecurityAndEstonia,503,Al-Baghdadi was,0
+estonia_2016_InternationalSecurityAndEstonia,504,arrested by the US military in February 2004 in Iraq but was released,0
+estonia_2016_InternationalSecurityAndEstonia,505,in December of the same year from Camp Bucca since he was deemed,0
+estonia_2016_InternationalSecurityAndEstonia,506,harmless.,0
+estonia_2016_InternationalSecurityAndEstonia,507,After the deaths of AQI leaders Abu Omar al-Baghdadi and Abu Hamza,0
+estonia_2016_InternationalSecurityAndEstonia,508,"al-Muhajir in 2010, Abu Bakr al-Baghdadi took over as head of AQI.",0
+estonia_2016_InternationalSecurityAndEstonia,509,In,0
+estonia_2016_InternationalSecurityAndEstonia,510,"2013 he declared himself leader of ISIL and, with the proclamation of the",0
+estonia_2016_InternationalSecurityAndEstonia,511,so-called Islamic State in 2014,0
+estonia_2016_InternationalSecurityAndEstonia,512,", he renamed himself Caliph Ibrahim.",0
+estonia_2016_InternationalSecurityAndEstonia,513,"From 2011, al-Baghdadi has been included in the list in UN Security",0
+estonia_2016_InternationalSecurityAndEstonia,514,Council Resolution 1989 (2011) concerning people sanctioned in relation,0
+estonia_2016_InternationalSecurityAndEstonia,515,to Al-Qaida.,0
+estonia_2016_InternationalSecurityAndEstonia,516,The US has designated al-Baghdadi a wanted global terrorist,0
+estonia_2016_InternationalSecurityAndEstonia,517,32,0
+estonia_2016_InternationalSecurityAndEstonia,518,AFP,0
+estonia_2016_InternationalSecurityAndEstonia,519,of foreign fighters in its propaganda to efficiently spread its message across the world.,0
+estonia_2016_InternationalSecurityAndEstonia,520,"This is facilitated by the fact that Daesh has managed to seize large areas of Iraq and Syria, the very region that was the core of the caliphate that existed in between the 7th and 13th centuries.",0
+estonia_2016_InternationalSecurityAndEstonia,521,Having partial control of the core territory of the former caliphate is one of the main aspects that makes Daesh so appealing to radical Islamists.,0
+estonia_2016_InternationalSecurityAndEstonia,522,"Throughout its existence, alQaeda managed to organise a series of large-scale terror attacks, but these do not outweigh restoring to historical caliphate.",0
+estonia_2016_InternationalSecurityAndEstonia,523,How does declaration of a caliphate affect global jihadism?,0
+estonia_2016_InternationalSecurityAndEstonia,524,There has been an ongoing power struggle between al-Qaeda and Daesh for the title of the leader of the global jihadist movement for the past two years.,0
+estonia_2016_InternationalSecurityAndEstonia,525,"On February 2014, al-Qaeda’s official media organisation As-Sahab made a statement claiming that al-Qaeda is not affiliated with Daesh since al-Qaeda had been neither informed nor consulted on the establishment of this organisation.",0
+estonia_2016_InternationalSecurityAndEstonia,526,"According to the statement al-Qaeda was dissatisfied with the creation of Daesh and ordered it to dissolve, and emphasised that al-Qaeda was not responsible for Daesh’s actions.",0
+estonia_2016_InternationalSecurityAndEstonia,527,Daesh declared an Islamic caliphate on June 2014 and called upon all Middle-Eastern jihadist organisations to pledge allegiance to this Islamic State.,0
+estonia_2016_InternationalSecurityAndEstonia,528,"Declaration of a caliphate has raised a dilemma for Middle-Eastern jihadist organisations, and also for al-Qaeda’s sister organisations: should they pledge allegiance to Daesh, or continue to recognise al-Qaeda as the leader of the global jihadist movement?",0
+estonia_2016_InternationalSecurityAndEstonia,529,"Thus far, al-Qaeda’s sister organisations have remained loyal to al-Qaeda.",0
+estonia_2016_InternationalSecurityAndEstonia,530,"At the same time, Daesh’s military achievements in Iraq and Syria as well as its vision of a universal Islamic State are appealing to a great number of followers of the global jihadi ideology.",0
+estonia_2016_InternationalSecurityAndEstonia,531,This poses a serious challenge to al-Qaeda’s leading role in the global jihadist movement.,0
+estonia_2016_InternationalSecurityAndEstonia,532,Neither can we rule out the possibility that al-Qaeda and Daesh will try to outdo each other in organising terror attacks in order to win over more jihadists.,0
+estonia_2016_InternationalSecurityAndEstonia,533,The threat of terrorism in Europe and Estonia,0
+estonia_2016_InternationalSecurityAndEstonia,534,Terrorists have successfully used cyberspace for disseminating ideology and actions as well as for communication.,0
+estonia_2016_InternationalSecurityAndEstonia,535,This has created a situation where jihadists can use the internet to h l,0
+estonia_2016_InternationalSecurityAndEstonia,536,i kl d ith t,0
+estonia_2016_InternationalSecurityAndEstonia,537,hi l t,0
+estonia_2016_InternationalSecurityAndEstonia,538,i ti,0
+estonia_2016_InternationalSecurityAndEstonia,539,33,0
+estonia_2016_InternationalSecurityAndEstonia,540,Daesh’s success in seizing large areas at the core of the 7th–13th century caliphate has gained the group popularity among radical Islamists.,0
+estonia_2016_InternationalSecurityAndEstonia,541,Declaration of a caliphate has raised a dilemma for jihadist organisations; to whom should they pledge allegiance?,0
+estonia_2016_InternationalSecurityAndEstonia,542,countries where there have been no problems with Islamist extremism in the past.,0
+estonia_2016_InternationalSecurityAndEstonia,543,Supporters of global jihadism are used for recruiting new combatants or inspiring them to act as ‘lone wolves’[7 ]in spreading terror in their home countries.,0
+estonia_2016_InternationalSecurityAndEstonia,544,"Daesh is increasingly attempting to establish contact with a younger generation of radicals who are unknown to European security services, and these people are notable targets of Daesh’s influence activity.",0
+estonia_2016_InternationalSecurityAndEstonia,545,"The situation is aggravated by the fact that the radicalisation process of voluntary combatants from Europe is becoming increasingly shorter, and radicalising networks are expanding, spreading into social media rather than religious",0
+estonia_2016_InternationalSecurityAndEstonia,546,TERROR ATTACKS IN PARIS,0
+estonia_2016_InternationalSecurityAndEstonia,547,What happened?,0
+estonia_2016_InternationalSecurityAndEstonia,548,"On 13 November 2015, terror attacks were conducted",0
+estonia_2016_InternationalSecurityAndEstonia,549,by 8 terrorists in the 10th and 11th districts of Paris and near a football,0
+estonia_2016_InternationalSecurityAndEstonia,550,stadium located in the suburb of Saint-Denis.,0
+estonia_2016_InternationalSecurityAndEstonia,551,"On 14 November 2015, the",0
+estonia_2016_InternationalSecurityAndEstonia,552,terror organisation Daesh took responsibility for the attacks.,0
+estonia_2016_InternationalSecurityAndEstonia,553,A total,0
+estonia_2016_InternationalSecurityAndEstonia,554,of 129 people were killed and 352 wounded in the attacks.,0
+estonia_2016_InternationalSecurityAndEstonia,555,This was the,0
+estonia_2016_InternationalSecurityAndEstonia,556,largest attack in Europe coordinated and prepared by Daesh’s network.,0
+estonia_2016_InternationalSecurityAndEstonia,557,"For the first time, suicide belts were used in addition to arms.",0
+estonia_2016_InternationalSecurityAndEstonia,558,Why is it important?,0
+estonia_2016_InternationalSecurityAndEstonia,559,More dedicated to conducting foreign and,0
+estonia_2016_InternationalSecurityAndEstonia,560,"information operations than before, Daesh called upon its fighters in a",0
+estonia_2016_InternationalSecurityAndEstonia,561,statement made on 14 November 2015 to continue attacks on members,0
+estonia_2016_InternationalSecurityAndEstonia,562,of the coalition fighting against Daesh.,0
+estonia_2016_InternationalSecurityAndEstonia,563,Daesh has changed its tactics:,0
+estonia_2016_InternationalSecurityAndEstonia,564,"instead of inviting combatants to Syria, it is sending foreign fighters",0
+estonia_2016_InternationalSecurityAndEstonia,565,who have a war experience from Syria back to Europe to organise,0
+estonia_2016_InternationalSecurityAndEstonia,566,attacks there.,0
+estonia_2016_InternationalSecurityAndEstonia,567,"In earlier terror attacks in 2015, mainly lone wolves with",0
+estonia_2016_InternationalSecurityAndEstonia,568,no experience from the Syrian war were used as attackers.,0
+estonia_2016_InternationalSecurityAndEstonia,569,The Paris,0
+estonia_2016_InternationalSecurityAndEstonia,570,attacks showed that the jihadists who executed the operation (led from,0
+estonia_2016_InternationalSecurityAndEstonia,571,"Syria) were European citizens who belonged to an organised network,",0
+estonia_2016_InternationalSecurityAndEstonia,572,and returned to Europe from Syria using false identities.,0
+estonia_2016_InternationalSecurityAndEstonia,573,Daesh’s goal,0
+estonia_2016_InternationalSecurityAndEstonia,574,was to demonstrate its operational capacity in Europe in order to,0
+estonia_2016_InternationalSecurityAndEstonia,575,motivate new volunteers to carry out new acts.,0
+estonia_2016_InternationalSecurityAndEstonia,576,7 A so-called lone wolf is a person who has not received any direct training,0
+estonia_2016_InternationalSecurityAndEstonia,577,or an order to commit an attack from a terrorist organisation.,0
+estonia_2016_InternationalSecurityAndEstonia,578,They act on,0
+estonia_2016_InternationalSecurityAndEstonia,579,appeals of terrorist organisations to commit terror attacks in a given country,0
+estonia_2016_InternationalSecurityAndEstonia,580,or against a specific target.,0
+estonia_2016_InternationalSecurityAndEstonia,581,Lone wolves are typically individually radicalised,0
+estonia_2016_InternationalSecurityAndEstonia,582,"people who are unknown to the security services, making them very difficult",0
+estonia_2016_InternationalSecurityAndEstonia,583,34,0
+estonia_2016_InternationalSecurityAndEstonia,584,effective recruitment.,0
+estonia_2016_InternationalSecurityAndEstonia,585,"Each member of Daesh can be a potential recruiter: they can develop their own propaganda networks and spread their message on social media, describing consistent military success against the West and glorifying life in the caliphate.",0
+estonia_2016_InternationalSecurityAndEstonia,586,The profile of Europeans heading to Syria is varied.,0
+estonia_2016_InternationalSecurityAndEstonia,587,"They are not only people who are miserable, uneducated Muslims who suffer from poverty or integration problems.",0
+estonia_2016_InternationalSecurityAndEstonia,588,"They include both married and single people with varying levels of education, people with military combat experience, and convicted criminals.",0
+estonia_2016_InternationalSecurityAndEstonia,589,"There are under-aged combatants, young women, and retired people.",0
+estonia_2016_InternationalSecurityAndEstonia,590,"Radicalisation is usually not caused by a belief in Islam (in reality, they do not focus on studying or understanding Islam) but rather problems in one’s personal life, personal contacts, a wish to start a new life full of adventure, or a yearning to experience war, execute a terror attack, or die as a martyr.",0
+estonia_2016_InternationalSecurityAndEstonia,591,"Nearly 30,000 voluntary foreign fighters from across the world have headed to Syria to participate in the military conflict there.",0
+estonia_2016_InternationalSecurityAndEstonia,592,"At least 6,500 are from Europe, mostly from France, the UK, Germany, and Belgium, but with increasing numbers from northern Europe.",0
+estonia_2016_InternationalSecurityAndEstonia,593,Most European volunteers have joined Daesh.,0
+estonia_2016_InternationalSecurityAndEstonia,594,The relative geographic proximity of Syria and Iraq also plays an important role in the multitude of foreign fighters.,0
+estonia_2016_InternationalSecurityAndEstonia,595,"However, although the number of fighters heading to Syria from Europe is still increasing, the rate of growth has fallen in comparison to 2014.",0
+estonia_2016_InternationalSecurityAndEstonia,596,"Thus far there is no evidence of resolution to armed conflicts in the Middle East and Africa which facilitate the spread of religious extremism across the world, including to Europe.",0
+estonia_2016_InternationalSecurityAndEstonia,597,"Therefore, extremists return to Europe and Daesh’s large-scale and effective influence operations against the West – instigating lone wolves – continue to pose a serious threat to European security.",0
+estonia_2016_InternationalSecurityAndEstonia,598,"In the article ‘From the battles of Al-Ahzāb to the war of coalitions’ in the 11th issue of Daesh’s magazine Dabiq, Daesh calls on fighters to attacks the coalition partners of operation ‘Inherent Resolve’ and their supporters.",0
+estonia_2016_InternationalSecurityAndEstonia,599,"For the first time, the targets mentioned include Estonia.",0
+estonia_2016_InternationalSecurityAndEstonia,600,It should be noted that l-Qaeda’s magazine Inspire has never mentioned Estonia.,0
+estonia_2016_InternationalSecurityAndEstonia,601,Daesh’s article calls on fighters acting outside the caliphate to attack th li t d t t,0
+estonia_2016_InternationalSecurityAndEstonia,602,th,0
+estonia_2016_InternationalSecurityAndEstonia,603,i iti,0
+estonia_2016_InternationalSecurityAndEstonia,604,d,0
+estonia_2016_InternationalSecurityAndEstonia,605,i t t h d b,0
+estonia_2016_InternationalSecurityAndEstonia,606,35,0
+estonia_2016_InternationalSecurityAndEstonia,607,"Radicalisation is not caused by Islam per se (in reality, they do not focus on studying or knowing Islam), but rather by problem s in one’s personal life – a wish to start a new and adventurous life; to experience war, to execute a terror attack; or to die as a martyr.",0
+estonia_2016_InternationalSecurityAndEstonia,608,36,0
+estonia_2016_InternationalSecurityAndEstonia,609,"International terrorism is currently not a serious threat to Estonia, but poses a potentially high threat to Estonian citizens abroad.",0
+estonia_2016_InternationalSecurityAndEstonia,610,whatever means possible.,0
+estonia_2016_InternationalSecurityAndEstonia,611,"However, it can still be concluded that international terrorism is currently not a serious threat to Estonia, but it is a high risk for Estonian citizens abroad.",0
+estonia_2016_InternationalSecurityAndEstonia,612,"The greatest threat to Estonia in relation to Islamic terrorism arises from radicalisation of Muslim communities in the neighbouring countries and EU citizens participating in armed conflicts outside the European Union, mainly in Syria and Iraq.",0
+estonia_2016_InternationalSecurityAndEstonia,613,Conflict in Syria,0
+estonia_2016_InternationalSecurityAndEstonia,614,"The civil war in Syria began in 2011 with unrest inspired by the so-called Arab Spring protests that had erupted in Tunisia, Egypt and Libya.",0
+estonia_2016_InternationalSecurityAndEstonia,615,The ruling al-Assad family in Syria (headed by Bashar al-Assad who became president after the death of his father Hafez al-Assad in 2000) responded to the public’s demands for reforms with repressions that resulted in the civil war.,0
+estonia_2016_InternationalSecurityAndEstonia,616,"At the beginning of 2012, al-Qaeda’s leader Ayman Al-Zawahiri called on its members in Iraq, Jordan, Lebanon and Turkey to join against al-Assad’s regime and organise terror attacks.",0
+estonia_2016_InternationalSecurityAndEstonia,617,"In reality, large numbers of foreign fighters were already flowing into Syria by the time of al-Zawahiri’s appeal.",0
+estonia_2016_InternationalSecurityAndEstonia,618,"By the summer of 2012 it was clear that al-Assad’s regime was not capable of independently restoring control over the entire country, but neither was he threatened with immediate collapse.",0
+estonia_2016_InternationalSecurityAndEstonia,619,This resulted in stalemate.,0
+estonia_2016_InternationalSecurityAndEstonia,620,"Even though armed opposition fighting against al-Assad’s regime was increasing in terms of both human resources and technical capacity, it remained fragmented.",0
+estonia_2016_InternationalSecurityAndEstonia,621,"Consequently, armed opposition units began to act increasingly as regional militia groups, which further aggravated the chaos in the country.",0
+estonia_2016_InternationalSecurityAndEstonia,622,"The origins of the negative trends in the country include deterioration of the economy, increased ethnic tensions between the Alawites (Shiites) and Sunnites, increased presence of forces promoting global jihadism, and religious radicalisation of oppositional forces.",0
+estonia_2016_InternationalSecurityAndEstonia,623,"By the end of 2012, al-Assad’s regime in Syria acted not as a government standing against insurgents but as a well-armed protagonist fighting in a civil war.",0
+estonia_2016_InternationalSecurityAndEstonia,624,This resulted in ever more violent battles since al-Assad’s regime became less interested in the opinion of and pressure from the international community.,0
+estonia_2016_InternationalSecurityAndEstonia,625,"At the same time, the international community became greatly concerned over the growing role of jihadists and their position in fighting against al-Assad’s regime.",0
+estonia_2016_InternationalSecurityAndEstonia,626,The number of European,0
+estonia_2016_InternationalSecurityAndEstonia,627,37,0
+estonia_2016_InternationalSecurityAndEstonia,628,"Al-Assad’s regime in Syria acts not as a government standing against insurgents, but rather as a well-armed paramilitary combatant.",0
+estonia_2016_InternationalSecurityAndEstonia,629,in Syria had become the most appealing destination for jihadists around the world.,0
+estonia_2016_InternationalSecurityAndEstonia,630,"As combat activity intensified in the suburbs of Damascus, al-Assad’s regime used chemical weapons there in the early morning of 21 August 2013.",0
+estonia_2016_InternationalSecurityAndEstonia,631,"Consequently, Syria was put under great international pressure.",0
+estonia_2016_InternationalSecurityAndEstonia,632,This resulted in an unexpected turn in the politics of al-Assad’s administration: the existence of chemical weapon was officially admitted for the first time on 9 September 2013.,0
+estonia_2016_InternationalSecurityAndEstonia,633,"Hoping to forestall US military strikes,",0
+estonia_2016_InternationalSecurityAndEstonia,634,RUSSIA’ S MILITARY CAMPAIGN IN SYRIA,0
+estonia_2016_InternationalSecurityAndEstonia,635,Russia’s military support to Syrian government forces is not sufficient,0
+estonia_2016_InternationalSecurityAndEstonia,636,"to achieve a breakthrough on the battlefield, but this is not Moscow’s",0
+estonia_2016_InternationalSecurityAndEstonia,637,aim as Russia’s main efforts are directed at forming an international,0
+estonia_2016_InternationalSecurityAndEstonia,638,coalition.,0
+estonia_2016_InternationalSecurityAndEstonia,639,Military operations are only meant to support this goal.,0
+estonia_2016_InternationalSecurityAndEstonia,640,Air,0
+estonia_2016_InternationalSecurityAndEstonia,641,raids must convince the international public that Moscow is ready to,0
+estonia_2016_InternationalSecurityAndEstonia,642,contribute to the coalition and demonstrate Russia’s military might –,0
+estonia_2016_InternationalSecurityAndEstonia,643,for which the Ukrainian conflict offered few opportunities.,0
+estonia_2016_InternationalSecurityAndEstonia,644,A military,0
+estonia_2016_InternationalSecurityAndEstonia,645,base in Syria gives Russia the opportunity to strongly position itself,0
+estonia_2016_InternationalSecurityAndEstonia,646,in the eastern part of the Mediterranean Sea.,0
+estonia_2016_InternationalSecurityAndEstonia,647,"For instance, the anti-",0
+estonia_2016_InternationalSecurityAndEstonia,648,aircraft missile system S-400 covers not only Syria’s air space but also,0
+estonia_2016_InternationalSecurityAndEstonia,649,the air space between the Syrian coast and Cyprus.,0
+estonia_2016_InternationalSecurityAndEstonia,650,One can assume that,0
+estonia_2016_InternationalSecurityAndEstonia,651,the real targets of the cruise missile strikes in Syria were European,0
+estonia_2016_InternationalSecurityAndEstonia,652,countries: Russia wanted them to see what an operation ‘to destroy,0
+estonia_2016_InternationalSecurityAndEstonia,653,critical targets’ would look like.,0
+estonia_2016_InternationalSecurityAndEstonia,654,Russians will remain in Syria even if al-Assad should be ousted.,0
+estonia_2016_InternationalSecurityAndEstonia,655,Russia’s military presence in Syria is expected to grow in the coming,0
+estonia_2016_InternationalSecurityAndEstonia,656,"months and may reach 10,000–12,000 people in 2016.",0
+estonia_2016_InternationalSecurityAndEstonia,657,The permanent,0
+estonia_2016_InternationalSecurityAndEstonia,658,presence of such a large contingent in Syria is a financial and logistical,0
+estonia_2016_InternationalSecurityAndEstonia,659,burden.,0
+estonia_2016_InternationalSecurityAndEstonia,660,"Taking into account rotation of units, at least 7–8 battalion",0
+estonia_2016_InternationalSecurityAndEstonia,661,tactical groups (only manoeuvre units) would be fixed in Syria.,0
+estonia_2016_InternationalSecurityAndEstonia,662,"Considering the Russian army’s constant lack of personnel, this is a",0
+estonia_2016_InternationalSecurityAndEstonia,663,substantial number.,0
+estonia_2016_InternationalSecurityAndEstonia,664,"For now, Russia’s resources are tied down in Syria and only time will",0
+estonia_2016_InternationalSecurityAndEstonia,665,tell whether these risks were justified.,0
+estonia_2016_InternationalSecurityAndEstonia,666,They will if Moscow succeeds,0
+estonia_2016_InternationalSecurityAndEstonia,667,"in building a coalition, breaking away from isolation, and restoring",0
+estonia_2016_InternationalSecurityAndEstonia,668,contacts with leading Western nations.,0
+estonia_2016_InternationalSecurityAndEstonia,669,Restoring contacts would be,0
+estonia_2016_InternationalSecurityAndEstonia,670,"accompanied by (continued) influence activity towards these countries,",0
+estonia_2016_InternationalSecurityAndEstonia,671,38,0
+estonia_2016_InternationalSecurityAndEstonia,672,39,0
+estonia_2016_InternationalSecurityAndEstonia,673,"Daesh combatants marching into Raqqa, Syria",0
+estonia_2016_InternationalSecurityAndEstonia,674,AFP,0
+estonia_2016_InternationalSecurityAndEstonia,675,the Syrian government agreed to place its chemical weapons under international control.,0
+estonia_2016_InternationalSecurityAndEstonia,676,"The Syrian minister of foreign affairs Walid al-Muallem announced the following day that Syria has agreed to disclose the locations of their chemical weapons storage sites, to stop producing chemical weapons, and to allow representatives of Russia, other countries, and the UN to access the facilities linked to chemical weapons.",0
+estonia_2016_InternationalSecurityAndEstonia,677,AlMuallem also confirmed that Syria would join the international chemical weapons convention.,0
+estonia_2016_InternationalSecurityAndEstonia,678,"In late September 2013, the Syrian government officially declared the chemical weapons the regime possessed and commenced international cooperation for destruction thereof.",0
+estonia_2016_InternationalSecurityAndEstonia,679,The chemical weapons destruction treaty signed with alAssad pushed several armed groups away from the secular opposition and created a belief that there will never be a Western military intervention in the Syrian civil war.,0
+estonia_2016_InternationalSecurityAndEstonia,680,"Therefore, at the end of 2013 Jaysh al-Islam[8] and five other major local Islamist (but not jihadist) armed groups,[9]",0
+estonia_2016_InternationalSecurityAndEstonia,681,"with a total of 45,000 combatants, announced merging to form the Islamic Front.",0
+estonia_2016_InternationalSecurityAndEstonia,682,"Another factor contributing to the formation of this group was ISIL’s rise in Syria, which escalated tensions between the secular and Islamist opposition, but also between Arabs and Kurds, and even between JaN and ISIL.",0
+estonia_2016_InternationalSecurityAndEstonia,683,"8 In September 2013, 43 armed Islamist (but not jihadist) groupings operating in",0
+estonia_2016_InternationalSecurityAndEstonia,684,Damascus area pledged allegiance to Liwa al-Islam’s commander Muhammad,0
+estonia_2016_InternationalSecurityAndEstonia,685,Zahran Ibn Abdallah Alloush.,0
+estonia_2016_InternationalSecurityAndEstonia,686,"Named Jaysh al-Islam, the new grouping had",0
+estonia_2016_InternationalSecurityAndEstonia,687,"30,000–40,000 combatants.",0
+estonia_2016_InternationalSecurityAndEstonia,688,"9 The Islamic movement Ahrar al-Sham, brigades of Suqur al-Sham, Liwa’ al Tawhid Liwa al-Haqq brigades of Ansar al-Sham and the smaller grouping",0
+estonia_2016_InternationalSecurityAndEstonia,689,auspices in Montreux (Switzerland) at the beginning of 2014.,0
+estonia_2016_InternationalSecurityAndEstonia,690,"Although both the Syrian regime and the exiled political opposition were represented at the peace conference, most of the armed oppositional groupings did not participate and failed to acknowledge Geneva II.",0
+estonia_2016_InternationalSecurityAndEstonia,691,"It was clear from the start of the conference that a breakthrough would not be achieved, and the stalemate persisted in Syria throughout the second half of 2014 and into 2015.",0
+estonia_2016_InternationalSecurityAndEstonia,692,Russian air raids that began on 30 September 2015 also failed to bring a decisive breakthrough for the al-Assad regime.,0
+estonia_2016_InternationalSecurityAndEstonia,693,"The Syrian conflict has a global impact, influencing not only Syria’s neighbours but also other countries, including those in Europe.",0
+estonia_2016_InternationalSecurityAndEstonia,694,The security of these nations is threatened by extremists who have brought along terrorism and violence to their home countries after returning from fighting in Syria.,0
+estonia_2016_InternationalSecurityAndEstonia,695,"Jordan, Lebanon and Israel are at the greatest risk of the conflict spilling over onto their territory, and these countries have faced to varying extents the consequences of the Syrian civil war: humanitarian crisis, mass movement of refugees, crossborder armed incidents, and extremist activity.",0
+estonia_2016_InternationalSecurityAndEstonia,696,"Naturally, the Syrian conflict has a direct effect on the fight against Daesh in Iraq.",0
+estonia_2016_InternationalSecurityAndEstonia,697,There is little possibility of a diplomatic breakthrough in Syria in 2016.,0
+estonia_2016_InternationalSecurityAndEstonia,698,"Even assuming that an unlikely agreement to form a joint position for negotiations can be reached between all the forces opposing and fighting al-Assad’s regime, there are still many obstacles to the Syrian peace process.",0
+estonia_2016_InternationalSecurityAndEstonia,699,There is no consensus on Bashar al-Assad’s role in the peace process.,0
+estonia_2016_InternationalSecurityAndEstonia,700,It is difficult to believe that Russia and Iran would stop supporting the current regime even if an agreement was reached on alAssad’s replacement.,0
+estonia_2016_InternationalSecurityAndEstonia,701,"Moreover, the political parties and armed groups in Syria have diametrically opposing views on the future of Syria.[10]",0
+estonia_2016_InternationalSecurityAndEstonia,702,"For example, Ahrar al-Sham, one of the largest and most influential groups within the armed opposition fighting against al-Assad, works in cooperation with JaN, al-Qaeda’s branch in Syria.",0
+estonia_2016_InternationalSecurityAndEstonia,703,"However, if major armed opposition groups such as Ahrar al-Sham or Jaysh al-Islam are left out of the peace plan, the plan could not be successfully implemented.",0
+estonia_2016_InternationalSecurityAndEstonia,704,10 There are numerous armed groups with various aims operating in Syria.,0
+estonia_2016_InternationalSecurityAndEstonia,705,Group sizes range from 100–200 people to thousands of members.,0
+estonia_2016_InternationalSecurityAndEstonia,706,Some of,0
+estonia_2016_InternationalSecurityAndEstonia,707,these groups are linked to a certain geographic area.,0
+estonia_2016_InternationalSecurityAndEstonia,708,The ideologies of these,0
+estonia_2016_InternationalSecurityAndEstonia,709,40,0
+estonia_2016_InternationalSecurityAndEstonia,710,Libya,0
+estonia_2016_InternationalSecurityAndEstonia,711,"The greatest terror threat from Africa comes from Libya, which is becoming the next largest Daesh stronghold in the world behind Iraq and Syria.",0
+estonia_2016_InternationalSecurityAndEstonia,712,"After Libya’s leader Colonel Muammar al-Gaddafi was toppled in 2011 after 42 years of rule, the country plunged into a civil war which fragmented Libya between several conflicting parties supported by various armed groupings.",0
+estonia_2016_InternationalSecurityAndEstonia,713,"The so-called liberal government in Tobruk was supported by the Libyan National Army led by General Khalifa Haftar and militias from Zintan, and the Libya Dawn coalition (the so-called Islamists) controlled Tripoli and was mostly supported by units from Misrata.",0
+estonia_2016_InternationalSecurityAndEstonia,714,"Since early 2015, violence has escalated in Libya, and Daesh has used this situation to its advantage.",0
+estonia_2016_InternationalSecurityAndEstonia,715,"According to a UN report on 1 December 2015, Daesh has gained substantial weight in Libya and if the rival governments fail to reach an agreement on governing the state,[11] it may expand its territory in Libya even further.",0
+estonia_2016_InternationalSecurityAndEstonia,716,"The report states that of all Daesh’s branches or provinces, [12] Abu Bakr al-Baghdadi controls the Libyan branch the most and sees this region as having the most potential for expanding the caliphate.",0
+estonia_2016_InternationalSecurityAndEstonia,717,Daesh is already calling for people on social media to travel to Libya instead of Iraq and Syria.,0
+estonia_2016_InternationalSecurityAndEstonia,718,This may bring an increase of African jihadists in Libya.,0
+estonia_2016_InternationalSecurityAndEstonia,719,"For now, Daesh may have up to 3,000 fighters in Libya, most of whom are from Tunisia and Morocco.",0
+estonia_2016_InternationalSecurityAndEstonia,720,"Daesh has complete control over Sirte and its surrounding area, and has a smaller presence in Sabratha, Tripoli, Sabha, Benghazi, and Derna.",0
+estonia_2016_InternationalSecurityAndEstonia,721,11 The UN has attempted to invite the conflict participants to agree to and end,0
+estonia_2016_InternationalSecurityAndEstonia,722,the fighting from the beginning of 2015.,0
+estonia_2016_InternationalSecurityAndEstonia,723,"Finally, a unity government deal was",0
+estonia_2016_InternationalSecurityAndEstonia,724,signed on 18 December 2015.,0
+estonia_2016_InternationalSecurityAndEstonia,725,"However, the deal has been rejected by speakers",0
+estonia_2016_InternationalSecurityAndEstonia,726,of the legislative bodies of both Tobruk and Tripoli.,0
+estonia_2016_InternationalSecurityAndEstonia,727,"Moreover, the main armed",0
+estonia_2016_InternationalSecurityAndEstonia,728,groups in the county did not participate in the talks.,0
+estonia_2016_InternationalSecurityAndEstonia,729,"Thus, this deal is not as",0
+estonia_2016_InternationalSecurityAndEstonia,730,significant as the media has presented it since the main objective – achieving,0
+estonia_2016_InternationalSecurityAndEstonia,731,stability in Libya – is not realistically attainable.,0
+estonia_2016_InternationalSecurityAndEstonia,732,"12 Daesh has so-called provinces in Iraq and Syria, Libya, Egypt, Algeria, Nigeria,",0
+estonia_2016_InternationalSecurityAndEstonia,733,41,0
+estonia_2016_InternationalSecurityAndEstonia,734,"From all of Daesh’s provinces, Abu Bakr al-Baghdadi controls the Libyan branch the most and sees the region with the highest potential for expanding the caliphate.",0
+estonia_2016_InternationalSecurityAndEstonia,735,"For Daesh, Libya will remain a key location from which it can spread to neighbouring countries and to elsewhere in Africa.",0
+estonia_2016_InternationalSecurityAndEstonia,736,Libyan training camps present an extensive threat to the governments and tourism sectors of the neighbouring countries.,0
+estonia_2016_InternationalSecurityAndEstonia,737,This has been especially evident in Tunisia and Egypt where terrorists returning from Libyan training camps have committed several attacks.,0
+estonia_2016_InternationalSecurityAndEstonia,738,"Tunisia is also the largest source of jihadists fighting in Iraq and Syria – up to 6,000 people, according to various sources.",0
+estonia_2016_InternationalSecurityAndEstonia,739,"If Libya is to become the preferred jihadist battleground, and jihadists will find it more difficult to travel to Iraq or Syria, Libya may into a larger destination for jihadist fighters.",0
+estonia_2016_InternationalSecurityAndEstonia,740,"Also, combatants returning from Iraq and Syria may be heading to Libya next.",0
+estonia_2016_InternationalSecurityAndEstonia,741,"Thus, if Daesh succeeds in making Libya its next major stronghold, attempts to attack Europe via Libya cannot be ruled out.",0
+estonia_2016_InternationalSecurityAndEstonia,742,42,0
+estonia_2016_InternationalSecurityAndEstonia,743,Migration crisis,0
+estonia_2016_InternationalSecurityAndEstonia,744,Escalation of tensions in international conflict zones is a potential source of instability for Estonia and the whole of Europe.,0
+estonia_2016_InternationalSecurityAndEstonia,745,Failed states suffering from lawlessness are the main causes of the migration crisis.,0
+estonia_2016_InternationalSecurityAndEstonia,746,"According to a UN assessment, 80% of the people who have reached Europe through the Balkans are fleeing conflict in Syria, Afghanistan or Iraq.",0
+estonia_2016_InternationalSecurityAndEstonia,747,"A massive increase of migrants heading to Europe in 2015 has resulted in escalated economic, social and political pressure, and security threats in EU member states.",0
+estonia_2016_InternationalSecurityAndEstonia,748,"This holds true for both southern European countries at the frontline of the influx of migrants, as well as for northern Europe, which is an increasingly popular destination for migrants.",0
+estonia_2016_InternationalSecurityAndEstonia,749,"European countries have a limited capacity and appetite to receive the increasing number of migrants, and more and more refugees are using illegal methods for entering the European Union.",0
+estonia_2016_InternationalSecurityAndEstonia,750,The number of people who have tried to enter the EU using false identification or have presented false information about their nationality also increased markedly in 2015.,0
+estonia_2016_InternationalSecurityAndEstonia,751,"As the migratory movement intensifies, identification of people and checking identity requires more time and more resources.",0
+estonia_2016_InternationalSecurityAndEstonia,752,43,0
+estonia_2016_InternationalSecurityAndEstonia,753,Refugees on Macedonian-,0
+estonia_2016_InternationalSecurityAndEstonia,754,Greek border trying to get on a train to Serbia,0
+estonia_2016_InternationalSecurityAndEstonia,755,Reuters,0
+estonia_2016_InternationalSecurityAndEstonia,756,"mism, international crime, and terrorism.",0
+estonia_2016_InternationalSecurityAndEstonia,757,Globalisation has magnified these effects even further.,0
+estonia_2016_InternationalSecurityAndEstonia,758,"As the number of unidentified people illegally entering the EU rises, this serves as a basis for illegal activity that supports intertwined networks of terrorism, international crime, and illegal immigration, as well as for extremists infiltrating European countries.",0
+estonia_2016_InternationalSecurityAndEstonia,759,"Other threats include the increasing number of people who have had contact with, or have been influenced by, members of terrorist organisations fighting in Syria, and the rising number of radicalised people in these target countries.",0
+estonia_2016_InternationalSecurityAndEstonia,760,"Since the security situation in the migrants’ native countries remains difficult, this migratory movement towards the EU is expected to continue.",0
+estonia_2016_InternationalSecurityAndEstonia,761,"In the context of the migration crisis, several EU member states have seen a surge in the popularity of far-right movements and political parties displaying hostility towards the EU.",0
+estonia_2016_InternationalSecurityAndEstonia,762,"This rise of nationalism and intolerance may result in growing tensions, disorder, and civil disturbances in member states, and the spread of extremist views escalates conflicts within the EU, aggravating domestic tensions in member states and causing conflicts between them.",0
+estonia_2016_InternationalSecurityAndEstonia,763,This will undermine the integrity of the European Union as a whole.,0
+estonia_2016_InternationalSecurityAndEstonia,764,"The spread of extremist views and escalation of tension is skilfully used by Russia in pursuing its foreign policy goals by attempting to fuel conflicts within the EU by, for example, supporting European far-right extremists.",0
+estonia_2016_InternationalSecurityAndEstonia,765,44,0
+estonia_2016_InternationalSecurityAndEstonia,766,Escalation of tensions in international conflict zones is a potential source of instability for Estonia and the entire Europe.,0
+estonia_2016_InternationalSecurityAndEstonia,767,Cyber threats,0
+estonia_2016_InternationalSecurityAndEstonia,768,"The rapid global development of information technology, including developed countries choosing IT solutions which provide greater efficiency, comes at the price of increased cyber threats to the security of these countries.",0
+estonia_2016_InternationalSecurityAndEstonia,769,"Being little regulated in legal terms, the quickly developing cyberspace provides multiple levels of threats to countries since the direct targets of attacks may include both individuals and states.",0
+estonia_2016_InternationalSecurityAndEstonia,770,"Nations find it difficult to provide their citizens with active protection in the cyberspace, since this would be accompanied by privacy restrictions.",0
+estonia_2016_InternationalSecurityAndEstonia,771,It is also difficult to identify the perpetrators of cyber-attacks – whether a country or an individual – and therefore adequate response to such attacks is also challenging.,0
+estonia_2016_InternationalSecurityAndEstonia,772,"The lines between cyber activists, criminals and state-paid hackers are becoming increasingly blurred.",0
+estonia_2016_InternationalSecurityAndEstonia,773,Security threats arising from cyber-attacks can be divided into three broad categories: attacks against the 1) confidentiality; 2) availability; and 3) integrity of information.,0
+estonia_2016_InternationalSecurityAndEstonia,774,The first category is usually associated with economic and diplomatic espionage.,0
+estonia_2016_InternationalSecurityAndEstonia,775,"Countries systematically collect information, and an opportunity to use information that has been obtained via criminals or activists will not be passed up.",0
+estonia_2016_InternationalSecurityAndEstonia,776,"This category also includes statefunded groups that use complex malware such as APT29, a cyber intelligence group linked to the Russian government.",0
+estonia_2016_InternationalSecurityAndEstonia,777,The second category includes attempts to disrupt the functioning of society or an institution and to discredit them internationally.,0
+estonia_2016_InternationalSecurityAndEstonia,778,The coordinated and massive denial-of-service attacks conducted against Estonia in 2007 fall under this category.,0
+estonia_2016_InternationalSecurityAndEstonia,779,"The third group consists of cyber-attacks aimed at altering information in states’ systems, and using the resulting incorrect information for the purposes of, for example, propaganda.",0
+estonia_2016_InternationalSecurityAndEstonia,780,"In these cases, the goal is to discredit and confuse the country domestically and on the international arena.",0
+estonia_2016_InternationalSecurityAndEstonia,781,45,0
+estonia_2016_InternationalSecurityAndEstonia,782,phenomenon of state-coordinated cyber-attacks – has grown rapidly in recent years.,0
+estonia_2016_InternationalSecurityAndEstonia,783,"In cyberspace, Russia is the source of the greatest threat to Estonia, the European Union and NATO.",0
+estonia_2016_InternationalSecurityAndEstonia,784,"Estonia is a target of hostile cyber acts both as an individual country, and as a member of the EU and NATO.",0
+estonia_2016_InternationalSecurityAndEstonia,785,"Russia is actively adding to its cyber-attack capacity and has a wide range of tools and resources necessary for carrying out attacks (denialof-service, malware, security vulnerabilities, etc.).",0
+estonia_2016_InternationalSecurityAndEstonia,786,"According to Russia’s information doctrine, the country is in a constant information war with the West, and cyber activity is necessary for introducing (read: enforcing) its geopolitical power, position as a nation of authority, and its viewpoint.",0
+estonia_2016_InternationalSecurityAndEstonia,787,"Following Edward Snowden’s leaks, the paranoia that Russia is not in control of its information space and other countries are constantly spying on Russia using the internet is widespread among the Kremlin.",0
+estonia_2016_InternationalSecurityAndEstonia,788,"Russia is manipulating social media and the press, spreading lies and its propaganda positions, and attempting to manipulate public opinion.",0
+estonia_2016_InternationalSecurityAndEstonia,789,"The lines between cyber activists, criminals and state-paid hackers are becoming increasingly blurred, and cyber criminals are collaborating with the intelligence services of countries that are hostile to Estonia, which continues to be a constant target of cyber-attacks, although the intensity of attacks against Estonia is quite low.",0
+estonia_2016_InternationalSecurityAndEstonia,790,Extranets of Estonian state authorities have been repeatedly ‘mapped’ and several test attacks were conducted against Estonia during 2015.,0
+estonia_2016_InternationalSecurityAndEstonia,791,The probable reason for mapping networks is to determine the resources necessary for future attacks.,0
+estonia_2016_InternationalSecurityAndEstonia,792,"In other words, the adversary wants to find out what resources are necessary and in what volume for halting a vital service, or how that service is set up and defended.",0
+estonia_2016_InternationalSecurityAndEstonia,793,"In previous years, there have been repeated attempts to gain access to sensitive networks using e-mails infected with malware (e.g. Ke3Chang and CosmicDuke attacks).",0
+estonia_2016_InternationalSecurityAndEstonia,794,The term ‘hybrid war’ or warfare without declaring a war emerged in the context of the military conflict in Ukraine.,0
+estonia_2016_InternationalSecurityAndEstonia,795,"In a future hybrid war, massive cyber-attacks and disruptions of information infrastructure may start much earlier than the actual military action.",0
+estonia_2016_InternationalSecurityAndEstonia,796,Disruptions of information and other vital infrastructure will be used for creating dissatisfaction with the government among certain segments of the population.,0
+estonia_2016_InternationalSecurityAndEstonia,797,This dissatisfaction will then be used for legitimising emergence of ‘little green men’ or ‘militia groups’.,0
+estonia_2016_InternationalSecurityAndEstonia,798,Cyber activity and cyber,0
+estonia_2016_InternationalSecurityAndEstonia,799,46,0
+estonia_2016_InternationalSecurityAndEstonia,800,"In cyberspace, Russia is the source of the greatest threat to Estonia, the European Union and NATO.",0
+estonia_2016_InternationalSecurityAndEstonia,801,"Estonia is a target of hostile cyber acts both as an individual country, and as a member of the EU and NATO.",0
+estonia_2016_InternationalSecurityAndEstonia,802,Cyber operations and cyber warfare have become a part of modern warfare.,0
+estonia_2016_InternationalSecurityAndEstonia,803,testing and assessment of the adversary’s capabilities.,0
+estonia_2016_InternationalSecurityAndEstonia,804,"It is relatively cheap and very effective to destabilise a country’s political or economic environment using cyber attacks, and thus it would be folly to assume that the IT solutions currently available in Estonia are entirely safe.",0
+estonia_2016_InternationalSecurityAndEstonia,805,"However, constant system improvement, international cooperation, and educating end users will help reduce the potential damage arising from hostile cyber activity.",0
+estonia_2016_InternationalSecurityAndEstonia,806,"New technologies, user convenience, cost-saving, and international media coverage should not outweigh the importance of avoiding risk to the Estonian people and state.",0
+estonia_2016_InternationalSecurityAndEstonia,807,47,0

@@ -1,0 +1,688 @@
+doc_name,sentence_number,sentence,translated
+lithuania_2020_NationalThreatAssessment,1,SECOND INVESTIGATION DEPARTMENT UNDER THE MINISTRY OF NATIONAL DEFENCE,0
+lithuania_2020_NationalThreatAssessment,2,NATIONAL THREAT ASSESSMENT 2020,0
+lithuania_2020_NationalThreatAssessment,3,NATIONAL THREAT ASSESSMENT 2020 CONTENTS,0
+lithuania_2020_NationalThreatAssessment,4,INTRODUCTION 3,0
+lithuania_2020_NationalThreatAssessment,5,SUMMARY 4 REGIONAL SECURITY 8 MILITARY SECURITY 19 ACTIVITIES OF HOSTILE INTELLIGENCE AND SECURITY SERVICES 26 PROTECTION OF CONSTITUTIONAL ORDER 37 INFORMATION SECURITY 40 ECONOMIC AND ENERGY SECURITY 48 TERRORISM AND MIGRATION 55 GLOBAL SECURITY 60 INTRODUCTION,0
+lithuania_2020_NationalThreatAssessment,6,The National Security Threat Assessment by the Second Investigation Department under the Ministry of National Defence (AOTD) and the State Security Department of the Republic of Lithuania (VSD) is presented to the public in accordance with the Articles 8 and 26 of the Law on Intelligence of the Republic of Lithuania.,0
+lithuania_2020_NationalThreatAssessment,7,"The document provides consolidated, unclassified assessment of threats and risks to national security of the Republic of Lithuania prepared by both intelligence services.",0
+lithuania_2020_NationalThreatAssessment,8,"The document assesses events, processes and trends that make the biggest influence on national security situation in the Republic of Lithuania.",0
+lithuania_2020_NationalThreatAssessment,9,"Based on them and considering the long-term trends affecting national security, the document provides the assessment of major challenges that the Lithuanian national security is to face in the near term (2020–2021).",0
+lithuania_2020_NationalThreatAssessment,10,The assessments of long-term trends project the perspective up to 10 years.,0
+lithuania_2020_NationalThreatAssessment,11,The assessment is based on information available before 10 December 2019.,0
+lithuania_2020_NationalThreatAssessment,12,The table below outlines the language of probability and definition of terms used in this assessment:,0
+lithuania_2020_NationalThreatAssessment,13,< 25 % 25-50 % 50-75 % > 75 %,0
+lithuania_2020_NationalThreatAssessment,14,UNLIKELY POSSIBLE LIKELY HIGHLY LIKELY SUMMARY,0
+lithuania_2020_NationalThreatAssessment,15,- The main threat to Lithuania's national security is Russia's foreign and security policies driven by the Kremlin's desire to ensure the regime's stability and demonstrate its indispensability to domestic audience.,0
+lithuania_2020_NationalThreatAssessment,16,"While dissatisfaction with declining living standards and actions of authoritarian regime in Russia has been on the rise, even the largest protests in Moscow in recent years have failed to mobilise a largely passive society.",0
+lithuania_2020_NationalThreatAssessment,17,"- Russia's increasing military potential and activity in the Western Military District and Kaliningrad region, as well as its deepening military integration with Belarus, has a negative impact on Lithuania's military security.",0
+lithuania_2020_NationalThreatAssessment,18,"Russia is consistently strengthening its conventional and nuclear capabilities, developing new armaments and conducting large-scale exercises.",0
+lithuania_2020_NationalThreatAssessment,19,Russia's military potential and the rapid centralized decision-making create a significant advantage for Russia over Lithuania and other neighbouring states.,0
+lithuania_2020_NationalThreatAssessment,20,-,0
+lithuania_2020_NationalThreatAssessment,21,The Russian intelligence and security services that are closely cooperating with the Belarusian intelligence and security services pose the main intelligence threat to Lithuania.,0
+lithuania_2020_NationalThreatAssessment,22,The system of free electronic visas to Kaliningrad and St. Petersburg allows Russian intelligence services to collect information from visiting tourists and to look for recruitment targets.,0
+lithuania_2020_NationalThreatAssessment,23,"Russian intelligence services not only actively collect intelligence information related to Lithuania, but also seek to carry out influence activities through the Russian compatriot community in Lithuania.",0
+lithuania_2020_NationalThreatAssessment,24,- Ongoing malicious use of Russian and Chinese cyber capabilities is being observed in Lithuanian cyberspace.,0
+lithuania_2020_NationalThreatAssessment,25,"The biggest threat to the security of Lithuanian information systems, and the information stored in them, is the cyber espionage of the Russian intelligence services.",0
+lithuania_2020_NationalThreatAssessment,26,The development of 5G technology without sufficient focus on the trustworthiness of the IT service or product provider may become a new risk factor.,0
+lithuania_2020_NationalThreatAssessment,27,"- In the information domain, events that underpin Lithuania's statehood and testify to its resistance to the Soviet occupation are the main targets of the Russian propaganda and its history policy.",0
+lithuania_2020_NationalThreatAssessment,28,"For this reason, Russian propaganda seeks to convince foreign and domestic audiences that those convicted during the case of January 1991 coup case are unduly persecuted political prisoners - The biggest risk to Lithuania's energy independence comes from Russia's aim to maintain its dominance over the Baltic energy markets.",0
+lithuania_2020_NationalThreatAssessment,29,Russian energy companies seek to establish themselves in the Lithuanian liquefied natural gas market and try to adapt to new conditions shaped by Lithuanian projects ensuring energy independence.,0
+lithuania_2020_NationalThreatAssessment,30,The Belarusian nuclear power plant under construction in the vicinity of Lithuania does not comply with international safety standards.,0
+lithuania_2020_NationalThreatAssessment,31,"Russian State Atomic Energy Corporation 'Rosatom' ignores unfavourable findings of international and Belarusian experts, neglects demands of construction supervisory bodies and seeks to cover up incidents.",0
+lithuania_2020_NationalThreatAssessment,32,- Russia seeks to expand its influence in the West through parliamentary diplomacy.,0
+lithuania_2020_NationalThreatAssessment,33,"In bilateral and multilateral parliamentary diplomacy fora, the Kremlin looks for foreign politicians and public figures to represent its position internationally and to influence political processes in their own countries.",0
+lithuania_2020_NationalThreatAssessment,34,Moscow's main goals are to legitimize the results of its aggression against Ukraine and to incite disagreements among Western countries about the policy of sanctions against Russia.,0
+lithuania_2020_NationalThreatAssessment,35,- The Commonwealth of Independent States remains the key area for Russia in terms of maintaining its influence.,0
+lithuania_2020_NationalThreatAssessment,36,Russia's negotiations with Belarus on energy cooperation and deeper integration shift to political pressure.,0
+lithuania_2020_NationalThreatAssessment,37,"Despite Minsk's relative success in delaying decisions on further integration, Belarus' financial and economic dependence on Russia enables Moscow to pursue deeper political integration. -",0
+lithuania_2020_NationalThreatAssessment,38,"In order to regain its global power status, Russia attempts to discredit Western policies in geopolitically important regions and expand its influence there.",0
+lithuania_2020_NationalThreatAssessment,39,"The Kremlin tries to halt the Western integration of Ukraine, Moldova and Georgia and bring them back into the Russian sphere of influence.",0
+lithuania_2020_NationalThreatAssessment,40,"Russia expands its influence in the Middle East, North and Central Africa, South America, and the Arctic.",0
+lithuania_2020_NationalThreatAssessment,41,- China expands its influence around the world by consolidating support on international arena for its global political agenda.,0
+lithuania_2020_NationalThreatAssessment,42,China's pursuit of technological advantage and its penetrating investment activities increase the vulnerability of other states and pose the risk of losing control over the critical infrastructure.,0
+lithuania_2020_NationalThreatAssessment,43,Russia's confrontation with the West in international arena encourages Moscow to coordinate its interests with China.,0
+lithuania_2020_NationalThreatAssessment,44,These countries maintain close political and military relations and coordinate positions on international issues.,0
+lithuania_2020_NationalThreatAssessment,45,-,0
+lithuania_2020_NationalThreatAssessment,46,The level of terrorist threat in Lithuania remains low.,0
+lithuania_2020_NationalThreatAssessment,47,"While the number of terrorist attacks is on the decline in the European Union, ISIL and Al Qaeda continue to pose a major terrorist threat.",0
+lithuania_2020_NationalThreatAssessment,48,The change of the ISIL leader has had little effect on the viability of the organization.,0
+lithuania_2020_NationalThreatAssessment,49,"ISIL still seeks to fulfil its vision of a 'caliphate', continues its anti-Western propaganda, and incites extremists and supporters online to independent attacks in Western countries.",0
+lithuania_2020_NationalThreatAssessment,50,The threat of terrorist attacks by right-wing extremists in Europe is increasing.,0
+lithuania_2020_NationalThreatAssessment,51,REGIONAL SECURITY,0
+lithuania_2020_NationalThreatAssessment,52,REUTERS / Scanpix WHY RUSSIA POSES A THREAT TO LITHUANIA?,0
+lithuania_2020_NationalThreatAssessment,53,Russia's foreign and security policies pose a threat to Lithuania's national security.,0
+lithuania_2020_NationalThreatAssessment,54,"In their pursuit Russia seeks to: 1) undermine the sovereignty of other states and increase its influence there; 2) weaken NATO and the EU, confront their policies, and sow discord among Allies; 3) replace international system based on the rule of law with 'pragmatic' agreements made behind closed doors; 4) develop offensive capabilities of its armed forces and intelligence services, increase the effectiveness of their use against foreign countries.",0
+lithuania_2020_NationalThreatAssessment,55,Russia's foreign and security policies are driven by the interests of the Kremlin and its threat perception.,0
+lithuania_2020_NationalThreatAssessment,56,The Kremlin's fundamental objective is to ensure stability of the regime.,0
+lithuania_2020_NationalThreatAssessment,57,The Russian political and military authorities consider that the West seeks to impose a regime change.,0
+lithuania_2020_NationalThreatAssessment,58,"Therefore, the Kremlin seeks to halt NATO enlargement, restrict the exposure of Russian society to democratic political culture, and limit the activities of civil movements and media critical of the regime.",0
+lithuania_2020_NationalThreatAssessment,59,Moscow sees international relations as an arena of geopolitical competition between the great powers and their alliances.,0
+lithuania_2020_NationalThreatAssessment,60,Moscow considers it necessary to expand its sphere of influence at the expense of its perceived opponents.,0
+lithuania_2020_NationalThreatAssessment,61,The Kremlin sees the development of Russia's geopolitical influence as securing its national interests and presents this to the domestic audience as evidence of the regime's effectiveness and indispensability.,0
+lithuania_2020_NationalThreatAssessment,62,The regime effectively combines political and diplomatic activities with economic and military clout.,0
+lithuania_2020_NationalThreatAssessment,63,"By providing attractive offers for hydrocarbons, arms or other trade deals, the Kremlin is increasing political dependence of other countries on Russia.",0
+lithuania_2020_NationalThreatAssessment,64,"Moscow uses these methods in an attempt to weaken the unity of NATO and the EU, to undermine the rules based international order, and to secure its global military presence.",0
+lithuania_2020_NationalThreatAssessment,65,"Russia is able to use its military power quickly and efficiently in order to achieve its political goals, especially in the situations where potential repercussions do not include unacceptable losses.",0
+lithuania_2020_NationalThreatAssessment,66,Russia used such 'windows of opportunity' to occupy part of Ukraine and to consolidate its military presence in Syria.,0
+lithuania_2020_NationalThreatAssessment,67,"The Kremlin also dispatched its military advisers, instructors, and private military companies to other crisis regions.",0
+lithuania_2020_NationalThreatAssessment,68,THE SURVIVAL STRATEGY OF THE RUSSIAN REGIME IS SECLUSION AND REPRESSION,0
+lithuania_2020_NationalThreatAssessment,69,"The year 2019, especially its second half, was marked by the largest protests in Russia since 2011 and 2012, when population protested against the falsification of the parliamentary and presidential elections results.",0
+lithuania_2020_NationalThreatAssessment,70,"This time, protests also broke out because of elections, when in mid-July 2019 Moscow City Electoral Commission refused to register virtually all candidates opposing the regime.",0
+lithuania_2020_NationalThreatAssessment,71,The use of administrative resources in elections is a common practice used by the Russian authorities.,0
+lithuania_2020_NationalThreatAssessment,72,"However, this year the refusal to register opposition candidates led to unexpected public resistance.",0
+lithuania_2020_NationalThreatAssessment,73,"There was outrage over the undisguised application of double standards by the authorities, which rejected the majority of signatures submitted by opposition but accepted all signatures for candidates endorsed by the regime.",0
+lithuania_2020_NationalThreatAssessment,74,Dissatisfaction with the regime in Russia has been on the rise since 2018 when a wave of protests over pension reform occurred.,0
+lithuania_2020_NationalThreatAssessment,75,"Six months after the record-breaking victory in presidential elections in March 2018, Vladimir Putin's ratings began to decline and the ruling party 'United Russia' had one of the worst performances of the last decade in regional elections.",0
+lithuania_2020_NationalThreatAssessment,76,Citizens' dissatisfaction with the government is increased by the protracted stagnation of the Russian economy.,0
+lithuania_2020_NationalThreatAssessment,77,"While the country's GDP has been rising marginally for the last three years, the real income of the Russian population has been on decline since 2014.",0
+lithuania_2020_NationalThreatAssessment,78,"In fact, the Kremlin was so fed up with the pessimistic figures provided by the Russian Federal State Statistics Service that decided to replace its chief executive and to revamp the methodology for calculating real income, which was supposedly outdated and did not reflect the real-life situation.",0
+lithuania_2020_NationalThreatAssessment,79,The data since 2013 had to be reviewed and a more optimistic version of the country's economic situation was to be presented.,0
+lithuania_2020_NationalThreatAssessment,80,"This very much mirrors the use of statistics in Soviet-era propaganda, which had to prove just how good life was in what was supposedly the most powerful country in the world.",0
+lithuania_2020_NationalThreatAssessment,81,The regime also responds bureaucratically to the decline of its popularity.,0
+lithuania_2020_NationalThreatAssessment,82,"In the 2019 regional elections, a large number of regime-sponsored candidates campaigned as formally independent candidates in order to disguise their ties with 'United Russia'.",0
+lithuania_2020_NationalThreatAssessment,83,"Even more so than usual, the nomination of candidates",0
+lithuania_2020_NationalThreatAssessment,84,Moscow protest participants were massively detained AP / Scanpix,0
+lithuania_2020_NationalThreatAssessment,85,"was tightly controlled and critics of the regime, or at least more popular personalities, who could take away votes from regime candidates, were prevented from running in the elections.",0
+lithuania_2020_NationalThreatAssessment,86,The regime tried to suppress the Moscow protests by creating an atmosphere of fear.,0
+lithuania_2020_NationalThreatAssessment,87,"Protest organizers were often detained before protest actions took place, jailed, and significant financial charges were pressed against them for alleged damage.",0
+lithuania_2020_NationalThreatAssessment,88,Attempts were made to detain as many protesters as possible and criminal proceedings were launched in an extremely expeditious manner against those who allegedly used violence against law enforcement officers.,0
+lithuania_2020_NationalThreatAssessment,89,Court proceedings indicated that Russia is becoming a nation-wide surveillance state.,0
+lithuania_2020_NationalThreatAssessment,90,"It has not so far been publicly known, for example, that many public areas in Moscow are surveilled with facial recognition cameras.",0
+lithuania_2020_NationalThreatAssessment,91,The data collected was used solely for the benefit of the regime – records which could prove that charges against protesters have been fabricated were not accepted as evidence by the courts.,0
+lithuania_2020_NationalThreatAssessment,92,Russia accused the West of organizing protests in Moscow and has set up two parliamentary commissions to investigate this.,0
+lithuania_2020_NationalThreatAssessment,93,Their main evidence was the routine embassy safety recommendations to their citizens about places to be avoided during protests.,0
+lithuania_2020_NationalThreatAssessment,94,"The organization of Alexei Navalny, one of the opposition leaders, that has been most actively involved in organizing the protests has been declared a foreign agent and charged with money laundering from abroad",0
+lithuania_2020_NationalThreatAssessment,95,"The results of the 2019 regional elections confirmed the trend that popular support for 'United Russia' is declining, but not as sharp as to challenge ruling party's dominant position.",0
+lithuania_2020_NationalThreatAssessment,96,The opposition has been able to mobilize a small section of the public for protests but has failed to mobilize voters.,0
+lithuania_2020_NationalThreatAssessment,97,"The intimidation tactics of the ruling regime were also effective – the post-election protest movement began to focus on attempts to protect persecuted protesters, but not on claiming further political rights.",0
+lithuania_2020_NationalThreatAssessment,98,The Russian ruling regime is no longer able to offer its citizens the increase in prosperity and does not have a clear strategy how to halt declining public support – except to restrict political participation and the last vestiges of freedom of expression.,0
+lithuania_2020_NationalThreatAssessment,99,"However, it successfully conveys to citizens the idea that politics is an evil to be avoided.",0
+lithuania_2020_NationalThreatAssessment,100,"The situation in Russia is similar to the Soviet period of 'stagnation' with paternalistic politics, ritualized political participation, and indispensable leaders.",0
+lithuania_2020_NationalThreatAssessment,101,THE KREMLIN EXPLOITS INTERPARLIAMENTARY DIPLOMACY TO EXPAND CONTACTS AND INFLUENCE,0
+lithuania_2020_NationalThreatAssessment,102,The importance of interparliamentary diplomacy as one of the Kremlin's foreign policy tools has been increasing since 2014.,0
+lithuania_2020_NationalThreatAssessment,103,"As a result of the annexation of Crimea, and the aggression in eastern Ukraine, many democratic states have restricted bilateral relations with Russia, and the Kremlin has begun prioritizing other ways to spread its attitudes and influence.",0
+lithuania_2020_NationalThreatAssessment,104,"The Kremlin assesses that governments in many Western countries are dominated by anti-Russian parties, but political representation in the parliaments is more diverse and often include persons willing to mend ties with the Kremlin.",0
+lithuania_2020_NationalThreatAssessment,105,"Interparliamentary diplomacy enables the Kremlin to convey important messages through these individuals, to reach broader audience abroad, and to convince its intermediaries to exert pressure on their own governments to adopt a softer policy towards Russia.",0
+lithuania_2020_NationalThreatAssessment,106,"More than 800 participants from 132 countries, including 41 speakers of national parliaments and 14 international interparliamentary organizations, attended the Second International Forum on the Development of Parliamentarism in Moscow in the summer of 2019.",0
+lithuania_2020_NationalThreatAssessment,107,"""Interparliamentary cooperation can and must become one of the cornerstones of international relations.""",0
+lithuania_2020_NationalThreatAssessment,108,Chairwoman of the Federation Council Valentina Matviyenko,0
+lithuania_2020_NationalThreatAssessment,109,duma.gov.ru,0
+lithuania_2020_NationalThreatAssessment,110,Interparliamentary diplomacy in Russia is a centralized process serving the interests of the authoritarian regime and not an independent initiative of parliamentarians.,0
+lithuania_2020_NationalThreatAssessment,111,"In Russia, foreign policy is strictly coordinated and controlled by the Presidential Administration.",0
+lithuania_2020_NationalThreatAssessment,112,"In terms of the functions it actually performs, the Parliament – both the State Duma and the Federation Council – is the rubber-stamp of decisions made in the Kremlin.",0
+lithuania_2020_NationalThreatAssessment,113,This is illustrated by the fact that in 2019 members of the Duma voted against legislative proposals in less than one percent of all individual votes.,0
+lithuania_2020_NationalThreatAssessment,114,"It is therefore highly likely that no parliamentary initiative, especially concerning foreign policy, is implemented without the knowledge and consent of the Russian Presidential Administration.",0
+lithuania_2020_NationalThreatAssessment,115,"Russia exploits interparliamentary cooperation in its bilateral relations with foreign countries, as well as through active participation in various international parliamentary structures and through the organization of conferences on parliamentarism.",0
+lithuania_2020_NationalThreatAssessment,116,The State Duma has established interparliamentary liaison groups with many countries (including Lithuania) and 14 interparliamentary,0
+lithuania_2020_NationalThreatAssessment,117,commissions with foreign countries.,0
+lithuania_2020_NationalThreatAssessment,118,"The Duma is a member of 17 interparliamentary assemblies, including the Inter-Parliamentary Orthodox Assembly, the Parliamentary Assembly of the Council of Europe (PACE), and the Organization for Security and Co-operation in Europe (OSCE) Parliamentary Assembly.",0
+lithuania_2020_NationalThreatAssessment,119,Russia is inviting foreign parliamentarians to Crimea to justify and legitimize the results of its aggression against Ukraine and to demonstrate to international and domestic audiences that at least some political forces in the West support Russia in this conflict.,0
+lithuania_2020_NationalThreatAssessment,120,"Interparliamentary diplomacy is also often used to establish informal contacts and to gain direct influence over foreign politicians while offering them and their families travel arrangements with hospitality packages, media publicity, and financial support.",0
+lithuania_2020_NationalThreatAssessment,121,"Russia exploits contacts for its own interests, even with foreign politicians who are critical of Russia's ruling regime.",0
+lithuania_2020_NationalThreatAssessment,122,The Kremlin presents any attempt to engage in dialogue as an alternative to allegedly ineffective policy of containment and sanctions against Russia and seeks to sow discord among allies.,0
+lithuania_2020_NationalThreatAssessment,123,"In 2019, Russia regained voting rights in the PACE, which were suspended in 2014 following Russia's aggression against Ukraine.",0
+lithuania_2020_NationalThreatAssessment,124,"Dissatisfied with the suspension, Russia has repeatedly stressed that membership of the PACE is not a necessity and has threatened to withdraw from the Council of Europe.",0
+lithuania_2020_NationalThreatAssessment,125,But its actions did not match its rhetoric – Russia has consistently made diplomatic efforts to bring together a majority in support of its return.,0
+lithuania_2020_NationalThreatAssessment,126,The PACE is the most representative assembly in Europe and Russia seeks to exploit it for advancing its foreign policy agenda.,0
+lithuania_2020_NationalThreatAssessment,127,To the Russian domestic audiences the return of full rights to the Russian delegation in the PACE is presented as actual recognition of the annexation of Crimea and thus a significant victory for Putin's policy.,0
+lithuania_2020_NationalThreatAssessment,128,The composition of the new Russian delegation at the PACE is also telling.,0
+lithuania_2020_NationalThreatAssessment,129,"Of the 18 delegation members, five have direct links to Russian aggression against Ukraine.",0
+lithuania_2020_NationalThreatAssessment,130,"Duma members Leonid Slutskiy, Leonid Kalashnikov, Igor Lebedev, and Svetlana Zhurova are currently subject to EU sanctions for their active role in supporting the annexation of Crimea.",0
+lithuania_2020_NationalThreatAssessment,131,"The delegation also includes senator Vladimir Kozhin who, as a former influential official of the Presidential Administration, faces US sanctions for Russian actions in Ukraine.",0
+lithuania_2020_NationalThreatAssessment,132,"Another senator, Sergey Kislyak, was Russia's ambassador to the US from 2008 to 2017 – his activities were exposed during the investigation on Russian meddling in the 2016 US elections.",0
+lithuania_2020_NationalThreatAssessment,133,"Leonid Slutskiy, a member of the Russian delegation to the PACE and chairman of the Duma's Committee on International Affairs, actively cooperates with radical movements across Europe in favor of the Kremlin.",0
+lithuania_2020_NationalThreatAssessment,134,As head of the Russian Peace Foundation (Российский Фонд Мира) he organizes election observation missions in annexed Crimea.,0
+lithuania_2020_NationalThreatAssessment,135,TASS / Scanpix BELARUS-RUSSIA RELATIONS:,0
+lithuania_2020_NationalThreatAssessment,136,DEEPER INTEGRATION IN EXCHANGE FOR ECONOMIC SUPPORT,0
+lithuania_2020_NationalThreatAssessment,137,"Russia seeks to increase its influence on Belarus by using its weak, non-diversified and dependent on Russian energy resources economy as the main lever.",0
+lithuania_2020_NationalThreatAssessment,138,Periodically renewed bilateral negotiations on energy cooperation often evolve into political pressure and confrontation.,0
+lithuania_2020_NationalThreatAssessment,139,Moscow ties its economic support to Belarus to the implementation of the 1999 treaty regarding the Union State of Russia and Belarus.,0
+lithuania_2020_NationalThreatAssessment,140,Negotiations for deeper integration between the two countries are complicated by divergent positions and interests.,0
+lithuania_2020_NationalThreatAssessment,141,Belarus seeks first to resolve major bilateral economic problems before negotiating any deeper integration.,0
+lithuania_2020_NationalThreatAssessment,142,The main demands of Belarus are compensation for Russia's gradually implemented tax reform in the oil sector; supply of natural gas at the Russian domestic market price; stable and unrestricted export of Belarusian diary and other agricultural products to Russia; and refinancing of Belarusian debt with new Russian loans.,0
+lithuania_2020_NationalThreatAssessment,143,"Meanwhile, Russia seeks closer political integration by imposing unacceptable conditions on Belarus",0
+lithuania_2020_NationalThreatAssessment,144,"The envisioned integration program covers energy, industry, agriculture, taxation and customs, monetary, social security and labour policies.",0
+lithuania_2020_NationalThreatAssessment,145,The program is expected to be implemented between 2021 and 2023 thus it is highly likely that in the mid term Russia's pressure on Belarus will only increase.,0
+lithuania_2020_NationalThreatAssessment,146,"So far, Minsk has succeeded in delaying Moscow's intentions to develop the political dimension of the Union State which would include the creation of supranational institutions.",0
+lithuania_2020_NationalThreatAssessment,147,"Due to the conflicting interests, the complexity of the integration objectives, and the ability of Belarus to delay the implementation of already signed agreements, at least in the near term the Union State project is unlikely to make any substantial progress.",0
+lithuania_2020_NationalThreatAssessment,148,Putin's increasing pressure will not allow Belarus president Lukashenko (on the left) to relax.,0
+lithuania_2020_NationalThreatAssessment,149,Sputnik / Scanpix,0
+lithuania_2020_NationalThreatAssessment,150,"Although Belarus declares foreign trade diversification as its goal, Russia remains its main trading partner.",0
+lithuania_2020_NationalThreatAssessment,151,"In order to reduce its dependence on Russia, Belarus looks for alternative sources of financing and energy supplies, including cooperation with China on granting loans and with Kazakhstan and other countries on supply of oil and petroleum products.",0
+lithuania_2020_NationalThreatAssessment,152,"Nevertheless, in the midterm Belarus is unlikely to reduce its financial and economic dependence on Russia.",0
+lithuania_2020_NationalThreatAssessment,153,"The increase in Russia's political influence over Belarus, fuelled by this dependence, will negatively affect regional security.",0
+lithuania_2020_NationalThreatAssessment,154,AN UNDEMOCRATIC POLITICAL SYSTEM IS AT THE ROOT OF BELARUS' WEAKNESS,0
+lithuania_2020_NationalThreatAssessment,155,As expected the Belarusian parliamentary elections in November 2019 – a rehearsal for the Belarus presidential election in 2020 – did not meet democratic standards.,0
+lithuania_2020_NationalThreatAssessment,156,"From the start of the election campaign, opposition parties faced with unfavourable and discriminatory conditions, opposition-nominated individuals were not allowed to serve as members of electoral commissions.",0
+lithuania_2020_NationalThreatAssessment,157,"Currently, political opposition in Belarus is not capable of posing a more serious challenge to regime's candidates.",0
+lithuania_2020_NationalThreatAssessment,158,"This is due to a longstanding policy of persecution and control of the political opposition, as well as a lack of unity among regime-critical political organizations.",0
+lithuania_2020_NationalThreatAssessment,159,"Unlike in previous elections, no opposition representatives were 'admitted' to the country's parliament.",0
+lithuania_2020_NationalThreatAssessment,160,"Real democratic change remains a threat to Lukashenko's rule, furthermore, president's longstanding authoritarian leadership has not only de facto destroyed civil society and rendered other authorities ineffective, but has also diminished the importance of politics in general.",0
+lithuania_2020_NationalThreatAssessment,161,Perception of politics in Belarus is reduced to routine management of economic affairs.,0
+lithuania_2020_NationalThreatAssessment,162,"In order to maintain power without democratizing the country, the Belarusian political regime gradually became hostage of its own policies.",0
+lithuania_2020_NationalThreatAssessment,163,"Although the president presents himself as a defender of the Belarusian sovereignty, his longstanding authoritarian policies and procrastination of necessary structural reforms have weakened Belarus and reduced its ability to withstand increasing pressure from Moscow.",0
+lithuania_2020_NationalThreatAssessment,164,"In March 2019, Lukashenko inspected a dairy farm in the Mogilev region.",0
+lithuania_2020_NationalThreatAssessment,165,"Outraged by the housing conditions of the cattle, the president dismissed three local officials, including the district governor.",0
+lithuania_2020_NationalThreatAssessment,166,AP / Scanpix MILITARY SECURITY RUSSIAN ARMED FORCES ARE GAINING STRENGTH,0
+lithuania_2020_NationalThreatAssessment,167,Russia steadily increases its military power and uses it to enable foreign and security policy endeavours.,0
+lithuania_2020_NationalThreatAssessment,168,"As a result, Russia's military and security remains one of the most generously funded sectors and the pace of strengthening the armed forces is steady – military infrastructure is being developed, new military units are being created, and the armed forces are being equipped with modern weaponry and combat equipment.",0
+lithuania_2020_NationalThreatAssessment,169,"By 2020, a phase of State Armament Programme will be complete, with the share of new and modernized armament and combat equipment expected to reach 70 percent.",0
+lithuania_2020_NationalThreatAssessment,170,"The number of professional contract soldiers increases, but Russia does not intend to completely abandon conscription.",0
+lithuania_2020_NationalThreatAssessment,171,Launch of cruise missiles Kalibr TASS / Scanpix,0
+lithuania_2020_NationalThreatAssessment,172,"Russia continues to strengthen its conventional capabilities and maintains the ability to rapidly generate forces in its Western Strategic Direction, which includes Lithuania.",0
+lithuania_2020_NationalThreatAssessment,173,"The manoeuvre units (brigades and regiments) are able to form battalion tactical groups (700–800 soldiers), which are fully manned and equipped.",0
+lithuania_2020_NationalThreatAssessment,174,These groups are fully professional and are capable to operate with 24 to 48 hours' notice.,0
+lithuania_2020_NationalThreatAssessment,175,Russia's ability to generate forces quickly and its particularly rapid and centralized decision-making would enable (at least in the early stages of the conflict) it to gain military advantage over its neighbours.,0
+lithuania_2020_NationalThreatAssessment,176,"In addition to developing conventional capabilities, Russia focuses on strategic nuclear forces.",0
+lithuania_2020_NationalThreatAssessment,177,"Consistent re-arming of the nuclear triad – strategic missile troops, strategic nuclear submarines and long-range (strategic) aviation – with new missiles and their carriers is ongoing.",0
+lithuania_2020_NationalThreatAssessment,178,Newly developed hypersonic missiles are designed to overcome missile defence systems.,0
+lithuania_2020_NationalThreatAssessment,179,"Large-scale strategic exercises take place on a regular basis, enhancing Russia's capability to act simultaneously in multiple conflicts on various scales.",0
+lithuania_2020_NationalThreatAssessment,180,"For example, in August 2019, Russia held a large-scale strategic naval forces exercise Ocean Shield which involved combat and support vessels from",0
+lithuania_2020_NationalThreatAssessment,181,Russian strategic exercise Tsentr-2019 SIPA / Scanpix,0
+lithuania_2020_NationalThreatAssessment,182,several fleets and multiple aircraft.,0
+lithuania_2020_NationalThreatAssessment,183,Geographical coverage of the exercise ranged from the Baltic and North Seas to the North Atlantic and the Barents Sea in the Arctic.,0
+lithuania_2020_NationalThreatAssessment,184,The biggest strategic exercise of the year Tsentr took place in September.,0
+lithuania_2020_NationalThreatAssessment,185,"According to official announcements, it involved 128,000 troops, with about 2,000 of them coming from other members of the Collective Security Treaty Organization and the Shanghai Cooperation Organization.",0
+lithuania_2020_NationalThreatAssessment,186,"Those were mainly Chinese troops (about 1,500), while the rest came from Kazakhstan, Kyrgyzstan, India, Pakistan, Uzbekistan, and Tajikistan.",0
+lithuania_2020_NationalThreatAssessment,187,"Although the exercise took place not only in the central part of Russia, but also in Kazakhstan, Uzbekistan, and Tajikistan, the participation of many foreign countries in the exercise was rather a symbolic demonstration of solidarity than a real improvement of interoperability with the Russian armed forces.",0
+lithuania_2020_NationalThreatAssessment,188,"Nevertheless, Russia's decision to invite representatives from seven different foreign countries to the exercise demonstrates Moscow's efforts to become a key mediator in global security issues.",0
+lithuania_2020_NationalThreatAssessment,189,"In October 2019, during the nuclear exercise Grom Russia launched ballistic and cruise missiles capable of carrying nuclear weapons.",0
+lithuania_2020_NationalThreatAssessment,190,"According to official figures, approximately 12,000 personnel from Russian strategic missile troops, long-range aviation and transport aviation, Eastern, Southern, Central and Western military districts participated in the exercise.",0
+lithuania_2020_NationalThreatAssessment,191,KALININGRAD MILITARY GROUPING IS DESIGNED TO DENY WESTERN ACCESS TO THE BALTIC REGION,0
+lithuania_2020_NationalThreatAssessment,192,Military development in the Kaliningrad region reflects the process ongoing in all Russian armed forces.,0
+lithuania_2020_NationalThreatAssessment,193,"In the vicinity of Lithuania, Russia develops its capacity to create anti-access and area denial A2 / AD effect which would allow Russia to maintain a favourable balance of forces during the initial phase of a potential conflict.",0
+lithuania_2020_NationalThreatAssessment,194,This set of military measures is designed to isolate the region and to minimize NATO's access during a crisis or a war.,0
+lithuania_2020_NationalThreatAssessment,195,KEY A2 / AD WEAPON SYSTEMS DEPLOYED IN THE KALININGRAD REGION,0
+lithuania_2020_NationalThreatAssessment,196,CONSISTENT STRENGTHENING OF MILITARY CAPABILITIES IN KALININGRAD REGION,0
+lithuania_2020_NationalThreatAssessment,197,Russia intensively develops and deploys long-range weapon systems capable of carrying both conventional and nuclear payload.,0
+lithuania_2020_NationalThreatAssessment,198,The number of vessels capable of carrying 'Kalibr' cruise missiles is steadily increasing.,0
+lithuania_2020_NationalThreatAssessment,199,"These Russian missile systems can strike a potential adversary's critical infrastructure within 2,000 kilometres range.",0
+lithuania_2020_NationalThreatAssessment,200,Kaliningrad witnesses a steady increase of these capabilities.,0
+lithuania_2020_NationalThreatAssessment,201,Four ships were delivered there in 2016 to 2019 and the fifth 'Kalibr' equipped ship should be delivered in 2020.,0
+lithuania_2020_NationalThreatAssessment,202,"In Kaliningrad, Russia retains the tactical nuclear weapon capabilities.",0
+lithuania_2020_NationalThreatAssessment,203,"In addition, a mixed aviation division with two aviation regiments – fighter aviation regiment and a bomber regiment – were re-established in Kaliningrad.",0
+lithuania_2020_NationalThreatAssessment,204,A helicopter regiment was also formed.,0
+lithuania_2020_NationalThreatAssessment,205,"In the Kaliningrad region, modern Su-30SM / FLANKER-H multi-role fighter jets are deployed and are actively used in combat training.",0
+lithuania_2020_NationalThreatAssessment,206,A new larger military unit – the motorized rifle division will be established in Kaliningrad.,0
+lithuania_2020_NationalThreatAssessment,207,It will increase the capability of forces there to conduct military operations without reinforcement from mainland Russia.,0
+lithuania_2020_NationalThreatAssessment,208,The development of larger units in the Kaliningrad region demonstrates the long-term intentions of Russia's political and military leadership to continue gradual build-up of military capabilities in this exclave.,0
+lithuania_2020_NationalThreatAssessment,209,Military activity is particularly intense at the Dobrovolsk range near the Lithuanian state border used for training by the units of the 11th Army Corps and the Baltic Fleet aircraft.,0
+lithuania_2020_NationalThreatAssessment,210,It has a negative impact on Lithuania's security environment and increases the risk of unintended incidents,0
+lithuania_2020_NationalThreatAssessment,211,"Baltic national armed forces and NATO Enhanced Forward Presence (eFP) battalions deployed in the region reduce Russia's ability to initiate a potential military conflict and rapidly achieve desirable results, avoiding a large-scale Alliance involvement.",0
+lithuania_2020_NationalThreatAssessment,212,This reduces the likelihood that Russia will resort to military force against the Baltic States.,0
+lithuania_2020_NationalThreatAssessment,213,"However, Russia will further seek to persuade NATO Allies decision-makers and societies that additional security measures in the Baltic region are increasing tensions.",0
+lithuania_2020_NationalThreatAssessment,214,MINSK SEES ITS MILITARY INTEGRATION WITH RUSSIA AS ITS SECURITY GUARANTEE,0
+lithuania_2020_NationalThreatAssessment,215,Belarus perceives Russia as a key security guarantor against military threats.,0
+lithuania_2020_NationalThreatAssessment,216,Countries conduct combined military exercises to improve interoperability of their armed forces.,0
+lithuania_2020_NationalThreatAssessment,217,Russian military industry remains one of the most important sources of modernization of the Belarusian armed forces.,0
+lithuania_2020_NationalThreatAssessment,218,With certain distinctions the Belarusian threat perception regarding NATO is similar to Russia's approach.,0
+lithuania_2020_NationalThreatAssessment,219,"Belarus, unlike Russia, does not have the 'superpower' mentality.",0
+lithuania_2020_NationalThreatAssessment,220,"Therefore, Belarusians are less critical of NATO enlargement, even though Minsk regards the Alliance as a risk factor for Belarus.",0
+lithuania_2020_NationalThreatAssessment,221,"Moreover, lack of trust between Lukashenko and Putin encourages Minsk to avoid permanent deployment of Russian armed forces in Belarus.",0
+lithuania_2020_NationalThreatAssessment,222,"In the near to mid term, Lukashenko will highly likely try to maintain his freedom to maneuver despite the military alliance with Russia.",0
+lithuania_2020_NationalThreatAssessment,223,"However, Minsk's security and defence policy will completely correspond to Moscow's interests.",0
+lithuania_2020_NationalThreatAssessment,224,Belarus and Russia pay special attention to military interaction.,0
+lithuania_2020_NationalThreatAssessment,225,They constantly renew their plans for military activities and test their effectiveness every two years alternately in 'Union Shield' and 'Zapad' exercises.,0
+lithuania_2020_NationalThreatAssessment,226,Belarus and Russia continue to develop and integrate their military elements – the Regional Military Grouping and the Unified Regional Air Defence System.,0
+lithuania_2020_NationalThreatAssessment,227,Interoperability of respective units is tested through combined smaller-scale exercises.,0
+lithuania_2020_NationalThreatAssessment,228,Belarus and Russia develop and improve the infrastructure ensuring functionality and improving efficiency of the Regional Military Grouping.,0
+lithuania_2020_NationalThreatAssessment,229,Belarus pays significant effort to develop host country capabilities.,0
+lithuania_2020_NationalThreatAssessment,230,"The Belarusian military leadership aims to modernize the Belarusian armed forces, to provide them with modern armaments and military equipment.",0
+lithuania_2020_NationalThreatAssessment,231,"However, Russia remains the primary source of new military equipment for Belarus.",0
+lithuania_2020_NationalThreatAssessment,232,"The Belarusian armed forces have acquired from Russia 12 light attack aircraft Yak-130 / MITTEN and early-warning radars 'Protivnik', continues modernization of tanks.",0
+lithuania_2020_NationalThreatAssessment,233,"In 2019, Belarus received from Russia its first Su-30SM / FLANKER-H multifunctional fighter jets.",0
+lithuania_2020_NationalThreatAssessment,234,By 2021 Belarus plans to purchase a total of 12 of these aircraft.,0
+lithuania_2020_NationalThreatAssessment,235,ACTIVITIES OF HOSTILE INTELLIGENCE AND SECURITY SERVICES RUSSIAN INTELLIGENCE ACTIVITY IN LITHUANIA REMAINS INTENSE,0
+lithuania_2020_NationalThreatAssessment,236,Effective counterintelligence measures applied by the Lithuanian intelligence community make the territory of Lithuania a hard operating environment for Russian intelligence and security services.,0
+lithuania_2020_NationalThreatAssessment,237,"However, to offset these limitations Russian intelligence increased the use of technical means and human intelligence from Russian territory.",0
+lithuania_2020_NationalThreatAssessment,238,Different counter-intelligence methods are used to observe and prevent the activities of hostile intelligence services and persons related to them against Lithuanian national interests.,0
+lithuania_2020_NationalThreatAssessment,239,"In 2019, three Lithuanian citizens were convicted of spying for Russia.",0
+lithuania_2020_NationalThreatAssessment,240,"According to the tasks received from Russian intelligence they collected non-classified but not publicly available information about the Lithuanian armed forces, military and other infrastructure of strategic importance.",0
+lithuania_2020_NationalThreatAssessment,241,This type of information is used by Russian military for operational planning.,0
+lithuania_2020_NationalThreatAssessment,242,LITHUANIA CARRIED OUT ITS FIRST EXCHANGE OF PERSONS CONVICTED OF FSPIONAGE WITH RUSSIA,0
+lithuania_2020_NationalThreatAssessment,243,"In 2019, Lithuania carried out its first exchange with Russia of persons convicted of espionage.",0
+lithuania_2020_NationalThreatAssessment,244,Lithuania handed over to Russia convicted Russian intelligence officers Sergei Moiseyenko and Nikolai Filipchenko.,0
+lithuania_2020_NationalThreatAssessment,245,Russia handed over a convicted citizen of Lithuania and a dual citizen of Lithuania and the Russian Federation.,0
+lithuania_2020_NationalThreatAssessment,246,"Along with them, the exchange also involved a citizen of the Kingdom of Norway sentenced in Russia.",0
+lithuania_2020_NationalThreatAssessment,247,This exchange became possible when Lithuania and Russia reached a mutually acceptable agreement.,0
+lithuania_2020_NationalThreatAssessment,248,At the time of his arrest Filipchenko was an officer for particularly important cases in the Intelligence Division of the FSB Directorate for the Kaliningrad region.,0
+lithuania_2020_NationalThreatAssessment,249,"Filipchenko participated in the FSB intelligence operation aimed at penetrating Lithuanian government institutions, Lithuanian law enforcement and intelligence services.",0
+lithuania_2020_NationalThreatAssessment,250,One of the goals of this FSB operation was to target officers of the Dignitary Protection Department under the Ministry of Interior who were responsible for protection of the President of Lithuania and could tap communications at both the office and residence of the Lithuanian President in exchange for payment.,0
+lithuania_2020_NationalThreatAssessment,251,"The other person transferred to Russia, Moiseyenko, was a Russian intelligence officer who conducted long-term espionage in Lithuania and had formed a circle of trusted persons and agents.",0
+lithuania_2020_NationalThreatAssessment,252,"In Lithuania, he recruited a Lithuanian armed forces' officer who provided national and NATO, classified and non-classified but not publicly available information to Russian intelligence.",0
+lithuania_2020_NationalThreatAssessment,253,A counterintelligence operation resulted in arrest of two individuals – the head of the meteorological unit of the air operations support squadron and a reserve captain of the Lithuanian armed forces.,0
+lithuania_2020_NationalThreatAssessment,254,The head of the meteorological unit photographed official documents containing information about the military infrastructure and equipment deployed at the Lithuanian Air Force air base.,0
+lithuania_2020_NationalThreatAssessment,255,"Later, he passed this information to the Main Intelligence Directorate of the General Staff of the Armed Forces of the Russian Federation (GRU).",0
+lithuania_2020_NationalThreatAssessment,256,"Meanwhile, the reserve captain acted as an intermediary and was exploited for the transmission of technical means for espionage and instructions, and for the collection and transportation of collected information to Russian territory.",0
+lithuania_2020_NationalThreatAssessment,257,Another counterintelligence operation led to arrest of a Lithuanian citizen with no direct links to the national defence system.,0
+lithuania_2020_NationalThreatAssessment,258,"However, the GRU used him to execute intelligence tasks at the port of Klaipėda.",0
+lithuania_2020_NationalThreatAssessment,259,"He collected and passed information about Lithuanian armed forces and NATO vessels coming to Klaipėda, military equipment carried by them, as well as information about other objects located in Klaipėda city and Klaipėda port which are of strategic importance for the national security.",0
+lithuania_2020_NationalThreatAssessment,260,All of the above-mentioned Lithuanian citizens were recruited by the GRU in Russia.,0
+lithuania_2020_NationalThreatAssessment,261,It is highly likely that the GRU chose the head of the meteorological unit as a recruitment target because of his position at strategic air force base and his regular trips to Russia.,0
+lithuania_2020_NationalThreatAssessment,262,"On the ground of real and alleged violations of public order, customs, border control, and migration regulations he was detained on Russian territory, interrogated, and recruited.",0
+lithuania_2020_NationalThreatAssessment,263,The recruitment of the other two Lithuanian citizens was even easer as they both were living in Russia.,0
+lithuania_2020_NationalThreatAssessment,264,Typical recruitment scheme,0
+lithuania_2020_NationalThreatAssessment,265,Potential target selection,0
+lithuania_2020_NationalThreatAssessment,266,Establishing a contact,0
+lithuania_2020_NationalThreatAssessment,267,Developing friendly relationships,0
+lithuania_2020_NationalThreatAssessment,268,Recruitment,0
+lithuania_2020_NationalThreatAssessment,269,Exploitation for espionage activities,0
+lithuania_2020_NationalThreatAssessment,270,Belarus is Russia's most important ally in intelligence activities against Lithuania.,0
+lithuania_2020_NationalThreatAssessment,271,Belarusian intelligence services actively cooperate with Russian intelligence and support their operations in Belarus.,0
+lithuania_2020_NationalThreatAssessment,272,Recruitment cases on Russian territory prove that trips to Russia and Belarus can significantly increase the likelihood of recruitment of those Lithuanian citizens who are of interest to Russian intelligence.,0
+lithuania_2020_NationalThreatAssessment,273,FREE VISAS TO RUSSIA OPEN MORE OPPORTUNITIES FOR RUSSIAN INTELLIGENCE SERVICES,0
+lithuania_2020_NationalThreatAssessment,274,"In 2019, Russia introduced free electronic visas for the citizens of Lithuania and 52 other countries to the Kaliningrad region, St. Petersburg, and the Leningrad region.",0
+lithuania_2020_NationalThreatAssessment,275,"In this way, Russia hopes to promote tourism and generate additional income.",0
+lithuania_2020_NationalThreatAssessment,276,"This decision not only provides additional travel opportunities for Lithuanian residents, but also poses a risk to national security.",0
+lithuania_2020_NationalThreatAssessment,277,Visa facilitation and the consequent increase of foreigners traveling to Russia are particularly favourable to Russian intelligence services.,0
+lithuania_2020_NationalThreatAssessment,278,They systematically search for foreigners able to provide intelligence on foreign countries or perform other tasks.,0
+lithuania_2020_NationalThreatAssessment,279,The Federal Security Service (FSB) and the GRU develop and use this foreign intelligence method known as intelligence from the territory.,0
+lithuania_2020_NationalThreatAssessment,280,Majority of Russian espionage cases identified in the Baltic States in recent years were examples of intelligence from the territory – residents of the Baltic States who agreed to cooperate with Russian intelligence were recruited in Russia.,0
+lithuania_2020_NationalThreatAssessment,281,Russian intelligence services receive information about foreigners coming to Russia at the moment they submit their visa applications.,0
+lithuania_2020_NationalThreatAssessment,282,Among the travelers Russian intelligence services look for individuals who may possess valuable information or who are perceived as vulnerable.,0
+lithuania_2020_NationalThreatAssessment,283,"The Russian intelligence services pay special attention to former and active politicians, businessmen, law enforcement officers, military personnel, and journalists traveling to Russia.",0
+lithuania_2020_NationalThreatAssessment,284,"However, Russian intelligence services increasingly tend to recruit anyone they can and decide later how to use them as agents.",0
+lithuania_2020_NationalThreatAssessment,285,"For instance, they can be tasked to collect visual information, disseminate propaganda, act as intermediaries or provide operational support.",0
+lithuania_2020_NationalThreatAssessment,286,"In Russia the FSB and the GRU operate aggressively, and particularly often use compromising information and blackmail in their recruitment operations.",0
+lithuania_2020_NationalThreatAssessment,287,NATO security services identified many cases where Russian intelligence services used aggressive measures when establishing contacts with foreigners.,0
+lithuania_2020_NationalThreatAssessment,288,"They simulate incidents with local law enforcement, migration or financial institutions threaten to restrict business or personal trips to Russia, initiate acquaintance with co-optees of Russian intelligence to establish intimate relations.",0
+lithuania_2020_NationalThreatAssessment,289,"Those traveling to Russia are advised to avoid traveling alone and violating public order; to possess valid documents and necessary permits; to provide truthful information in visa application; to consume moderate amounts of alcohol; to avoid carrying primary mobile and computer devices; to critically assess new acquaintances, offers and requests.",0
+lithuania_2020_NationalThreatAssessment,290,RUSSIAN INTELLIGENCE AGENCIES SEEK TO EXPLOIT RUSSIAN COMPATRIOTS IN LITHUANIA,0
+lithuania_2020_NationalThreatAssessment,291,"In order to expand its influence in the post-Soviet space, Russia employs 'soft power' means such as influence over the Russian-speaking diaspora, history policy, promotion of Russian language and culture, strengthening of cultural cooperation.",0
+lithuania_2020_NationalThreatAssessment,292,"Plenty of institutions engage in cultivating the Russian 'soft power', including means the Russian Presidential Administration, the Ministry of Foreign Affairs, diplomatic missions abroad, the federal agency 'Rossotrudnichestvo', multiple foundations and government-controlled 'non-governmental' organizations (GONGO's).",0
+lithuania_2020_NationalThreatAssessment,293,"In addition to these relatively openly operating institutions and organizations, the Russian intelligence services are secretly engaged in Russian 'soft power' activities with the aim to influence foreign audiences.",0
+lithuania_2020_NationalThreatAssessment,294,Systematic and covert attempts by the Russian FSB to spread certain historical narratives and to influence the Russian compatriots are observed in Lithuania.,0
+lithuania_2020_NationalThreatAssessment,295,One of the most active individuals in these activities is the FSB officer Pyotr Chagin.,0
+lithuania_2020_NationalThreatAssessment,296,"For intelligence activities against Lithuania he uses the cover of 'Fond Pobedy' (Фонд Победы), a non-existent organization in the Kaliningrad region.",0
+lithuania_2020_NationalThreatAssessment,297,In his legend the FSB officer adopted a fictitious identity of Petras Taraškevičius and claimed to be representative of 'Fond Pobedy' in Lithuania.,0
+lithuania_2020_NationalThreatAssessment,298,FSB officer Chagin who also uses a fictitious identity of Petras Taraškevičius,0
+lithuania_2020_NationalThreatAssessment,299,"Operating from the Kaliningrad region, Chagin developed contacts with representatives of Russian compatriot organizations in Lithuania and exploited them to organize and fund multiple events.",0
+lithuania_2020_NationalThreatAssessment,300,These events were meant to underline a positive impact the Soviet Union and Russia made on the development of Lithuania.,0
+lithuania_2020_NationalThreatAssessment,301,"For example, the FSB officer took a keen interest in the organization of the 'Immortal Regiment' (Бессмертный Полк) campaign in Klaipėda that corresponded with the overall goals of Russian history policy.",0
+lithuania_2020_NationalThreatAssessment,302,"Similarly, without disclosing the true authorship Chagin used his contacts to publish articles prepared by the FSB in Russian language media in Lithuania.",0
+lithuania_2020_NationalThreatAssessment,303,"Through his contacts Chagin not only tried to influence Lithuanian public opinion, but also collected intelligence on the situation in the Russian compatriot community, political situation in Lithuanian municipalities, and showed interest in certain Lithuanian citizens.",0
+lithuania_2020_NationalThreatAssessment,304,"Chagin observed conspiracy typical to intelligence officers – he never came to Lithuania, set up meetings with his contacts only in Russia, communicated with them via multiple electronic means.",0
+lithuania_2020_NationalThreatAssessment,305,Chagin's case shows that Russian intelligence services try to take advantage of the Russian compatriot community and engage them in illegal activities.,0
+lithuania_2020_NationalThreatAssessment,306,EVENTS FUNDED BY THE FSB,0
+lithuania_2020_NationalThreatAssessment,307,11-04-2018 Concert in Vilnius to commemorate the International Day for the Release of Prisoners of Concentration Camps,0
+lithuania_2020_NationalThreatAssessment,308,29-05-2018 Commemoration of Victory Day in Klaipėda,0
+lithuania_2020_NationalThreatAssessment,309,22-06-2018 Event in Klaipėda to commemorate the beginning of the Soviet Union war with Germany,0
+lithuania_2020_NationalThreatAssessment,310,12-04-2019 Concert on the Day of the Russian Border Guard in Klaipėda 09-05-2019 Concert of Victory Day in Šiauliai,0
+lithuania_2020_NationalThreatAssessment,311,22-06-2019 Event in Klaipėda to commemorate the beginning of the Soviet Union war with Germany,0
+lithuania_2020_NationalThreatAssessment,312,"However, Chagin's intelligence activities in Lithuania were short of success.",0
+lithuania_2020_NationalThreatAssessment,313,The events he funded neither attracted nor influenced the intended audiences.,0
+lithuania_2020_NationalThreatAssessment,314,"On the contrary, the FSB actions undermined the Russian-speaking community in Lithuania and discredited their legitimate cultural activities.",0
+lithuania_2020_NationalThreatAssessment,315,We ask Lithuanian residents who know or have information about Kaliningrad resident Pyotr Chagin or Petras Taraškevičius to contact VSD on the Trust Line 8 700 70007 or by e-mail pranesk@vsd.lt CHINESE INTELLIGENCE SERVICES LOOK FOR TARGETS IN LITHUANIA ON LINKEDIN,0
+lithuania_2020_NationalThreatAssessment,316,Hostile foreign intelligence services increasingly use online social networks to find and recruit sources abroad.,0
+lithuania_2020_NationalThreatAssessment,317,Chinese intelligence services are particularly aggressive in this area and they mainly use the opportunities provided by the social network LinkedIn SIGNS OF RECRUITMENT BY CHINESE INTELLIGENCE SERVICES VIA LINKEDIN,0
+lithuania_2020_NationalThreatAssessment,318,"- The message is received on LinkedIn platform from a Chinese company, research center or recruitment company - LinkedIn account with Western name and Chinese surname; fake photo, sometimes generated by artificial intelligence; abstract and often meaningless description of company; usually the company has no history or does not exist; poor English; high number of account connections - Proposal to provide consultancy services - Invitation to China with all expenses covered - Meeting with a LinkedIn contact and his alleged colleagues in China - Meetings that resemble regular work interviews in hotels - Request for an analytical assessment of trends in a given country, summary of public and non-public political or military information - Payment in advance - Request for confidentiality - Further contacts via mobile apps (such as WeChat) or e-mail - Agreement on the next meeting in China - Consistent involvement in espionage activities",0
+lithuania_2020_NationalThreatAssessment,319,A wide range of private and public sector professionals use LinkedIn to establish professional contacts and find potential employers as well as recruitment companies look for employees for their clients.,0
+lithuania_2020_NationalThreatAssessment,320,"Similarly, Chinese intelligence services exploit opportunities provided by these features.",0
+lithuania_2020_NationalThreatAssessment,321,Chinese intelligence uses LinkedIn to establish contacts with selected targets abroad in the early stages of recruitment operations.,0
+lithuania_2020_NationalThreatAssessment,322,"The most common targets are civil servants, information technology specialists, defence sector employees, scientists, and experts in multiple other fields.",0
+lithuania_2020_NationalThreatAssessment,323,The ultimate goal of the Chinese intelligence is to recruit targets in China.,0
+lithuania_2020_NationalThreatAssessment,324,Such operations are extremely cheap and pose no risk to Chinese intelligence officers.,0
+lithuania_2020_NationalThreatAssessment,325,Thousands of LinkedIn users around the world have received offers from fictitious Chinese companies – used as a cover for Chinese intelligence – to become their consultants or employees.,0
+lithuania_2020_NationalThreatAssessment,326,Such activities of the Chinese intelligence were also identified in Lithuania.,0
+lithuania_2020_NationalThreatAssessment,327,NEXT-GENERATION TECHNOLOGIES EXPAND OPPORTUNITIES FOR CYBER-ESPIONAGE,0
+lithuania_2020_NationalThreatAssessment,328,Malicious activity in Lithuanian cyberspace remains high.,0
+lithuania_2020_NationalThreatAssessment,329,"Russia, China and other countries gather technical intelligence on Lithuanian information systems.",0
+lithuania_2020_NationalThreatAssessment,330,They seek to collect information on vulnerabilities of Lithuanian individual and corporate user systems that can be used for hacking and spying.,0
+lithuania_2020_NationalThreatAssessment,331,There are attempts to gain access to critical infrastructure and private sector information systems and use it for espionage.,0
+lithuania_2020_NationalThreatAssessment,332,The biggest threat to the security of Lithuanian information systems and the information stored in them is the cyber espionage of Russian intelligence agencies.,0
+lithuania_2020_NationalThreatAssessment,333,"It is conducted, for example, by the GRU group Sofacy / APT28 and the FSB group Agent.btz / Snake.",0
+lithuania_2020_NationalThreatAssessment,334,The fifth generation (5G) communication technology which will enable a much larger number of devices to connect to the Internet and allow new sectors to manage systems via the Internet may become a new risk factor for the national security.,0
+lithuania_2020_NationalThreatAssessment,335,"5G should contribute to the economy, innovation, and technological progress in medicine, transport and other areas.",0
+lithuania_2020_NationalThreatAssessment,336,"However, the 5G-enabled critical systems will become potential targets for cyber attacks.",0
+lithuania_2020_NationalThreatAssessment,337,Such attacks will be able to intercept information previously unavailable on the Internet and to disrupt newly created critical infrastructure.,0
+lithuania_2020_NationalThreatAssessment,338,Sectors that are new to connecting their systems online may not have the necessary experience and knowledge to deal with emerging threats.,0
+lithuania_2020_NationalThreatAssessment,339,"While the convenience and speed of 5G technology is widely recognized as an offset for its drawbacks, putting its benefits above security could pose risks to the security of personal data and critical infrastructure.",0
+lithuania_2020_NationalThreatAssessment,340,"Another new and particularly dangerous risk factor is supply chain violations when a selected target is not attacked directly, but through its supplier networks, IT products or services.",0
+lithuania_2020_NationalThreatAssessment,341,"While the common cyberattacks are usually carried out by third-party hackers, trustworthiness of providers remains crucial for protection of sensitive data and the integrity of the information systems.",0
+lithuania_2020_NationalThreatAssessment,342,"Evaluation of a provider should not only encompass potential links with well-known hackers, their groupings or hostile intelligence services, but also the assurance that it is able to ensure security of their products.",0
+lithuania_2020_NationalThreatAssessment,343,"Vulnerabilities found in both hardware and software components of information systems allow hackers to perform malicious activities against these systems, disrupt them, and exfiltrate information stored on them.",0
+lithuania_2020_NationalThreatAssessment,344,"Although so far the damage caused by similar attacks in Lithuania has been relatively insignificant, due to the global nature of these operations it is possible that in the long term the impact of these attacks on Lithuanian private companies and critical infrastructure will increase USE OF THE SUPPLY CHAIN ATTACK METHOD",0
+lithuania_2020_NationalThreatAssessment,345,- Since 2016 the cyber grouping APT10 conducted operation Cloud Hopper which attacked IT service companies remotely controlling the IT infrastructure of businesses and government agencies.,0
+lithuania_2020_NationalThreatAssessment,346,Through these companies APT10 sought to penetrate the information systems of their end targets customers of those IT companies.,0
+lithuania_2020_NationalThreatAssessment,347,One of the targets of this operation was a foreign-owned enterprise operating in Lithuania.,0
+lithuania_2020_NationalThreatAssessment,348,"According to the U.S. Department of Justice, Chinese state authorities were linked to this operation.",0
+lithuania_2020_NationalThreatAssessment,349,- In the 2017 NotPetya ransomware attacks linked to Russian intelligence services the malware entered the victims' information systems through an accounting software used to access the Ukrainian tax system.,0
+lithuania_2020_NationalThreatAssessment,350,"The malware encrypted systems data, the loss of which not only affected Ukrainian state and private organizations, but also spread to other countries.",0
+lithuania_2020_NationalThreatAssessment,351,"Although NotPetya virus affected only a few dozen companies in Lithuania, the impact of the attack worldwide was massive, with damage estimated at hundreds of millions of euros.",0
+lithuania_2020_NationalThreatAssessment,352,A simplified example of a supply chain attack,0
+lithuania_2020_NationalThreatAssessment,353,PROTECTION OF CONSTITUTIONAL ORDER RUSSIA FACES UNFAVOURABLE CONDITIONS TO SEEK POLITICAL INFLUENCE IN LITHUANIA,0
+lithuania_2020_NationalThreatAssessment,354,Russia's military aggression in Ukraine and its exposed attempts to meddle in foreign elections mobilized international community.,0
+lithuania_2020_NationalThreatAssessment,355,The increased awareness of decision-makers and the public of the threats posed by the Kremlin has considerably reduced its ability to influence Lithuanian political system.,0
+lithuania_2020_NationalThreatAssessment,356,"Conditions to impact on strategic political decisions are limited, but Russia does not abandon its objective to interfere with Lithuania's domestic political processes.",0
+lithuania_2020_NationalThreatAssessment,357,"Russia monitored the 2019 elections and other political processes in Lithuania, however there were no large-scale attempts to influence their outcome or manipulate public opinion.",0
+lithuania_2020_NationalThreatAssessment,358,"During the election campaign Russian propagandists did not focus on campaigning for any particular candidate, but rather ran slander campaigns against Lithuanian politicians who were most critical of actions of Russian authorities RUSSIA USES INTERNATIONAL EVENTS TO LOOK FOR INDIVIDUALS WHO CAN REPRESENT ITS INTERESTS",0
+lithuania_2020_NationalThreatAssessment,359,In order to reduce its international isolation and to pursue its strategic foreign and domestic policy goals the Kremlin is interested in developing ties with decision-makers at all levels of government.,0
+lithuania_2020_NationalThreatAssessment,360,International events organized by Russia provide ample opportunities to recruit their participants and engage them in a process of non-transparent lobbying of Russian interests.,0
+lithuania_2020_NationalThreatAssessment,361,"Lithuanian politicians and public figures also receive invitations to attend conferences and forums on social and political issues, including those organized in Crimea.",0
+lithuania_2020_NationalThreatAssessment,362,The events on the peninsula are aimed at justifying and consolidating its annexation.,0
+lithuania_2020_NationalThreatAssessment,363,For several consecutive years certain Lithuanian political figures have been invited to attend the International Yalta Economic Forum in Crimea.,0
+lithuania_2020_NationalThreatAssessment,364,"Since 2015, the annual forum has been organized by the Crimean Council of Ministers and the Foundation of the International Yalta Economic Forum, and sponsored by the Russian Presidential Administration.",0
+lithuania_2020_NationalThreatAssessment,365,The organizing committee of the event is led by the Russia-appointed head of the annexed Crimea Sergei Aksionov.,0
+lithuania_2020_NationalThreatAssessment,366,"The Livadia Forum, another large-scale event in Crimea to which leaders of foreign non-governmental organizations are invited, is an integral part of the international slavic festival 'The Great Russian Word', organized in Crimea since 2015.",0
+lithuania_2020_NationalThreatAssessment,367,The Kremlin organizes international events looking for individuals who can represent its interests,0
+lithuania_2020_NationalThreatAssessment,368,The Kremlin covers all travel expenses for individuals attending such events.,0
+lithuania_2020_NationalThreatAssessment,369,Representatives of the Russian authorities show exclusive attention to foreign guests and seek to establish and maintain contacts.,0
+lithuania_2020_NationalThreatAssessment,370,"Therefore, very often those who attend the event for the first time later receive similar invitations to other not necessary related events.",0
+lithuania_2020_NationalThreatAssessment,371,By organizing events that correspond to its agenda Russia seeks to create a fiction of international solidarity and neutrality.,0
+lithuania_2020_NationalThreatAssessment,372,Russia presents the participation of politicians and other public figures from foreign countries in such events as alleged evidence of strong international support for the Kremlin's policies.,0
+lithuania_2020_NationalThreatAssessment,373,"In some cases attempts are made to conceal the Kremlin's links to such events or their participants' links to the Kremlin, especially when it concerns international organizations.",0
+lithuania_2020_NationalThreatAssessment,374,"For instance, the Kremlin exploits OSCE events to 'defend' the rights of allegedly persecuted Russian speakers in the Baltic States and elsewhere.",0
+lithuania_2020_NationalThreatAssessment,375,In these venues individuals acting on behalf of the Russian interests often take the opportunity to disseminate false information and further Russia's agenda.,0
+lithuania_2020_NationalThreatAssessment,376,INFORMATION SECURITY,0
+lithuania_2020_NationalThreatAssessment,377,Rubaltic.ru distributed a propaganda publication on alleged political persecution in the Baltic States,0
+lithuania_2020_NationalThreatAssessment,378,THE BALTICS' POLITICAL REPRESSIONS,0
+lithuania_2020_NationalThreatAssessment,379,"The Punitive Justice System of Lithuania, Latvia and Estonia Chapter 1 Lies about the 13th of January: The Ones Truly Responsible for the Mass Murder of 1991 in Lithuania",0
+lithuania_2020_NationalThreatAssessment,380,"The clashes on the night between the 12 and 13 of January in Vilnius were not just the turning point of Lithuania's recent history, but also an important link in the tragic events in the wake of the collapse of the Soviet Union.",0
+lithuania_2020_NationalThreatAssessment,381,"Clearly, the Baltics had a special role to play in these processes.",0
+lithuania_2020_NationalThreatAssessment,382,The Perestrokia course gave wings to the national elites of the Soviet Republics fostered by Moscow.,0
+lithuania_2020_NationalThreatAssessment,383,"In the late 1980s, these elites clearly saw the opportunity to distance themselves from the Union center.",0
+lithuania_2020_NationalThreatAssessment,384,"This trend could be easily seen in Lithuania: in order to hasten their split with Moscow and amass all of the power in their hunds, the newfangled ""democratic"" leaders were ready (or rather passionately wanted!)",0
+lithuania_2020_NationalThreatAssessment,385,to spll the blood of their computrions.,0
+lithuania_2020_NationalThreatAssessment,386,Photo: tax.ru RUSSIA USES PROPAGANDA TO DISCREDIT LEGAL PROCESSES IN LITHUANIA,0
+lithuania_2020_NationalThreatAssessment,387,"The Kremlin uses information policy as an instrument of influence against foreign countries, including Lithuania.",0
+lithuania_2020_NationalThreatAssessment,388,Russia's information policy is coordinated at the highest level and is implemented through targeted dissemination of propaganda and disinformation.,0
+lithuania_2020_NationalThreatAssessment,389,The Kremlin's propaganda creates images that portray Russia as a better and more credible alternative to the 'failing West'.,0
+lithuania_2020_NationalThreatAssessment,390,It presents allegedly 'alternative opinions' and concurrently aims to sow distrust in information unfavourable to the Kremlin by immediately providing a number of 'alternative' but false versions of the event.,0
+lithuania_2020_NationalThreatAssessment,391,"One of the main goals of Russia's information policy is to disparage Lithuania's statehood and to discredit anti-Soviet resistance (for example, the June 1941 uprising, Anti-Soviet Armed Resistance Movement, dissident movement, etc.).",0
+lithuania_2020_NationalThreatAssessment,392,"Therefore, in 2019, the masterminds of the Kremlin's propaganda spared no effort to discredit the January 1991 attempted coup case and pre-trail investigations on espionage in favour of Russia.",0
+lithuania_2020_NationalThreatAssessment,393,"To that end they created and disseminated propagandistic narrative about alleged ""politically motivated persecution and fabricated political cases in Lithuania"", which was supposed to justify the Kremlin's policy.",0
+lithuania_2020_NationalThreatAssessment,394,The propaganda campaign based on this narrative intensified after the Vilnius Regional Court announced its ruling in the January 1991 coup case.,0
+lithuania_2020_NationalThreatAssessment,395,"At the time of the announcement, representatives of the pro-Kremlin media came to Lithuania with the purpose to produce propagandistic coverages.",0
+lithuania_2020_NationalThreatAssessment,396,In their comments on the court ruling Russian officials emphasized allegedly politicized trial and denied the validity of the ruling.,0
+lithuania_2020_NationalThreatAssessment,397,Propagandists sought to convince foreign and domestic audiences that those convicted or detained in the January 1991 coup case and in the case concerning espionage in favour of Russia were political prisoners.,0
+lithuania_2020_NationalThreatAssessment,398,They used different means to spread this propagandistic narrative.,0
+lithuania_2020_NationalThreatAssessment,399,Individuals holding radical attitudes and acting on behalf of the Kremlin organized propaganda events in Lithuania and abroad in support of 'political prisoners' in Lithuania.,0
+lithuania_2020_NationalThreatAssessment,400,"Petitions, articles and videos against alleged political persecution were actively circulated online, particularly on the most popular social networks.",0
+lithuania_2020_NationalThreatAssessment,401,RUSSIA'S RESPONSE TO THE 13 JANUARY 1991 CASE,0
+lithuania_2020_NationalThreatAssessment,402,Criminal prosecution is one of the instruments used by the Kremlin to control Russia's political and economic processes.,0
+lithuania_2020_NationalThreatAssessment,403,Opponents of the regime are prosecuted both directly for their activities and based on fabricated criminal charges.,0
+lithuania_2020_NationalThreatAssessment,404,"In addition, criminal pre-trial investigations are initiated as blackmail on individuals to stop their activities, to transfer assets, or to fulfill other demands.",0
+lithuania_2020_NationalThreatAssessment,405,In case of compliance charges are usually dropped.,0
+lithuania_2020_NationalThreatAssessment,406,Russia started to use this method in its foreign relations.,0
+lithuania_2020_NationalThreatAssessment,407,"In 2018, the Russian Investigation Committee launched a pre-trial investigation against Lithuanian officials who investigated the January 1991 coup case and judges who heard and decided it.",0
+lithuania_2020_NationalThreatAssessment,408,They are accused of illegal persecution of Russian citizens,0
+lithuania_2020_NationalThreatAssessment,409,"Russia publicly announced the launch of the pre-trial investigation in early 2019, before the announcement of the ruling in the January 1991 coup case in Lithuania.",0
+lithuania_2020_NationalThreatAssessment,410,The Investigative Committee published a propaganda video titled 'Lithuanian Justice' on their official YouTube channel.,0
+lithuania_2020_NationalThreatAssessment,411,Defendants of the January 1991 coup case living in Russia and Belarus speak in the video.,0
+lithuania_2020_NationalThreatAssessment,412,"Russia was thus seeking to influence the decision of the Lithuanian court by indirectly threatening the judges with the actions of Russian law enforcement, in particular to launch international prosecution.",0
+lithuania_2020_NationalThreatAssessment,413,"Russia has not yet taken actions against the citizens of the Republic of Lithuania, but the investigation of the case gives Russia the opportunity to put pressure on Lithuania and on the Lithuanian citizens involved in the January 1991 coup case proceedings, as well as to assert its interpretation of the January 1991 events.",0
+lithuania_2020_NationalThreatAssessment,414,"Following Lithuania's restoration of independence in March 1990, in January 1991 the Soviet Union tried to suppress it by sending armed forces and the KGB special units to seize government and other public buildings.",0
+lithuania_2020_NationalThreatAssessment,415,The ensuing clashes in Vilnius between the soviet forces and peaceful civilians resulted in 14 civilian casualties.,0
+lithuania_2020_NationalThreatAssessment,416,"In 2019, 67 former soviet officers were convicted for war crimes and crimes against humanity, most of them in absentia.",0
+lithuania_2020_NationalThreatAssessment,417,"Russia denies the soviet occupation of Lithuania, holds the actions of soviet military in Lithuania legitimate, and considers the trial in Lithuania over January 1991 events harmful to Russian interests.",0
+lithuania_2020_NationalThreatAssessment,418,The dissemination of Kremlin propaganda was accompanied by intimidation aimed at influencing investigators and judges in these cases.,0
+lithuania_2020_NationalThreatAssessment,419,Russian officials have unequivocally and publicly stated that they will respond to the court ruling in the January 1991 coup case.,0
+lithuania_2020_NationalThreatAssessment,420,Russia sought to discredit legal proceedings in Lithuania in the eyes of the international community.,0
+lithuania_2020_NationalThreatAssessment,421,"On 20 February 2019, rubaltic.ru, a Russian online propaganda outlet, announced its so called investigation on political repressions in the Baltic States in the European Parliament.",0
+lithuania_2020_NationalThreatAssessment,422,Most of it was devoted to the January 1991 coup case.,0
+lithuania_2020_NationalThreatAssessment,423,"Later, Russian GONGOs supporting Kremlin's aggressive foreign and domestic policies addressed the OSCE urging it to draw attention to the alleged political persecution in Lithuania.",0
+lithuania_2020_NationalThreatAssessment,424,CYBER-ENABLED INFORMATION OPERATIONS AGAINST LITHUANIA,0
+lithuania_2020_NationalThreatAssessment,425,Most cyber-enabled information operations target national defence system.,0
+lithuania_2020_NationalThreatAssessment,426,"These attacks have the aim of polarizing society, discrediting the Lithuanian armed forces and Allies, and diminishing trust in state institutions.",0
+lithuania_2020_NationalThreatAssessment,427,"On average, 4 to 5 incidents of this type are identified in Lithuania every year.",0
+lithuania_2020_NationalThreatAssessment,428,Creators of fake stories strive to be more compelling and sparsely use techniques that failed in the past.,0
+lithuania_2020_NationalThreatAssessment,429,"The new attacks differ in quality from the ones in previous years – stories are more often based on real events, messages are more widely spread in foreign media, new institutions and social groups are involved, which facilitates the spread of the disinformation.",0
+lithuania_2020_NationalThreatAssessment,430,Publicly available information about current events in the country as well as contacts of civil servants and media are actively used.,0
+lithuania_2020_NationalThreatAssessment,431,"However, these efforts do not bring desirable results as dissemination of fake stories is low and does not generate much interest.",0
+lithuania_2020_NationalThreatAssessment,432,It is highly likely that the targets of the attacks will not change significantly in 2020.,0
+lithuania_2020_NationalThreatAssessment,433,"In the near term, entities in Lithuania and abroad will contribute to organization of cyber-enabled information operations or dissemination of fake information.",0
+lithuania_2020_NationalThreatAssessment,434,"Topical issues, for example, environment protection, will be used to provoke a negative public sentiment.",0
+lithuania_2020_NationalThreatAssessment,435,"As long as unavailable to a wide range of users, the advanced technologies (Internet of things, artificial intelligence, deep fake) contribute to evolution, but not revolution of information manipulation.",0
+lithuania_2020_NationalThreatAssessment,436,"A critical approach to information, self-restraint in sharing sensations, and the security of information networks are among the most effective ways to increase resilience to various forms of manipulation.",0
+lithuania_2020_NationalThreatAssessment,437,POTENTIAL TARGETS OF CYBER-ENABLED INFORMATION OPERATIONS IN 2020,0
+lithuania_2020_NationalThreatAssessment,438,- Lithuanian Armed Forces' capabilities (upgrades and funding) -,0
+lithuania_2020_NationalThreatAssessment,439,Allied forces in Lithuania,0
+lithuania_2020_NationalThreatAssessment,440,Lithuania responsible for desecrating Jewish cemeteries in,0
+lithuania_2020_NationalThreatAssessment,441,■ International exercise Defender 2020,0
+lithuania_2020_NationalThreatAssessment,442,KREMLIN AGGRESSIVELY RESPONDS TO RESTRICTIONS ON THE RUSSIAN HISTORY POLICY PROJECTS THAT SERVES THE SPREAD OF KREMLIN'S IDEOLOGY,0
+lithuania_2020_NationalThreatAssessment,443,"The most important goal of Russian history policy in Lithuania is to form consistently an exceptionally positive image of the Soviet influence on Lithuania's development, while simultaneously denying the occupation and annexation of Lithuania.",0
+lithuania_2020_NationalThreatAssessment,444,Such a goal is based on the Kremlin's geopolitical outlook in which the Baltic States have always belonged to Russia's sphere of influence and therefore cannot be independent states.,0
+lithuania_2020_NationalThreatAssessment,445,The alleged positive soviet influence on the development of Lithuania is embedded in the propaganda narrative of the Great Patriotic War which is pivotal in the Russian history policy.,0
+lithuania_2020_NationalThreatAssessment,446,In attempts to shape and disseminate this narrative the Kremlin makes extensive use of the soviet memorial sites in formerly occupied territories.,0
+lithuania_2020_NationalThreatAssessment,447,The Kremlin finances the maintenance of soviet soldiers' cemeteries and the restoration of military monuments and other memorial sites.,0
+lithuania_2020_NationalThreatAssessment,448,Russia also provides funding for events that underpin its history policy and are often organized at these sites.,0
+lithuania_2020_NationalThreatAssessment,449,Any attempts to challenge the Kremlin's ideologically-charged history policy is met with intimidation and aggressive response.,0
+lithuania_2020_NationalThreatAssessment,450,"For instance, Russian diplomats threatened Lithuanian municipal officials who refused to bypass national regulations on the use of soviet symbols while restoring soviet memorial sites.",0
+lithuania_2020_NationalThreatAssessment,451,RUSSIA WILL COMMEMORATE THE 75<sup>TH</sup> ANNIVERSARY OF THE VICTORY DAY,0
+lithuania_2020_NationalThreatAssessment,452,Russia portrays the second Soviet occupation which began in the summer of 1944 with the entry of the soviet armed forces into Lithuanian territory as 'liberation from fascism'.,0
+lithuania_2020_NationalThreatAssessment,453,"In 2019, activists coordinated by Russian diplomats organized events dedicated to the 75<sup>th</sup> anniversary of the liberation of Kaunas and Vilnius in Lithuania.",0
+lithuania_2020_NationalThreatAssessment,454,"In 2019, the Russian Ministry of Defence also launched a series of 17 events to commemorate the 'liberation' of other Eastern European cities.",0
+lithuania_2020_NationalThreatAssessment,455,"In 2020, Russia will commemorate the 75<sup>th</sup> anniversary of the Victory Day which will contain many propaganda events.",0
+lithuania_2020_NationalThreatAssessment,456,The Kremlin is interested that such events fulfill the objectives of Russian history policy and reach out to the international community.,0
+lithuania_2020_NationalThreatAssessment,457,"Not only the Russian state institutions, including the intelligence services or the regime-controlled media, are used for this purpose, but also international cooperation formats.",0
+lithuania_2020_NationalThreatAssessment,458,It is highly likely that Russia will seek to attract multiple dignitaries and state officials from abroad to attend these events.,0
+lithuania_2020_NationalThreatAssessment,459,"In denial of the soviet occupation, an event dedicated to the 75<sup>th</sup> Anniversary of the liberation of Vilnius took place in 2019 in Moscow ITAR-TASS / Scanpix",0
+lithuania_2020_NationalThreatAssessment,460,"The Kremlin is also in denial of those historical facts that attest to executions, imprisonments, and deportations perpetrated by the soviet authorities.",0
+lithuania_2020_NationalThreatAssessment,461,The Kremlin restricts initiatives of Lithuanian non-governmental organizations and individuals to commemorate these events and pay respect to their compatriots who perished.,0
+lithuania_2020_NationalThreatAssessment,462,"For the second consecutive year, Russia did not issue visas to participants of the 'Mission to Siberia' who were planning to take care of the graves of Soviet repression victims.",0
+lithuania_2020_NationalThreatAssessment,463,"Russian officials also detained, interrogated, intimidated, and later fined Lithuanians in Russia, Perm region, who were taking care of the graves of Lithuanian and Polish deportees.",0
+lithuania_2020_NationalThreatAssessment,464,"In 2019, the Russian Ministry of Defence initiated a draft law and amendments to the Russian Criminal Code, introducing sanctions and criminal liability for those responsible for the destruction of Russian 'combat glory' sites abroad.",0
+lithuania_2020_NationalThreatAssessment,465,"The draft law provides for the establishment of a special list of foreign nationals who have been involved in the destruction, damage or desecration of monuments, publicly agitated to do so or made decisions to do so in the exercise of their administrative powers.",0
+lithuania_2020_NationalThreatAssessment,466,"Listed persons would be barred from entering Russia, any property and funds held in Russia would be seized, all real estate and investment transactions would be banned, and any legal entities owned by them would be suspended.",0
+lithuania_2020_NationalThreatAssessment,467,ECONOMIC AND ENERGY SECURITY,0
+lithuania_2020_NationalThreatAssessment,468,Scanpix Baltics THE RISK OF INCIDENTS AT THE BELARUSIAN NUCLEAR POWER PLANT IS INCREASING,0
+lithuania_2020_NationalThreatAssessment,469,Stakeholders and contractors of the Belarusian nuclear power plant (BelNPP) project in Astravyets continue to ignore international nuclear safety standards.,0
+lithuania_2020_NationalThreatAssessment,470,"In the beginning of 2019, the Meeting of the Parties to the Espoo Convention concluded that Belarus commenced the construction of the BelNPP without proper site selection procedures and environmental impact assessment.",0
+lithuania_2020_NationalThreatAssessment,471,Experts analysed the BelNPP stress test report and identified significant deficiencies.,0
+lithuania_2020_NationalThreatAssessment,472,"Although the Nuclear and Radiation Protection Department of the Belarusian Ministry of Emergency Situations has announced a plan to eliminate the deficiencies identified during the stress tests, the construction contractor, the company Atomstroyexport owned by Rosatom, has taken no real action.",0
+lithuania_2020_NationalThreatAssessment,473,Rosatom gives priority to the on-time schedule over the security of the BelNPP.,0
+lithuania_2020_NationalThreatAssessment,474,"At least since mid-2018, Belarusian authorities have been under pressure to allow the delivery of nuclear fuel, even though BelNPP's facilities have not been properly prepared.",0
+lithuania_2020_NationalThreatAssessment,475,Rosatom representatives flippantly consider the demands of the Belarusian authorities overseeing the construction and ignore the findings of Belarusian experts.,0
+lithuania_2020_NationalThreatAssessment,476,"Rosatom considers Gosatomnadzor, the Belarusian agency responsible for project oversight, as an incompetent institution that only impedes smooth construction of the BelNPP.",0
+lithuania_2020_NationalThreatAssessment,477,"Even when Belarusian experts took a tougher stance, Rosatom was reluctant to follow their recommendations.",0
+lithuania_2020_NationalThreatAssessment,478,"On the contrary, they made claims about allegedly delayed construction, putting pressure on Belarusian authorities and seeking political leverage.",0
+lithuania_2020_NationalThreatAssessment,479,"On the other hand, Gosatomnadzor lacks not only the competence (without the necessary experience its experts cannot manage without the assistance from the Russian agency Rostechnadzor), but also the will to properly supervise the work of Rosatom.",0
+lithuania_2020_NationalThreatAssessment,480,Gosatomnadzor often failed to ensure contractor's compliance with the requirements and decisions or recommendations of Belarusian experts.,0
+lithuania_2020_NationalThreatAssessment,481,During the implementation of the project the regulations for drafting documentation and licensing of equipment were constantly violated and the supply of adequate equipment for the BelNPP was not ensured.,0
+lithuania_2020_NationalThreatAssessment,482,Some equipment was not properly certified and in some places equipment parts were installed that did not conform to the project.,0
+lithuania_2020_NationalThreatAssessment,483,"Due to the rushed construction work, the negligent approach to nuclear safety, and the poor work ethics, numerous incidents in the BelNPP have occurred which could have a negative impact on its safe exploitation.",0
+lithuania_2020_NationalThreatAssessment,484,"The most significant incidents occurred in 2016, but incidents and violations continued in subsequent years, including in 2019.",0
+lithuania_2020_NationalThreatAssessment,485,"At the end of June 2019, workers' negligence caused a fire in Unit 1 of the BelNPP near the reactor building.",0
+lithuania_2020_NationalThreatAssessment,486,"Despite the fact that the Unit 1 is already in preparation for loading nuclear fuel, the Belarusian authorities have not provided information on the incident.",0
+lithuania_2020_NationalThreatAssessment,487,This fact shows that the situation in the BelNPP has not changed after the incidents in 2016 – information about the real situation in the BelNPP is concealed to avoid publicity.,0
+lithuania_2020_NationalThreatAssessment,488,"Therefore, it is highly likely that the information will be further withheld after commissioning the BelNPP.",0
+lithuania_2020_NationalThreatAssessment,489,"The approaching deadline for the launch of the BelNPP raises tensions between the Belarusian institutions, project stakeholders, and representatives of Rosatom– they all fear responsibility for potential incidents in the hastily-built BelNPP.",0
+lithuania_2020_NationalThreatAssessment,490,"In early July 2019, the construction manager of the BelNPP Dmitriy Romaniec, resigned.",0
+lithuania_2020_NationalThreatAssessment,491,He quitted and left Belarus in a very difficult period – at the start of major preparations for Unit 1.,0
+lithuania_2020_NationalThreatAssessment,492,"It is highly likely that his departure was not accidental – the former construction manager resigned avoiding responsibility for previous incidents, malfunctions, and further preparations for commissioning.",0
+lithuania_2020_NationalThreatAssessment,493,"Moreover, the Belarusian Investigation Committee had earlier opened a pre-trial investigation into incidents at the BelNPP construction site.",0
+lithuania_2020_NationalThreatAssessment,494,"Over the course of that investigation, several people working for Russian contractors were detained.",0
+lithuania_2020_NationalThreatAssessment,495,"However, due to Russian diplomatic pressure, the cases were terminated.",0
+lithuania_2020_NationalThreatAssessment,496,"In our assessment, Rosatom favours the approach to hide information about defects in the BelNPP project, as it fears for its international reputation as a reliable partner in nuclear power plant construction projects.",0
+lithuania_2020_NationalThreatAssessment,497,RUSSIAN ENERGY COMPANIES STRIVE TO SECURE THEIR INTERESTS IN LITHUANIA,0
+lithuania_2020_NationalThreatAssessment,498,"In 2019, Russian energy sector companies actively sought to maintain and strengthen their position in the Baltic States' energy market and paid close attention to strategic energy projects developed by Lithuania.",0
+lithuania_2020_NationalThreatAssessment,499,"Since the beginning of 2019, Russian energy company Novatek sought to enter the Lithuanian liquefied natural gas (LNG) market.",0
+lithuania_2020_NationalThreatAssessment,500,"The company's main business activity is the supply of LNG from Vysock, including to the Baltic States via the Klaipėda Terminal.",0
+lithuania_2020_NationalThreatAssessment,501,Novatek is able to offer low LNG prices only because of preferential conditions for LNG exports granted by the Russian government.,0
+lithuania_2020_NationalThreatAssessment,502,"Therefore, by increasing its trade turnover via Klaipėda Terminal Novatek is playing a part in Russia's long-term game to restore its dominant position in the regional gas market.",0
+lithuania_2020_NationalThreatAssessment,503,"Although Novatek presents itself as a private and one of the most transparent companies in Russia, there is no doubt that its strategy and goals are coordinated with Russia's top authorities.",0
+lithuania_2020_NationalThreatAssessment,504,"Gennady Tymchenko, a Russian oligarch belonging to Putin's entourage and one of the Novatek shareholders, is subject to US sanctions.",0
+lithuania_2020_NationalThreatAssessment,505,State-controlled company Gazprom also owns part of Novatek shares,0
+lithuania_2020_NationalThreatAssessment,506,"As Lithuania diversified its natural gas supply, Gazprom lost its position in the Lithuanian market and could no longer manipulate prices.",0
+lithuania_2020_NationalThreatAssessment,507,"In 2019, Gazprom refrained from making direct influence, but sought to strengthen its activities through loyal intermediaries – businessmen with connections to Gazprom and involved in gas trading schemes via companies registered in Lithuania and abroad.",0
+lithuania_2020_NationalThreatAssessment,508,Those intermediaries receive Gazprom privileges and thus can gain a competitive advantage.,0
+lithuania_2020_NationalThreatAssessment,509,In the hope of even more favourable terms they reward Gazprom with loyalty by coordinating their activities with Russian representatives and providing them up-to-date information on developments in the Baltic States' gas market.,0
+lithuania_2020_NationalThreatAssessment,510,"In August 2019, a company registered in Lithuania and involved in Gazprom trading schemes, organized an event – a gala concert which was attended by Ryazanov, the former Vice-President of the Board of Gazprom; Jemelianov, Deputy Chief for Trade with CIS and Baltic region of the International Business Department of Gazprom; and Oruzhev, a former Tymchenko's business partner.",0
+lithuania_2020_NationalThreatAssessment,511,"In 2019, the Russian energy holding Inter RAO UES (IRU) also tried to strengthen its position in the Baltic States.",0
+lithuania_2020_NationalThreatAssessment,512,"The holding is not only interested in maintaining its positions in the electricity trading markets, but also in influencing decisions concerning the synchronization of the Baltic power systems with the Continental European Network.",0
+lithuania_2020_NationalThreatAssessment,513,The IRU has an interest in maintaining and increasing the volume of electricity traded in the region.,0
+lithuania_2020_NationalThreatAssessment,514,IRU representatives also tried to establish contacts with representatives of the EU institutions hoping to win their favour.,0
+lithuania_2020_NationalThreatAssessment,515,INVESTORS WHO DO NOT CONFORM TO THE NATIONAL SECURITY INTERESTS TRY TO AVOID THE RESTRICTIONS IMPOSED ON THEM,0
+lithuania_2020_NationalThreatAssessment,516,The Law on the Protection of Objects of Importance to Ensuring National Security contains criteria for assessing the compliance of investors with the interests of national security.,0
+lithuania_2020_NationalThreatAssessment,517,"In most cases, investors are recognized as non-conforming with national security interests due to their risky relationships with entities of the third countries.",0
+lithuania_2020_NationalThreatAssessment,518,Entities not conforming to the criteria of national security take the following actions in order to avoid statutory restrictions on their activities:,0
+lithuania_2020_NationalThreatAssessment,519,"- Make fictitious share sale transactions with allegedly unrelated entities; - Use public relations to announce alleged withdrawals from business in third countries and / or sale of shares to allegedly unrelated entities; - Increase the number of shareholders hiding the actual beneficiaries through offshore structures, mutual funds, and management companies; - Investors' partners operating in third countries and posing a direct threat to national security change their legal entity names and company logos.",0
+lithuania_2020_NationalThreatAssessment,520,"In 2019, the largest flow of potential investors consisted of individuals seeking to invest in the financial and credit sector.",0
+lithuania_2020_NationalThreatAssessment,521,"There has been a growing interest from third-country investors in setting up financial technology, payment, and electronic money companies.",0
+lithuania_2020_NationalThreatAssessment,522,It turned out that a significant number of third-country nationals seeking to invest in the financial and credit sectors were simply testing their capabilities and safeguards applied to foreign investments.,0
+lithuania_2020_NationalThreatAssessment,523,Some investors immediately abandoned their investment plans after learning about an ongoing screening regarding their compliance with national security interests or following a negative decision by the Commission for Coordination of Protection of Objects of Importance to Ensuring National Security.,0
+lithuania_2020_NationalThreatAssessment,524,TERRORISM AND MIGRATION THE THREAT OF TERRORISM IN LITHUANIA IS LOW,0
+lithuania_2020_NationalThreatAssessment,525,The level of terrorist threat in Lithuania remains low.,0
+lithuania_2020_NationalThreatAssessment,526,"In 2019, no organized groups motivated by Islamist ideology with the intent and ability to plot terrorist acts have been identified.",0
+lithuania_2020_NationalThreatAssessment,527,The risk of international terrorism to Lithuania may originate from external factors related to the intentions of Islamist terrorist organizations and their supporters to carry out attacks against Western countries.,0
+lithuania_2020_NationalThreatAssessment,528,Lithuania is not a direct target for the terrorist organizations ISIL and Al Qaeda (AQ) or the extremists who support them.,0
+lithuania_2020_NationalThreatAssessment,529,"However, as an ally Lithuania supports international anti-terrorist coalitions, which may be sufficient to justify an attack.",0
+lithuania_2020_NationalThreatAssessment,530,"Supporters of extremist ideologies also take advantage of the freedom of movement within the Schengen area thus extremists may intend to use Lithuania for transit, hiding, and planning attacks against other countries.",0
+lithuania_2020_NationalThreatAssessment,531,"In foreign countries, especially those where terrorist organizations are active, Lithuanian citizens can become accidental victims of terrorist acts at tourist venues or other public spaces.",0
+lithuania_2020_NationalThreatAssessment,532,THE THREAT OF TERRORISM TO FUROPE REMAINS HIGH,0
+lithuania_2020_NationalThreatAssessment,533,"Since 2018, terrorist attacks by Islamists in the EU have been declining and this trend has continued in 2019, with five attacks perpetrated by lone extremists inspired by jihadist ideology in France, the Netherlands, and the United Kingdom.",0
+lithuania_2020_NationalThreatAssessment,534,"Other attacks planned by extremists, including potentially highly dangerous ones, were prevented.",0
+lithuania_2020_NationalThreatAssessment,535,In most of these cases extremists autonomously planned and funded the attacks.,0
+lithuania_2020_NationalThreatAssessment,536,Efforts of the EU member states' law enforcement and intelligence agencies to strengthen prevention and counter-terrorism measures made a positive impact on the security situation in Europe.,0
+lithuania_2020_NationalThreatAssessment,537,"However, the threat of international terrorism to the EU member states remains high.",0
+lithuania_2020_NationalThreatAssessment,538,Reuters / Scanpix,0
+lithuania_2020_NationalThreatAssessment,539,The death of ISIL commander Abu Bakr Al Baghdadi in October 2019 during a US special operation was a major symbolic blow to ISIL.,0
+lithuania_2020_NationalThreatAssessment,540,"For the past 5 years, he has been the most prominent leader of the 'Holy War', having managed to establish the 'Islamic Caliphate' for a short time.",0
+lithuania_2020_NationalThreatAssessment,541,"In the near term, his death could trigger a jihadist movement to react vengefully, including in Western countries.",0
+lithuania_2020_NationalThreatAssessment,542,Chances of the most influential global jihadist groups ISIL and AQ to carry out coordinated terrorist acts against the EU member states have diminished in recent years.,0
+lithuania_2020_NationalThreatAssessment,543,Home-grown individuals who were radicalized and inspired by these terrorist organizations pose the main threat to the EU member states.,0
+lithuania_2020_NationalThreatAssessment,544,ISIL's ideology remains the major source of inspiration for extremists.,0
+lithuania_2020_NationalThreatAssessment,545,"It is highly likely that this inspiration has rooted for a long time online, so its impact on extremists in the EU and in other parts of the world will remain viable in the long term.",0
+lithuania_2020_NationalThreatAssessment,546,"It is possible that in the near term, some foreign fighters and their relatives will try to return from Syria to Europe.",0
+lithuania_2020_NationalThreatAssessment,547,"This could negatively affect the security situation in the EU, as these radicalized individuals may be inclined to conduct terrorist attacks.",0
+lithuania_2020_NationalThreatAssessment,548,"In the short term, AQ could attempt to be more active in conducting terrorist attacks in the West in order to gain visibility and recognition as a leader of the global jihadist movement.",0
+lithuania_2020_NationalThreatAssessment,549,THERE IS A GROWING THREAT OF TERRORIST ATTACKS BY RIGHT-WING EXTREMISTS IN EUROPE,0
+lithuania_2020_NationalThreatAssessment,550,Over the last few years groups and individuals promoting right-wing extremist ideologies have become more active word-wide.,0
+lithuania_2020_NationalThreatAssessment,551,Proponents of these ideologies are perpetrating more terrorist attacks and ideologically motivated crimes.,0
+lithuania_2020_NationalThreatAssessment,552,Many attempts to commit such crimes are thwarted by intelligence or law enforcement agencies and do not gain greater public resonance.,0
+lithuania_2020_NationalThreatAssessment,553,"In 2018 and 2019, in Europe the number of individuals sympathizing to one of the most radical forms of neo-Nazism – the so-called 'Siege' ideology – increased.",0
+lithuania_2020_NationalThreatAssessment,554,"This trend increases the likelihood of terrorist attacks and other violent crimes, as 'Siege' supporters consider violence, terror, sabotage, and guerrilla warfare as the only means of achieving their goal of undermining the democratic order and establishing 'white supremacy'.",0
+lithuania_2020_NationalThreatAssessment,555,The tactics used by proponents of the 'Siege' ideology have many similarities to the methods used by ISIL.,0
+lithuania_2020_NationalThreatAssessment,556,It calls to conduct independent terrorist attacks and other acts of violence using the 'lone wolf' or 'lone cell' tactics.,0
+lithuania_2020_NationalThreatAssessment,557,Conspiracy methods and IT tools enabling anonymity are widely used.,0
+lithuania_2020_NationalThreatAssessment,558,"The list of potential targets of 'Siege' violence is very broad: and encompasses not only members of racial, ethnic or religious minorities, but also all those who do not propagate right-wing extremist ideologies.",0
+lithuania_2020_NationalThreatAssessment,559,THE RISK TO NATIONAL SECURITY POSED BY ILLEGAL MIGRATION,0
+lithuania_2020_NationalThreatAssessment,560,Monitoring illegal migration flow and identifying potential extremists remains a priority security task for countries hosting migrants.,0
+lithuania_2020_NationalThreatAssessment,561,"Although illegal migration flows to Europe have declined significantly over the last three years, the risks associated with this phenomenon remain.",0
+lithuania_2020_NationalThreatAssessment,562,Small part of foreign fighters fleeing conflict areas use illegal migration to make their way back.,0
+lithuania_2020_NationalThreatAssessment,563,"Persons associated with terrorist organizations, facilitators of extremist movements, and third-country nationals posing extremist threat to the EU countries are constantly seeking ways to enter the EU.",0
+lithuania_2020_NationalThreatAssessment,564,"They try to make use of various forms of migration, including fictitiously obtained visas, fake businesses, studies and marriages, forged documents, and fraudulent asylum seeking.",0
+lithuania_2020_NationalThreatAssessment,565,"In 2019, Lithuania continued to implement the asylum seeker resettlement program and Lithuanian intelligence screened 13 applicants – nationals of African countries – resettled from Italy and Malta.",0
+lithuania_2020_NationalThreatAssessment,566,One asylum seeker was denied the entry to Lithuania.,0
+lithuania_2020_NationalThreatAssessment,567,"So far, only seven asylum seekers of those screened have arrived to Lithuania, but have not been granted refugee status.",0
+lithuania_2020_NationalThreatAssessment,568,Illegal migration flows to European countries from the Middle East and North Africa decline for the fourth consecutive year.,0
+lithuania_2020_NationalThreatAssessment,569,"By 1 December 2019, more than 117,000 illegal migrants had arrived in Europe (in 2018, over 132,000; in 2017, over 189,000).",0
+lithuania_2020_NationalThreatAssessment,570,"The main entry route for illegal migrants in 2019 was the eastern Mediterranean route from Turkey (more than 73,000).",0
+lithuania_2020_NationalThreatAssessment,571,"More than 14,000 illegal migrants took advantage of the central Mediterranean route to Italy and Malta.",0
+lithuania_2020_NationalThreatAssessment,572,"More than 30,000 illegal migrants used the western Mediterranean route and arrived in Spain.",0
+lithuania_2020_NationalThreatAssessment,573,"In 2019, in Lithuania the number of asylum seekers, mostly women with minor children, from Tajikistan and Russian Federation (North Caucasus origin), increased significantly.",0
+lithuania_2020_NationalThreatAssessment,574,"Arriving from Belarus territory, some of them used Lithuania as a transit country and did not wait for decisions in their asylum cases, secretly leaving the Foreigners' Registration Centre and departing to other European countries.",0
+lithuania_2020_NationalThreatAssessment,575,GLOBAL SECURITY,0
+lithuania_2020_NationalThreatAssessment,576,Russia is expanding its cooperation with African states AFP / Scanpix RUSSIA SEEKS TO MEET ITS GLOBAL AMBITIONS,0
+lithuania_2020_NationalThreatAssessment,577,AT THE LOWEST COST,0
+lithuania_2020_NationalThreatAssessment,578,Russia seeks to expand its influence in almost every region of the world in order to regain its status as a global power.,0
+lithuania_2020_NationalThreatAssessment,579,"Although Russia increasingly expands its activity into the global arena, the Commonwealth of Independent States (CIS) has remained its key area of influence.",0
+lithuania_2020_NationalThreatAssessment,580,The Kremlin seeks to halt Ukraine's rapprochement with the West and return it to the Russian sphere of influence.,0
+lithuania_2020_NationalThreatAssessment,581,"Russia is trying to realize this strategic goal by putting pressure on Ukraine to recognize special status to the de facto Russia-occupied areas of Donetsk and Luhansk, to negotiate directly with representatives of the so-called 'republics' and thereby legitimizing them.",0
+lithuania_2020_NationalThreatAssessment,582,A near-term breakthrough in the settlement of the Donbass conflict is unlikely.,0
+lithuania_2020_NationalThreatAssessment,583,There are no indications that Moscow would be ready to withdraw its-controlled troops and hand over border control to Ukraine.,0
+lithuania_2020_NationalThreatAssessment,584,"In Moldova, Russia remains an active participant in the domestic political process, seeing it as an opportunity to pursue its long-term interest to halt Moldova's European integration.",0
+lithuania_2020_NationalThreatAssessment,585,"In the short term, the Transnistrian conflict is unlikely to break the deadlock as there is no consensus on reintegration.",0
+lithuania_2020_NationalThreatAssessment,586,"Russian armed forces sustain constant tension in Georgia – at the administrative borders with the occupied Abkhazia and South Ossetia – and at the political level, Moscow blocks direct contacts between Tbilisi and the leaderships of the occupied regions.",0
+lithuania_2020_NationalThreatAssessment,587,"Moscow purposefully pursues gradual integration of the occupied regions, but there is no indication that Russia will formally incorporate them.",0
+lithuania_2020_NationalThreatAssessment,588,"In the short term, it will be more beneficial for Russia to maintain status quo thereby preserving an important leverage.",0
+lithuania_2020_NationalThreatAssessment,589,"In the Middle East, North Africa and South America, Russia pursues a low-cost strategy, seizing every opportunity to expand its influence.",0
+lithuania_2020_NationalThreatAssessment,590,"Moscow is well on its way to developing contacts with all – even conflicting – Middle East states, taking a seemingly neutral stance.",0
+lithuania_2020_NationalThreatAssessment,591,"For example, the Kremlin refused to blame Iran for attacks on Saudi Arabia's oil infrastructure, but offered to sell Riyadh Russian air defence systems.",0
+lithuania_2020_NationalThreatAssessment,592,Moscow has also been balancing among conflicting groups in Libya and Yemen.,0
+lithuania_2020_NationalThreatAssessment,593,RUSSIAN MILITARY POWER PROJECTION Russian military base/facility Short-notice access to use the infrastructure Conflicts exploited by Russia Russian Armed Forces abroad Private military companies abroad Combined military training with Russia (2019),0
+lithuania_2020_NationalThreatAssessment,594,Particularly beneficial to Russia is the power vacuum in Syria that emerged from the diminishing role of the West.,0
+lithuania_2020_NationalThreatAssessment,595,Russia took advantage of the withdrawal of US forces from the Kurdish territories and signed an agreement with Turkey on control of the Syrian border area.,0
+lithuania_2020_NationalThreatAssessment,596,"Using Ankara's disagreement with the US, Russia began supplying S-400 air defence systems to NATO member Turkey.",0
+lithuania_2020_NationalThreatAssessment,597,"Russia exploits unrest in Libya, Sudan, Mozambique, the Central African Republic and other countries and offers to 'export' the Syrian model – protection and support to authoritarian leaders in power.",0
+lithuania_2020_NationalThreatAssessment,598,"Russia is not only the largest supplier of arms to this continent, but also deepens political cooperation.",0
+lithuania_2020_NationalThreatAssessment,599,This gives Moscow access to the natural resources of the countries in the region and provides an opportunity to create the image of Russia as a reliable partner in fight against terrorism and a 'security provider'.,0
+lithuania_2020_NationalThreatAssessment,600,"In competition with the EU, Russia develops ties with Serbia.",0
+lithuania_2020_NationalThreatAssessment,601,"To Venezuela, Russia sends military specialists and mercenaries of private military companies, not officially recognized, but controlled by the Kremlin.",0
+lithuania_2020_NationalThreatAssessment,602,"In the Arctic, Russia consolidates its economic and security interests.",0
+lithuania_2020_NationalThreatAssessment,603,Melting of polar ice opens up the Northern Sea Route – a strategic shipping lane that cuts the distance in half compared to a seaway through the Indian Ocean for Russian LNG vessels that need to travel from Arctic gas fields to Asian markets.,0
+lithuania_2020_NationalThreatAssessment,604,The Northern Sea Route is important to Russia for the export of energy resources to Asian consumers.,0
+lithuania_2020_NationalThreatAssessment,605,"Therefore, Russia seeks to impose legal restrictions on the navigation of foreign vessels along this route.",0
+lithuania_2020_NationalThreatAssessment,606,"Russia seeks to ensure its long-term military dominance in this strategic direction and strengthens its nuclear icebreaker forces, air and coastal defence systems, and nuclear capabilities.",0
+lithuania_2020_NationalThreatAssessment,607,THE FUTURE OF ARMS CONTROL AGREEMENTS HAS BECOME BLURRED,0
+lithuania_2020_NationalThreatAssessment,608,"On 2 August 2019, the Intermediate-Range Nuclear Forces (INF) Treaty expired.",0
+lithuania_2020_NationalThreatAssessment,609,An agreement signed in 1987 between the US and the Soviet Union prohibited the use of any mobile ground-based missiles capable of carrying nuclear or conventional warheads within 500 and 5500 km range.,0
+lithuania_2020_NationalThreatAssessment,610,The US has withdrawn from the Treaty due to Russia's noncompliance – its cruise missiles 9M729 are capable of ranges banned by the Treaty.,0
+lithuania_2020_NationalThreatAssessment,611,"However, Moscow tried to cast blame for the demise of the Treaty on Washington.",0
+lithuania_2020_NationalThreatAssessment,612,"Russian President proposed other parties to join a voluntary moratorium on the deployment of similar missiles in Europe, but the proposal came after Russia had already deployed the missiles in the European part of its territory.",0
+lithuania_2020_NationalThreatAssessment,613,"Russia is interested in new medium-range arms agreements, but only if they restrict the West and are tied to the use of nuclear weapons.",0
+lithuania_2020_NationalThreatAssessment,614,Russia seeks to involve other European countries in the negotiation of a new agreement.,0
+lithuania_2020_NationalThreatAssessment,615,"Although China's involvement in a similar arms control treaty would also correspond with Moscow's interests, such an agreement is highly unlikely.",0
+lithuania_2020_NationalThreatAssessment,616,"After demise of the INF, the only remaining international arms limitation agreement is the Strategic Arms Reduction Treaty (New START).",0
+lithuania_2020_NationalThreatAssessment,617,"The agreement signed between the US and Russia in 2010 will remain in effect until 2021, unless both parties agree to extend it for another five years, or to replace it by another treaty on control of strategic nuclear weapons.",0
+lithuania_2020_NationalThreatAssessment,618,"Even before the demise of the INF, Russia threatened not to renew this agreement.",0
+lithuania_2020_NationalThreatAssessment,619,"However, the New START is useful to Russia, as it allows to preserve its nuclear deterrence capabilities and prevent an arms race that would be too expensive for Russia.",0
+lithuania_2020_NationalThreatAssessment,620,CHINA'S QUEST FOR DOMINANCE WILL CHANGE THE GLOBAL SECURITY ENVIRONMENT,0
+lithuania_2020_NationalThreatAssessment,621,"In the long term, growing expansion of China's economic and political clout will lead to major changes in the security environment in EU and NATO members, as well as other regions of the world.",0
+lithuania_2020_NationalThreatAssessment,622,"Through technological development and economic leverage, China increases its geopolitical influence and creates preconditions for vulnerability of the states involved in its economic projects.",0
+lithuania_2020_NationalThreatAssessment,623,China's Belt and Road Initiative and other strategic development projects are aimed at achieving global economic dominance and technological advantage.,0
+lithuania_2020_NationalThreatAssessment,624,"State officials, state-owned and private companies, intelligence agencies and Chinese communities abroad are involved in this process.",0
+lithuania_2020_NationalThreatAssessment,625,"The active penetration of Chinese investments in foreign countries carries the risk of losing control over resources and infrastructure, market manipulation, and political influence.",0
+lithuania_2020_NationalThreatAssessment,626,"Through economic leverage, China seeks to exert pressure and secure political support from certain European countries on issues such as the independence of Taiwan and Tibet; meetings of top state officials with Dalai Lama; reform of the World Trade Organization granting China market economy status; issue of Xinjiang Uighurs; and Chinese presence in the South China Sea.",0
+lithuania_2020_NationalThreatAssessment,627,Rapid economic development also enables China to promote its political and social governance model abroad,0
+lithuania_2020_NationalThreatAssessment,628,"In August 2019, a wave of campaigns in support of Hong Kong and pro-Chinese counter-protests swept through the world and did not bypass Lithuania.",0
+lithuania_2020_NationalThreatAssessment,629,"On 23 August 2019, the Chinese Embassy in Lithuania organized a protest in Vilnius disrupting the rally in support of Hong Kong.",0
+lithuania_2020_NationalThreatAssessment,630,A majority of the participants in the pro-Chinese protest were members of the Association of Chinese Expatriates living in Lithuania.,0
+lithuania_2020_NationalThreatAssessment,631,The Chinese intelligence services also play their role in arranging and coordinating such protests.,0
+lithuania_2020_NationalThreatAssessment,632,"In the military sphere, China actively defends its strategic interests, participates in the United Nations missions, establishes military bases abroad, and rapidly develops military-industrial complex.",0
+lithuania_2020_NationalThreatAssessment,633,"In the long term, it will pave the way for the projection of military power around the world.",0
+lithuania_2020_NationalThreatAssessment,634,"In the short term, China will seek economic and technological dominance in strategic sectors.",0
+lithuania_2020_NationalThreatAssessment,635,"Due to partially overlapping strategic interests, China develops political and military cooperation with Russia and coordinates positions on certain international issues.",0
+lithuania_2020_NationalThreatAssessment,636,"Relations between Moscow and Beijing are fuelled by their aspirations to reduce the global influence of the West (especially the US), Russia's economic needs, and China's growing military ambitions.",0
+lithuania_2020_NationalThreatAssessment,637,"DESPITE THE EFFORTS OF THE INTERNATIONAL COMMUNITY, THE SITUATION IN THE CONFLICT REGIONS IS NOT IMPROVING",0
+lithuania_2020_NationalThreatAssessment,638,"By sending troops to international military operations and missions Lithuania contributes to conflict resolution in geographically remote regions of the world – Afghanistan, Mali and Iraq.",0
+lithuania_2020_NationalThreatAssessment,639,Prolonged conflicts in Syria and Libya also have a negative impact on the security of NATO and EU countries.,0
+lithuania_2020_NationalThreatAssessment,640,"Despite direct talks between the US and the Taliban in 2019, and a nearly achieved initial agreement, the situation in Afghanistan remains complicated.",0
+lithuania_2020_NationalThreatAssessment,641,"Taliban fighters conduct intensive attacks against Afghan security forces in various parts of the country and carry out attacks in the capital, Kabul.",0
+lithuania_2020_NationalThreatAssessment,642,The Taliban feels strong enough to continue hostilities and is currently not interested in negotiations with the Afghan Government.,0
+lithuania_2020_NationalThreatAssessment,643,"In the short term, the prospects for ceasefire and peace in the country are vague.",0
+lithuania_2020_NationalThreatAssessment,644,Threat of attacks on local and international forces remains significant.,0
+lithuania_2020_NationalThreatAssessment,645,"Despite foreign countries' efforts, the security situation in Mali continues to deteriorate.",0
+lithuania_2020_NationalThreatAssessment,646,"Government forces in the northern part of the country are weak, while former rebel groups retain their influence.",0
+lithuania_2020_NationalThreatAssessment,647,"In large uncontrolled areas, radical groups thrive.",0
+lithuania_2020_NationalThreatAssessment,648,They conduct attacks and expand the geography of their activities.,0
+lithuania_2020_NationalThreatAssessment,649,This leads to increased instability in Burkina Faso and in the western part of Niger.,0
+lithuania_2020_NationalThreatAssessment,650,"Successful expansion of radical groups is determined by their ability to establish themselves in local communities, exploit weaknesses of state institutions, poverty, and ethnic conflicts.",0
+lithuania_2020_NationalThreatAssessment,651,Radical groups publicly declare themselves to be defenders of a marginalized ethnic group thus attracting new members for rather pragmatic than ideological reasons.,0
+lithuania_2020_NationalThreatAssessment,652,The threat of terrorist attacks in the Sahel is likely to increase.,0
+lithuania_2020_NationalThreatAssessment,653,"At the end of 2019, Iraq was shaken by spontaneous protests against the country's government and the ruling elite.",0
+lithuania_2020_NationalThreatAssessment,654,Peaceful demonstrations quickly escalated into bloody clashes between protesters and security forces.,0
+lithuania_2020_NationalThreatAssessment,655,The government fails to get the situation under control as promises about reforms no longer satisfy protesters.,0
+lithuania_2020_NationalThreatAssessment,656,Prolonged unrest threatens the stability of the country and could be used by ISIL fighters.,0
+lithuania_2020_NationalThreatAssessment,657,"In Syria, fighting between the Damascus regime and rebel groups has largely calmed down.",0
+lithuania_2020_NationalThreatAssessment,658,"The situation of rebel groups, dominated by radical Islamists, is very difficult.",0
+lithuania_2020_NationalThreatAssessment,659,"They fail to effectively resist regime forces, therefore, in the near",0
+lithuania_2020_NationalThreatAssessment,660,"term, the end of hostilities between pro-government forces and militant opposition is highly likely.",0
+lithuania_2020_NationalThreatAssessment,661,Turkey conducted a military operation in Syria against the local Kurdish fighters.,0
+lithuania_2020_NationalThreatAssessment,662,"Following the Russian-Turkish deal, Kurdish fighters were obliged to leave the Turkish border area and the Syrian regime returned its troops to north-eastern Syria after more than seven years.",0
+lithuania_2020_NationalThreatAssessment,663,ISIL has lost its last controlled territories in Syria and all fighters have gone underground.,0
+lithuania_2020_NationalThreatAssessment,664,"Nevertheless, the group conducted terrorist attacks to show that it has not been defeated.",0
+lithuania_2020_NationalThreatAssessment,665,It is likely that ISIL will continue the intense terror campaign in Syria and Iraq striving to get stronger.,0
+lithuania_2020_NationalThreatAssessment,666,"In 2019, intensified military actions over control of the capital Tripoli further deteriorated situation in Libya.",0
+lithuania_2020_NationalThreatAssessment,667,Fighting factions are unlikely to come to an agreement.,0
+lithuania_2020_NationalThreatAssessment,668,"Driven by various political and economic interests, foreign assistance provided to some warring parties also sustains the conflict.",0
+lithuania_2020_NationalThreatAssessment,669,The international community does not have common approach towards the conflict and does not put pressure on the warring parties to resolve it.,0
+lithuania_2020_NationalThreatAssessment,670,It is unlikely that negotiations will resume and that a united government will be formed in 2020.,0
+lithuania_2020_NationalThreatAssessment,671,"The instability in Libya will remain a long-term challenge in the region as it poses security threats to neighbouring countries, impels migration, and creates enabling environment for radical groups to operate.",0
+lithuania_2020_NationalThreatAssessment,672,"After seven years, Syrian regime forces returned to the northern part of the country AFP / Scanpix NOTES",0
+lithuania_2020_NationalThreatAssessment,673,······································,0
+lithuania_2020_NationalThreatAssessment,674,······································,0
+lithuania_2020_NationalThreatAssessment,675,······,0
+lithuania_2020_NationalThreatAssessment,676,······································,0
+lithuania_2020_NationalThreatAssessment,677,•,0
+lithuania_2020_NationalThreatAssessment,678,•,0
+lithuania_2020_NationalThreatAssessment,679,•,0
+lithuania_2020_NationalThreatAssessment,680,•,0
+lithuania_2020_NationalThreatAssessment,681,Author and Editor: Second Investigation Department under the Ministry of National Defence and State Security Department of the Republic of Lithuania 17.01.2020.,0
+lithuania_2020_NationalThreatAssessment,682,Circulation: 1000 units.,0
+lithuania_2020_NationalThreatAssessment,683,"Order GL-10 Layout by the Publishing Section of the General Affairs Department of the Ministry of National Defence, Totorių str. 25, LT-01121 Vilnius.",0
+lithuania_2020_NationalThreatAssessment,684,"Printed by the Military Cartography Centre of the Lithuanian Armed Forces, Muitinės str., Domeikava, LT-54359 Kaunas District.",0
+lithuania_2020_NationalThreatAssessment,685,www.kam.lt,0
+lithuania_2020_NationalThreatAssessment,686,ISBN 978-609-412-187-6,0
+lithuania_2020_NationalThreatAssessment,687,"- © Ministry of National Defence Republic of Lithuania, 2020 - © State Security Department of the Republic of Lithuania, 2020",0

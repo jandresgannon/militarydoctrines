@@ -353,7 +353,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="unit-and-scope" class="level2">
 <h2 class="anchored" data-anchor-id="unit-and-scope">Unit and scope</h2>
-<p>One record is one document: a national security strategy, defense white paper, military doctrine, or related strategy document issued by a government (or the European Union) in a given year. The catalog currently holds 823 documents, of which 586 form the core corpus (see <code>keep</code> below).</p>
+<p>One record is one document: a national security strategy, defense white paper, military doctrine, or related strategy document issued by a government (or the European Union) in a given year. The catalog currently holds 893 documents, of which 641 form the core corpus (see <code>keep</code> below).</p>
 </section>
 <section id="file-naming" class="level2">
 <h2 class="anchored" data-anchor-id="file-naming">File naming</h2>
@@ -403,12 +403,16 @@ ul.task-list li input[type="checkbox"] {
 <td><code>type</code></td>
 <td>Issue-specific strategies: <code>cyber</code> or <code>terrorism</code>; blank for general strategy documents.</td>
 </tr>
+<tr class="even">
+<td><code>measure_status</code></td>
+<td>Whether the document enters the dyad-year measure: <code>english</code> (measured from its English text), <code>translated</code> (measured from an English machine translation), or <code>not_measured</code> (outside the core corpus, a second document for the same state and year, or in a language the pipeline does not translate).</td>
+</tr>
 </tbody>
 </table>
 </section>
 <section id="full-text-.txt" class="level2">
 <h2 class="anchored" data-anchor-id="full-text-.txt">Full text (<code>.txt</code>)</h2>
-<p>Text extracted from the PDF and saved as Markdown-flavored plain text. Documents with clean digital text were extracted with <a href="https://pymupdf.readthedocs.io/en/latest/pymupdf4llm/">pymupdf4llm</a>; scanned or difficult documents were processed with the OCR-based <a href="https://github.com/datalab-to/marker">Marker</a> pipeline. The text keeps headings, tables, and page furniture as extracted, so it can contain OCR errors, image placeholders such as <code>![](...)</code>, and running headers. Non-English documents are provided in their original language.</p>
+<p>Text extracted from the PDF and saved as Markdown-flavored plain text. <a href="https://pymupdf.readthedocs.io/en/latest/pymupdf4llm/">pymupdf4llm</a> reads the text embedded in a PDF; the OCR-based <a href="https://github.com/datalab-to/marker">Marker</a> pipeline reads documents with no usable embedded text and scanned documents whose embedded text came from the scanning software, which it OCRs afresh. For every document in the measure, this file is exactly the text the measure was computed from. The text keeps headings, tables, and page furniture as extracted, so it can contain OCR errors, image placeholders such as <code>![](...)</code>, and running headers. Non-English documents are provided in their original language; their English translations are in the next file.</p>
 </section>
 <section id="chunked-text-_chunks.csv" class="level2">
 <h2 class="anchored" data-anchor-id="chunked-text-_chunks.csv">Chunked text (<code>_chunks.csv</code>)</h2>
@@ -452,6 +456,48 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
+<section id="english-translation-_en.txt" class="level2">
+<h2 class="anchored" data-anchor-id="english-translation-_en.txt">English translation (<code>_en.txt</code>)</h2>
+<p>For each non-English document in the measure, the English machine translation the measure reads. Translations were made sentence by sentence with open neural translation models at fixed versions (OPUS-MT for most languages, NLLB for Kyrgyz), so they can be reproduced exactly; they are machine output and have not been edited. Documents published officially in English are never translated.</p>
+</section>
+<section id="sentences-_sentences.csv" class="level2">
+<h2 class="anchored" data-anchor-id="sentences-_sentences.csv">Sentences (<code>_sentences.csv</code>)</h2>
+<p>For each document in the measure, its English text (the original, or the translation) with Markdown removed and split into sentences by spaCy’s <code>en_core_web_sm</code> model, the sentence splitter the measure uses.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Variable</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>doc_name</code></td>
+<td>File stem.</td>
+</tr>
+<tr class="even">
+<td><code>sentence_number</code></td>
+<td>Position of the sentence in the document, starting at 1.</td>
+</tr>
+<tr class="odd">
+<td><code>sentence</code></td>
+<td>Sentence text, original case.</td>
+</tr>
+<tr class="even">
+<td><code>translated</code></td>
+<td><code>1</code> if the text is a machine translation.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="dyad-year-measure-nss_dyad_year_measure.csv" class="level2">
+<h2 class="anchored" data-anchor-id="dyad-year-measure-nss_dyad_year_measure.csv">Dyad-year measure (<code>nss_dyad_year_measure.csv</code>)</h2>
+<p>Salience and affinity, the two measures introduced in the paper below: one row for each issuing state, year, and state its strategy names, with the source document (<code>doc_name</code>). Salience records how prominently the strategy treats the named state (how early and how often it names it); affinity records how warmly or coldly it describes it, from −1 to 1. The <a href="../content/data_copy/measure/CODEBOOK.html">codebook</a> that accompanies the file defines every column and the processing behind it.</p>
+</section>
 <section id="all-texts-in-one-table" class="level2">
 <h2 class="anchored" data-anchor-id="all-texts-in-one-table">All texts in one table</h2>
 <p>The single-file download holds page-level text for every document, with columns <code>doc_text</code>, <code>doc_type</code>, <code>doc_number</code> (page), <code>doc_name</code> (file stem), <code>year</code>, <code>country</code>, <code>cow_code</code>, and <code>cow_alpha</code> (Correlates of War country codes).</p>
@@ -460,11 +506,12 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="citation">Citation</h2>
 <p>If you use the corpus, please cite the dataset and the paper that introduces it:</p>
 <blockquote class="blockquote">
-<p>Gannon, J Andrés. 2026. <em>Military Doctrines: A Corpus of National Security Strategy Documents</em>. Version 2026.11. Harvard Dataverse. <a href="https://doi.org/10.7910/DVN/OHOMP8" class="uri">https://doi.org/10.7910/DVN/OHOMP8</a>.</p>
+<p>Gannon, J Andrés. 2026. <em>Military Doctrines: A Corpus of National Security Strategy Documents</em>. Version 2026.12. <a href="https://militarydoctrines.com/" class="uri">https://militarydoctrines.com/</a>.</p>
 </blockquote>
 <blockquote class="blockquote">
-<p>Gannon, J Andrés. “A Text-as-Data Approach to Measuring Interstate Relations Using National Security Strategies.” Working paper.</p>
+<p>Gannon, J Andrés. “Measuring Expressed Relations: Salience and Affinity in National Security Strategies.” Working paper.</p>
 </blockquote>
+<p>The archived, citable version on Harvard Dataverse is version 2026.11 (<a href="https://doi.org/10.7910/DVN/OHOMP8" class="uri">https://doi.org/10.7910/DVN/OHOMP8</a>); it will be updated when the paper is published.</p>
 
 
 </section>
