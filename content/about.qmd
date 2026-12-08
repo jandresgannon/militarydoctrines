@@ -16,18 +16,24 @@ page-layout: full
 
 ## Research Assistants
 
-::: {layout="[[33,33,33], [33,33,33], [33,33,33]]"}
+::: {layout-ncol="3"}
 ![Isabel Arvelo](images/headshots/arvelo_isabel.png){fig-align="left" width="200"}
 
 ![Sorin Caldararu](images/headshots/caldararu_sorin.png){fig-align="left" width="200"}
 
 ![Claire Cho](images/headshots/cho_claire.png){fig-align="left" width="200"}
 
+![Delaney Doyle](images/headshots/doyle_delaney.jpg){fig-align="left" width="200"}
+
+![Greta Hellebuyck](images/headshots/hellebuyck_greta.jpeg){fig-align="left" width="200"}
+
 ![Jacqueline Huang](images/headshots/huang_jacqueline.png){fig-align="left" width="200"}
 
 ![Claire Jeon](images/headshots/jeon_claire.jpg){fig-align="left" width="200"}
 
 ![Junhao Luo](images/headshots/luo_junhao.png){fig-align="left" width="200"}
+
+![Sherry Ma](images/headshots/ma_sherry.jpg){fig-align="left" width="200"}
 
 ![Emerson McCarthy](images/headshots/mccarthy_emerson.png){fig-align="left" width="200"}
 
@@ -43,12 +49,14 @@ page-layout: full
 
 ![Nikki Weitzenhoffer](images/headshots/weitzenhoffer_nikki.png){fig-align="left" width="200"}
 
+![Mario Wyman Cavone](images/headshots/wyman_mario.png){fig-align="left" width="200"}
+
 ![Ethan Xu](images/headshots/xu_ethan.jpg){fig-align="left" width="200"}
 
 ![Jenny Yang](images/headshots/yang_jenny.png){fig-align="left" width="200"}
-:::
 
-Also on the research team: Delaney Doyle, Greta Hellebuyck, Sherry Ma, Mario Wyman Cavone, and Margot Zhao.
+![Margot Zhao](images/headshots/zhao_margot_square.jpg){fig-align="left" width="200"}
+:::
 
 ## Financial and Administrative Support
 
