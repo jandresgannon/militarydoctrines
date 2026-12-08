@@ -298,6 +298,7 @@ germany_2023_NationalSecurityStrategy.pdf,germany,2023,National Security Strateg
 greece_1997_WhitePaper.pdf,greece,1997,White Paper,eng,1,,english
 greece_2007_SecurityPolicy.pdf,greece,2007,Security Policy,eng,1,,english
 greece_2014_WhitePaper_noneng.pdf,greece,2014,White Paper,noneng,1,,not_measured
+greece_2014_WhitePaper.pdf,greece,2014,White Paper,eng,1,,english
 greece_2022_StrategicPlan.pdf,greece,2022,Strategic Plan,eng,1,,english
 guatemala_2001_NationalDefenseBook_noneng.pdf,guatemala,2001,National Defense Book,noneng,1,,translated
 guatemala_2003_NationalDefenceBook_noneng.pdf,guatemala,2003,National Defence Book,noneng,1,,translated
@@ -309,7 +310,7 @@ guatemala_2017_NationalSecurityPolicy_noneng.pdf,guatemala,2017,National Securit
 guatemala_2020_StrategicSecurityAgenda_noneng.pdf,guatemala,2020,Strategic Security Agenda,noneng,1,,translated
 guiana_2017_LocalSecurityPlan_noneng.pdf,guiana,2017,Local Security Plan,noneng,1,,not_measured
 haiti_2015_WhitePaper_noneng.pdf,haiti,2015,White Paper,noneng,1,,translated
-honduras_2005_LibroDeLaDefensaNacional_noneng.pdf,honduras,2005,Libro De La Defensa Nacional,noneng,1,,not_measured
+honduras_2005_LibroDeLaDefensaNacional_noneng.pdf,honduras,2005,Libro De La Defensa Nacional,noneng,1,,translated
 hungary_1998_BasicPrinciplesOfSecurityAndDefensePolicy_noneng.pdf,hungary,1998,Basic Principles Of Security And Defense Policy,noneng,0,,not_measured
 hungary_1998_SecurityDefensePolicy.pdf,hungary,1998,Security Defense Policy,eng,1,,english
 hungary_2004_NationalSecurityStrategy.pdf,hungary,2004,National Security Strategy,eng,1,,english
@@ -360,6 +361,7 @@ italy_2002_LibroBianco_noneng.pdf,italy,2002,Libro Bianco,noneng,1,,not_measured
 italy_2004_ChodsStrategicConcept.pdf,italy,2004,Chods Strategic Concept,eng,1,,english
 italy_2004_ConcettoStrategico_noneng.pdf,italy,2004,Concetto Strategico,noneng,0,,not_measured
 italy_2005_IlConcettoStrategico_noneng.pdf,italy,2005,Il Concetto Strategico,noneng,1,,not_measured
+italy_2005_IlConcettoStrategico.pdf,italy,2005,Il Concetto Strategico,eng,1,,english
 italy_2014_WhitePaperGuideline_noneng.pdf,italy,2014,White Paper Guideline,noneng,1,,not_measured
 italy_2015_DefenseWhitepaper.pdf,italy,2015,Defense Whitepaper,eng,1,,english
 italy_2017_MinisteroDellaDifesa_noneng.pdf,italy,2017,Ministero Della Difesa,noneng,1,,not_measured
@@ -548,6 +550,7 @@ philippines_2017_NationalSecurity.pdf,philippines,2017,National Security,eng,1,,
 philippines_2018_NationalSecurityStrategy.pdf,philippines,2018,National Security Strategy,eng,1,,english
 poland_1992_SecurityPolicyAndDefenceStrategy_noneng.pdf,poland,1992,Security Policy And Defence Strategy,noneng,1,,translated
 poland_2001_BialaKsiegaWhitePaper_noneng.pdf,poland,2001,Biala Ksiega White Paper,noneng,1,,not_measured
+poland_2001_BialaKsiegaWhitePaper.pdf,poland,2001,Biala Ksiega White Paper,eng,1,,english
 poland_2003_NationalSecurityStrategy.pdf,poland,2003,National Security Strategy,eng,1,,english
 poland_2007_NationalSecurityStrategy.pdf,poland,2007,National Security Strategy,eng,1,,english
 poland_2008_VisionOfArmedForces.pdf,poland,2008,Vision Of Armed Forces,eng,0,,not_measured
@@ -557,6 +560,7 @@ poland_2013_WhiteBook.pdf,poland,2013,White Book,eng,1,,english
 poland_2014_NationalSecurityStrategy.pdf,poland,2014,National Security Strategy,eng,1,,english
 poland_2015_CybersecurityDoctrine_noneng.pdf,poland,2015,Cybersecurity Doctrine,noneng,0,cyber,not_measured
 poland_2017_TheDefenseConcept_noneng.pdf,poland,2017,The Defense Concept,noneng,1,,not_measured
+poland_2017_TheDefenseConcept.pdf,poland,2017,The Defense Concept,eng,1,,english
 poland_2019_CybersecurityStrategy_noneng.pdf,poland,2019,Cybersecurity Strategy,noneng,0,cyber,not_measured
 poland_2020_NationalSecurityStrategy.pdf,poland,2020,National Security Strategy,eng,1,,english
 portugal_2003_StrategicConcept_noneng.pdf,portugal,2003,Strategic Concept,noneng,1,,not_measured
@@ -632,6 +636,7 @@ slovenia_2016_CyberSecurityStrategy.pdf,slovenia,2016,Cyber Security Strategy,en
 slovenia_2016_StrategicDefenceReview.pdf,slovenia,2016,Strategic Defence Review,eng,1,,english
 slovenia_2017_AnnualDefenceReport.pdf,slovenia,2017,Annual Defence Report,eng,1,,english
 slovenia_2019_NationalSecurityStrategy_noneng.pdf,slovenia,2019,National Security Strategy,noneng,1,,not_measured
+slovenia_2019_NationalSecurityStrategy.pdf,slovenia,2019,National Security Strategy,eng,1,,english
 slovenia_2020_DefenceWhitePaper_noneng.pdf,slovenia,2020,Defence White Paper,noneng,0,,not_measured
 slovenia_2020_DefenceWhitePaper.pdf,slovenia,2020,Defence White Paper,eng,1,,english
 slovenia_2020_NationalSecurityStrategy.pdf,slovenia,2020,National Security Strategy,eng,0,,not_measured
@@ -776,7 +781,7 @@ uruguay_2005_NationalDefense_noneng.pdf,uruguay,2005,National Defense,noneng,1,,
 uruguay_2014_NationalDefense_noneng.pdf,uruguay,2014,National Defense,noneng,1,,translated
 uruguay_2020_NationalDefense_noneng.pdf,uruguay,2020,National Defense,noneng,1,,translated
 us_1977_MilitaryStrategyAndForcePostureReview.pdf,us,1977,Military Strategy And Force Posture Review,eng,0,,not_measured
-us_1982_NationalSecurityStrategy.pdf,us,1982,National Security Strategy,eng,1,,english
+us_1982_NationalSecurityStrategy.pdf,us,1982,National Security Strategy,eng,0,,not_measured
 us_1987_NationalSecurityStrategy.pdf,us,1987,National Security Strategy,eng,1,,english
 us_1988_NationalSecurityStrategy.pdf,us,1988,National Security Strategy,eng,1,,english
 us_1990_NationalSecurityStrategy.pdf,us,1990,National Security Strategy,eng,1,,english

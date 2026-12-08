@@ -6,6 +6,16 @@ editor: source
 
 Releases are named by year and month. Cite the version you used (see [How to cite](../index.qmd#how-to-cite)).
 
+## 2026.12
+
+- Added 81 documents (68 in the core corpus), including the first documents from Angola, Fiji, Ghana, Greenland, Kazakhstan, Namibia, and Saint Kitts and Nevis. The catalog now holds 893 documents from 119 issuers.
+- Added English editions of five bilingual originals (Greece 2014, Italy 2005, Poland 2001 and 2017, Slovenia 2019), taken from the English column of the two-column original.
+- Removed nine duplicate or mis-dated copies: Belarus 2002 (English), Bulgaria 2009 and 2011, Denmark 2010, Georgia 2010, Hungary 2007, Niger 2002, Portugal 2017, and Romania 1999.
+- Re-dated Guatemala's *Strategic Security Agenda* (2024 to 2020) and Taiwan's native-language *National Defense Report* ("1993" to 2004).
+- Replaced the United States 2000 file, which was a second copy of the December 1999 strategy, with the December 2000 *A National Security Strategy for a Global Age*.
+- Moved five documents outside the core corpus (`keep` = 0): Albania's 2012 and 2013 *Military Review*, Portugal 2021, the United Kingdom's 1999 *Strategic Defence Review*, and the United States' 1982 NSDD-32.
+- New: English machine translations of the 106 non-English documents in the measure, sentence files for the 600 measured documents, the dyad-year salience and affinity measure with its codebook, and a `measure_status` column in the metadata.
+
 ## 2026.11
 
 - Archived on Harvard Dataverse: <https://doi.org/10.7910/DVN/OHOMP8>.
